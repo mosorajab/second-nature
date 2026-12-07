@@ -82,7 +82,7 @@ const watches = [
     reference: 'SCZ102',
     thumbnail: ['swatch-london-1948-cutout.png', 'Swatch London 1948 blue chronograph dial and printed strap'],
     sold: false,
-    price: 2999.99,
+    price: 3499,
     condition: 10,
     specifications: [
       ['Collection', 'Historic Olympic Games'],
