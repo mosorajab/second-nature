@@ -220,31 +220,15 @@ h3 { font-weight: 450; line-height: 1.1; letter-spacing: -.055em; }
 .brand-logo--hamilton,
 .brand-logo--oris { filter: invert(1) grayscale(1); }
 .brand-logo--casio { filter: grayscale(1) brightness(4); }
-.brand-motion-toggle {
-  position: absolute;
-  inset-inline-end: 8px;
-  top: 50%;
-  transform: translateY(-50%);
-  z-index: 1;
-  width: 34px;
-  height: 34px;
-  padding: 0;
-  background: #111;
-  color: #dedede;
-  border: 1px solid #303030;
-  border-radius: 50%;
-  cursor: pointer;
-}
 @media (prefers-reduced-motion: no-preference) {
   .brand-window { mask-image: linear-gradient(to right, transparent, #000 7%, #000 90%, transparent); }
   .brand-track { animation: brand-scroll 30s linear infinite; }
-  .brand-strip[data-paused] .brand-track { animation-play-state: paused; }
 }
 @keyframes brand-scroll { to { transform: translateX(-50%); } }
 @media (prefers-reduced-motion: reduce) {
   .brand-track, .brand-row { width: 100%; }
   .brand-row { grid-template-columns: repeat(auto-fit, minmax(104px, 1fr)); }
-  .brand-row[aria-hidden="true"], .brand-motion-toggle { display: none; }
+  .brand-row[aria-hidden="true"] { display: none; }
 }
 
 .edition {

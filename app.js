@@ -149,7 +149,6 @@ function brandStrip() {
     <div class="brand-window">
       <div class="brand-track" id="brand-track">${row(false)}${row(true)}</div>
     </div>
-    <button class="brand-motion-toggle" type="button" aria-controls="brand-track" aria-label="Pause brand scrolling" hidden>Ⅱ</button>
   </section>`;
 }
 
@@ -364,15 +363,6 @@ document.querySelectorAll('header nav a').forEach(link => {
 });
 document.body.classList.toggle('home-page', Boolean(main.querySelector('.hero')));
 document.title=(main.querySelector('h1')?.textContent.replace(/\s+/g,' ').trim()||'Collection')+' | Second Nature';window.scrollTo(0,0);
-  const brandToggle = main.querySelector('.brand-motion-toggle');
-  if (brandToggle) {
-    brandToggle.hidden = false;
-    brandToggle.addEventListener('click', () => {
-      const paused = brandToggle.closest('.brand-strip').toggleAttribute('data-paused');
-      brandToggle.setAttribute('aria-label', paused ? 'Resume brand scrolling' : 'Pause brand scrolling');
-      brandToggle.textContent = paused ? '▶' : 'Ⅱ';
-    });
-  }
 window.setupHomeMotion(main);
 }
 function refreshSaved(){document.querySelector('#count').textContent=saved.length;document.querySelector('#saved').innerHTML=saved.length?saved.map(id=>{const w=watches.find(x=>x.id===id);return '<div class="entry"><a class="text-link" href="#watch/'+id+'">'+w.name+'</a> <button data-save="'+id+'">Remove</button></div>'}).join(''):'<p class="empty">Save a watch to revisit it here.</p>'}
