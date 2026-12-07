@@ -226,7 +226,7 @@ function detail(watch) {
           </dl>` : ''}
         ${watch.sold ? '<a class="text-link" href="#archive">View sold archive</a>' : `
           <div class="actions">
-            <a class="btn" href="#services/${watch.id}">Enquire about this watch</a>
+            <a class="btn" href="#services/${watch.id}">Buy or Enquire</a>
             <button class="secondary" data-save="${watch.id}">${saved.includes(watch.id) ? 'Remove from saved' : 'Save watch'}</button>
           </div>`}
       </div>
@@ -242,29 +242,53 @@ function services(id) {
   return `
     <section class="wrap">
       <p class="kicker">Personal service</p>
-      <h1 class="page">${watch ? 'Enquire about this watch' : 'Sourcing &amp; consignment'}</h1>
+      <h1 class="page">${watch ? 'Buy or Enquire' : 'Sourcing &amp; consignment'}</h1>
       ${watch ? `<p><a class="text-link" href="#watch/${watch.id}">${watch.name}</a></p>` : ''}
       <form class="form" method="post" action="https://api.web3forms.com/submit">
         <input type="hidden" name="access_key" value="${web3FormsAccessKey}">
         <input type="hidden" name="subject" value="${subject}">
         <div hidden><input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off"></div>
-        ${watch ? `<input type="hidden" name="watch" value="${watch.name}">` : `
+        ${watch ? `
+          <input type="hidden" name="watch" value="${watch.name}">
+          <label>What would you like to do?
+            <select name="service" data-watch-intent required>
+              <option value="" selected disabled>Choose Buy or Enquire</option>
+              <option value="Buy">Buy</option>
+              <option value="Enquire">Enquire</option>
+            </select>
+          </label>` : `
           <label>How can we help?
             <select name="service">
               <option>Find a watch</option>
               <option${id === 'consign' ? ' selected' : ''}>Consign a watch</option>
             </select>
           </label>`}
+        <fieldset data-contact-details ${watch ? 'hidden disabled' : ''}>
         <label>Your name<input name="name" autocomplete="name" maxlength="100" required></label>
         <label>Email address<input type="email" name="email" autocomplete="email" maxlength="200" required></label>
         <label>Phone number<input type="tel" name="phone" autocomplete="tel" maxlength="30" required></label>
         <label>${watch ? 'Your message' : 'About the watch'}<textarea name="message" maxlength="4000" required></textarea></label>
         <p class="preview-note">Your details are sent to Second Nature by email through Web3Forms.</p>
         <button class="btn" type="submit">Send enquiry</button>
+        </fieldset>
         <p id="status" role="status"></p>
       </form>
     </section>`;
 }
+
+function updateWatchIntent(form) {
+  const intent = form.querySelector('[data-watch-intent]');
+  if (!intent) return;
+  const buying = intent.value === 'Buy';
+  const details = form.querySelector('[data-contact-details]');
+  details.hidden = details.disabled = !intent.value;
+  form.elements.message.required = !buying;
+  details.querySelector('button').textContent = buying ? 'Send purchase request' : 'Send enquiry';
+}
+
+document.addEventListener('change', event => {
+  if (event.target.matches('[data-watch-intent]')) updateWatchIntent(event.target.form);
+});
 
 document.addEventListener('input', event => {
   if (event.target.matches('.form input[name="phone"]')) event.target.setCustomValidity('');
@@ -275,6 +299,8 @@ document.addEventListener('submit', async event => {
   if (!form.matches('.form')) return;
   event.preventDefault();
 
+  const intent = form.querySelector('[data-watch-intent]');
+  if (intent && !intent.value) return;
   const phone = form.elements.phone;
   const number = phone.value.trim();
   const digits = number.replace(/[^0-9]/g, '');
@@ -287,17 +313,21 @@ document.addEventListener('submit', async event => {
   const status = form.querySelector('#status');
   button.disabled = true;
   status.textContent = 'Sending…';
+  const payload = new FormData(form);
+  const buying = intent?.value === 'Buy';
+  if (intent) payload.set('subject', 'Second Nature ' + (buying ? 'purchase request: ' : 'enquiry: ') + payload.get('watch'));
   try {
     const result = await fetch(form.action, {
       method: 'POST',
       headers: { Accept: 'application/json' },
-      body: new FormData(form),
+      body: payload,
       signal: AbortSignal.timeout(15000),
     });
     const response = await result.json();
     if (!result.ok || response.success !== true) throw new Error('Email delivery was not accepted');
     form.reset();
-    status.textContent = 'Enquiry sent. Thank you.';
+    updateWatchIntent(form);
+    status.textContent = buying ? 'Purchase request sent. Thank you.' : 'Enquiry sent. Thank you.';
   } catch {
     status.textContent = 'We couldn’t confirm delivery. Your details are still here if you’d like to try again.';
   } finally {

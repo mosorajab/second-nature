@@ -369,3 +369,5 @@ dialog button { padding: 7px 16px; }
 .form fieldset { margin: 0; padding: 0; border: 0; }
 .form fieldset :disabled { cursor: default; }
 .form .preview-note { color: var(--muted); }
+
+.form [data-contact-details] { margin: 0; padding: 0; border: 0; min-width: 0; }
