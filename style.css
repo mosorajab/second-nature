@@ -504,3 +504,6 @@ header nav a[href="/horology-news/"] { white-space: nowrap; }
   --photo-mask: url("#casio-photo-clip");
 }
 .collection-more { margin-top: 24px; }
+
+.detail-copy .actions:has(+ .shipping-note) { margin-bottom: 8px; }
+.shipping-note { color: var(--muted); font-size: 13px; }

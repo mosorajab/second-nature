@@ -425,7 +425,8 @@ function detail(watch) {
             <a class="btn" href="#services/${watch.id}">Buy or Enquire</a>
             <a class="btn" href="${whatsappOrderLink(watch)}">Order on WhatsApp</a>
             <button class="secondary" data-save="${watch.id}">${saved.includes(watch.id) ? 'Remove from saved' : 'Save watch'}</button>
-          </div>`}
+          </div>
+          <p class="shipping-note">Nationwide shipping to door or locker</p>`}
       </div>
     </article>`;
 }
