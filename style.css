@@ -475,3 +475,5 @@ dialog button { padding: 7px 16px; }
   header nav { gap: 8px; }
   header nav a { font-size: 11px; }
 }
+
+header nav a[href="/horology-news/"] { white-space: nowrap; }
