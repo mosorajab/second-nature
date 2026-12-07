@@ -97,8 +97,6 @@ const watches = [
     sold: true,
     price: 12000,
     condition: 9,
-    studioCover: false,
-    thumbnailMask: true,
     note: 'Men’s Aquaracer with a blue dial and date display. In full working order at the time of sale.',
     specifications: [
       ['Dial', 'Blue'],
@@ -106,8 +104,7 @@ const watches = [
       ['Included', 'Box, papers and extra bracelet links'],
     ],
     photos: [
-      ['tag-heuer-aquaracer-wap1112-front.jpg', 'Blue-dial TAG Heuer Aquaracer in its presentation box'],
-      ['tag-heuer-aquaracer-wap1112-box.jpg', 'TAG Heuer Aquaracer with its box and papers'],
+      ['tag-heuer-aquaracer-wap1112-front.jpg', 'Blue-dial TAG Heuer Aquaracer with its steel bracelet'],
     ],
   },
 ];
@@ -374,12 +371,14 @@ function detail(watch) {
     <article class="wrap detail">
       <div class="product-photo">
         ${watchDisplay(watch, 'product-photo-current', {priority: true})}
+        ${watch.photos.length > 1 ? `
         <div class="photo-picker" role="group" aria-label="Watch photos">
           ${watch.photos.map(([file, alt], index) => `
             <button type="button" data-photo="${index}" data-watch="${watch.id}" aria-label="${alt}" aria-pressed="${index === 0}">
               ${photo([file, ''])}
             </button>`).join('')}
         </div>
+        ` : ''}
       </div>
       <div class="detail-copy">
         <a class="back" href="#collection">Collection</a>
