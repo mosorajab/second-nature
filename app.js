@@ -60,7 +60,6 @@ const card = watch => `
   </a>`;
 
 function home() {
-  const featured = watches[0];
   return `
     <section class="hero" aria-labelledby="hero-title">
       <div class="hero-stage">
@@ -72,13 +71,6 @@ function home() {
             <p class="hero-description">Handpicked and carefully curated.</p>
             <a class="collection-link" href="#collection"><span>Explore the collection</span> <span class="collection-arrow" aria-hidden="true">→</span></a>
           </div>
-          <a class="hero-feature" href="#watch/${featured.id}" aria-labelledby="hero-watch-name">
-            ${watchDisplay(featured, 'hero-feature-media', {priority: true})}
-            <div class="hero-feature-caption">
-              <span class="kicker">From Edition 001</span>
-              <span id="hero-watch-name">${featured.name}</span>
-            </div>
-          </a>
         </div>
       </div>
     </section>

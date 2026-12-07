@@ -69,7 +69,7 @@ main { min-height: 65svh; outline: none; }
 .home-page .bag { border-color: transparent; }
 .home-page .bag:hover { border-color: currentColor; }
 .hero {
-  --stage-height: max(520px, 70svh);
+  --stage-height: max(460px, 64svh);
   position: relative;
   min-height: calc(var(--stage-height) + 5svh);
   background: var(--black);
@@ -110,7 +110,6 @@ main { min-height: 65svh; outline: none; }
 .liquid.rendered { opacity: 1; }
 .hero-content {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(220px, 30%);
   align-items: end;
   gap: clamp(30px, 6vw, 96px);
   width: min(var(--content), 100%);
@@ -140,17 +139,7 @@ main { min-height: 65svh; outline: none; }
 .collection-link span:first-child { text-decoration: underline; text-underline-offset: .24em; }
 .collection-arrow { line-height: 1; transition: transform .3s var(--ease); }
 .collection-link:hover .collection-arrow, .collection-link:focus-visible .collection-arrow { transform: translateX(4px); }
-.hero-feature {
-  display: block;
-  background: #000b;
-  border: 1px solid #fff5;
-  transition: border-color .3s var(--ease);
-}
-.hero-feature:hover { border-color: #fff; }
-.hero-feature-media { aspect-ratio: 4 / 3; }
-.hero-feature-caption { display: grid; gap: 4px; padding: 12px 16px; }
-.hero-feature-caption .kicker { color: #bfbfbf; }
-#hero-watch-name { font-size: 18px; line-height: 1.2; }
+
 @keyframes liquid-fallback { to { transform: translate(4%, -3%) scale(1.16) rotate(5deg); } }
 @keyframes hero-in { from { opacity: 0; } }
 
@@ -207,7 +196,7 @@ h3 { font-weight: 450; line-height: 1.1; letter-spacing: -.055em; }
 .watch-study:hover h3 { text-decoration: underline; text-underline-offset: .2em; }
 .journal-preview, .home-page .service-band {
   border-top: 1px solid var(--line);
-  padding-block: clamp(32px, 5vw, 72px);
+  padding-block: clamp(22px, 3vw, 40px);
 }
 
 @media (prefers-reduced-motion: no-preference) {
@@ -231,7 +220,17 @@ h3 { font-weight: 450; line-height: 1.1; letter-spacing: -.055em; }
 .band { background: var(--black); color: white; }
 .service-band { display: grid; grid-template-columns: 1.25fr 1fr; align-items: end; gap: 32px; }
 .service-band h2 { margin-top: 12px; }
-.service-band .actions { margin-bottom: 0; }
+.home-page .service-band .actions { margin: 12px 0 0; }
+.journal-preview h2, .home-page .service-band h2 {
+  font-size: clamp(29px, 3.6vw, 46px);
+  letter-spacing: -.055em;
+}
+.journal-preview .section-heading { margin-bottom: 14px; }
+.journal-preview .entry { padding-block: 12px; }
+.journal-preview .entry h3 { font-size: clamp(18px, 2vw, 25px); }
+.home-page .service-band { gap: clamp(14px, 2.6vw, 28px); }
+.home-page .service-band h2 { margin-top: 6px; }
+.home-page .service-band p:not(.kicker) { font-size: 16px; }
 .tabs, .actions { display: flex; flex-wrap: wrap; gap: 8px; margin: 24px 0; }
 .tabs button { padding: 9px 20px; border-color: var(--control-line); font-size: 14px; }
 .tabs button:hover { border-color: var(--ink); }
@@ -253,7 +252,7 @@ h3 { font-weight: 450; line-height: 1.1; letter-spacing: -.055em; }
   transform: translateY(calc(var(--image-drift, 0%) * .48));
   transition: scale .7s var(--ease);
 }
-.card:hover .watch-photo-image, .hero-feature:hover .watch-photo-image { scale: 1.045; }
+.card:hover .watch-photo-image { scale: 1.045; }
 .watch-photo .watch-photo-image img {
   display: block;
   position: absolute;
@@ -343,13 +342,10 @@ dialog button { padding: 7px 16px; }
   header { grid-template-columns: 1fr auto; row-gap: 5px; }
   header nav { grid-column: 1 / -1; grid-row: 2; justify-content: space-between; gap: 10px; }
   .wordmark { font-size: 21px; }
-  .hero { --stage-height: max(510px, 68svh); }
+  .hero { --stage-height: max(400px, 58svh); }
   .hero-stage { padding-top: 120px; padding-bottom: 32px; }
-  .hero-content { grid-template-columns: minmax(0, 1fr); gap: 24px; }
   .hero h1 { max-width: 13ch; font-size: clamp(42px, 10.7vw, 74px); margin-block: 12px 14px; }
-  .hero-feature { display: grid; grid-template-columns: 96px minmax(0, 1fr); align-items: center; width: min(100%, 360px); }
-  .hero-feature-caption { padding: 8px 12px; }
-  #hero-watch-name { font-size: 16px; }
+
   .service-band, .detail { grid-template-columns: 1fr; }
   .watch-gallery { grid-template-columns: minmax(0, 440px); gap: 24px; justify-content: center; }
   .watch-study .card-caption .kicker { margin-top: 0; }
