@@ -17,8 +17,8 @@ const watches = [
     sold: true,
     note: 'A vintage Oris with a black dial, a red-tipped date pointer, small seconds and a black strap.',
     photos: [
-      ['oris-pointer-date-6651.jpg', 'Front view of the Oris Pointer Date ref. 6651'],
-      ['oris-pointer-date-6651-dial.jpg', 'Second wrist view of the Oris dial, date scale and small seconds'],
+      ['oris-6651-front.jpg', 'Front view of the Oris Pointer Date ref. 6651'],
+      ['oris-6651-wrist.jpg', 'Oris Pointer Date on the wrist with blue reflections across the dial'],
     ],
   },
   {
