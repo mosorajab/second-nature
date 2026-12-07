@@ -24,13 +24,10 @@ function home() {
         <canvas class="liquid" aria-hidden="true"></canvas>
         <div class="hero-content">
           <div class="hero-copy">
-            <p class="kicker">Independent watch retailer · Durban</p>
+            <p class="kicker">Independent watch retailer</p>
             <h1 id="hero-title">Vintage &amp; modern watches.</h1>
-            <p class="hero-description">Preview our first collection or get help finding a specific watch.</p>
-            <div class="hero-actions">
-              <a class="btn hero-primary" href="#collection">Explore Edition 001</a>
-              <a class="text-link" href="#services">Request sourcing</a>
-            </div>
+            <p class="hero-description">Preview our first collection, Past &amp; Present.</p>
+            <a class="btn hero-primary" href="#collection">Explore collection</a>
           </div>
           <a class="hero-feature" href="#watch/${featured.id}" aria-labelledby="hero-watch-name">
             <div class="hero-feature-media">${photo(featured, true)}</div>
