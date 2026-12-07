@@ -68,8 +68,8 @@ function home() {
         <div class="hero-content">
           <div class="hero-copy">
             <p class="kicker">Independent watch retailer</p>
-            <h1 id="hero-title">Vintage &amp; modern watches.</h1>
-            <p class="hero-description">Explore the vintage watches in Past &amp; Present.</p>
+            <h1 id="hero-title">Intentionally Sourced</h1>
+            <p class="hero-description">Handpicked and carefully curated.</p>
             <a class="collection-link" href="#collection"><span>Explore the collection</span> <span class="collection-arrow" aria-hidden="true">→</span></a>
           </div>
           <a class="hero-feature" href="#watch/${featured.id}" aria-labelledby="hero-watch-name">
