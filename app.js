@@ -5,7 +5,7 @@ const watches = [
     sold: false,
     note: 'A vintage Swatch chronograph with a blue Olympic Games dial, three subdials and a printed strap.',
     photos: [
-      ['swatch-london-1948.jpg', 'Swatch London 1948 chronograph worn on the wrist'],
+      ['swatch-london-1948.jpg', 'Front view of the Swatch London 1948 chronograph'],
       ['swatch-london-1948-dial.jpg', 'Close-up of the blue Swatch dial and its iridescent minute track'],
       ['swatch-london-1948-strap.jpg', 'Swatch London 1948 dial and printed strap'],
     ],
@@ -17,7 +17,7 @@ const watches = [
     sold: true,
     note: 'A vintage Oris with a black dial, a red-tipped date pointer, small seconds and a black strap.',
     photos: [
-      ['oris-pointer-date-6651.jpg', 'Oris Pointer Date ref. 6651 worn on the wrist'],
+      ['oris-pointer-date-6651.jpg', 'Front view of the Oris Pointer Date ref. 6651'],
       ['oris-pointer-date-6651-dial.jpg', 'Second wrist view of the Oris dial, date scale and small seconds'],
     ],
   },
@@ -48,9 +48,14 @@ const main=document.querySelector('main'),dialog=document.querySelector('dialog'
 let saved=[];try{saved=JSON.parse(localStorage.getItem('sn-saved')||'[]').filter(id=>watches.some(w=>w.id===id))}catch{}
 const status = watch => watch.sold ? 'Vintage · Sold' : 'Vintage';
 const photo = ([file, alt], priority = false) => `<img src="./assets/${file}" alt="${alt}" ${priority ? 'fetchpriority="high"' : 'loading="lazy"'}>`;
+function watchDisplay(watch, frame, {priority = false, drift = false} = {}) {
+  return `<div class="${frame} watch-photo" data-display="${watch.id}"${drift ? ' data-drift' : ''}>
+    <div class="watch-photo-image">${photo(watch.photos[0], priority)}</div>
+  </div>`;
+}
 const card = watch => `
   <a class="card" href="#watch/${watch.id}">
-    <div class="card-image">${photo(watch.photos[0])}</div>
+    ${watchDisplay(watch, 'card-image')}
     <div class="card-caption"><h3>${watch.name}</h3><span class="kicker">${status(watch)}</span></div>
   </a>`;
 
@@ -68,7 +73,7 @@ function home() {
             <a class="btn hero-primary" href="#collection">Explore collection</a>
           </div>
           <a class="hero-feature" href="#watch/${featured.id}" aria-labelledby="hero-watch-name">
-            <div class="hero-feature-media">${photo(featured.photos[0], true)}</div>
+            ${watchDisplay(featured, 'hero-feature-media', {priority: true})}
             <div class="hero-feature-caption">
               <span class="kicker">From Edition 001</span>
               <span id="hero-watch-name">${featured.name}</span>
@@ -89,7 +94,7 @@ function home() {
       <div class="wrap">
         ${watches.map(watch => `
           <a class="watch-study" href="#watch/${watch.id}" data-reveal>
-            <div class="card-image" data-drift>${photo(watch.photos[0])}</div>
+            ${watchDisplay(watch, 'card-image', {drift: true})}
             <div class="card-caption"><h3>${watch.name}</h3><span class="kicker">${status(watch)}</span></div>
           </a>`).join('')}
       </div>
@@ -137,7 +142,7 @@ function detail(watch) {
   return `
     <article class="wrap detail">
       <div class="product-photo">
-        <div class="product-photo-current">${photo(watch.photos[0], true)}</div>
+        ${watchDisplay(watch, 'product-photo-current', {priority: true})}
         <div class="photo-picker" role="group" aria-label="Watch photos">
           ${watch.photos.map(([file, alt], index) => `
             <button type="button" data-photo="${index}" data-watch="${watch.id}" aria-label="${alt}" aria-pressed="${index === 0}">
@@ -251,8 +256,11 @@ main.addEventListener('click', event => {
   const button = event.target.closest('[data-photo]');
   if (!button) return;
   const watch = watches.find(item => item.id === button.dataset.watch);
-  const [file, alt] = watch.photos[Number(button.dataset.photo)];
-  const image = main.querySelector('.product-photo-current img');
+  const photoIndex = Number(button.dataset.photo);
+  const [file, alt] = watch.photos[photoIndex];
+  const display = main.querySelector('.product-photo-current');
+  display.toggleAttribute('data-original', photoIndex !== 0);
+  const image = display.querySelector('img');
   image.src = './assets/' + file;
   image.alt = alt;
   for (const option of main.querySelectorAll('[data-photo]')) {

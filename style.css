@@ -139,16 +139,7 @@ main { min-height: 65svh; outline: none; }
   transition: border-color .3s var(--ease);
 }
 .hero-feature:hover { border-color: #fff; }
-.hero-feature-media { overflow: hidden; aspect-ratio: 4 / 3; background: #000; }
-.hero-feature img {
-  display: block;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: center 55%;
-  transition: transform .7s var(--ease);
-}
-.hero-feature:hover img { transform: scale(1.04); }
+.hero-feature-media { aspect-ratio: 4 / 3; }
 .hero-feature-caption { display: grid; gap: 4px; padding: 12px 16px; }
 .hero-feature-caption .kicker { color: #bfbfbf; }
 #hero-watch-name { font-size: 18px; line-height: 1.2; }
@@ -208,10 +199,8 @@ h3 { font-weight: 450; line-height: 1.1; letter-spacing: -.055em; }
 .watch-study:first-child { margin-left: 0; }
 .watch-study:nth-child(2) { margin-right: 0; }
 .watch-study:last-child { margin-bottom: 0; }
-.watch-study .card-image { aspect-ratio: 4 / 3; }
 .watch-study .card-caption { border-bottom-color: #ffffff36; }
 .watch-study h3 { font-size: clamp(20px, 2.5vw, 37px); }
-.watch-study img { transform: translateY(var(--image-drift, 0%)) scale(1.14); transition: none; }
 .watch-study .card-caption { transition: opacity .8s var(--ease); }
 .watch-study:hover .card-caption { opacity: .72; }
 
@@ -226,9 +215,7 @@ h3 { font-weight: 450; line-height: 1.1; letter-spacing: -.055em; }
 }
 
 .gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 440px)); gap: 20px; margin-top: 28px; }
-.card-image { display: block; aspect-ratio: 1.12; overflow: hidden; background: var(--black); }
-.card-image img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: center 58%; transition: transform .9s var(--ease); }
-.card:hover img { transform: scale(1.045); }
+.card-image { aspect-ratio: 4 / 3; }
 .card-caption { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding-block: 14px; border-bottom: 1px solid var(--line); }
 .card h3 { font-size: clamp(20px, 2.2vw, 30px); }
 .band { background: var(--black); color: white; }
@@ -241,13 +228,66 @@ h3 { font-weight: 450; line-height: 1.1; letter-spacing: -.055em; }
 .tabs [aria-pressed="true"] { color: white; background: var(--active-surface); border-color: var(--ink); }
 
 .detail { display: grid; grid-template-columns: 1.15fr 1fr; gap: clamp(24px, 5vw, 76px); }
-.product-photo img { display: block; width: 100%; max-height: 720px; object-fit: cover; object-position: center 56%; }
-.product-photo-current { aspect-ratio: 3 / 4; max-height: 720px; }
-.product-photo-current img { height: 100%; object-fit: contain; }
+.product-photo-current { aspect-ratio: 4 / 3; max-height: 560px; }
+
+/* The same studio surface and framing are shared by every watch cover. */
+.watch-photo {
+  position: relative;
+  overflow: hidden;
+  background: #320d15 url('./assets/oxblood-display.jpg') center / cover;
+}
+.watch-photo-image {
+  position: absolute;
+  inset: 0;
+  filter: drop-shadow(4px 9px 7px #110104bb);
+  transform: translateY(calc(var(--image-drift, 0%) * .48));
+  transition: scale .7s var(--ease);
+}
+.card:hover .watch-photo-image, .hero-feature:hover .watch-photo-image { scale: 1.045; }
+.watch-photo .watch-photo-image img {
+  display: block;
+  position: absolute;
+  max-width: none;
+  max-height: none;
+  width: auto;
+  height: var(--photo-height);
+  left: 50%;
+  top: 50%;
+  object-fit: fill;
+  transform: translate(var(--photo-x), var(--photo-y));
+  clip-path: var(--photo-mask);
+}
+.watch-photo[data-original] .watch-photo-image { filter: none; }
+.watch-photo[data-original] .watch-photo-image img {
+  inset: 5%;
+  width: 90%;
+  height: 90%;
+  object-fit: contain;
+  transform: none;
+  clip-path: none;
+}
+[data-display="swatch-london-1948"] {
+  --photo-height: 154%;
+  --photo-x: -47%;
+  --photo-y: -54%;
+  --photo-mask: polygon(35.42% 34.38%, 36.72% 33.20%, 41.28% 32.52%, 46.74% 32.03%, 51.43% 31.54%, 55.86% 31.74%, 56.90% 33.50%, 58.46% 34.47%, 60.16% 37.01%, 62.11% 40.53%, 63.28% 42.09%, 65.10% 41.89%, 66.67% 41.21%, 68.23% 42.09%, 68.36% 43.46%, 66.80% 44.53%, 65.10% 44.82%, 66.80% 47.17%, 67.71% 50.20%, 69.79% 50.10%, 71.09% 50.59%, 71.61% 51.66%, 71.61% 53.32%, 70.83% 54.00%, 67.84% 54.00%, 67.32% 56.25%, 66.28% 59.28%, 67.71% 59.47%, 68.88% 60.35%, 68.62% 61.62%, 67.58% 62.79%, 65.89% 62.99%, 64.32% 62.40%, 62.11% 64.75%, 60.03% 67.19%, 58.72% 68.95%, 57.94% 71.39%, 57.16% 73.34%, 56.12% 75.88%, 55.60% 77.25%, 50.65% 77.15%, 45.44% 77.05%, 40.36% 76.95%, 36.46% 76.46%, 35.81% 73.44%, 33.85% 73.14%, 32.94% 71.58%, 31.25% 68.95%, 29.69% 66.21%, 27.21% 63.18%, 25.65% 60.55%, 24.35% 57.81%, 23.57% 54.49%, 23.57% 51.56%, 23.96% 48.63%, 25.26% 45.51%, 27.21% 42.38%, 29.04% 39.75%, 30.99% 37.11%, 32.55% 34.77%);
+}
+[data-display="oris-pointer-date-6651"] {
+  --photo-height: 168%;
+  --photo-x: -49%;
+  --photo-y: -55%;
+  --photo-mask: polygon(35.94% 38.57%, 36.72% 38.87%, 37.63% 37.30%, 37.63% 36.33%, 39.45% 35.35%, 40.49% 34.77%, 43.62% 34.18%, 48.57% 33.89%, 51.17% 34.86%, 53.39% 36.91%, 54.95% 38.57%, 55.99% 38.28%, 56.51% 37.21%, 57.29% 36.91%, 58.72% 39.16%, 60.16% 41.70%, 62.11% 43.85%, 63.54% 46.48%, 64.32% 49.32%, 65.10% 49.41%, 66.67% 49.41%, 67.45% 50.10%, 67.58% 52.15%, 67.06% 53.22%, 64.58% 53.71%, 63.93% 56.35%, 62.89% 58.98%, 61.33% 61.52%, 59.11% 63.38%, 58.07% 65.82%, 57.55% 68.46%, 56.51% 69.92%, 54.82% 70.21%, 54.30% 72.66%, 52.86% 74.90%, 50.39% 77.05%, 47.66% 77.54%, 42.45% 77.15%, 41.02% 76.56%, 40.49% 74.32%, 40.23% 71.78%, 39.84% 68.46%, 38.28% 68.26%, 37.50% 67.19%, 36.59% 64.94%, 34.90% 62.21%, 33.07% 59.67%, 31.64% 56.64%, 30.73% 53.52%, 30.60% 50.59%, 30.99% 47.85%, 31.90% 45.21%, 33.59% 42.58%, 35.03% 40.43%);
+}
+[data-display="seiko-lord-marvel-5740-8000"] {
+  --photo-height: 79%;
+  --photo-x: -52%;
+  --photo-y: -50%;
+  --photo-mask: polygon(39.55% 0.00%, 62.05% 0.00%, 62.50% 9.77%, 63.18% 20.68%, 65.68% 21.59%, 67.95% 22.27%, 69.32% 27.73%, 70.91% 33.18%, 72.73% 39.32%, 73.86% 45.00%, 76.59% 45.23%, 77.50% 46.36%, 77.50% 50.45%, 76.59% 51.82%, 73.86% 52.05%, 73.41% 56.59%, 72.05% 62.05%, 70.00% 66.82%, 68.41% 70.45%, 67.95% 74.55%, 67.05% 76.59%, 64.09% 75.23%, 62.95% 72.95%, 62.73% 77.73%, 62.05% 84.55%, 61.36% 92.73%, 61.14% 100.00%, 38.86% 100.00%, 38.41% 93.18%, 37.95% 85.23%, 37.50% 78.41%, 37.05% 74.32%, 35.68% 75.45%, 32.50% 76.82%, 30.91% 74.09%, 29.32% 68.18%, 26.82% 62.05%, 25.00% 56.59%, 24.32% 51.36%, 24.32% 46.82%, 25.23% 42.05%, 26.36% 37.27%, 28.64% 31.82%, 30.68% 26.59%, 32.50% 22.95%, 34.77% 22.05%, 37.05% 21.36%, 37.95% 15.91%, 38.64% 9.55%);
+}
 .photo-picker { display: flex; gap: 8px; margin-top: 12px; }
 .photo-picker button { width: 62px; aspect-ratio: 1; border: 1px solid var(--control-line); padding: 2px; }
 .photo-picker button[aria-pressed="true"] { border-color: var(--ink); }
-.photo-picker img { height: 100%; object-fit: cover; }
+.photo-picker img { display: block; width: 100%; height: 100%; object-fit: cover; }
 .detail .kicker, .story .kicker { margin-top: 24px; }
 .detail h1.page { font-size: clamp(44px, 5.5vw, 85px); margin: 10px 0 20px; }
 .watch-specifications { max-width: 30rem; margin: 24px 0; }
