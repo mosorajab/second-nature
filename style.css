@@ -93,7 +93,7 @@ main { min-height: 65svh; outline: none; }
   z-index: -3;
   inset: -8%;
   background:
-    linear-gradient(120deg, #630d24, #152655),
+    linear-gradient(120deg, #630d24, #555555),
     url('./assets/molten.jpg') center / cover;
   background-blend-mode: color;
   animation: liquid-fallback 18s ease-in-out infinite alternate;

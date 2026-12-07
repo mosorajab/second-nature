@@ -26,8 +26,8 @@ function liquidRenderer(canvas) {
         float phase = .54*u - .32*v + .12*warp + time*.055 + .26;
         float blend = smoothstep(.16,.84,.5 + .5*cos(6.283185*phase));
         vec3 red = vec3(.69,.077,.17);
-        vec3 navy = vec3(.085,.19,.55);
-        vec3 hue = mix(red, navy, blend);
+        vec3 grey = vec3(.42,.42,.42);
+        vec3 hue = mix(red, grey, blend);
         float gloss = (.072 + ridge*.52 + silk*.23) * (.62+.38*cos(5.*v+t));
         float vignette = 1.-.58*smoothstep(.24,1.,length((uv-.5)*1.55));
         float halo = exp(-abs(r-.29)*19.)*.08;
