@@ -58,6 +58,32 @@ const watches = [
       ['seiko-lord-marvel-5740-8000-caseback.jpg', 'Steel Seiko Lord Marvel caseback engraved with reference 5740-8000'],
     ],
   },
+  {
+    id: 'hamilton-ventura-xxl-h246150',
+    name: 'Hamilton Ventura XXL Elvis Anniversary',
+    reference: 'H246150',
+    era: 'Modern',
+    sold: true,
+    price: 8999,
+    studioCover: false,
+    note: 'The limited-edition Ventura XXL created for the 75th anniversary of Elvis Presley’s birth.',
+    specifications: [
+      ['Retail reference', 'H24615331'],
+      ['Edition year', '2010'],
+      ['Movement', 'ETA 2824-2 automatic'],
+      ['Case material', 'Gunmetal PVD-coated stainless steel'],
+      ['Case size', '45.5 × 46 mm (published)'],
+      ['Crystal', 'Sapphire'],
+      ['Dial', 'Black'],
+      ['Strap', 'Black rubber'],
+      ['Factory water-resistance rating', '50 m (5 bar)'],
+    ],
+    photos: [
+      ['hamilton-ventura-xxl-front.jpg', 'Front view of the Hamilton Ventura XXL on a cushion'],
+      ['hamilton-ventura-xxl-wrist.jpg', 'Hamilton Ventura XXL Elvis Anniversary on the wrist'],
+      ['hamilton-ventura-xxl-caseback.jpg', 'Hamilton Ventura XXL display caseback and automatic movement'],
+    ],
+  },
 ];
 const stories=[
  {id:'reading-a-dial',title:'Reading a dial',tag:'Design notes',paragraphs:['Start with the hands. Their shape, length and contrast against the dial determine how quickly the time comes into focus. A minute hand that reaches the outer track makes the smallest divisions easy to read.','Then look at the spaces between the elements. Applied markers catch light differently from printed numerals. A date window interrupts the rhythm of the hours. Those choices can make two watches of the same diameter feel entirely different on the wrist.']},
@@ -69,10 +95,10 @@ const watchPrice = watch => 'R' + watch.price.toLocaleString('en-GB', {
   minimumFractionDigits: Number.isInteger(watch.price) ? 0 : 2,
   maximumFractionDigits: 2,
 });
-const status = watch => watch.sold ? 'Vintage · Sold' : 'Vintage';
+const status = watch => (watch.era || 'Vintage') + (watch.sold ? ' · Sold' : '');
 const photo = ([file, alt], priority = false) => `<img src="./assets/${file}" alt="${alt}" ${priority ? 'fetchpriority="high"' : 'loading="lazy"'}>`;
 function watchDisplay(watch, frame, {priority = false, drift = false} = {}) {
-  return `<div class="${frame} watch-photo" data-display="${watch.id}"${drift ? ' data-drift' : ''}>
+  return `<div class="${frame} watch-photo" data-display="${watch.id}"${watch.studioCover === false ? ' data-original' : ''}${drift ? ' data-drift' : ''}>
     <div class="watch-photo-image">${photo(watch.photos[0], priority)}</div>
   </div>`;
 }
@@ -272,7 +298,7 @@ main.addEventListener('click', event => {
   const photoIndex = Number(button.dataset.photo);
   const [file, alt] = watch.photos[photoIndex];
   const display = main.querySelector('.product-photo-current');
-  display.toggleAttribute('data-original', photoIndex !== 0);
+  display.toggleAttribute('data-original', watch.studioCover === false || photoIndex !== 0);
   const image = display.querySelector('img');
   image.src = './assets/' + file;
   image.alt = alt;
