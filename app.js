@@ -212,6 +212,7 @@ const brands = [
   ['tag-heuer', 'TAG Heuer'],
   ['casio', 'Casio'],
   ['oris', 'Oris'],
+  ['omega', 'Omega'],
 ];
 
 function brandStrip() {
