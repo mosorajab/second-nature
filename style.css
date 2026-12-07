@@ -522,5 +522,5 @@ header nav a[href="/horology-news/"] { white-space: nowrap; }
   --photo-height: 88%;
   --photo-x: -50%;
   --photo-y: -52%;
-  --photo-mask: url("#seiko-6300-photo-clip");
+  --photo-mask: none;
 }

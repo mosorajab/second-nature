@@ -7,7 +7,7 @@ const watches = [
     price: 4999,
     condition: 8.5,
     studioCover: false,
-    thumbnailMask: true,
+    thumbnail: ['seiko-6300-8000-thumbnail.png', 'Seiko 6300-8000 dial and olive strap'],
     note: 'A vintage hand wound Seiko with a silver-tone dial, applied baton markers and an olive green strap.',
     specifications: [
       ['Period', 'Late 1970s. Exact year unconfirmed'],
@@ -197,8 +197,9 @@ const watchPrice = watch => 'R' + watch.price.toLocaleString('en-GB', {
 const status = watch => (watch.era || 'Vintage') + (watch.sold ? ' · Sold' : '');
 const photo = ([file, alt], priority = false) => `<img src="/assets/${file}" alt="${alt}" ${priority ? 'fetchpriority="high"' : 'loading="lazy"'}>`;
 function watchDisplay(watch, frame, {priority = false, drift = false} = {}) {
-  return `<div class="${frame} watch-photo" data-display="${watch.id}"${watch.studioCover === false && !(watch.thumbnailMask && frame === 'card-image') ? ' data-original' : ''}${drift ? ' data-drift' : ''}>
-    <div class="watch-photo-image">${photo(watch.photos[0], priority)}</div>
+  const thumbnail = frame === 'card-image' && watch.thumbnail;
+  return `<div class="${frame} watch-photo" data-display="${watch.id}"${watch.studioCover === false && !thumbnail ? ' data-original' : ''}${drift ? ' data-drift' : ''}>
+    <div class="watch-photo-image">${photo(thumbnail || watch.photos[0], priority)}</div>
   </div>`;
 }
 const card = watch => `
