@@ -132,6 +132,27 @@ const card = watch => `
     <div class="card-caption"><h3>${watch.name}</h3><span class="kicker">${status(watch)} · ${watchPrice(watch)}</span></div>
   </a>`;
 
+const brands = [
+  ['swatch', 'Swatch'],
+  ['seiko', 'Seiko'],
+  ['hamilton', 'Hamilton'],
+  ['tag-heuer', 'TAG Heuer'],
+  ['casio', 'Casio'],
+  ['oris', 'Oris'],
+];
+
+function brandStrip() {
+  const row = duplicate => `<ul class="brand-row"${duplicate ? ' aria-hidden="true"' : ''}>
+    ${brands.map(([slug, name]) => `<li><img src="/assets/brands/${slug}.svg" class="brand-logo brand-logo--${slug}" alt="${duplicate ? '' : name}" decoding="async"></li>`).join('')}
+  </ul>`;
+  return `<section class="brand-strip" aria-label="Watch brands">
+    <div class="brand-window">
+      <div class="brand-track" id="brand-track">${row(false)}${row(true)}</div>
+    </div>
+    <button class="brand-motion-toggle" type="button" aria-controls="brand-track" aria-label="Pause brand scrolling" hidden>Ⅱ</button>
+  </section>`;
+}
+
 function home() {
   return `
     <section class="hero" aria-labelledby="hero-title">
@@ -147,6 +168,7 @@ function home() {
         </div>
       </div>
     </section>
+    ${brandStrip()}
     <section class="wrap edition" aria-labelledby="edition-title">
       <div class="edition-heading" data-reveal>
         <p class="kicker">Edition 001</p>
@@ -342,6 +364,15 @@ document.querySelectorAll('header nav a').forEach(link => {
 });
 document.body.classList.toggle('home-page', Boolean(main.querySelector('.hero')));
 document.title=(main.querySelector('h1')?.textContent.replace(/\s+/g,' ').trim()||'Collection')+' | Second Nature';window.scrollTo(0,0);
+  const brandToggle = main.querySelector('.brand-motion-toggle');
+  if (brandToggle) {
+    brandToggle.hidden = false;
+    brandToggle.addEventListener('click', () => {
+      const paused = brandToggle.closest('.brand-strip').toggleAttribute('data-paused');
+      brandToggle.setAttribute('aria-label', paused ? 'Resume brand scrolling' : 'Pause brand scrolling');
+      brandToggle.textContent = paused ? '▶' : 'Ⅱ';
+    });
+  }
 window.setupHomeMotion(main);
 }
 function refreshSaved(){document.querySelector('#count').textContent=saved.length;document.querySelector('#saved').innerHTML=saved.length?saved.map(id=>{const w=watches.find(x=>x.id===id);return '<div class="entry"><a class="text-link" href="#watch/'+id+'">'+w.name+'</a> <button data-save="'+id+'">Remove</button></div>'}).join(''):'<p class="empty">Save a watch to revisit it here.</p>'}
