@@ -143,7 +143,77 @@ function detail(watch) {
 }
 
 function journal(id){let s=stories.find(x=>x.id===id);if(s)return '<article class="wrap story"><a class="back" href="#journal">Journal</a><p class="kicker">'+s.tag+'</p><h1 class="page">'+s.title+'</h1>'+s.paragraphs.map(p=>'<p>'+p+'</p>').join('')+'</article>';return '<section class="wrap"><span class="kicker">Second Nature</span><h1 class="page">Journal</h1>'+storyLinks()+'</section>'}
-function services(id){const w=watches.find(w=>w.id===id);return '<section class="wrap"><span class="kicker">Personal service</span><h1 class="page">Sourcing &amp; consignment</h1><form class="form"><p class="preview-note">Enquiry submissions open at launch.</p><fieldset disabled><label>How can we help?<select name="service"><option>Find a watch</option><option'+(id==='consign'?' selected':'')+'>Consign a watch</option></select></label><label>Your name<input name="name" autocomplete="name" maxlength="100" required></label><label>Email address<input type="email" name="email" autocomplete="email" required maxlength="200"></label><label>About the watch<textarea name="message" required maxlength="4000" placeholder="Include the maker, reference or details you have in mind.">'+(w?'I would like to enquire about the '+w.name+'.':'')+'</textarea></label><button class="btn">Submit enquiry</button></fieldset></form></section>'}
+const web3FormsAccessKey = 'a7a8fa6e-e7b8-4579-a239-7cba79d0f58a';
+
+function services(id) {
+  const watch = watches.find(item => item.id === id && !item.sold);
+  const subject = watch ? 'Second Nature enquiry: ' + watch.name : 'New Second Nature enquiry';
+  return `
+    <section class="wrap">
+      <p class="kicker">Personal service</p>
+      <h1 class="page">${watch ? 'Enquire about this watch' : 'Sourcing &amp; consignment'}</h1>
+      ${watch ? `<p><a class="text-link" href="#watch/${watch.id}">${watch.name}</a></p>` : ''}
+      <form class="form" method="post" action="https://api.web3forms.com/submit">
+        <input type="hidden" name="access_key" value="${web3FormsAccessKey}">
+        <input type="hidden" name="subject" value="${subject}">
+        <div hidden><input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off"></div>
+        ${watch ? `<input type="hidden" name="watch" value="${watch.name}">` : `
+          <label>How can we help?
+            <select name="service">
+              <option>Find a watch</option>
+              <option${id === 'consign' ? ' selected' : ''}>Consign a watch</option>
+            </select>
+          </label>`}
+        <label>Your name<input name="name" autocomplete="name" maxlength="100" required></label>
+        <label>Email address<input type="email" name="email" autocomplete="email" maxlength="200" required></label>
+        <label>Phone number<input type="tel" name="phone" autocomplete="tel" maxlength="30" required></label>
+        <label>${watch ? 'Your message' : 'About the watch'}<textarea name="message" maxlength="4000" required></textarea></label>
+        <p class="preview-note">Your details are sent to Second Nature by email through Web3Forms.</p>
+        <button class="btn" type="submit">Send enquiry</button>
+        <p id="status" role="status"></p>
+      </form>
+    </section>`;
+}
+
+document.addEventListener('input', event => {
+  if (event.target.matches('.form input[name="phone"]')) event.target.setCustomValidity('');
+});
+
+document.addEventListener('submit', async event => {
+  const form = event.target;
+  if (!form.matches('.form')) return;
+  event.preventDefault();
+
+  const phone = form.elements.phone;
+  const number = phone.value.trim();
+  const digits = number.replace(/[^0-9]/g, '');
+  if (!/^\+?[0-9(). -]+$/.test(number) || digits.length < 7 || digits.length > 15) {
+    phone.setCustomValidity('Enter a phone number with 7 to 15 digits, including the country code if applicable.');
+    phone.reportValidity();
+    return;
+  }
+  const button = form.querySelector('button[type="submit"]');
+  const status = form.querySelector('#status');
+  button.disabled = true;
+  status.textContent = 'Sending…';
+  try {
+    const result = await fetch(form.action, {
+      method: 'POST',
+      headers: { Accept: 'application/json' },
+      body: new FormData(form),
+      signal: AbortSignal.timeout(15000),
+    });
+    const response = await result.json();
+    if (!result.ok || response.success !== true) throw new Error('Email delivery was not accepted');
+    form.reset();
+    status.textContent = 'Enquiry sent. Thank you.';
+  } catch {
+    status.textContent = 'We couldn’t confirm delivery. Your details are still here if you’d like to try again.';
+  } finally {
+    button.disabled = false;
+  }
+});
+
 function render(){const [page,id]=location.hash.slice(1).split('/');const w=watches.find(x=>x.id===id);main.innerHTML=page==='collection'?collection():page==='watch'&&w?detail(w):page==='services'?services(id):page==='journal'?journal(id):page==='archive'?archive():home();const activePage = page === 'watch' ? 'collection' : page;
 document.querySelectorAll('header nav a').forEach(link => {
   if (link.hash === '#' + activePage) link.setAttribute('aria-current','page');
