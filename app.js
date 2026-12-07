@@ -1,7 +1,26 @@
-const watches=[
- {id:'open-dial',name:'The open dial',image:'one',type:'Heritage',caption:'An open dial, polished case and stitched leather strap.',note:'The exposed mechanism draws the eye to the lower half of the dial. The warm leather brings the bright case back into balance.'},
- {id:'steel-bracelet',name:'Steel on steel',image:'three',type:'Heritage',caption:'A dark dial framed by a brushed metal bracelet.',note:'A broad bracelet gives this design its weight. The dark dial keeps the hands and hour markers easy to pick out.'},
- {id:'minimal-pair',name:'The minimal pair',image:'two',type:'Contemporary',caption:'Two pale straps and a study in dial contrast.',note:'With the same restrained silhouette, the light and dark faces read quite differently. The contrast is clearest at a glance.'}
+const watches = [
+  {
+    id: 'swatch-london-1948',
+    name: 'Swatch London 1948',
+    sold: false,
+    note: 'A vintage Swatch chronograph with a blue Olympic Games dial, three subdials and a printed strap.',
+    photos: [
+      ['swatch-london-1948.jpg', 'Swatch London 1948 chronograph worn on the wrist'],
+      ['swatch-london-1948-dial.jpg', 'Close-up of the blue Swatch dial and its iridescent minute track'],
+      ['swatch-london-1948-strap.jpg', 'Swatch London 1948 dial and printed strap'],
+    ],
+  },
+  {
+    id: 'oris-pointer-date-6651',
+    name: 'Oris Pointer Date',
+    reference: '6651',
+    sold: true,
+    note: 'A vintage Oris with a black dial, a red-tipped date pointer, small seconds and a black strap.',
+    photos: [
+      ['oris-pointer-date-6651.jpg', 'Oris Pointer Date ref. 6651 worn on the wrist'],
+      ['oris-pointer-date-6651-dial.jpg', 'Second wrist view of the Oris dial, date scale and small seconds'],
+    ],
+  },
 ];
 const stories=[
  {id:'reading-a-dial',title:'Reading a dial',tag:'Design notes',paragraphs:['Start with the hands. Their shape, length and contrast against the dial determine how quickly the time comes into focus. A minute hand that reaches the outer track makes the smallest divisions easy to read.','Then look at the spaces between the elements. Applied markers catch light differently from printed numerals. A date window interrupts the rhythm of the hours. Those choices can make two watches of the same diameter feel entirely different on the wrist.']},
@@ -9,15 +28,16 @@ const stories=[
 ];
 const main=document.querySelector('main'),dialog=document.querySelector('dialog');
 let saved=[];try{saved=JSON.parse(localStorage.getItem('sn-saved')||'[]').filter(id=>watches.some(w=>w.id===id))}catch{}
-const photo = (watch, priority = false) => `<img src="./assets/watch-${watch.image}.jpg" alt="${watch.caption}" ${priority ? 'fetchpriority="high"' : 'loading="lazy"'}>`;
+const status = watch => watch.sold ? 'Vintage · Sold' : 'Vintage';
+const photo = ([file, alt], priority = false) => `<img src="./assets/${file}" alt="${alt}" ${priority ? 'fetchpriority="high"' : 'loading="lazy"'}>`;
 const card = watch => `
   <a class="card" href="#watch/${watch.id}">
-    <div class="card-image" data-image="${watch.image}">${photo(watch)}</div>
-    <div class="card-caption"><h3>${watch.name}</h3><span class="kicker">${watch.type}</span></div>
+    <div class="card-image">${photo(watch.photos[0])}</div>
+    <div class="card-caption"><h3>${watch.name}</h3><span class="kicker">${status(watch)}</span></div>
   </a>`;
 
 function home() {
-  const featured = watches.find(watch => watch.id === 'steel-bracelet');
+  const featured = watches[0];
   return `
     <section class="hero" aria-labelledby="hero-title">
       <div class="hero-stage">
@@ -26,11 +46,11 @@ function home() {
           <div class="hero-copy">
             <p class="kicker">Independent watch retailer</p>
             <h1 id="hero-title">Vintage &amp; modern watches.</h1>
-            <p class="hero-description">Preview our first collection, Past &amp; Present.</p>
+            <p class="hero-description">Meet the first two watches in Past &amp; Present.</p>
             <a class="btn hero-primary" href="#collection">Explore collection</a>
           </div>
           <a class="hero-feature" href="#watch/${featured.id}" aria-labelledby="hero-watch-name">
-            <div class="hero-feature-media">${photo(featured, true)}</div>
+            <div class="hero-feature-media">${photo(featured.photos[0], true)}</div>
             <div class="hero-feature-caption">
               <span class="kicker">From Edition 001</span>
               <span id="hero-watch-name">${featured.name}</span>
@@ -40,19 +60,19 @@ function home() {
       </div>
     </section>
     <section class="wrap edition">
-      <div class="edition-label kicker" data-reveal>Edition 001 · Collection preview</div>
+      <div class="edition-label kicker" data-reveal>Edition 001</div>
       <div data-reveal>
         <h2>Past &amp; Present</h2>
-        <p class="intro">Three studies in dial, case and bracelet design.</p>
+        <p class="intro">A vintage Swatch chronograph and a vintage Oris Pointer Date.</p>
         <a class="btn" href="#collection">Explore the collection</a>
       </div>
     </section>
-    <section class="band watch-gallery" aria-label="Edition 001 watch studies">
+    <section class="band watch-gallery" aria-label="Edition 001 watches">
       <div class="wrap">
         ${watches.map(watch => `
           <a class="watch-study" href="#watch/${watch.id}" data-reveal>
-            <div class="card-image" data-image="${watch.image}" data-drift>${photo(watch)}</div>
-            <div class="card-caption"><h3>${watch.name}</h3><span class="kicker">${watch.type}</span></div>
+            <div class="card-image" data-drift>${photo(watch.photos[0])}</div>
+            <div class="card-caption"><h3>${watch.name}</h3><span class="kicker">${status(watch)}</span></div>
           </a>`).join('')}
       </div>
     </section>
@@ -70,17 +90,21 @@ function home() {
     </section>`;
 }
 
-function collection(filter = 'All') {
-  const visible = watches.filter(watch => filter === 'All' || watch.type === filter);
+function collection() {
   return `
     <section class="wrap">
-      <p class="kicker">Edition 001 · Collection preview</p>
+      <p class="kicker">Edition 001</p>
       <h1 class="page">Past &amp; Present</h1>
-      <p class="intro">Three design studies introduce the collection. Launch inventory and rand prices will follow.</p>
-      <div class="tabs" role="group" aria-label="Filter collection">
-        ${['All', 'Heritage', 'Contemporary'].map(value => `<button data-filter="${value}" aria-pressed="${value === filter}">${value}</button>`).join('')}
-      </div>
-      <div class="gallery">${visible.map(card).join('')}</div>
+      <div class="gallery">${watches.map(card).join('')}</div>
+    </section>`;
+}
+
+function archive() {
+  return `
+    <section class="wrap">
+      <p class="kicker">Sold watches</p>
+      <h1 class="page">The archive</h1>
+      <div class="gallery">${watches.filter(watch => watch.sold).map(card).join('')}</div>
     </section>`;
 }
 
@@ -91,10 +115,36 @@ function storyLinks() {
       <h3>${story.title}</h3>
     </a>`).join('');
 }
-function detail(w){return '<article class="wrap detail"><div class="product-photo" data-image="'+w.image+'">'+photo(w,true)+'</div><div class="detail-copy"><a class="back" href="#collection">Collection</a><p class="kicker">'+w.type+' · Edition 001</p><h1 class="page">'+w.name+'</h1><p>'+w.note+'</p><div class="actions"><a class="btn" href="#services/'+w.id+'">Source a similar watch</a><button class="secondary" data-save="'+w.id+'">'+(saved.includes(w.id)?'Remove from saved':'Save watch')+'</button></div><div class="report"><strong>Collection study</strong><small>Editorial photograph. Availability and pricing pending.</small></div><details><summary>Condition &amp; authenticity</summary><p>This design study has no inspected sale piece. Each sale listing will identify the reference, document visible wear, disclose replaced parts where known and give the basis for authentication.</p></details></div></article>'}
+function detail(watch) {
+  return `
+    <article class="wrap detail">
+      <div class="product-photo">
+        <div class="product-photo-current">${photo(watch.photos[0], true)}</div>
+        <div class="photo-picker" role="group" aria-label="Watch photos">
+          ${watch.photos.map(([file, alt], index) => `
+            <button type="button" data-photo="${index}" data-watch="${watch.id}" aria-label="${alt}" aria-pressed="${index === 0}">
+              ${photo([file, ''])}
+            </button>`).join('')}
+        </div>
+      </div>
+      <div class="detail-copy">
+        <a class="back" href="#collection">Collection</a>
+        <p class="kicker">${status(watch)}</p>
+        <h1 class="page">${watch.name}</h1>
+        ${watch.reference ? `<p>Ref. ${watch.reference}</p>` : ''}
+        <p>${watch.note}</p>
+        ${watch.sold ? '<a class="text-link" href="#archive">View sold archive</a>' : `
+          <div class="actions">
+            <a class="btn" href="#services/${watch.id}">Enquire about this watch</a>
+            <button class="secondary" data-save="${watch.id}">${saved.includes(watch.id) ? 'Remove from saved' : 'Save watch'}</button>
+          </div>`}
+      </div>
+    </article>`;
+}
+
 function journal(id){let s=stories.find(x=>x.id===id);if(s)return '<article class="wrap story"><a class="back" href="#journal">Journal</a><p class="kicker">'+s.tag+'</p><h1 class="page">'+s.title+'</h1>'+s.paragraphs.map(p=>'<p>'+p+'</p>').join('')+'</article>';return '<section class="wrap"><span class="kicker">Second Nature</span><h1 class="page">Journal</h1>'+storyLinks()+'</section>'}
-function services(id){const w=watches.find(w=>w.id===id);return '<section class="wrap"><span class="kicker">Personal service</span><h1 class="page">Sourcing &amp; consignment</h1><form class="form"><p class="preview-note">Enquiry submissions open at launch.</p><fieldset disabled><label>How can we help?<select name="service"><option>Find a watch</option><option'+(id==='consign'?' selected':'')+'>Consign a watch</option></select></label><label>Your name<input name="name" autocomplete="name" maxlength="100" required></label><label>Email address<input type="email" name="email" autocomplete="email" required maxlength="200"></label><label>About the watch<textarea name="message" required maxlength="4000" placeholder="Include the maker, reference or details you have in mind.">'+(w?'I am looking for a watch similar to '+w.name+'.':'')+'</textarea></label><button class="btn">Submit enquiry</button></fieldset></form></section>'}
-function render(){const [page,id]=location.hash.slice(1).split('/');const w=watches.find(x=>x.id===id);main.innerHTML=page==='collection'?collection():page==='watch'&&w?detail(w):page==='services'?services(id):page==='journal'?journal(id):page==='archive'?'<section class="wrap"><span class="kicker">Sold watches</span><h1 class="page">The archive</h1><p>After each sale, the watch and its condition report will stay in this collection. The archive begins with our first sale.</p><a class="text-link" href="#collection">Explore Edition 001</a></section>':home();const activePage = page === 'watch' ? 'collection' : page;
+function services(id){const w=watches.find(w=>w.id===id);return '<section class="wrap"><span class="kicker">Personal service</span><h1 class="page">Sourcing &amp; consignment</h1><form class="form"><p class="preview-note">Enquiry submissions open at launch.</p><fieldset disabled><label>How can we help?<select name="service"><option>Find a watch</option><option'+(id==='consign'?' selected':'')+'>Consign a watch</option></select></label><label>Your name<input name="name" autocomplete="name" maxlength="100" required></label><label>Email address<input type="email" name="email" autocomplete="email" required maxlength="200"></label><label>About the watch<textarea name="message" required maxlength="4000" placeholder="Include the maker, reference or details you have in mind.">'+(w?'I would like to enquire about the '+w.name+'.':'')+'</textarea></label><button class="btn">Submit enquiry</button></fieldset></form></section>'}
+function render(){const [page,id]=location.hash.slice(1).split('/');const w=watches.find(x=>x.id===id);main.innerHTML=page==='collection'?collection():page==='watch'&&w?detail(w):page==='services'?services(id):page==='journal'?journal(id):page==='archive'?archive():home();const activePage = page === 'watch' ? 'collection' : page;
 document.querySelectorAll('header nav a').forEach(link => {
   if (link.hash === '#' + activePage) link.setAttribute('aria-current','page');
   else link.removeAttribute('aria-current');
@@ -103,7 +153,19 @@ document.body.classList.toggle('home-page', Boolean(main.querySelector('.hero'))
 document.title=(main.querySelector('h1')?.textContent.replace(/\s+/g,' ').trim()||'Collection')+' | Second Nature';window.scrollTo(0,0);
 window.setupHomeMotion(main);
 }
-function refreshSaved(){document.querySelector('#count').textContent=saved.length;document.querySelector('#saved').innerHTML=saved.length?saved.map(id=>{const w=watches.find(x=>x.id===id);return '<div class="entry"><a class="text-link" href="#watch/'+id+'">'+w.name+'</a> <button data-save="'+id+'">Remove</button></div>'}).join(''):'<p class="empty">Save a collection study to revisit it here.</p>'}
-document.addEventListener('click',e=>{const b=e.target.closest('button');if(dialog.open&&e.target.closest('a'))dialog.close();if(!b)return;if(b.id==='bag'){refreshSaved();dialog.showModal()}if(b.id==='close')dialog.close();if(b.dataset.filter){main.innerHTML=collection(b.dataset.filter);main.querySelector('[aria-pressed=true]').focus()}if(b.dataset.save){const id=b.dataset.save;saved=saved.includes(id)?saved.filter(x=>x!==id):[...saved,id];try{localStorage.setItem('sn-saved',JSON.stringify(saved))}catch{}refreshSaved();if(!dialog.open)b.textContent=saved.includes(id)?'Remove from saved':'Save watch'}});
+function refreshSaved(){document.querySelector('#count').textContent=saved.length;document.querySelector('#saved').innerHTML=saved.length?saved.map(id=>{const w=watches.find(x=>x.id===id);return '<div class="entry"><a class="text-link" href="#watch/'+id+'">'+w.name+'</a> <button data-save="'+id+'">Remove</button></div>'}).join(''):'<p class="empty">Save a watch to revisit it here.</p>'}
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(dialog.open&&e.target.closest('a'))dialog.close();if(!b)return;if(b.id==='bag'){refreshSaved();dialog.showModal()}if(b.id==='close')dialog.close();if(b.dataset.save){const id=b.dataset.save;saved=saved.includes(id)?saved.filter(x=>x!==id):[...saved,id];try{localStorage.setItem('sn-saved',JSON.stringify(saved))}catch{}refreshSaved();if(!dialog.open)b.textContent=saved.includes(id)?'Remove from saved':'Save watch'}});
+main.addEventListener('click', event => {
+  const button = event.target.closest('[data-photo]');
+  if (!button) return;
+  const watch = watches.find(item => item.id === button.dataset.watch);
+  const [file, alt] = watch.photos[Number(button.dataset.photo)];
+  const image = main.querySelector('.product-photo-current img');
+  image.src = './assets/' + file;
+  image.alt = alt;
+  for (const option of main.querySelectorAll('[data-photo]')) {
+    option.setAttribute('aria-pressed', String(option === button));
+  }
+});
 document.querySelector('.skip').addEventListener('click',e=>{e.preventDefault();main.focus();main.scrollIntoView()});
 window.addEventListener('hashchange',render);refreshSaved();render();
