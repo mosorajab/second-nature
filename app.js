@@ -223,6 +223,13 @@ function storyLinks() {
       <h3>${story.title}</h3>
     </a>`).join('');
 }
+function whatsappOrderLink(watch) {
+  const message = 'Hi Second Nature, I’d like to order the ' + watch.name
+    + (watch.reference ? ' (ref. ' + watch.reference + ')' : '')
+    + ' at ' + watchPrice(watch) + '. Is it still available?';
+  return 'https://wa.me/27714554980?text=' + encodeURIComponent(message);
+}
+
 function detail(watch) {
   return `
     <article class="wrap detail">
@@ -250,6 +257,7 @@ function detail(watch) {
         ${watch.sold ? '<a class="text-link" href="#archive">View sold archive</a>' : `
           <div class="actions">
             <a class="btn" href="#services/${watch.id}">Buy or Enquire</a>
+            <a class="btn" href="${whatsappOrderLink(watch)}">Order on WhatsApp</a>
             <button class="secondary" data-save="${watch.id}">${saved.includes(watch.id) ? 'Remove from saved' : 'Save watch'}</button>
           </div>`}
       </div>
