@@ -517,3 +517,10 @@ header nav a[href="/horology-news/"] { white-space: nowrap; }
 
 .collection-more { margin-top: 12px; }
 .collection-more .collection-link { min-height: 44px; margin-top: 0; }
+
+[data-display="seiko-6300-8000"] {
+  --photo-height: 88%;
+  --photo-x: -50%;
+  --photo-y: -52%;
+  --photo-mask: url("#seiko-6300-photo-clip");
+}

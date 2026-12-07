@@ -1,5 +1,32 @@
 const watches = [
   {
+    id: 'seiko-6300-8000',
+    name: 'Seiko 6300-8000',
+    reference: '6300-8000',
+    sold: false,
+    price: 4999,
+    condition: 8.5,
+    studioCover: false,
+    thumbnailMask: true,
+    note: 'A vintage hand wound Seiko with a silver-tone dial, applied baton markers and an olive green strap.',
+    specifications: [
+      ['Period', 'Late 1970s. Exact year unconfirmed'],
+      ['Movement', 'Seiko 63A mechanical, manual winding'],
+      ['Jewels', '17'],
+      ['Display', 'Hours, minutes and central seconds'],
+      ['Case material', 'Stainless steel'],
+      ['Case diameter', 'Approx. 37 mm excluding crown'],
+      ['Lug to lug', 'Approx. 42 mm'],
+      ['Dial', 'Silver-tone with applied baton markers'],
+      ['Strap', 'Olive green'],
+      ['Water resistance', 'Unverified'],
+    ],
+    photos: [
+      ['seiko-6300-8000-front.jpg', 'Straight-on view of the Seiko 6300-8000 with its olive green strap'],
+      ['seiko-6300-8000-angle.jpg', 'Angled view of the Seiko 6300-8000 dial and case'],
+    ],
+  },
+  {
     id: 'casio-ltp-v007l-7b1',
     name: 'Casio LTP-V007L-7B1',
     reference: 'LTP-V007L-7B1',
