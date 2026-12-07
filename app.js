@@ -222,7 +222,7 @@ function home() {
         <h2 id="edition-title">Past &amp; Present</h2>
       </div>
       <div class="watch-gallery">
-        ${watches.slice(0, 6).map(watch => `
+        ${watches.slice(0, 3).map(watch => `
           <a class="watch-study" href="#watch/${watch.id}" data-reveal>
             ${watchDisplay(watch, 'card-image', {drift: true})}
             <div class="card-caption"><h3>${watch.name}</h3><span class="kicker">${status(watch)} · ${watchPrice(watch)}</span></div>
