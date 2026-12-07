@@ -508,3 +508,9 @@ header nav a[href="/horology-news/"] { white-space: nowrap; }
 
 .detail-copy .actions:has(+ .shipping-note) { margin-bottom: 8px; }
 .shipping-note { color: var(--muted); font-size: 13px; }
+
+@media (min-width: 960px) {
+  .collection-gallery { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .collection-gallery .card-caption { flex-wrap: wrap; justify-content: flex-start; gap: 5px 12px; }
+  .collection-gallery .card h3 { font-size: clamp(18px, 1.75vw, 24px); }
+}
