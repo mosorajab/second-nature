@@ -16,10 +16,7 @@ const watches = [
       ['Display', 'Hours, minutes and central seconds'],
       ['Case material', 'Stainless steel'],
       ['Case diameter', 'Approx. 37 mm excluding crown'],
-      ['Lug to lug', 'Approx. 42 mm'],
-      ['Dial', 'Silver-tone with applied baton markers'],
       ['Strap', 'Olive green'],
-      ['Water resistance', 'Unverified'],
     ],
     photos: [
       ['seiko-6300-8000-front.jpg', 'Straight-on view of the Seiko 6300-8000 with its olive green strap'],
