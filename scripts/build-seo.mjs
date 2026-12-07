@@ -39,6 +39,7 @@ const pages = [
     description: 'Get help finding a watch or selling one on consignment through Second Nature, an independent watch retailer in South Africa.' },
   { path: '/horology-news/', title: 'Horology News | Second Nature',
     description: 'Browse recent watch releases, reviews and watchmaking stories from the sources in Mosaic News.' },
+  { path: '/journal/', title: 'Journal | Second Nature', noindex: true },
   { path: '/services/consign/', title: 'Consign a Watch | Second Nature', noindex: true },
 ];
 
