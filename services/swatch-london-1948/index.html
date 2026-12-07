@@ -3,12 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' https:; connect-src 'self' https://api.web3forms.com; form-action https://api.web3forms.com; base-uri 'none'; object-src 'none'; upgrade-insecure-requests">
+  <meta name="referrer" content="strict-origin">
   <title>Buy or Enquire | Swatch London 1948</title>
   <meta name="robots" content="noindex">
   <meta name="theme-color" content="#000000">
-  <link rel="stylesheet" href="/style.css?v=watch-photo-frames">
+  <link rel="stylesheet" href="/style.css?v=storefront-security">
   <script defer src="/motion.js?v=deep-red-grey"></script>
-  <script defer src="/app.js?v=watch-photo-frames"></script>
+  <script defer src="/app.js?v=storefront-security"></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -19,7 +21,7 @@
     </nav>
     <button class="bag" id="bag" aria-label="Open saved watches">Saved <span id="count">0</span></button>
   </header>
-  <svg width="0" height="0" aria-hidden="true" style="position:absolute">
+  <svg width="0" height="0" aria-hidden="true" class="photo-definitions">
     <defs>
       <clipPath id="oris-photo-clip" clipPathUnits="objectBoundingBox">
         <path transform="scale(.001302083333 .0009765625)" clip-rule="evenodd" d="

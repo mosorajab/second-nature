@@ -279,6 +279,16 @@ function watchNews(preview = false) {
   </section>`;
 }
 
+function safeNewsURL(value) {
+  if (typeof value !== 'string') return '';
+  try {
+    const url = new URL(value);
+    return url.protocol === 'https:' && !url.username && !url.password ? url.href : '';
+  } catch {
+    return '';
+  }
+}
+
 function newsImage(story, eager = false) {
   const frame = document.createElement('div');
   frame.className = 'news-image';
@@ -287,19 +297,22 @@ function newsImage(story, eager = false) {
   fallback.textContent = story.source;
   fallback.setAttribute('aria-hidden', 'true');
   frame.append(fallback);
-  if (story.image) {
+  const primary = safeNewsURL(story.image);
+  const alternate = safeNewsURL(story.alternateImage);
+  if (primary) {
     const image = document.createElement('img');
     image.alt = '';
     image.loading = eager ? 'eager' : 'lazy';
+    image.referrerPolicy = 'no-referrer';
     image.decoding = 'async';
     image.addEventListener('error', () => {
-      if (story.alternateImage && image.getAttribute('src') !== story.alternateImage) {
-        image.src = story.alternateImage;
+      if (alternate && image.getAttribute('src') !== alternate) {
+        image.src = alternate;
       } else {
         image.remove();
       }
     });
-    image.src = story.image;
+    image.src = primary;
     frame.append(image);
   }
   return frame;
@@ -342,9 +355,10 @@ function showNewsArticle(grid, story) {
   }
   const publisher = document.createElement('a');
   publisher.className = 'text-link';
-  publisher.href = story.url;
+  const publisherURL = safeNewsURL(story.url);
+  if (publisherURL) publisher.href = publisherURL;
   publisher.textContent = story.body?.length ? 'Original article on ' + story.source : 'Read the full article on ' + story.source;
-  article.append(publisher);
+  if (publisherURL) article.append(publisher);
   grid.classList.add('news-grid--reading');
   grid.replaceChildren(article);
   document.title = story.title + ' | Horology News · Second Nature';
