@@ -70,7 +70,7 @@ function home() {
             <p class="kicker">Independent watch retailer</p>
             <h1 id="hero-title">Vintage &amp; modern watches.</h1>
             <p class="hero-description">Explore the vintage watches in Past &amp; Present.</p>
-            <a class="btn hero-primary" href="#collection">Explore collection</a>
+            <a class="collection-link" href="#collection"><span>Explore the collection</span> <span class="collection-arrow" aria-hidden="true">→</span></a>
           </div>
           <a class="hero-feature" href="#watch/${featured.id}" aria-labelledby="hero-watch-name">
             ${watchDisplay(featured, 'hero-feature-media', {priority: true})}
@@ -82,16 +82,12 @@ function home() {
         </div>
       </div>
     </section>
-    <section class="wrap edition">
-      <div class="edition-label kicker" data-reveal>Edition 001</div>
-      <div data-reveal>
-        <h2>Past &amp; Present</h2>
-        <p class="intro">Vintage watches from Swatch, Oris, and Seiko.</p>
-        <a class="btn" href="#collection">Explore the collection</a>
+    <section class="wrap edition" aria-labelledby="edition-title">
+      <div class="edition-heading" data-reveal>
+        <p class="kicker">Edition 001</p>
+        <h2 id="edition-title">Past &amp; Present</h2>
       </div>
-    </section>
-    <section class="band watch-gallery" aria-label="Edition 001 watches">
-      <div class="wrap">
+      <div class="watch-gallery">
         ${watches.map(watch => `
           <a class="watch-study" href="#watch/${watch.id}" data-reveal>
             ${watchDisplay(watch, 'card-image', {drift: true})}

@@ -117,6 +117,7 @@ window.setupHomeMotion = main => {
       const distance = Math.max(1, heroRect.height - stage.clientHeight);
       progress = reduced ? 0 : Math.max(0, Math.min(1, -heroRect.top / distance));
       hero.style.setProperty('--hero-progress', progress.toFixed(3));
+      document.body.classList.toggle('home-scrolled', heroRect.top < -110);
       for (const image of drift) {
         const rect = image.getBoundingClientRect();
         const center = (rect.top + rect.height / 2 - viewport / 2) / viewport;
@@ -151,6 +152,7 @@ window.setupHomeMotion = main => {
     revealObserver.disconnect();
     cancelAnimationFrame(frame);
     main.classList.remove('motion-ready');
+    document.body.classList.remove('home-scrolled');
     renderer?.destroy();
   };
 };
