@@ -5,6 +5,7 @@ const watches = [
     reference: 'SCZ102',
     sold: false,
     price: 2999.99,
+    condition: 10,
     specifications: [
       ['Collection', 'Historic Olympic Games'],
       ['Model year', '1994'],
@@ -26,6 +27,7 @@ const watches = [
     reference: '6651',
     sold: true,
     price: 6500,
+    condition: 8,
     specifications: [
       ['Movement', 'Manual winding'],
       ['Case diameter', 'Approx. 32 mm'],
@@ -45,6 +47,7 @@ const watches = [
     reference: '5740-8000',
     sold: true,
     price: 12000,
+    condition: 8,
     specifications: [
       ['Model', 'Lord Marvel'],
       ['Dealer product code', 'LB-260006'],
@@ -65,6 +68,7 @@ const watches = [
     era: 'Modern',
     sold: true,
     price: 8999,
+    condition: 10,
     studioCover: false,
     note: 'The limited-edition Ventura XXL created for the 75th anniversary of Elvis Presley’s birth.',
     specifications: [
@@ -82,6 +86,26 @@ const watches = [
       ['hamilton-ventura-xxl-front.jpg', 'Front view of the Hamilton Ventura XXL on a cushion'],
       ['hamilton-ventura-xxl-wrist.jpg', 'Hamilton Ventura XXL Elvis Anniversary on the wrist'],
       ['hamilton-ventura-xxl-caseback.jpg', 'Hamilton Ventura XXL display caseback and automatic movement'],
+    ],
+  },
+  {
+    id: 'tag-heuer-aquaracer-wap1112',
+    name: 'TAG Heuer Aquaracer',
+    reference: 'WAP1112',
+    era: 'Modern',
+    sold: true,
+    price: 12000,
+    condition: 9,
+    studioCover: false,
+    note: 'Men’s Aquaracer with a blue dial and date display. In full working order at the time of sale.',
+    specifications: [
+      ['Dial', 'Blue'],
+      ['Functions', 'Hours, minutes, seconds and date'],
+      ['Included', 'Box, papers and extra bracelet links'],
+    ],
+    photos: [
+      ['tag-heuer-aquaracer-wap1112-front.jpg', 'Blue-dial TAG Heuer Aquaracer in its presentation box'],
+      ['tag-heuer-aquaracer-wap1112-box.jpg', 'TAG Heuer Aquaracer with its box and papers'],
     ],
   },
 ];
@@ -193,6 +217,7 @@ function detail(watch) {
         <p class="kicker">${status(watch)}</p>
         <h1 class="page">${watch.name}</h1>
         <p><strong>${watchPrice(watch)}</strong></p>
+        <p>Condition <strong>${watch.condition}/10</strong></p>
         ${watch.reference ? `<p>Ref. ${watch.reference}</p>` : ''}
         ${watch.note ? `<p>${watch.note}</p>` : ''}
         ${watch.specifications ? `
