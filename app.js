@@ -207,6 +207,76 @@ function watchNews(preview = false) {
   </section>`;
 }
 
+function newsImage(story, eager = false) {
+  const frame = document.createElement('div');
+  frame.className = 'news-image';
+  const fallback = document.createElement('span');
+  fallback.className = 'news-image-fallback';
+  fallback.textContent = story.source;
+  fallback.setAttribute('aria-hidden', 'true');
+  frame.append(fallback);
+  if (story.image) {
+    const image = document.createElement('img');
+    image.alt = '';
+    image.loading = eager ? 'eager' : 'lazy';
+    image.decoding = 'async';
+    image.addEventListener('error', () => {
+      if (story.alternateImage && image.getAttribute('src') !== story.alternateImage) {
+        image.src = story.alternateImage;
+      } else {
+        image.remove();
+      }
+    });
+    image.src = story.image;
+    frame.append(image);
+  }
+  return frame;
+}
+
+const newsDate = new Intl.DateTimeFormat('en-ZA', { dateStyle: 'medium', timeZone: 'Africa/Johannesburg' });
+function newsByline(story) {
+  const meta = document.createElement('p');
+  meta.className = 'kicker';
+  const date = document.createElement('time');
+  date.dateTime = story.date;
+  date.textContent = newsDate.format(new Date(story.date));
+  meta.append(story.source + ' · ', date);
+  return meta;
+}
+
+function showNewsArticle(grid, story) {
+  const article = document.createElement('article');
+  article.className = 'news-reader';
+  const back = document.createElement('a');
+  back.className = 'text-link';
+  back.href = '/horology-news/';
+  back.textContent = '← All watch news';
+  const section = grid.closest('.horology-news');
+  section.querySelector('.section-heading').append(back);
+  const title = document.createElement('h2');
+  title.textContent = story.title;
+  article.append(newsByline(story), title, newsImage(story, true));
+  if (story.body?.length) {
+    for (const block of story.body) {
+      const element = document.createElement({ h: 'h3', quote: 'blockquote' }[block.kind] || 'p');
+      element.textContent = block.text;
+      article.append(element);
+    }
+  } else if (story.summary) {
+    const summary = document.createElement('p');
+    summary.textContent = story.summary;
+    article.append(summary);
+  }
+  const publisher = document.createElement('a');
+  publisher.className = 'text-link';
+  publisher.href = story.url;
+  publisher.textContent = story.body?.length ? 'Original article on ' + story.source : 'Read the full article on ' + story.source;
+  article.append(publisher);
+  grid.classList.add('news-grid--reading');
+  grid.replaceChildren(article);
+  document.title = story.title + ' | Horology News · Second Nature';
+}
+
 let watchNewsRequest;
 async function loadWatchNews() {
   const grid = main.querySelector('[data-watch-news]');
@@ -218,32 +288,23 @@ async function loadWatchNews() {
     });
     const stories = await watchNewsRequest;
     if (!grid.isConnected) return;
-    const dateFormat = new Intl.DateTimeFormat('en-ZA', { dateStyle: 'medium', timeZone: 'Africa/Johannesburg' });
-    const cards = stories.slice(0, grid.dataset.watchNews === 'preview' ? 3 : 24).map(story => {
+    const preview = grid.dataset.watchNews === 'preview';
+    const selected = new URLSearchParams(location.search).get('article');
+    if (!preview && selected) {
+      const story = stories.find(item => item.id === selected);
+      if (story) {
+        showNewsArticle(grid, story);
+        return;
+      }
+    }
+    const cards = stories.slice(0, preview ? 3 : 20).map(story => {
       const card = document.createElement('article');
       card.className = 'news-card';
       const link = document.createElement('a');
-      link.href = story.url;
-      const frame = document.createElement('div');
-      frame.className = 'news-image';
-      if (story.image) {
-        const image = document.createElement('img');
-        image.src = story.image;
-        image.alt = '';
-        image.loading = 'lazy';
-        image.decoding = 'async';
-        image.addEventListener('error', () => image.remove(), { once: true });
-        frame.append(image);
-      }
-      const meta = document.createElement('p');
-      meta.className = 'kicker';
-      const date = document.createElement('time');
-      date.dateTime = story.date;
-      date.textContent = dateFormat.format(new Date(story.date));
-      meta.append(story.source + ' · ', date);
-      const title = document.createElement(grid.dataset.watchNews === 'preview' ? 'h3' : 'h2');
+      link.href = '/horology-news/?article=' + encodeURIComponent(story.id);
+      const title = document.createElement(preview ? 'h3' : 'h2');
       title.textContent = story.title;
-      link.append(frame, meta, title);
+      link.append(newsImage(story), newsByline(story), title);
       card.append(link);
       return card;
     });
