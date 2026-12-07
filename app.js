@@ -183,10 +183,7 @@ function home() {
           </a>`).join('')}
       </div>
     </section>
-    <section class="wrap journal-preview">
-      <div class="section-heading" data-reveal><h2>Journal</h2><a class="text-link" href="#journal">All articles</a></div>
-      <div data-reveal>${storyLinks()}</div>
-    </section>
+    ${watchNews(true)}
     <section class="band">
       <div class="wrap service-band" data-reveal>
         <div><p class="kicker">Sourcing &amp; consignment</p><h2>A watch in mind?</h2></div>
@@ -195,6 +192,68 @@ function home() {
         </div>
       </div>
     </section>`;
+}
+
+function watchNews(preview = false) {
+  return `<section class="wrap horology-news" aria-labelledby="news-title">
+    <div class="section-heading">
+      ${preview ? '<h2 id="news-title">Watch News</h2><a class="text-link" href="/horology-news/">Horology News</a>'
+        : '<h1 class="page" id="news-title">Horology News</h1>'}
+    </div>
+    <div class="news-grid" data-watch-news="${preview ? 'preview' : 'full'}" aria-busy="true">
+      <p role="status">Loading watch news…</p>
+    </div>
+    <p class="news-more">Want to read more news? <a class="text-link" href="https://mosaicnews.co.za/">Mosaic News</a></p>
+  </section>`;
+}
+
+let watchNewsRequest;
+async function loadWatchNews() {
+  const grid = main.querySelector('[data-watch-news]');
+  if (!grid) return;
+  try {
+    watchNewsRequest ||= fetch('/data/horology-news.json').then(response => {
+      if (!response.ok) throw new Error('News feed unavailable');
+      return response.json();
+    });
+    const stories = await watchNewsRequest;
+    if (!grid.isConnected) return;
+    const dateFormat = new Intl.DateTimeFormat('en-ZA', { dateStyle: 'medium', timeZone: 'Africa/Johannesburg' });
+    const cards = stories.slice(0, grid.dataset.watchNews === 'preview' ? 3 : 24).map(story => {
+      const card = document.createElement('article');
+      card.className = 'news-card';
+      const link = document.createElement('a');
+      link.href = story.url;
+      const frame = document.createElement('div');
+      frame.className = 'news-image';
+      if (story.image) {
+        const image = document.createElement('img');
+        image.src = story.image;
+        image.alt = '';
+        image.loading = 'lazy';
+        image.decoding = 'async';
+        image.addEventListener('error', () => image.remove(), { once: true });
+        frame.append(image);
+      }
+      const meta = document.createElement('p');
+      meta.className = 'kicker';
+      const date = document.createElement('time');
+      date.dateTime = story.date;
+      date.textContent = dateFormat.format(new Date(story.date));
+      meta.append(story.source + ' · ', date);
+      const title = document.createElement(grid.dataset.watchNews === 'preview' ? 'h3' : 'h2');
+      title.textContent = story.title;
+      link.append(frame, meta, title);
+      card.append(link);
+      return card;
+    });
+    grid.replaceChildren(...cards);
+  } catch {
+    watchNewsRequest = undefined;
+    grid.firstElementChild.textContent = 'Watch news is temporarily unavailable. Read more on Mosaic News below.';
+  } finally {
+    grid.setAttribute('aria-busy', 'false');
+  }
 }
 
 function collection(availableOnly = false) {
@@ -366,14 +425,15 @@ document.addEventListener('submit', async event => {
   }
 });
 
-function render(){const [page,id]=location.hash.slice(1).split('/');const w=watches.find(x=>x.id===id);main.innerHTML=page==='collection'?collection():page==='available'?collection(true):page==='watch'&&w?detail(w):page==='services'?services(id):page==='journal'?journal(id):page==='archive'?archive():home();const activePage = page === 'watch' ? 'collection' : page;
+function render(){const [page,id]=(location.hash.slice(1) || (location.pathname === '/horology-news/' ? 'horology-news' : '')).split('/');const w=watches.find(x=>x.id===id);main.innerHTML=page==='collection'?collection():page==='available'?collection(true):page==='watch'&&w?detail(w):page==='services'?services(id):page==='horology-news'?watchNews():page==='journal'?watchNews():page==='archive'?archive():home();const activePage = page === 'watch' ? 'collection' : page;
 document.querySelectorAll('header nav a').forEach(link => {
-  if (link.hash === '#' + activePage) link.setAttribute('aria-current','page');
+  if (link.hash === '#' + activePage || (activePage === 'horology-news' && link.pathname === '/horology-news/')) link.setAttribute('aria-current','page');
   else link.removeAttribute('aria-current');
 });
 document.body.classList.toggle('home-page', Boolean(main.querySelector('.hero')));
 document.title=(main.querySelector('h1')?.textContent.replace(/\s+/g,' ').trim()||'Collection')+' | Second Nature';window.scrollTo(0,0);
 window.setupHomeMotion(main);
+void loadWatchNews();
 }
 function refreshSaved(){document.querySelector('#count').textContent=saved.length;document.querySelector('#saved').innerHTML=saved.length?saved.map(id=>{const w=watches.find(x=>x.id===id);return '<div class="entry"><a class="text-link" href="#watch/'+id+'">'+w.name+'</a> <button data-save="'+id+'">Remove</button></div>'}).join(''):'<p class="empty">Save a watch to revisit it here.</p>'}
 document.addEventListener('click',e=>{const b=e.target.closest('button');if(dialog.open&&e.target.closest('a'))dialog.close();if(!b)return;if(b.id==='bag'){refreshSaved();dialog.showModal()}if(b.id==='close')dialog.close();if(b.dataset.save){const id=b.dataset.save;saved=saved.includes(id)?saved.filter(x=>x!==id):[...saved,id];try{localStorage.setItem('sn-saved',JSON.stringify(saved))}catch{}refreshSaved();if(!dialog.open)b.textContent=saved.includes(id)?'Remove from saved':'Save watch'}});
