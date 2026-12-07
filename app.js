@@ -21,6 +21,24 @@ const watches = [
       ['oris-pointer-date-6651-dial.jpg', 'Second wrist view of the Oris dial, date scale and small seconds'],
     ],
   },
+  {
+    id: 'seiko-lord-marvel-5740-8000',
+    name: 'Seiko Lord Marvel',
+    reference: '5740-8000',
+    sold: true,
+    specifications: [
+      ['Model', 'Lord Marvel'],
+      ['Dealer product code', 'LB-260006'],
+      ['Movement', 'Manual winding'],
+      ['Case material', 'Steel'],
+      ['Year of production', '1966'],
+    ],
+    photos: [
+      ['seiko-lord-marvel-5740-8000.jpg', 'Front view of the Seiko Lord Marvel on its black strap'],
+      ['seiko-lord-marvel-5740-8000-dial.jpg', 'Close-up of the silver Seiko Lord Marvel dial'],
+      ['seiko-lord-marvel-5740-8000-caseback.jpg', 'Steel Seiko Lord Marvel caseback engraved with reference 5740-8000'],
+    ],
+  },
 ];
 const stories=[
  {id:'reading-a-dial',title:'Reading a dial',tag:'Design notes',paragraphs:['Start with the hands. Their shape, length and contrast against the dial determine how quickly the time comes into focus. A minute hand that reaches the outer track makes the smallest divisions easy to read.','Then look at the spaces between the elements. Applied markers catch light differently from printed numerals. A date window interrupts the rhythm of the hours. Those choices can make two watches of the same diameter feel entirely different on the wrist.']},
@@ -46,7 +64,7 @@ function home() {
           <div class="hero-copy">
             <p class="kicker">Independent watch retailer</p>
             <h1 id="hero-title">Vintage &amp; modern watches.</h1>
-            <p class="hero-description">Meet the first two watches in Past &amp; Present.</p>
+            <p class="hero-description">Explore the vintage watches in Past &amp; Present.</p>
             <a class="btn hero-primary" href="#collection">Explore collection</a>
           </div>
           <a class="hero-feature" href="#watch/${featured.id}" aria-labelledby="hero-watch-name">
@@ -63,7 +81,7 @@ function home() {
       <div class="edition-label kicker" data-reveal>Edition 001</div>
       <div data-reveal>
         <h2>Past &amp; Present</h2>
-        <p class="intro">A vintage Swatch chronograph and a vintage Oris Pointer Date.</p>
+        <p class="intro">Vintage watches from Swatch, Oris, and Seiko.</p>
         <a class="btn" href="#collection">Explore the collection</a>
       </div>
     </section>
@@ -132,7 +150,11 @@ function detail(watch) {
         <p class="kicker">${status(watch)}</p>
         <h1 class="page">${watch.name}</h1>
         ${watch.reference ? `<p>Ref. ${watch.reference}</p>` : ''}
-        <p>${watch.note}</p>
+        ${watch.note ? `<p>${watch.note}</p>` : ''}
+        ${watch.specifications ? `
+          <dl class="watch-specifications">
+            ${watch.specifications.map(([label, value]) => `<div><dt>${label}</dt><dd>${value}</dd></div>`).join('')}
+          </dl>` : ''}
         ${watch.sold ? '<a class="text-link" href="#archive">View sold archive</a>' : `
           <div class="actions">
             <a class="btn" href="#services/${watch.id}">Enquire about this watch</a>

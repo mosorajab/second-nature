@@ -250,6 +250,10 @@ h3 { font-weight: 450; line-height: 1.1; letter-spacing: -.055em; }
 .photo-picker img { height: 100%; object-fit: cover; }
 .detail .kicker, .story .kicker { margin-top: 24px; }
 .detail h1.page { font-size: clamp(44px, 5.5vw, 85px); margin: 10px 0 20px; }
+.watch-specifications { max-width: 30rem; margin: 24px 0; }
+.watch-specifications div { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; border-bottom: 1px solid var(--line); padding: 10px 0; }
+.watch-specifications dt { color: var(--muted); }
+.watch-specifications dd { margin: 0; }
 .detail p, .story p:not(.kicker) { margin: 16px 0; }
 .back { display: inline-block; font-size: 14px; padding-bottom: 2px; border-bottom: 1px solid; }
 .report, details, .entry { border-top: 1px solid var(--line); padding: 18px 0; }
