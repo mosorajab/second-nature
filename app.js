@@ -70,6 +70,7 @@ const watches = [
     price: 8999,
     condition: 10,
     studioCover: false,
+    thumbnailMask: true,
     note: 'The limited-edition Elvis Anniversary model was created for the 75th anniversary of Elvis Presley’s birth.',
     specifications: [
       ['Retail reference', 'H24615331'],
@@ -97,6 +98,7 @@ const watches = [
     price: 12000,
     condition: 9,
     studioCover: false,
+    thumbnailMask: true,
     note: 'Men’s Aquaracer with a blue dial and date display. In full working order at the time of sale.',
     specifications: [
       ['Dial', 'Blue'],
@@ -122,7 +124,7 @@ const watchPrice = watch => 'R' + watch.price.toLocaleString('en-GB', {
 const status = watch => (watch.era || 'Vintage') + (watch.sold ? ' · Sold' : '');
 const photo = ([file, alt], priority = false) => `<img src="./assets/${file}" alt="${alt}" ${priority ? 'fetchpriority="high"' : 'loading="lazy"'}>`;
 function watchDisplay(watch, frame, {priority = false, drift = false} = {}) {
-  return `<div class="${frame} watch-photo" data-display="${watch.id}"${watch.studioCover === false ? ' data-original' : ''}${drift ? ' data-drift' : ''}>
+  return `<div class="${frame} watch-photo" data-display="${watch.id}"${watch.studioCover === false && !(watch.thumbnailMask && frame === 'card-image') ? ' data-original' : ''}${drift ? ' data-drift' : ''}>
     <div class="watch-photo-image">${photo(watch.photos[0], priority)}</div>
   </div>`;
 }
