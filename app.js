@@ -254,7 +254,7 @@ function watchNews(preview = false) {
     <div class="news-grid" data-watch-news="${preview ? 'preview' : 'full'}" aria-busy="true">
       <p role="status">Loading watch news…</p>
     </div>
-    <p class="news-more">Want to read more news? <a class="text-link" href="https://mosaicnews.co.za/">Mosaic News</a></p>
+    ${preview ? '' : '<p class="news-more">Want to read more news? <a class="text-link" href="https://mosaicnews.co.za/">Mosaic News</a></p>'}
   </section>`;
 }
 
@@ -333,6 +333,9 @@ let watchNewsRequest;
 async function loadWatchNews() {
   const grid = main.querySelector('[data-watch-news]');
   if (!grid) return;
+  const selected = new URLSearchParams(location.search).get('article');
+  const moreNews = grid.closest('.horology-news').querySelector('.news-more');
+  if (moreNews) moreNews.hidden = Boolean(selected);
   try {
     watchNewsRequest ||= fetch('/data/horology-news.json?v=reader-2', { cache: 'no-cache' }).then(response => {
       if (!response.ok) throw new Error('News feed unavailable');
@@ -343,7 +346,6 @@ async function loadWatchNews() {
     grid.closest('.horology-news').querySelector('.section-heading [data-news-navigation]')?.remove();
     grid.classList.remove('news-grid--reading');
     const preview = grid.dataset.watchNews === 'preview';
-    const selected = new URLSearchParams(location.search).get('article');
     if (!preview && selected) {
       const story = stories.find(item => item.id === selected);
       if (story) {
@@ -380,7 +382,7 @@ async function loadWatchNews() {
     watchNewsRequest = undefined;
     const message = document.createElement('p');
     message.setAttribute('role', 'status');
-    message.textContent = 'Watch news is temporarily unavailable. Read more on Mosaic News below.';
+    message.textContent = 'Watch news is temporarily unavailable.';
     grid.replaceChildren(message);
   } finally {
     grid.setAttribute('aria-busy', 'false');
