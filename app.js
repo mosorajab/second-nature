@@ -109,12 +109,13 @@ function home() {
     </section>`;
 }
 
-function collection() {
+function collection(availableOnly = false) {
+  const items = availableOnly ? watches.filter(watch => !watch.sold) : watches;
   return `
     <section class="wrap">
       <p class="kicker">Edition 001</p>
-      <h1 class="page">Past &amp; Present</h1>
-      <div class="gallery">${watches.map(card).join('')}</div>
+      <h1 class="page">${availableOnly ? 'Available watches' : 'Past &amp; Present'}</h1>
+       ${items.length ? `<div class="gallery">${items.map(card).join('')}</div>` : '<p>No watches are currently in stock.</p>'}
     </section>`;
 }
 
@@ -237,7 +238,7 @@ document.addEventListener('submit', async event => {
   }
 });
 
-function render(){const [page,id]=location.hash.slice(1).split('/');const w=watches.find(x=>x.id===id);main.innerHTML=page==='collection'?collection():page==='watch'&&w?detail(w):page==='services'?services(id):page==='journal'?journal(id):page==='archive'?archive():home();const activePage = page === 'watch' ? 'collection' : page;
+function render(){const [page,id]=location.hash.slice(1).split('/');const w=watches.find(x=>x.id===id);main.innerHTML=page==='collection'?collection():page==='available'?collection(true):page==='watch'&&w?detail(w):page==='services'?services(id):page==='journal'?journal(id):page==='archive'?archive():home();const activePage = page === 'watch' ? 'collection' : page;
 document.querySelectorAll('header nav a').forEach(link => {
   if (link.hash === '#' + activePage) link.setAttribute('aria-current','page');
   else link.removeAttribute('aria-current');
