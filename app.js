@@ -2,7 +2,17 @@ const watches = [
   {
     id: 'swatch-london-1948',
     name: 'Swatch London 1948',
+    reference: 'SCZ102',
     sold: false,
+    price: 2999.99,
+    specifications: [
+      ['Collection', 'Historic Olympic Games'],
+      ['Model year', '1994'],
+      ['Movement', 'Quartz chronograph'],
+      ['Case material', 'Plastic'],
+      ['Case diameter', 'Approx. 36–37 mm'],
+      ['Strap material', 'Plastic'],
+    ],
     note: 'A vintage Swatch chronograph with a blue Olympic Games dial, three subdials and a printed strap.',
     photos: [
       ['swatch-london-1948.jpg', 'Front view of the Swatch London 1948 chronograph'],
@@ -15,6 +25,14 @@ const watches = [
     name: 'Oris Pointer Date',
     reference: '6651',
     sold: true,
+    price: 65000,
+    specifications: [
+      ['Movement', 'Manual winding'],
+      ['Case diameter', 'Approx. 32 mm'],
+      ['Dial', 'Black with Arabic numerals'],
+      ['Functions', 'Pointer date and small seconds'],
+      ['Strap', 'Black'],
+    ],
     note: 'A vintage Oris with a black dial, a red-tipped date pointer, small seconds and a black strap.',
     photos: [
       ['oris-6651-front.jpg', 'Front view of the Oris Pointer Date ref. 6651'],
@@ -26,6 +44,7 @@ const watches = [
     name: 'Seiko Lord Marvel',
     reference: '5740-8000',
     sold: true,
+    price: 12000,
     specifications: [
       ['Model', 'Lord Marvel'],
       ['Dealer product code', 'LB-260006'],
@@ -46,6 +65,10 @@ const stories=[
 ];
 const main=document.querySelector('main'),dialog=document.querySelector('dialog');
 let saved=[];try{saved=JSON.parse(localStorage.getItem('sn-saved')||'[]').filter(id=>watches.some(w=>w.id===id))}catch{}
+const watchPrice = watch => 'R' + watch.price.toLocaleString('en-GB', {
+  minimumFractionDigits: Number.isInteger(watch.price) ? 0 : 2,
+  maximumFractionDigits: 2,
+});
 const status = watch => watch.sold ? 'Vintage · Sold' : 'Vintage';
 const photo = ([file, alt], priority = false) => `<img src="./assets/${file}" alt="${alt}" ${priority ? 'fetchpriority="high"' : 'loading="lazy"'}>`;
 function watchDisplay(watch, frame, {priority = false, drift = false} = {}) {
@@ -56,7 +79,7 @@ function watchDisplay(watch, frame, {priority = false, drift = false} = {}) {
 const card = watch => `
   <a class="card" href="#watch/${watch.id}">
     ${watchDisplay(watch, 'card-image')}
-    <div class="card-caption"><h3>${watch.name}</h3><span class="kicker">${status(watch)}</span></div>
+    <div class="card-caption"><h3>${watch.name}</h3><span class="kicker">${status(watch)} · ${watchPrice(watch)}</span></div>
   </a>`;
 
 function home() {
@@ -83,7 +106,7 @@ function home() {
         ${watches.map(watch => `
           <a class="watch-study" href="#watch/${watch.id}" data-reveal>
             ${watchDisplay(watch, 'card-image', {drift: true})}
-            <div class="card-caption"><h3>${watch.name}</h3><span class="kicker">${status(watch)}</span></div>
+            <div class="card-caption"><h3>${watch.name}</h3><span class="kicker">${status(watch)} · ${watchPrice(watch)}</span></div>
           </a>`).join('')}
       </div>
     </section>
@@ -143,6 +166,7 @@ function detail(watch) {
         <a class="back" href="#collection">Collection</a>
         <p class="kicker">${status(watch)}</p>
         <h1 class="page">${watch.name}</h1>
+        <p><strong>${watchPrice(watch)}</strong></p>
         ${watch.reference ? `<p>Ref. ${watch.reference}</p>` : ''}
         ${watch.note ? `<p>${watch.note}</p>` : ''}
         ${watch.specifications ? `
