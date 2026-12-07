@@ -122,8 +122,6 @@ const watches = [
     sold: true,
     price: 8999,
     condition: 10,
-    studioCover: false,
-    thumbnailMask: true,
     note: 'The limited-edition Elvis Anniversary model was created for the 75th anniversary of Elvis Presley’s birth.',
     specifications: [
       ['Retail reference', 'H24615331'],
@@ -138,8 +136,6 @@ const watches = [
     ],
     photos: [
       ['hamilton-ventura-xxl-front.jpg', 'Front view of the Hamilton Ventura XXL on a cushion'],
-      ['hamilton-ventura-xxl-wrist.jpg', 'Hamilton Ventura XXL Elvis Anniversary on the wrist'],
-      ['hamilton-ventura-xxl-caseback.jpg', 'Hamilton Ventura XXL display caseback and automatic movement'],
     ],
   },
   {
