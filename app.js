@@ -25,7 +25,7 @@ const watches = [
     name: 'Oris Pointer Date',
     reference: '6651',
     sold: true,
-    price: 65000,
+    price: 6500,
     specifications: [
       ['Movement', 'Manual winding'],
       ['Case diameter', 'Approx. 32 mm'],
