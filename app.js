@@ -80,7 +80,6 @@ const watches = [
     id: 'swatch-london-1948',
     name: 'Swatch London 1948',
     reference: 'SCZ102',
-    thumbnail: ['swatch-london-1948-cutout.png', 'Swatch London 1948 blue chronograph dial and printed strap'],
     sold: false,
     price: 3499,
     condition: 10,
@@ -94,7 +93,7 @@ const watches = [
     ],
     note: 'A vintage Swatch chronograph with a blue Olympic Games dial, three subdials and a printed strap.',
     photos: [
-      ['swatch-london-1948.jpg', 'Front view of the Swatch London 1948 chronograph'],
+      ['swatch-london-1948-cutout.png', 'Swatch London 1948 blue chronograph dial and printed strap'],
       ['swatch-london-1948-dial.jpg', 'Close-up of the blue Swatch dial and its iridescent minute track'],
       ['swatch-london-1948-strap.jpg', 'Swatch London 1948 dial and printed strap'],
     ],
