@@ -63,14 +63,14 @@ const watches = [
   },
   {
     id: 'hamilton-ventura-xxl-h246150',
-    name: 'Hamilton Ventura XXL Elvis Anniversary',
+    name: 'Hamilton Ventura XXL',
     reference: 'H246150',
     era: 'Modern',
     sold: true,
     price: 8999,
     condition: 10,
     studioCover: false,
-    note: 'The limited-edition Ventura XXL created for the 75th anniversary of Elvis Presley’s birth.',
+    note: 'The limited-edition Elvis Anniversary model was created for the 75th anniversary of Elvis Presley’s birth.',
     specifications: [
       ['Retail reference', 'H24615331'],
       ['Edition year', '2010'],
