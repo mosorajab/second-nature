@@ -1,5 +1,31 @@
 const watches = [
   {
+    id: 'casio-ltp-v007l-7b1',
+    name: 'Casio LTP-V007L-7B1',
+    reference: 'LTP-V007L-7B1',
+    era: 'Modern',
+    sold: false,
+    price: 899,
+    note: 'A slim rectangular Casio with a silver-tone Roman numeral dial and a black leather strap.',
+    specifications: [
+      ['Movement', 'Quartz'],
+      ['Display', 'Analogue hours, minutes and seconds'],
+      ['Case dimensions', '31 × 22 × 7.5 mm'],
+      ['Weight', '22 g'],
+      ['Case and bezel', 'Chrome-plated finish'],
+      ['Strap', 'Black leather'],
+      ['Compatible wrist size', '130–180 mm'],
+      ['Crystal', 'Mineral glass'],
+      ['Water resistance', 'Water resistant'],
+      ['Accuracy', '±20 seconds per month'],
+      ['Battery', 'SR626SW, approximately 3 years'],
+    ],
+    photos: [
+      ['casio-ltp-v007l-7b1-front.png', 'Front view of the Casio LTP-V007L-7B1 with black leather strap'],
+      ['casio-ltp-v007l-7b1-detail.jpg', 'Angled view of the Casio dial and leather strap'],
+    ],
+  },
+  {
     id: 'casio-ltp-v007d-7b',
     name: 'Casio LTP-V007D-7B',
     reference: 'LTP-V007D-7B',
