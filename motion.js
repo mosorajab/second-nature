@@ -23,18 +23,11 @@ function liquidRenderer(canvas) {
         float ridge = pow(1.-abs(rings*.90+.06), 5.);
         float silk = pow(.5+.5*warp, 6.);
         // Cycle the colour along each line as well as over time.
-        float phase = 3. * fract(.54*u - .32*v + .12*warp + time*.055 + .26);
+        float phase = .54*u - .32*v + .12*warp + time*.055 + .26;
+        float blend = smoothstep(.16,.84,.5 + .5*cos(6.283185*phase));
         vec3 red = vec3(.69,.077,.17);
-        vec3 blue = vec3(.105,.32,.89);
-        vec3 white = vec3(.98,.985,1.);
-        vec3 hue;
-        if (phase < 1.) {
-          hue = mix(red, blue, smoothstep(.12,.88,phase));
-        } else if (phase < 2.) {
-          hue = mix(blue, white, smoothstep(.12,.88,phase-1.));
-        } else {
-          hue = mix(white, red, smoothstep(.12,.88,phase-2.));
-        }
+        vec3 navy = vec3(.085,.19,.55);
+        vec3 hue = mix(red, navy, blend);
         float gloss = (.072 + ridge*.52 + silk*.23) * (.62+.38*cos(5.*v+t));
         float vignette = 1.-.58*smoothstep(.24,1.,length((uv-.5)*1.55));
         float halo = exp(-abs(r-.29)*19.)*.08;
