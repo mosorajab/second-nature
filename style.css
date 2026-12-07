@@ -371,3 +371,6 @@ dialog button { padding: 7px 16px; }
 .form .preview-note { color: var(--muted); }
 
 .form [data-contact-details] { margin: 0; padding: 0; border: 0; min-width: 0; }
+
+.footer-instagram { grid-column: 1 / -1; display: inline-flex; align-items: center; gap: 7px; justify-self: start; font-size: 14px; color: var(--muted); }
+.footer-instagram:hover { color: var(--ink); }
