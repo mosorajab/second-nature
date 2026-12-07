@@ -21,7 +21,7 @@ const watches = [
       ['Battery', 'SR626SW, approximately 3 years'],
     ],
     photos: [
-      ['casio-ltp-v007d-7b-front.jpg', 'Front view of the silver-tone Casio LTP-V007D-7B'],
+      ['casio-ltp-v007d-7b-front-hd.png', 'Front view of the silver-tone Casio LTP-V007D-7B'],
       ['casio-ltp-v007d-7b-dial.jpg', 'Close-up of the Casio dial and Roman numerals'],
       ['casio-ltp-v007d-7b-bracelet.jpg', 'Casio steel bracelet, clasp and caseback'],
     ],
@@ -200,7 +200,7 @@ function home() {
         <h2 id="edition-title">Past &amp; Present</h2>
       </div>
       <div class="watch-gallery">
-        ${watches.slice(0, 5).map(watch => `
+        ${watches.slice(0, 6).map(watch => `
           <a class="watch-study" href="#watch/${watch.id}" data-reveal>
             ${watchDisplay(watch, 'card-image', {drift: true})}
             <div class="card-caption"><h3>${watch.name}</h3><span class="kicker">${status(watch)} · ${watchPrice(watch)}</span></div>

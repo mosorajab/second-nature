@@ -498,10 +498,10 @@ header nav a[href="/horology-news/"] { white-space: nowrap; }
 .news-reader > :is(p, blockquote):not(.kicker) { margin-block: 0 20px; max-width: 66ch; line-height: 1.65; }
 
 [data-display="casio-ltp-v007d-7b"] {
-  --photo-height: 117%;
+  --photo-height: 103%;
   --photo-x: -50%;
-  --photo-y: -54%;
-  --photo-mask: url("#casio-photo-clip");
+  --photo-y: -50%;
+  --photo-mask: none;
 }
 .collection-more { margin-top: 24px; }
 
