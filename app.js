@@ -131,7 +131,7 @@ function watchDisplay(watch, frame, {priority = false, drift = false} = {}) {
 const card = watch => `
   <a class="card" href="#watch/${watch.id}">
     ${watchDisplay(watch, 'card-image')}
-    <div class="card-caption"><h3>${watch.name}</h3><span class="kicker">${status(watch)} · ${watchPrice(watch)}</span></div>
+    <div class="card-caption"><h3>${watch.name}</h3><span class="kicker">${watch.era || 'Vintage'}${watch.sold ? ' · <strong class="sold-label">Sold</strong>' : ''} · ${watchPrice(watch)}</span></div>
   </a>`;
 
 const brands = [
