@@ -391,7 +391,7 @@ function collection(availableOnly = false) {
     <section class="wrap">
       <p class="kicker">Edition 001</p>
       <h1 class="page">${availableOnly ? 'Available watches' : 'Past &amp; Present'}</h1>
-       ${items.length ? `<div class="gallery${availableOnly ? '' : ' collection-gallery'}">${items.map(card).join('')}</div>` : '<p>No watches are currently in stock.</p>'}
+       ${items.length ? `<div class="gallery collection-gallery">${items.map(card).join('')}</div>` : '<p>No watches are currently in stock.</p>'}
     </section>`;
 }
 
@@ -400,7 +400,7 @@ function archive() {
     <section class="wrap">
       <p class="kicker">Sold watches</p>
       <h1 class="page">The archive</h1>
-      <div class="gallery">${watches.filter(watch => watch.sold).map(card).join('')}</div>
+      <div class="gallery collection-gallery">${watches.filter(watch => watch.sold).map(card).join('')}</div>
     </section>`;
 }
 
