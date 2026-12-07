@@ -1,5 +1,32 @@
 const watches = [
   {
+    id: 'casio-ltp-v007d-7b',
+    name: 'Casio LTP-V007D-7B',
+    reference: 'LTP-V007D-7B',
+    era: 'Modern',
+    sold: false,
+    price: 1299,
+    note: 'A slim rectangular Casio with a silver-tone dial, black Roman numerals and a stainless steel bracelet.',
+    specifications: [
+      ['Movement', 'Quartz'],
+      ['Display', 'Analogue hours, minutes and seconds'],
+      ['Case dimensions', '31 × 22 × 7.5 mm'],
+      ['Weight', '51 g'],
+      ['Case and bezel', 'Chrome-plated finish'],
+      ['Bracelet', 'Stainless steel with triple-fold clasp'],
+      ['Compatible wrist size', '125–185 mm'],
+      ['Crystal', 'Mineral glass'],
+      ['Water resistance', 'Water resistant'],
+      ['Accuracy', '±20 seconds per month'],
+      ['Battery', 'SR626SW, approximately 3 years'],
+    ],
+    photos: [
+      ['casio-ltp-v007d-7b-front.jpg', 'Front view of the silver-tone Casio LTP-V007D-7B'],
+      ['casio-ltp-v007d-7b-dial.jpg', 'Close-up of the Casio dial and Roman numerals'],
+      ['casio-ltp-v007d-7b-bracelet.jpg', 'Casio steel bracelet, clasp and caseback'],
+    ],
+  },
+  {
     id: 'swatch-london-1948',
     name: 'Swatch London 1948',
     reference: 'SCZ102',
@@ -173,12 +200,13 @@ function home() {
         <h2 id="edition-title">Past &amp; Present</h2>
       </div>
       <div class="watch-gallery">
-        ${watches.map(watch => `
+        ${watches.slice(0, 5).map(watch => `
           <a class="watch-study" href="#watch/${watch.id}" data-reveal>
             ${watchDisplay(watch, 'card-image', {drift: true})}
             <div class="card-caption"><h3>${watch.name}</h3><span class="kicker">${status(watch)} · ${watchPrice(watch)}</span></div>
           </a>`).join('')}
       </div>
+      <div class="collection-more"><a class="btn" href="#collection">View all watches</a></div>
     </section>
     ${watchNews(true)}
     <section class="band">
@@ -385,7 +413,7 @@ function detail(watch) {
         <p class="kicker">${status(watch)}</p>
         <h1 class="page">${watch.name}</h1>
         <p><strong>${watchPrice(watch)}</strong></p>
-        <p>Condition <strong>${watch.condition}/10</strong></p>
+        ${Number.isFinite(watch.condition) ? `<p>Condition <strong>${watch.condition}/10</strong></p>` : ''}
         ${watch.reference ? `<p>Ref. ${watch.reference}</p>` : ''}
         ${watch.note ? `<p>${watch.note}</p>` : ''}
         ${watch.specifications ? `
