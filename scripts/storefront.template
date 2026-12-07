@@ -5,9 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <!-- page metadata -->
   <meta name="theme-color" content="#000000">
-  <link rel="stylesheet" href="/style.css?v=swatch-listing-cover">
+  <link rel="stylesheet" href="/style.css?v=watch-photo-frames">
   <script defer src="/motion.js?v=deep-red-grey"></script>
-  <script defer src="/app.js?v=swatch-listing-cover"></script>
+  <script defer src="/app.js?v=watch-photo-frames"></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>

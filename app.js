@@ -7,7 +7,7 @@ const watches = [
     price: 4999,
     condition: 8.5,
     studioCover: false,
-    thumbnail: ['seiko-6300-8000-thumbnail.png', 'Seiko 6300-8000 dial and olive strap'],
+    thumbnail: ['seiko-6300-8000-thumbnail.webp', 'Seiko 6300-8000 dial and olive strap'],
     note: 'A vintage hand wound Seiko with a silver-tone dial, applied baton markers and an olive green strap.',
     specifications: [
       ['Period', 'Late 1970s. Exact year unconfirmed'],
@@ -45,7 +45,7 @@ const watches = [
       ['Battery', 'SR626SW, approximately 3 years'],
     ],
     photos: [
-      ['casio-ltp-v007l-7b1-front.png', 'Front view of the Casio LTP-V007L-7B1 with black leather strap'],
+      ['casio-ltp-v007l-7b1-front.webp', 'Front view of the Casio LTP-V007L-7B1 with black leather strap'],
       ['casio-ltp-v007l-7b1-detail.jpg', 'Angled view of the Casio dial and leather strap'],
     ],
   },
@@ -71,7 +71,7 @@ const watches = [
       ['Battery', 'SR626SW, approximately 3 years'],
     ],
     photos: [
-      ['casio-ltp-v007d-7b-front-hd.png', 'Front view of the silver-tone Casio LTP-V007D-7B'],
+      ['casio-ltp-v007d-7b-front-hd.webp', 'Front view of the silver-tone Casio LTP-V007D-7B'],
       ['casio-ltp-v007d-7b-dial.jpg', 'Close-up of the Casio dial and Roman numerals'],
       ['casio-ltp-v007d-7b-bracelet.jpg', 'Casio steel bracelet, clasp and caseback'],
     ],
@@ -93,7 +93,7 @@ const watches = [
     ],
     note: 'A vintage Swatch chronograph with a blue Olympic Games dial, three subdials and a printed strap.',
     photos: [
-      ['swatch-london-1948-cutout.png', 'Swatch London 1948 blue chronograph dial and printed strap'],
+      ['swatch-london-1948-cutout.webp', 'Swatch London 1948 blue chronograph dial and printed strap'],
       ['swatch-london-1948-dial.jpg', 'Close-up of the blue Swatch dial and its iridescent minute track'],
       ['swatch-london-1948-strap.jpg', 'Swatch London 1948 dial and printed strap'],
     ],
@@ -192,7 +192,7 @@ const watchPrice = watch => 'R' + watch.price.toLocaleString('en-GB', {
   maximumFractionDigits: 2,
 });
 const status = watch => (watch.era || 'Vintage') + (watch.sold ? ' · Sold' : '');
-const photo = ([file, alt], priority = false) => `<img src="/assets/${file}" alt="${alt}" ${priority ? 'fetchpriority="high"' : 'loading="lazy"'}>`;
+const photo = ([file, alt], priority = false) => `<img src="/assets/${file}" alt="${alt}" ${priority ? 'fetchpriority="high"' : 'loading="lazy" decoding="async"'}>`;
 function watchDisplay(watch, frame, {priority = false, drift = false} = {}) {
   const thumbnail = frame === 'card-image' && watch.thumbnail;
   return `<div class="${frame} watch-photo" data-display="${watch.id}"${watch.studioCover === false && !thumbnail ? ' data-original' : ''}${drift ? ' data-drift' : ''}>
