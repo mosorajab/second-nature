@@ -92,7 +92,10 @@ main { min-height: 65svh; outline: none; }
   content: '';
   z-index: -3;
   inset: -8%;
-  background: url('./assets/molten.jpg') center / cover;
+  background:
+    linear-gradient(120deg, #630d24, #1b3b88 54%, #e9efff),
+    url('./assets/molten.jpg') center / cover;
+  background-blend-mode: color;
   animation: liquid-fallback 18s ease-in-out infinite alternate;
 }
 .hero-stage::after {

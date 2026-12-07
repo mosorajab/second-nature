@@ -22,17 +22,24 @@ function liquidRenderer(canvas) {
         float rings = sin(r*21. - t*.9 + warp*1.15);
         float ridge = pow(1.-abs(rings*.90+.06), 5.);
         float silk = pow(.5+.5*warp, 6.);
-        float sweep = .5 + .5*sin(2.5*u + 4.*v + t*.83);
-        vec3 sage = vec3(.43,.67,.51);
-        vec3 gold = vec3(.90,.56,.25);
-        vec3 rust = vec3(.56,.14,.12);
-        vec3 hue = mix(sage, gold, smoothstep(.15,.67,sweep));
-        hue = mix(hue, rust, smoothstep(.63,.99,.5+.5*sin(3.3*v-2.*u+t*.64)));
+        // Cycle the colour along each line as well as over time.
+        float phase = 3. * fract(.54*u - .32*v + .12*warp + time*.055 + .26);
+        vec3 red = vec3(.69,.077,.17);
+        vec3 blue = vec3(.105,.32,.89);
+        vec3 white = vec3(.98,.985,1.);
+        vec3 hue;
+        if (phase < 1.) {
+          hue = mix(red, blue, smoothstep(.12,.88,phase));
+        } else if (phase < 2.) {
+          hue = mix(blue, white, smoothstep(.12,.88,phase-1.));
+        } else {
+          hue = mix(white, red, smoothstep(.12,.88,phase-2.));
+        }
         float gloss = (.072 + ridge*.52 + silk*.23) * (.62+.38*cos(5.*v+t));
         float vignette = 1.-.58*smoothstep(.24,1.,length((uv-.5)*1.55));
         float halo = exp(-abs(r-.29)*19.)*.08;
         float grain = fract(sin(dot(gl_FragCoord.xy, vec2(12.9898,78.233)))*43758.5453)*.017;
-        gl_FragColor = vec4((vec3(.021,.025,.023) + hue*(gloss + halo))*vignette + grain, 1.);
+        gl_FragColor = vec4((vec3(.017,.017,.019) + hue*(gloss + halo))*vignette + grain, 1.);
       }`]
   ];
   for (const [type, source] of sources) {
