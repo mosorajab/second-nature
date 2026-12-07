@@ -403,7 +403,18 @@ dialog button { padding: 7px 16px; }
   .watch-gallery { grid-template-columns: minmax(0, 440px); gap: 24px; justify-content: center; }
   .watch-study .card-caption .kicker { margin-top: 0; }
   .gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
-  .card-caption { display: block; }
+  .gallery .card { display: flex; flex-direction: column; }
+  .gallery .card-image { flex: none; }
+  .gallery .card-caption {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    gap: 0;
+  }
+  .gallery .card h3 { min-height: 2lh; overflow-wrap: anywhere; }
+  .gallery .card-caption .kicker { margin-top: auto; padding-top: 5px; }
   .card-caption .kicker { margin-top: 5px; }
   .product-photo-current { max-height: 460px; }
   .section-heading { flex-wrap: wrap; }
