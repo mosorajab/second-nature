@@ -99,6 +99,28 @@ const watches = [
     ],
   },
   {
+    id: 'omega-bumper-2421-1',
+    name: 'Omega Bumper Automatic',
+    reference: '2421/1',
+    era: 'Vintage',
+    sold: true,
+    price: 49000,
+    note: 'A 1947 Omega Bumper Automatic with a steel case and leather strap.',
+    specifications: [
+      ['Year of production', '1947'],
+      ['Movement', 'Bumper automatic'],
+      ['Calibre', 'Omega 332'],
+      ['Case material', 'Steel'],
+      ['Case diameter', '35 mm'],
+      ['Strap material', 'Leather'],
+      ['Water resistance', 'Not water resistant'],
+    ],
+    photos: [
+      ['omega-bumper-2421-1-cover.webp', 'Front view of the 1947 Omega Bumper Automatic on its dark leather strap'],
+      ['omega-bumper-2421-1-movement.jpg', 'Open Omega case showing the bumper movement and inner caseback'],
+    ],
+  },
+  {
     id: 'oris-pointer-date-6651',
     name: 'Oris Pointer Date',
     reference: '6651',
