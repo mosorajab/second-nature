@@ -524,3 +524,10 @@ header nav a[href="/horology-news/"] { white-space: nowrap; }
   --photo-y: -52%;
   --photo-mask: none;
 }
+
+.card-image[data-display="swatch-london-1948"] {
+  --photo-height: 88%;
+  --photo-x: -48%;
+  --photo-y: -55%;
+  --photo-mask: none;
+}

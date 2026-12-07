@@ -80,6 +80,7 @@ const watches = [
     id: 'swatch-london-1948',
     name: 'Swatch London 1948',
     reference: 'SCZ102',
+    thumbnail: ['swatch-london-1948-cutout.png', 'Swatch London 1948 blue chronograph dial and printed strap'],
     sold: false,
     price: 2999.99,
     condition: 10,
