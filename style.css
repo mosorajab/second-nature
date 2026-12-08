@@ -158,15 +158,14 @@ main { min-height: 65svh; outline: none; }
   text-transform: uppercase;
   color: var(--muted);
 }
-.band .kicker { color: #d2d2d2; }
 
 .wrap { width: min(var(--content), calc(100% - 2 * var(--gutter))); margin: auto; padding-block: clamp(54px, 7.8vw, 108px); }
 h2, h1.page { font-weight: 400; line-height: 1.02; letter-spacing: -.075em; }
 h2 { font-size: clamp(44px, 6.4vw, 88px); }
 h1.page { font-size: clamp(52px, 7.5vw, 102px); margin: 12px 0 24px; }
 h3 { font-weight: 450; line-height: 1.1; letter-spacing: -.055em; }
-.intro, .band p, .detail-copy > p { max-width: 37em; }
-.intro, .band p { font-size: 18px; }
+.intro, .detail-copy > p { max-width: 37em; }
+.intro { font-size: 18px; }
 .section-heading { display: flex; justify-content: space-between; align-items: end; gap: 16px; margin-bottom: clamp(24px, 4vw, 48px); }
 .section-heading .kicker { margin-bottom: 12px; }
 
@@ -255,7 +254,7 @@ h3 { font-weight: 450; line-height: 1.1; letter-spacing: -.055em; }
 .watch-study .card-caption { display: grid; gap: 5px; padding-block: 11px 13px; }
 .watch-study h3 { font-size: clamp(18px, 1.8vw, 26px); line-height: 1.25; }
 .watch-study:hover h3 { text-decoration: underline; text-underline-offset: .2em; }
-.journal-preview, .home-page .service-band {
+.journal-preview {
   border-top: 1px solid var(--line);
   padding-block: clamp(22px, 3vw, 40px);
 }
@@ -279,20 +278,41 @@ h3 { font-weight: 450; line-height: 1.1; letter-spacing: -.055em; }
 .card-caption { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding-block: 14px; border-bottom: 1px solid var(--line); }
 .card-caption .sold-label { color: #f4777f; font-weight: 750; }
 .card h3 { font-size: clamp(20px, 2.2vw, 30px); }
-.band { background: var(--black); color: white; }
-.service-band { display: grid; grid-template-columns: 1.25fr 1fr; align-items: end; gap: 32px; }
-.service-band h2 { margin-top: 12px; }
-.home-page .service-band .actions { margin: 12px 0 0; }
-.journal-preview h2, .home-page .service-band h2 {
+.home-services { padding-block: clamp(18px, 3vw, 36px) clamp(36px, 6vw, 72px); }
+.service-panel {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr 1fr;
+  align-items: start;
+  gap: clamp(18px, 3vw, 42px);
+  padding: clamp(22px, 4vw, 52px);
+  border: 1px solid #493039;
+  background: linear-gradient(120deg, #1a0d13f0, #0a090aed 75%);
+}
+.service-panel h2 {
+  margin: 4px 0 0;
+  font-size: clamp(28px, 3.4vw, 47px);
+  letter-spacing: -.055em;
+  line-height: 1.08;
+}
+.service-option { border-inline-start: 1px solid #ffffff20; padding-inline-start: clamp(16px, 2vw, 26px); }
+.service-option .collection-link { margin: 0; min-height: 38px; }
+.service-option p { max-width: 28ch; color: var(--muted); font-size: 14px; }
+@media (max-width: 760px) {
+  .service-panel { grid-template-columns: 1fr 1fr; gap: 14px 18px; }
+  .service-panel h2 { grid-column: 1 / -1; font-size: clamp(26px, 6.7vw, 36px); }
+  .service-option { border-inline-start: 0; border-top: 1px solid #ffffff20; padding: 6px 0 0; }
+  .service-option .collection-link { min-height: 44px; }
+}
+@media (max-width: 420px) {
+  .service-panel { grid-template-columns: 1fr; }
+}
+.journal-preview h2 {
   font-size: clamp(29px, 3.6vw, 46px);
   letter-spacing: -.055em;
 }
 .journal-preview .section-heading { margin-bottom: 14px; }
 .journal-preview .entry { padding-block: 12px; }
 .journal-preview .entry h3 { font-size: clamp(18px, 2vw, 25px); }
-.home-page .service-band { gap: clamp(14px, 2.6vw, 28px); }
-.home-page .service-band h2 { margin-top: 6px; }
-.home-page .service-band p:not(.kicker) { font-size: 16px; }
 .tabs, .actions { display: flex; flex-wrap: wrap; gap: 8px; margin: 24px 0; }
 .tabs button { padding: 9px 20px; border-color: var(--control-line); font-size: 14px; }
 .tabs button:hover { border-color: var(--ink); }
@@ -465,7 +485,7 @@ dialog button { padding: 7px 16px; }
   .hero-stage { padding-top: 36px; padding-bottom: 24px; }
   .hero h1 { max-width: 13ch; font-size: clamp(42px, 10.7vw, 74px); margin-block: 12px 14px; }
 
-  .service-band, .detail { grid-template-columns: 1fr; }
+  .detail { grid-template-columns: 1fr; }
   .watch-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px 12px; }
   .watch-study { display: grid; grid-template-rows: auto 1fr; }
   .watch-study .card-caption { grid-template-rows: 1fr auto; padding-block: 8px 10px; }

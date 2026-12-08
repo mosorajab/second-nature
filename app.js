@@ -311,11 +311,16 @@ function home() {
       <div class="collection-more"><a class="collection-link" href="/collection/"><span>View all watches</span> <span class="collection-arrow" aria-hidden="true">→</span></a></div>
     </section>
     ${watchNews(true)}
-    <section class="band">
-      <div class="wrap service-band" data-reveal>
-        <div><p class="kicker">Sourcing &amp; consignment</p><h2>A watch in mind?</h2></div>
-        <div><p>Tell us about a watch you’re looking for or one you’d like to pass on.</p>
-          <div class="actions"><a class="btn" href="/services/">Find a watch</a><a class="btn" href="/services/consign/">Consign a watch</a></div>
+    <section class="wrap home-services" aria-labelledby="home-services-title">
+      <div class="service-panel" data-reveal>
+        <h2 id="home-services-title">Sourcing &amp; consignment</h2>
+        <div class="service-option">
+          <a class="collection-link" href="/services/"><span>Find a watch</span><span class="collection-arrow" aria-hidden="true">→</span></a>
+          <p>Tell us the model or reference you’re looking for.</p>
+        </div>
+        <div class="service-option">
+          <a class="collection-link" href="/services/consign/"><span>Consign a watch</span><span class="collection-arrow" aria-hidden="true">→</span></a>
+          <p>Send us the details of a watch you’d like to sell.</p>
         </div>
       </div>
     </section>`;
