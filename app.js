@@ -311,7 +311,7 @@ function home() {
           <div class="hero-copy">
             <p class="kicker">Independent watch retailer</p>
             <h1 id="hero-title">Intentionally Sourced</h1>
-            <p class="hero-description">Handpicked and carefully curated.</p>
+            <p class="hero-description">Timepieces chosen for their character, craftsmanship and enduring design.</p>
             <a class="collection-link" href="/collection/"><span>Explore the collection</span> <span class="collection-arrow" aria-hidden="true">→</span></a>
           </div>
         </div>
