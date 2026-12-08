@@ -695,6 +695,24 @@ function renderPage(page, id) {
   return home();
 }
 
+function setupAnnouncement() {
+  const announcement = document.querySelector('.announcement');
+  if (!announcement) return;
+  if (Date.now() >= Date.parse('2026-12-20T00:00:00+02:00')) {
+    for (const message of announcement.querySelectorAll('[data-christmas-shipping]')) {
+      message.hidden = true;
+    }
+  }
+  const button = announcement.querySelector('.announcement-pause');
+  button.addEventListener('click', () => {
+    const paused = announcement.toggleAttribute('data-paused');
+    button.setAttribute('aria-label', paused ? 'Resume announcement scrolling' : 'Pause announcement scrolling');
+    button.firstElementChild.textContent = paused ? '▶' : 'Ⅱ';
+  });
+  button.hidden = false;
+  announcement.setAttribute('data-ready', '');
+}
+
 function startPage() {
   const legacyRoute = location.hash.slice(1);
   const [legacyPage, legacyId] = legacyRoute.split('/');
@@ -722,6 +740,7 @@ function startPage() {
   }
   refreshSaved();
   setupWatchSort();
+  setupAnnouncement();
   window.setupHomeMotion(main);
   void loadWatchNews();
 }

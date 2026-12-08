@@ -36,15 +36,17 @@ header {
   position: sticky;
   top: 0;
   z-index: 5;
+  color: white;
+  background: var(--black);
+  border-bottom: 1px solid #ffffff26;
+}
+.site-navigation {
   display: grid;
   grid-template-columns: 1fr auto 1fr;
   align-items: center;
   gap: 24px;
   min-height: 66px;
   padding: 10px var(--gutter);
-  color: white;
-  background: var(--black);
-  border-bottom: 1px solid #ffffff26;
   font-size: 14px;
 }
 .wordmark { justify-self: start; font-size: 23px; font-weight: 550; letter-spacing: -.065em; line-height: 1.2; white-space: nowrap; }
@@ -83,7 +85,7 @@ main { min-height: 65svh; outline: none; }
   isolation: isolate;
   overflow: clip;
   min-height: var(--stage-height);
-  padding: 112px var(--gutter) 50px;
+  padding: 152px var(--gutter) 50px;
 }
 .hero-stage::before,
 .hero-stage::after,
@@ -407,11 +409,11 @@ dialog button { padding: 7px 16px; }
 #saved .entry { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
 
 @media (max-width: 760px) {
-  header { grid-template-columns: 1fr auto; row-gap: 5px; }
+  .site-navigation { grid-template-columns: 1fr auto; row-gap: 5px; }
   header nav { grid-column: 1 / -1; grid-row: 2; justify-content: space-between; gap: 10px; }
   .wordmark { font-size: 21px; }
   .hero { --stage-height: max(400px, 58svh); }
-  .hero-stage { padding-top: 120px; padding-bottom: 32px; }
+  .hero-stage { padding-top: 160px; padding-bottom: 32px; }
   .hero h1 { max-width: 13ch; font-size: clamp(42px, 10.7vw, 74px); margin-block: 12px 14px; }
 
   .service-band, .detail { grid-template-columns: 1fr; }
@@ -619,3 +621,64 @@ header nav a[href="/horology-news/"] { white-space: nowrap; }
 .watch-sorts + .gallery { margin-top: 16px; }
 
 .form .request-whatsapp .btn { margin-top: 10px; }
+
+.announcement {
+  display: flex;
+  align-items: stretch;
+  min-height: 38px;
+  background: #511e27;
+  color: #fff;
+  border-bottom: 1px solid #ffffff26;
+  font-size: 13px;
+  letter-spacing: .01em;
+}
+.announcement-window { flex: 1; min-width: 0; overflow: hidden; }
+.announcement-track { display: flex; }
+.announcement-message {
+  flex: 1 0 100%;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 2px 24px;
+  padding: 8px 14px;
+  text-align: center;
+}
+.announcement-christmas::before {
+  content: "•";
+  margin-inline-end: 24px;
+  color: #dfaeb4;
+}
+.announcement-message[aria-hidden="true"], .announcement-pause[hidden] { display: none; }
+.announcement-pause {
+  width: 44px;
+  flex: 0 0 44px;
+  padding: 0;
+  border: 0;
+  border-inline-start: 1px solid #ffffff30;
+  font-size: 14px;
+}
+.announcement-pause:focus-visible { outline-offset: -4px; }
+@media (prefers-reduced-motion: no-preference) {
+  .announcement[data-ready] .announcement-track {
+    width: max-content;
+    min-width: 200%;
+    animation: announcement-scroll 26s linear infinite;
+  }
+  .announcement[data-ready] .announcement-message {
+    flex: 1 0 50%;
+    flex-wrap: nowrap;
+    white-space: nowrap;
+    min-width: max-content;
+    padding-inline: 26px;
+  }
+  .announcement[data-ready] .announcement-message[aria-hidden="true"] { display: flex; }
+  .announcement[data-ready] .announcement-pause { display: block; }
+  .announcement[data-paused] .announcement-track,
+  .announcement-window:hover .announcement-track { animation-play-state: paused; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .announcement-pause { display: none; }
+  .home-page .hero-stage { padding-top: 190px; }
+}
+@keyframes announcement-scroll { to { transform: translateX(-50%); } }
