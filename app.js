@@ -1,5 +1,30 @@
 const watches = [
   {
+    id: 'casio-mtp-b190d-1b',
+    name: 'Casio MTP-B190D-1B',
+    reference: 'MTP-B190D-1BVDF',
+    era: 'Modern',
+    sold: false,
+    price: 2999,
+    note: 'A rectangular Casio Classic with a black Roman numeral dial, a stainless steel case and a matching bracelet.',
+    specifications: [
+      ['Movement', 'Battery-powered quartz'],
+      ['Display', 'Analogue hours, minutes and seconds'],
+      ['Case dimensions (L × W × H)', '41 × 31.5 × 8.1 mm'],
+      ['Weight', '97 g'],
+      ['Case and bezel', 'Stainless steel'],
+      ['Bracelet', 'Stainless steel with one-touch triple-fold clasp'],
+      ['Compatible wrist size', '150–205 mm'],
+      ['Crystal', 'Spherical mineral glass'],
+      ['Water resistance', '50 m (5 bar)'],
+      ['Accuracy', '±20 seconds per month'],
+      ['Battery', 'SR626SW, approximately 3 years'],
+    ],
+    photos: [
+      ['casio-mtp-b190d-1b-cover.webp', 'Front view of the black-dial Casio MTP-B190D-1B on its stainless steel bracelet'],
+    ],
+  },
+  {
     id: 'seiko-6300-8000',
     name: 'Seiko 6300-8000',
     reference: '6300-8000',
@@ -249,7 +274,10 @@ function brandStrip() {
   </section>`;
 }
 
+const homepageWatchIds = ['seiko-6300-8000', 'swatch-london-1948', 'casio-ltp-v007l-7b1'];
+
 function home() {
+  const featured = homepageWatchIds.flatMap(id => watches.filter(watch => watch.id === id));
   return `
     <section class="hero" aria-labelledby="hero-title">
       <div class="hero-stage">
@@ -271,7 +299,7 @@ function home() {
         <h2 id="edition-title">The Collection</h2>
       </div>
       <div class="watch-gallery">
-        ${watches.slice(0, 3).map(watch => `
+        ${featured.map(watch => `
           <a class="watch-study" href="/watch/${watch.id}/" data-reveal>
             ${watchDisplay(watch, 'card-image', {drift: true})}
             <div class="card-caption"><h3>${watch.name}</h3><span class="kicker">${status(watch)} · ${watchPrice(watch)}</span></div>
