@@ -8,6 +8,7 @@
 :root {
   color-scheme: dark;
   --black: #000;
+  --hero-red: #630d24;
   --ink: #f4f4f4;
   --muted: #a3a3a3;
   --line: #303030;
@@ -95,7 +96,7 @@ main { min-height: 65svh; outline: none; }
   z-index: -3;
   inset: -8%;
   background:
-    linear-gradient(120deg, #630d24, #555555),
+    linear-gradient(120deg, var(--hero-red), #555555),
     url('./assets/molten.jpg') center / cover;
   background-blend-mode: color;
   animation: liquid-fallback 18s ease-in-out infinite alternate;
@@ -626,7 +627,7 @@ header nav a[href="/horology-news/"] { white-space: nowrap; }
   display: flex;
   align-items: stretch;
   min-height: 38px;
-  background: #8f102c;
+  background: linear-gradient(110deg, #4e0b1c, var(--hero-red) 55%, #4e0b1c);
   color: #fff;
   border-bottom: 1px solid #ffffff26;
   font-size: 13px;
@@ -648,7 +649,7 @@ header nav a[href="/horology-news/"] { white-space: nowrap; }
 .announcement-christmas::before {
   content: "•";
   margin-inline-end: 24px;
-  color: #dfaeb4;
+  color: #c9919c;
 }
 .announcement [aria-hidden="true"] { display: none; }
 @media (prefers-reduced-motion: no-preference) {
@@ -665,7 +666,7 @@ header nav a[href="/horology-news/"] { white-space: nowrap; }
   }
   .announcement[data-ready] .announcement-message::after {
     content: "•";
-    color: #dfaeb4;
+    color: #c9919c;
   }
   .announcement-window:hover .announcement-track { animation-play-state: paused; }
 }
