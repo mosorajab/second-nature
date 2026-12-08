@@ -332,10 +332,7 @@ function home() {
       </div>
       <div class="collection-more"><a class="collection-link" href="/collection/"><span>View all watches</span> <span class="collection-arrow" aria-hidden="true">→</span></a></div>
     </section>
-    ${watchNews(true)}
-    <section class="wrap home-services" aria-label="Sourcing and consignment">
-      <a class="collection-link" href="/services/"><span>Sourcing &amp; consignment</span><span class="collection-arrow" aria-hidden="true">→</span></a>
-    </section>`;
+    ${watchNews(true)}`;
 }
 
 function watchNews(preview = false) {
