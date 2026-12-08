@@ -763,5 +763,5 @@ header nav a[href="/horology-news/"] { white-space: nowrap; }
 
 /* Second Nature typography */
 .wordmark { font-family: Inter, "Helvetica Neue", Arial, sans-serif; }
-.hero-description, .intro, .detail-copy > p:not(.kicker):not(.shipping-note), .story p:not(.kicker), .news-reader > :is(p, blockquote):not(.kicker):not(.news-author), .payment-note p, .preview-note { font-family: 'Instrument Serif', Georgia, serif; font-weight: 400; }
+.hero-description, .intro, .detail-copy > p:not(.kicker):not(.shipping-note):not(h1 + p):not(h1 + p + p), .story p:not(.kicker), .news-reader > :is(p, blockquote):not(.kicker):not(.news-author), .payment-note p, .preview-note { font-family: 'Instrument Serif', Georgia, serif; font-weight: 400; }
 .watch-specifications, .news-specs, .detail-copy > h1 + p, .detail-copy > h1 + p + p, .card-caption .kicker, .request-price, .shipping-note { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", Inter, "Helvetica Neue", Arial, sans-serif; font-variant-numeric: tabular-nums; }
