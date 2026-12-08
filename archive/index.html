@@ -12,9 +12,9 @@
   <meta property="og:description" content="Explore sold watches from the Second Nature collection, with photos, reference numbers and specifications for Omega, Oris, Seiko, Hamilton and TAG Heuer.">
   <meta property="og:url" content="https://2ndnature.co.za/archive/">
   <meta name="theme-color" content="#000000">
-  <link rel="stylesheet" href="/style.css?v=purchase-flow">
+  <link rel="stylesheet" href="/style.css?v=watch-filters">
   <script defer src="/motion.js?v=deep-red-grey"></script>
-  <script defer src="/app.js?v=purchase-flow"></script>
+  <script defer src="/app.js?v=watch-filters"></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -60,7 +60,21 @@
     <section class="wrap">
       <p class="kicker">Sold watches</p>
       <h1 class="page">The archive</h1>
-      <div class="gallery collection-gallery">
+
+    <form class="watch-filters" role="search" aria-label="Filter watches" hidden>
+      <label>Watch name
+        <input type="search" name="name" placeholder="e.g. Omega or Seiko" autocomplete="off">
+      </label>
+      <label>Min price (R)
+        <input type="number" name="min" min="0" step="any" inputmode="decimal" placeholder="No minimum">
+      </label>
+      <label>Max price (R)
+        <input type="number" name="max" min="0" step="any" inputmode="decimal" placeholder="No maximum">
+      </label>
+      <button type="reset" class="secondary">Clear filters</button>
+    </form>
+    <p class="watch-filter-status" role="status" hidden></p>
+    <div class="gallery collection-gallery" data-filter-gallery>
   <a class="card" href="/watch/omega-bumper-2421-1/">
     <div class="card-image watch-photo" data-display="omega-bumper-2421-1">
     <div class="watch-photo-image"><img src="/assets/omega-bumper-2421-1-cover.webp" alt="Front view of the 1947 Omega Bumper Automatic on its dark leather strap" loading="lazy" decoding="async"></div>

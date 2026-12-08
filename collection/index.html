@@ -12,9 +12,9 @@
   <meta property="og:description" content="Browse Past &amp; Present, Edition 001 of the Second Nature collection, with vintage and modern watches from Casio, Swatch, Omega, Oris, Seiko, Hamilton and TAG Heuer.">
   <meta property="og:url" content="https://2ndnature.co.za/collection/">
   <meta name="theme-color" content="#000000">
-  <link rel="stylesheet" href="/style.css?v=purchase-flow">
+  <link rel="stylesheet" href="/style.css?v=watch-filters">
   <script defer src="/motion.js?v=deep-red-grey"></script>
-  <script defer src="/app.js?v=purchase-flow"></script>
+  <script defer src="/app.js?v=watch-filters"></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -60,7 +60,21 @@
     <section class="wrap">
       <p class="kicker">Edition 001</p>
       <h1 class="page">Past &amp; Present</h1>
-       <div class="gallery collection-gallery">
+
+    <form class="watch-filters" role="search" aria-label="Filter watches" hidden>
+      <label>Watch name
+        <input type="search" name="name" placeholder="e.g. Omega or Seiko" autocomplete="off">
+      </label>
+      <label>Min price (R)
+        <input type="number" name="min" min="0" step="any" inputmode="decimal" placeholder="No minimum">
+      </label>
+      <label>Max price (R)
+        <input type="number" name="max" min="0" step="any" inputmode="decimal" placeholder="No maximum">
+      </label>
+      <button type="reset" class="secondary">Clear filters</button>
+    </form>
+    <p class="watch-filter-status" role="status" hidden></p>
+    <div class="gallery collection-gallery" data-filter-gallery>
   <a class="card" href="/watch/seiko-6300-8000/">
     <div class="card-image watch-photo" data-display="seiko-6300-8000">
     <div class="watch-photo-image"><img src="/assets/seiko-6300-8000-thumbnail.webp" alt="Seiko 6300-8000 dial and olive strap" loading="lazy" decoding="async"></div>
