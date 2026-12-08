@@ -278,34 +278,9 @@ h3 { font-weight: 450; line-height: 1.1; letter-spacing: -.055em; }
 .card-caption { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding-block: 14px; border-bottom: 1px solid var(--line); }
 .card-caption .sold-label { color: #f4777f; font-weight: 750; }
 .card h3 { font-size: clamp(20px, 2.2vw, 30px); }
-.home-services { padding-block: clamp(18px, 3vw, 36px) clamp(36px, 6vw, 72px); }
-.service-panel {
-  display: grid;
-  grid-template-columns: 1.15fr 1fr 1fr;
-  align-items: start;
-  gap: clamp(18px, 3vw, 42px);
-  padding: clamp(22px, 4vw, 52px);
-  border: 1px solid #493039;
-  background: linear-gradient(120deg, #1a0d13f0, #0a090aed 75%);
-}
-.service-panel h2 {
-  margin: 4px 0 0;
-  font-size: clamp(28px, 3.4vw, 47px);
-  letter-spacing: -.055em;
-  line-height: 1.08;
-}
-.service-option { border-inline-start: 1px solid #ffffff20; padding-inline-start: clamp(16px, 2vw, 26px); }
-.service-option .collection-link { margin: 0; min-height: 38px; }
-.service-option p { max-width: 28ch; color: var(--muted); font-size: 14px; }
-@media (max-width: 760px) {
-  .service-panel { grid-template-columns: 1fr 1fr; gap: 14px 18px; }
-  .service-panel h2 { grid-column: 1 / -1; font-size: clamp(26px, 6.7vw, 36px); }
-  .service-option { border-inline-start: 0; border-top: 1px solid #ffffff20; padding: 6px 0 0; }
-  .service-option .collection-link { min-height: 44px; }
-}
-@media (max-width: 420px) {
-  .service-panel { grid-template-columns: 1fr; }
-}
+.home-services { padding-block: 0 clamp(26px, 4vw, 48px); }
+.home-services .collection-link { margin: 0; color: var(--muted); font-size: 14px; font-weight: 500; }
+.home-services .collection-link:is(:hover, :focus-visible) { color: var(--ink); }
 .journal-preview h2 {
   font-size: clamp(29px, 3.6vw, 46px);
   letter-spacing: -.055em;
@@ -679,7 +654,6 @@ header nav a[href="/horology-news/"] { white-space: nowrap; }
   flex-wrap: wrap;
   column-gap: clamp(16px, 3vw, 32px);
 }
-.watch-sorts[hidden] { display: none; }
 .watch-sorts .collection-link {
   margin: 0;
   padding: 0;

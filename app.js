@@ -248,7 +248,7 @@ function watchDisplay(watch, frame, {priority = false, drift = false} = {}) {
   </div>`;
 }
 const card = watch => `
-  <a class="card" href="/watch/${watch.id}/">
+  <a class="card" href="/watch/${watch.id}/" data-price="${watch.price}" data-era="${watch.era || 'Vintage'}">
     ${watchDisplay(watch, 'card-image')}
     <div class="card-caption"><h3>${watch.name}</h3><span class="kicker">${watch.era || 'Vintage'}${watch.sold ? ' · <strong class="sold-label">Sold</strong>' : ''} · ${watchPrice(watch)}</span></div>
   </a>`;
@@ -311,18 +311,8 @@ function home() {
       <div class="collection-more"><a class="collection-link" href="/collection/"><span>View all watches</span> <span class="collection-arrow" aria-hidden="true">→</span></a></div>
     </section>
     ${watchNews(true)}
-    <section class="wrap home-services" aria-labelledby="home-services-title">
-      <div class="service-panel" data-reveal>
-        <h2 id="home-services-title">Sourcing &amp; consignment</h2>
-        <div class="service-option">
-          <a class="collection-link" href="/services/"><span>Find a watch</span><span class="collection-arrow" aria-hidden="true">→</span></a>
-          <p>Tell us the model or reference you’re looking for.</p>
-        </div>
-        <div class="service-option">
-          <a class="collection-link" href="/services/consign/"><span>Consign a watch</span><span class="collection-arrow" aria-hidden="true">→</span></a>
-          <p>Send us the details of a watch you’d like to sell.</p>
-        </div>
-      </div>
+    <section class="wrap home-services" aria-label="Sourcing and consignment">
+      <a class="collection-link" href="/services/"><span>Sourcing &amp; consignment</span><span class="collection-arrow" aria-hidden="true">→</span></a>
     </section>`;
 }
 
@@ -565,10 +555,10 @@ async function loadWatchNews() {
 function sortableGallery(items) {
   if (!items.length) return '<p>No watches to show.</p>';
   return `
-    <div class="watch-sorts" role="group" aria-label="Sort watches" hidden>
-      <button type="button" class="collection-link" data-sort="name" aria-pressed="false"><span>Name</span><span data-sort-direction>A–Z</span></button>
-      <button type="button" class="collection-link" data-sort="price" aria-label="Price, low to high" aria-pressed="false"><span>Price</span><span data-sort-direction aria-hidden="true">↑</span></button>
-      <button type="button" class="collection-link" data-sort="type" aria-pressed="false"><span>Type</span><span data-sort-direction>Vintage first</span></button>
+    <div class="watch-sorts" role="group" aria-label="Sort watches">
+      <button type="button" class="collection-link" disabled data-sort="name" aria-pressed="false"><span>Name</span><span data-sort-direction>A–Z</span></button>
+      <button type="button" class="collection-link" disabled data-sort="price" aria-label="Price, low to high" aria-pressed="false"><span>Price</span><span data-sort-direction aria-hidden="true">↑</span></button>
+      <button type="button" class="collection-link" disabled data-sort="type" aria-pressed="false"><span>Type</span><span data-sort-direction>Vintage first</span></button>
     </div>
     <div class="gallery collection-gallery" data-sort-gallery>${items.map(card).join('')}</div>`;
 }
@@ -577,9 +567,11 @@ function setupWatchSort() {
   const controls = main.querySelector('.watch-sorts');
   if (!controls) return;
   const gallery = main.querySelector('[data-sort-gallery]');
-  const byPath = new Map(watches.map(watch => ['/watch/' + watch.id + '/', watch]));
   const entries = [...gallery.querySelectorAll('.card')].map(link => ({
-    link, watch: byPath.get(link.pathname),
+    link,
+    name: link.querySelector('h3').textContent,
+    price: Number(link.dataset.price),
+    era: link.dataset.era,
   }));
   const names = new Intl.Collator('en-ZA', { sensitivity: 'base', numeric: true });
   const buttons = [...controls.querySelectorAll('button[data-sort]')];
@@ -599,14 +591,14 @@ function setupWatchSort() {
       const order = nextOrder;
       nextOrder = 1 - order;
       const direction = order === 0 ? 1 : -1;
-      const sorted = [...entries].sort((a, b) => direction * compare(a.watch, b.watch));
+      const sorted = [...entries].sort((a, b) => direction * compare(a, b));
       gallery.append(...sorted.map(entry => entry.link));
       button.querySelector('[data-sort-direction]').textContent = labels[order];
       if (field === 'price') button.setAttribute('aria-label', order === 0 ? 'Price, low to high' : 'Price, high to low');
       for (const option of buttons) option.setAttribute('aria-pressed', String(option === button));
     });
+    button.disabled = false;
   }
-  controls.hidden = false;
 }
 
 function collection(availableOnly = false) {
@@ -874,6 +866,7 @@ function startPage() {
     return;
   }
 
+  setupWatchSort();
   const activePage = location.pathname.split('/')[1];
   const navPage = activePage === 'watch' ? 'collection' : activePage;
   for (const link of document.querySelectorAll('header nav a')) {
@@ -888,7 +881,6 @@ function startPage() {
     updateWatchIntent(intentControl.form);
   }
   refreshSaved();
-  setupWatchSort();
   setupAnnouncement();
   window.setupHomeMotion(main);
   void loadWatchNews();
