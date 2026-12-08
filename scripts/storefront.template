@@ -8,7 +8,7 @@
   <!-- page metadata -->
   <meta name="theme-color" content="#000000">
   <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg?v=1">
-  <link rel="stylesheet" href="/style.css?v=brand-type-20261208">
+  <link rel="stylesheet" href="/style.css?v=original-type-20261208">
   <script defer src="/motion.js?v=sticky-navigation"></script>
   <script defer src="/app.js?v=brand-type-20261208"></script>
 </head>
