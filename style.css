@@ -251,6 +251,7 @@ h3 { font-weight: 450; line-height: 1.1; letter-spacing: -.055em; }
   gap: clamp(16px, 2vw, 28px);
 }
 .watch-study { display: block; min-width: 0; }
+.watch-study--mobile { display: none; }
 .watch-study .card-caption { display: grid; gap: 5px; padding-block: 11px 13px; }
 .watch-study h3 { font-size: clamp(18px, 1.8vw, 26px); line-height: 1.25; }
 .watch-study:hover h3 { text-decoration: underline; text-underline-offset: .2em; }
@@ -465,8 +466,11 @@ dialog button { padding: 7px 16px; }
   .hero h1 { max-width: 13ch; font-size: clamp(42px, 10.7vw, 74px); margin-block: 12px 14px; }
 
   .service-band, .detail { grid-template-columns: 1fr; }
-  .watch-gallery { grid-template-columns: minmax(0, 440px); gap: 24px; justify-content: center; }
-  .watch-study .card-caption .kicker { margin-top: 0; }
+  .watch-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px 12px; }
+  .watch-study { display: grid; grid-template-rows: auto 1fr; }
+  .watch-study .card-caption { grid-template-rows: 1fr auto; padding-block: 8px 10px; }
+  .watch-study h3 { font-size: clamp(15px, 4.2vw, 19px); overflow-wrap: anywhere; }
+  .watch-study .card-caption .kicker { margin-top: 0; font-size: 11px; }
   .gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
   .gallery .card { display: flex; flex-direction: column; }
   .gallery .card-image { flex: none; }

@@ -275,9 +275,10 @@ function brandStrip() {
 }
 
 const homepageWatchIds = ['seiko-6300-8000', 'swatch-london-1948', 'casio-ltp-v007l-7b1'];
+const mobileHomepageWatchId = 'casio-ltp-v007d-7b';
 
 function home() {
-  const featured = homepageWatchIds.flatMap(id => watches.filter(watch => watch.id === id));
+  const featured = [...homepageWatchIds, mobileHomepageWatchId].flatMap(id => watches.filter(watch => watch.id === id));
   return `
     <div class="home-art" aria-hidden="true">
       <canvas class="liquid"></canvas>
@@ -302,7 +303,7 @@ function home() {
       </div>
       <div class="watch-gallery">
         ${featured.map(watch => `
-          <a class="watch-study" href="/watch/${watch.id}/" data-reveal>
+          <a class="watch-study${watch.id === mobileHomepageWatchId ? ' watch-study--mobile' : ''}" href="/watch/${watch.id}/" data-reveal>
             ${watchDisplay(watch, 'card-image', {drift: true})}
             <div class="card-caption"><h3>${watch.name}</h3><span class="kicker">${status(watch)} · ${watchPrice(watch)}</span></div>
           </a>`).join('')}
