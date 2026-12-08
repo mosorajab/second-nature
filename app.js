@@ -91,7 +91,7 @@ const watches = [
       ['Case diameter', 'Approx. 36–37 mm'],
       ['Strap material', 'Plastic'],
     ],
-    note: 'A vintage Swatch chronograph with a blue Olympic Games dial, three subdials and a printed strap.',
+    note: 'A vintage Swatch chronograph with a blue Olympic Games dial, three subdials and a printed strap. Includes the original box with a proof-of-purchase stamp dated 1996.',
     photos: [
       ['swatch-london-1948-cutout.webp', 'Swatch London 1948 blue chronograph dial and printed strap'],
       ['swatch-london-1948-dial.jpg', 'Close-up of the blue Swatch dial and its iridescent minute track'],
