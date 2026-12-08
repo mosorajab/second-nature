@@ -517,6 +517,10 @@ function whatsappOrderLink(watch) {
   return 'https://wa.me/27714554980?text=' + encodeURIComponent(message);
 }
 
+function whatsappBuyButton(watch) {
+  return `<a class="btn watch-outline" href="${whatsappOrderLink(watch)}">Buy on WhatsApp</a>`;
+}
+
 function watchIntentLink(watch, intent) {
   return `/services/${watch.id}/?intent=${intent}`;
 }
@@ -551,10 +555,10 @@ function detail(watch) {
           <div class="actions watch-actions">
             <div class="watch-actions-main">
               <a class="btn purchase-button" href="${watchIntentLink(watch, 'buy')}">Buy this watch</a>
+              ${whatsappBuyButton(watch)}
               <a class="btn watch-outline" href="${watchIntentLink(watch, 'enquire')}">Enquire</a>
             </div>
             <div class="watch-actions-secondary">
-              <a class="watch-action-link" href="${whatsappOrderLink(watch)}">Order on WhatsApp</a>
               <button type="button" class="watch-action-link" data-save="${watch.id}" aria-pressed="false">Save watch</button>
             </div>
           </div>
@@ -605,6 +609,7 @@ function services(id) {
         <p class="preview-note">Your details are sent to Second Nature by email through Web3Forms.</p>
         <button class="btn${watch ? ' purchase-button' : ''}" type="submit">Send enquiry</button>
         </fieldset>
+        ${watch ? `<div class="request-whatsapp" data-request-whatsapp hidden>${whatsappBuyButton(watch)}</div>` : ''}
         <p id="status" role="status"></p>
       </form>
     </section>`;
@@ -616,6 +621,7 @@ function updateWatchIntent(form) {
   const buying = intent === 'Buy';
   details.hidden = details.disabled = !intent;
   form.querySelector('[data-payment-note]').hidden = !buying;
+  form.querySelector('[data-request-whatsapp]').hidden = !buying;
   form.querySelector('[data-request-message]').hidden = buying;
   form.elements.message.disabled = buying;
   form.elements.message.required = !buying;
@@ -740,6 +746,7 @@ function refreshSaved() {
         </div>
         ${watch.sold ? '' : `<div class="watch-actions-main">
           <a class="btn purchase-button" href="${watchIntentLink(watch, 'buy')}">Buy</a>
+          ${whatsappBuyButton(watch)}
           <a class="btn watch-outline" href="${watchIntentLink(watch, 'enquire')}">Enquire</a>
         </div>`}
       </div>`;

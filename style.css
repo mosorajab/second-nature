@@ -617,3 +617,5 @@ header nav a[href="/horology-news/"] { white-space: nowrap; }
   border-color: var(--ink);
 }
 .watch-sorts + .gallery { margin-top: 16px; }
+
+.form .request-whatsapp .btn { margin-top: 10px; }
