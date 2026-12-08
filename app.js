@@ -1,5 +1,29 @@
 const watches = [
   {
+    id: 'swatch-n-igma-white-gw717',
+    name: 'Swatch N-IGMA WHITE',
+    reference: 'GW717',
+    era: 'Modern',
+    sold: false,
+    price: 899,
+    condition: 7.5,
+    note: 'A white Swatch with an exposed day and date display and a red seconds hand. Includes the original box. Images show the catalogue model.',
+    specifications: [
+      ['Movement', 'Quartz'],
+      ['Case diameter', '34.00 mm'],
+      ['Thickness', '8.75 mm'],
+      ['Lug to lug', '39.20 mm'],
+      ['Water resistance', '3 bar (manufacturer rating)'],
+      ['Strap', 'White silicone'],
+      ['Included', 'Original box'],
+    ],
+    photos: [
+      ['swatch-gw717-cover.webp', 'Catalogue close-up of the Swatch N-IGMA WHITE dial'],
+      ['swatch-gw717-full.webp', 'Catalogue front view showing the full Swatch N-IGMA WHITE strap'],
+      ['swatch-gw717-caseback.webp', 'Catalogue rear view of the Swatch N-IGMA WHITE case and buckle'],
+    ],
+  },
+  {
     id: 'casio-mtp-b190d-1b',
     name: 'Casio MTP-B190D-1B',
     reference: 'MTP-B190D-1BVDF',
