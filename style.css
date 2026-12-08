@@ -278,9 +278,6 @@ h3 { font-weight: 450; line-height: 1.1; letter-spacing: -.055em; }
 .card-caption { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding-block: 14px; border-bottom: 1px solid var(--line); }
 .card-caption .sold-label { color: #f4777f; font-weight: 750; }
 .card h3 { font-size: clamp(20px, 2.2vw, 30px); }
-.home-services { padding-block: 0 clamp(26px, 4vw, 48px); }
-.home-services .collection-link { margin: 0; color: var(--muted); font-size: 14px; font-weight: 500; }
-.home-services .collection-link:is(:hover, :focus-visible) { color: var(--ink); }
 .journal-preview h2 {
   font-size: clamp(29px, 3.6vw, 46px);
   letter-spacing: -.055em;
