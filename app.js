@@ -279,9 +279,11 @@ const homepageWatchIds = ['seiko-6300-8000', 'swatch-london-1948', 'casio-ltp-v0
 function home() {
   const featured = homepageWatchIds.flatMap(id => watches.filter(watch => watch.id === id));
   return `
+    <div class="home-art" aria-hidden="true">
+      <canvas class="liquid"></canvas>
+    </div>
     <section class="hero" aria-labelledby="hero-title">
       <div class="hero-stage">
-        <canvas class="liquid" aria-hidden="true"></canvas>
         <div class="hero-content">
           <div class="hero-copy">
             <p class="kicker">Independent watch retailer</p>

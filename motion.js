@@ -1,4 +1,4 @@
-// An original interference pattern, drawn directly at the hero's display ratio.
+// An original interference pattern, drawn at the background's display ratio.
 function liquidRenderer(canvas) {
   const gl = canvas.getContext('webgl', { alpha: false, antialias: false, powerPreference: 'low-power' });
   if (!gl) return;
@@ -57,9 +57,11 @@ function liquidRenderer(canvas) {
   const scroll = gl.getUniformLocation(program, 'scroll');
   return {
     draw(seconds, progress) {
-      const scale = Math.min(1, 1280 / canvas.clientWidth);
-      const width = Math.max(1, Math.round(canvas.clientWidth * scale));
-      const height = Math.max(1, Math.round(canvas.clientHeight * scale));
+      const displayWidth = canvas.clientWidth;
+      const displayHeight = canvas.clientHeight;
+      const scale = Math.min(1, 1280 / displayWidth, Math.sqrt(750_000 / (displayWidth * displayHeight)));
+      const width = Math.max(1, Math.round(displayWidth * scale));
+      const height = Math.max(1, Math.round(displayHeight * scale));
       if (canvas.width !== width || canvas.height !== height) {
         canvas.width = width;
         canvas.height = height;
@@ -85,17 +87,17 @@ window.setupHomeMotion = main => {
   if (!hero) return;
 
   const preference = matchMedia('(prefers-reduced-motion: reduce)');
-  const canvas = hero.querySelector('.liquid');
+  const canvas = main.querySelector('.home-art .liquid');
+  if (!canvas) return;
   const reveals = main.querySelectorAll('[data-reveal]');
   const drift = [...main.querySelectorAll('[data-drift]')];
-  const renderer = liquidRenderer(canvas);
-  const stage = hero.querySelector('.hero-stage');
+  let renderer = liquidRenderer(canvas);
   const start = performance.now();
   let frame = 0;
   let lastPaint = -Infinity;
   let dirty = true;
   let progress = 0;
-  let heroVisible = true;
+  let backdropVisible = true;
 
   const revealObserver = new IntersectionObserver(entries => {
     for (const entry of entries) {
@@ -113,10 +115,10 @@ window.setupHomeMotion = main => {
     if (dirty) {
       const viewport = innerHeight;
       const heroRect = hero.getBoundingClientRect();
-      heroVisible = heroRect.bottom > 0;
-      const distance = Math.max(1, heroRect.height - stage.clientHeight);
-      progress = reduced ? 0 : Math.max(0, Math.min(1, -heroRect.top / distance));
-      hero.style.setProperty('--hero-progress', progress.toFixed(3));
+      backdropVisible = main.getBoundingClientRect().bottom > 0;
+      const distance = Math.max(1, heroRect.height * .85);
+      progress = Math.max(0, Math.min(1, -heroRect.top / distance));
+      main.style.setProperty('--hero-progress', progress.toFixed(3));
       document.body.classList.toggle('home-scrolled', heroRect.top < -110);
       for (const image of drift) {
         const rect = image.getBoundingClientRect();
@@ -125,12 +127,13 @@ window.setupHomeMotion = main => {
         image.style.setProperty('--image-drift', offset.toFixed(2) + '%');
       }
     }
-    if (renderer && heroVisible && (dirty || now - lastPaint >= 31)) {
-      renderer.draw(reduced ? 0 : (now - start) / 1000, progress);
+    const interval = progress >= 1 ? 47 : 31;
+    if (renderer && backdropVisible && !document.hidden && (dirty || now - lastPaint >= interval)) {
+      renderer.draw(reduced ? 0 : (now - start) / 1000, reduced ? 0 : progress);
       lastPaint = now;
     }
     dirty = false;
-    if (!reduced && renderer && heroVisible && !document.hidden) frame = requestAnimationFrame(draw);
+    if (!reduced && renderer && backdropVisible && !document.hidden) frame = requestAnimationFrame(draw);
   }
 
   function schedule() {
@@ -144,7 +147,15 @@ window.setupHomeMotion = main => {
   window.addEventListener('resize', schedule, options);
   document.addEventListener('visibilitychange', schedule, options);
   preference.addEventListener('change', schedule, options);
-  canvas.addEventListener('webglcontextlost', () => canvas.classList.remove('rendered'), options);
+  canvas.addEventListener('webglcontextlost', event => {
+    event.preventDefault();
+    renderer = null;
+    canvas.classList.remove('rendered');
+  }, { signal: events.signal });
+  canvas.addEventListener('webglcontextrestored', () => {
+    renderer = liquidRenderer(canvas);
+    schedule();
+  }, options);
   schedule();
 
   stopHomeMotion = () => {
@@ -152,6 +163,7 @@ window.setupHomeMotion = main => {
     revealObserver.disconnect();
     cancelAnimationFrame(frame);
     main.classList.remove('motion-ready');
+    main.style.removeProperty('--hero-progress');
     document.body.classList.remove('home-scrolled');
     renderer?.destroy();
   };
