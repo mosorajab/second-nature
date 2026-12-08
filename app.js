@@ -561,10 +561,9 @@ function sortableGallery(items) {
   if (!items.length) return '<p>No watches to show.</p>';
   return `
     <div class="watch-sorts" role="group" aria-label="Sort watches" hidden>
-      <button type="button" class="collection-link" data-sort="name-asc" aria-pressed="false"><span>Name A–Z</span></button>
-      <button type="button" class="collection-link" data-sort="name-desc" aria-pressed="false"><span>Name Z–A</span></button>
-      <button type="button" class="collection-link" data-sort="price-asc" aria-label="Price, low to high" aria-pressed="false"><span>Price</span><span class="collection-arrow" aria-hidden="true">↑</span></button>
-      <button type="button" class="collection-link" data-sort="price-desc" aria-label="Price, high to low" aria-pressed="false"><span>Price</span><span class="collection-arrow" aria-hidden="true">↓</span></button>
+      <button type="button" class="collection-link" data-sort="name" aria-pressed="false"><span>Name</span><span data-sort-direction>A–Z</span></button>
+      <button type="button" class="collection-link" data-sort="price" aria-label="Price, low to high" aria-pressed="false"><span>Price</span><span data-sort-direction aria-hidden="true">↑</span></button>
+      <button type="button" class="collection-link" data-sort="type" aria-pressed="false"><span>Type</span><span data-sort-direction>Vintage first</span></button>
     </div>
     <div class="gallery collection-gallery" data-sort-gallery>${items.map(card).join('')}</div>`;
 }
@@ -580,14 +579,25 @@ function setupWatchSort() {
   const names = new Intl.Collator('en-ZA', { sensitivity: 'base', numeric: true });
   const buttons = [...controls.querySelectorAll('button[data-sort]')];
 
+  const typeRank = watch => watch.era === 'Modern' ? 1 : 0;
+  const sorts = {
+    name: { labels: ['A–Z', 'Z–A'], compare: (a, b) => names.compare(a.name, b.name) },
+    price: { labels: ['↑', '↓'], compare: (a, b) => a.price - b.price },
+    type: { labels: ['Vintage first', 'Modern first'], compare: (a, b) => typeRank(a) - typeRank(b) },
+  };
+
   for (const button of buttons) {
+    const field = button.dataset.sort;
+    const { labels, compare } = sorts[field];
+    let nextOrder = 0;
     button.addEventListener('click', () => {
-      const [field, order] = button.dataset.sort.split('-');
-      const direction = order === 'asc' ? 1 : -1;
-      const sorted = [...entries].sort((a, b) => direction * (field === 'price'
-        ? a.watch.price - b.watch.price
-        : names.compare(a.watch.name, b.watch.name)));
+      const order = nextOrder;
+      nextOrder = 1 - order;
+      const direction = order === 0 ? 1 : -1;
+      const sorted = [...entries].sort((a, b) => direction * compare(a.watch, b.watch));
       gallery.append(...sorted.map(entry => entry.link));
+      button.querySelector('[data-sort-direction]').textContent = labels[order];
+      if (field === 'price') button.setAttribute('aria-label', order === 0 ? 'Price, low to high' : 'Price, high to low');
       for (const option of buttons) option.setAttribute('aria-pressed', String(option === button));
     });
   }

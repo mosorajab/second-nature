@@ -671,7 +671,7 @@ header nav a[href="/horology-news/"] { white-space: nowrap; }
 .watch-sorts .collection-link:focus-visible,
 .watch-sorts .collection-link[aria-pressed="true"] { color: var(--ink); }
 .watch-sorts .collection-link[aria-pressed="true"] span:first-child { text-decoration-thickness: 2px; }
-.watch-sorts .collection-link:is(:hover, :focus-visible) .collection-arrow { transform: none; }
+.watch-sorts [data-sort-direction] { font-size: .88em; font-weight: 500; }
 .watch-sorts + .gallery { margin-top: 16px; }
 
 .form .request-whatsapp .btn { margin-top: 10px; }
