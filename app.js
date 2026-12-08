@@ -267,7 +267,7 @@ function home() {
     <section class="wrap edition" aria-labelledby="edition-title">
       <div class="edition-heading" data-reveal>
         <p class="kicker">Edition 001</p>
-        <h2 id="edition-title">Past &amp; Present</h2>
+        <h2 id="edition-title">The Collection</h2>
       </div>
       <div class="watch-gallery">
         ${watches.slice(0, 3).map(watch => `
@@ -489,7 +489,7 @@ function collection(availableOnly = false) {
   return `
     <section class="wrap">
       <p class="kicker">Edition 001</p>
-      <h1 class="page">${availableOnly ? 'Available watches' : 'Past &amp; Present'}</h1>
+      <h1 class="page">${availableOnly ? 'Available watches' : 'The Collection'}</h1>
        ${items.length ? sortableGallery(items) : '<p>No watches are currently in stock.</p>'}
     </section>`;
 }
