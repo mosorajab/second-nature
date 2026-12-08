@@ -97,6 +97,7 @@ const watches = [
       ['swatch-london-1948-dial.jpg', 'Close-up of the blue Swatch dial and its iridescent minute track'],
       ['swatch-london-1948-strap.jpg', 'Swatch London 1948 dial and printed strap'],
       ['swatch-london-1948-box.webp', 'Swatch London 1948 in its original clear presentation box'],
+      ['swatch-london-1948-catalogue.jpg', 'Swatch catalogue reference photo of the London 1948, model SCZ102'],
     ],
   },
   {
