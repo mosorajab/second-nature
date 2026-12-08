@@ -556,7 +556,6 @@ function detail(watch) {
             <div class="watch-actions-main">
               <a class="btn purchase-button" href="${watchIntentLink(watch, 'buy')}">Buy this watch</a>
               ${whatsappBuyButton(watch)}
-              <a class="btn watch-outline" href="${watchIntentLink(watch, 'enquire')}">Enquire</a>
             </div>
             <div class="watch-actions-secondary">
               <button type="button" class="watch-action-link" data-save="${watch.id}" aria-pressed="false">Save watch</button>
@@ -766,7 +765,6 @@ function refreshSaved() {
         ${watch.sold ? '' : `<div class="watch-actions-main">
           <a class="btn purchase-button" href="${watchIntentLink(watch, 'buy')}">Buy</a>
           ${whatsappBuyButton(watch)}
-          <a class="btn watch-outline" href="${watchIntentLink(watch, 'enquire')}">Enquire</a>
         </div>`}
       </div>`;
     }).join('')
