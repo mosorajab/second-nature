@@ -8,15 +8,15 @@ const watches = [
     price: 899,
     condition: 7.5,
     note: 'A white Swatch with an exposed day and date display and a red seconds hand. Includes the original box. Images show the catalogue model.',
-    specifications: [
-      ['Movement', 'Quartz'],
-      ['Case diameter', '34.00 mm'],
-      ['Thickness', '8.75 mm'],
-      ['Lug to lug', '39.20 mm'],
-      ['Water resistance', '3 bar (manufacturer rating)'],
-      ['Strap', 'White silicone'],
-      ['Included', 'Original box'],
-    ],
+    details: {
+      year: '2021 model (exact production year not recorded)',
+      caseSize: '34.00 mm diameter × 8.75 mm thick; 39.20 mm lug to lug',
+      caseMaterial: 'White plastic',
+      movement: 'Quartz',
+      strapMaterial: 'White silicone',
+      waterResistance: '3 bar (manufacturer rating)',
+      included: 'Original box',
+    },
     photos: [
       ['swatch-gw717-cover.webp', 'Catalogue close-up of the Swatch N-IGMA WHITE dial'],
       ['swatch-gw717-full.webp', 'Catalogue front view showing the full Swatch N-IGMA WHITE strap'],
@@ -31,19 +31,14 @@ const watches = [
     sold: false,
     price: 2999,
     note: 'A rectangular Casio Classic with a black Roman numeral dial, a stainless steel case and a matching bracelet.',
-    specifications: [
-      ['Movement', 'Battery-powered quartz'],
-      ['Display', 'Analogue hours, minutes and seconds'],
-      ['Case dimensions (L × W × H)', '41 × 31.5 × 8.1 mm'],
-      ['Weight', '97 g'],
-      ['Case and bezel', 'Stainless steel'],
-      ['Bracelet', 'Stainless steel with one-touch triple-fold clasp'],
-      ['Compatible wrist size', '150–205 mm'],
-      ['Crystal', 'Spherical mineral glass'],
-      ['Water resistance', '50 m (5 bar)'],
-      ['Accuracy', '±20 seconds per month'],
-      ['Battery', 'SR626SW, approximately 3 years'],
-    ],
+    details: {
+      caseSize: '41 × 31.5 × 8.1 mm (length × width × thickness)',
+      caseMaterial: 'Stainless steel',
+      movement: 'Quartz',
+      strapMaterial: 'Stainless steel bracelet',
+      calibre: 'Casio module 5361',
+      waterResistance: '50 m (5 bar, manufacturer rating)',
+    },
     photos: [
       ['casio-mtp-b190d-1b-cover.webp', 'Front view of the black-dial Casio MTP-B190D-1B on its stainless steel bracelet'],
     ],
@@ -58,15 +53,15 @@ const watches = [
     studioCover: false,
     thumbnail: ['seiko-6300-8000-thumbnail.webp', 'Seiko 6300-8000 dial and olive strap'],
     note: 'A vintage hand wound Seiko with a silver-tone dial, applied baton markers and an olive green strap.',
-    specifications: [
-      ['Period', 'Late 1970s. Exact year unconfirmed'],
-      ['Movement', 'Seiko 63A mechanical, manual winding'],
-      ['Jewels', '17'],
-      ['Display', 'Hours, minutes and central seconds'],
-      ['Case material', 'Stainless steel'],
-      ['Case diameter', 'Approx. 37 mm excluding crown'],
-      ['Strap', 'Olive green'],
-    ],
+    details: {
+      year: 'Late 1970s (approximate)',
+      caseSize: 'Approx. 37 mm diameter, excluding crown',
+      caseMaterial: 'Stainless steel',
+      movement: 'Manual winding',
+      strapMaterial: 'Olive green strap (material not confirmed)',
+      calibre: 'Seiko 63A (17 jewels)',
+      waterResistance: 'Not verified',
+    },
     photos: [
       ['seiko-6300-8000-front.jpg', 'Straight-on view of the Seiko 6300-8000 with its olive green strap'],
       ['seiko-6300-8000-angle.jpg', 'Angled view of the Seiko 6300-8000 dial and case'],
@@ -80,19 +75,13 @@ const watches = [
     sold: false,
     price: 899,
     note: 'A slim rectangular Casio with a silver-tone Roman numeral dial and a black leather strap.',
-    specifications: [
-      ['Movement', 'Quartz'],
-      ['Display', 'Analogue hours, minutes and seconds'],
-      ['Case dimensions', '31 × 22 × 7.5 mm'],
-      ['Weight', '22 g'],
-      ['Case and bezel', 'Chrome-plated finish'],
-      ['Strap', 'Black leather'],
-      ['Compatible wrist size', '130–180 mm'],
-      ['Crystal', 'Mineral glass'],
-      ['Water resistance', 'Water resistant'],
-      ['Accuracy', '±20 seconds per month'],
-      ['Battery', 'SR626SW, approximately 3 years'],
-    ],
+    details: {
+      caseSize: '31 × 22 × 7.5 mm (length × width × thickness)',
+      caseMaterial: 'Chrome-plated metal',
+      movement: 'Quartz',
+      strapMaterial: 'Black leather',
+      waterResistance: 'Water resistant (depth rating not specified)',
+    },
     photos: [
       ['casio-ltp-v007l-7b1-front.webp', 'Front view of the Casio LTP-V007L-7B1 with black leather strap'],
       ['casio-ltp-v007l-7b1-detail.jpg', 'Angled view of the Casio dial and leather strap'],
@@ -106,19 +95,13 @@ const watches = [
     sold: false,
     price: 1299,
     note: 'A slim rectangular Casio with a silver-tone dial, black Roman numerals and a stainless steel bracelet.',
-    specifications: [
-      ['Movement', 'Quartz'],
-      ['Display', 'Analogue hours, minutes and seconds'],
-      ['Case dimensions', '31 × 22 × 7.5 mm'],
-      ['Weight', '51 g'],
-      ['Case and bezel', 'Chrome-plated finish'],
-      ['Bracelet', 'Stainless steel with triple-fold clasp'],
-      ['Compatible wrist size', '125–185 mm'],
-      ['Crystal', 'Mineral glass'],
-      ['Water resistance', 'Water resistant'],
-      ['Accuracy', '±20 seconds per month'],
-      ['Battery', 'SR626SW, approximately 3 years'],
-    ],
+    details: {
+      caseSize: '31 × 22 × 7.5 mm (length × width × thickness)',
+      caseMaterial: 'Chrome-plated metal',
+      movement: 'Quartz',
+      strapMaterial: 'Stainless steel bracelet',
+      waterResistance: 'Water resistant (depth rating not specified)',
+    },
     photos: [
       ['casio-ltp-v007d-7b-front-hd.webp', 'Front view of the silver-tone Casio LTP-V007D-7B'],
       ['casio-ltp-v007d-7b-dial.jpg', 'Close-up of the Casio dial and Roman numerals'],
@@ -132,14 +115,15 @@ const watches = [
     sold: false,
     price: 3250,
     condition: 10,
-    specifications: [
-      ['Collection', 'Historic Olympic Games'],
-      ['Model year', '1994'],
-      ['Movement', 'Quartz chronograph'],
-      ['Case material', 'Plastic'],
-      ['Case diameter', 'Approx. 36–37 mm'],
-      ['Strap material', 'Plastic'],
-    ],
+    details: {
+      year: '1994 model (exact production year not recorded)',
+      caseSize: 'Approx. 36–37 mm diameter',
+      caseMaterial: 'Translucent plastic',
+      movement: 'Quartz chronograph',
+      strapMaterial: 'Printed plastic',
+      waterResistance: '3 bar (original model rating; current resistance not verified)',
+      included: 'Original box with proof-of-purchase stamp dated 1996',
+    },
     note: 'A vintage Swatch chronograph with a blue Olympic Games dial, three subdials and a printed strap. Includes the original box with a proof-of-purchase stamp dated 1996.',
     photos: [
       ['swatch-london-1948-cutout.webp', 'Swatch London 1948 blue chronograph dial and printed strap'],
@@ -156,15 +140,15 @@ const watches = [
     sold: true,
     price: 49000,
     note: 'A 1947 Omega Bumper Automatic with a steel case and leather strap.',
-    specifications: [
-      ['Year of production', '1947'],
-      ['Movement', 'Bumper automatic'],
-      ['Calibre', 'Omega 332'],
-      ['Case material', 'Steel'],
-      ['Case diameter', '35 mm'],
-      ['Strap material', 'Leather'],
-      ['Water resistance', 'Not water resistant'],
-    ],
+    details: {
+      year: '1947',
+      caseSize: '35 mm diameter',
+      caseMaterial: 'Steel',
+      movement: 'Bumper automatic',
+      strapMaterial: 'Leather',
+      calibre: 'Omega 332',
+      waterResistance: 'Not water resistant',
+    },
     photos: [
       ['omega-bumper-2421-1-cover.webp', 'Front view of the 1947 Omega Bumper Automatic on its dark leather strap'],
       ['omega-bumper-2421-1-movement.jpg', 'Open Omega case showing the bumper movement and inner caseback'],
@@ -177,13 +161,15 @@ const watches = [
     sold: true,
     price: 6500,
     condition: 8,
-    specifications: [
-      ['Movement', 'Manual winding'],
-      ['Case diameter', 'Approx. 32 mm'],
-      ['Dial', 'Black with Arabic numerals'],
-      ['Functions', 'Pointer date and small seconds'],
-      ['Strap', 'Black'],
-    ],
+    details: {
+      year: '1950s (estimated from reference)',
+      caseSize: 'Approx. 32 mm diameter',
+      caseMaterial: 'Stainless steel (published reference specification)',
+      movement: 'Manual winding',
+      strapMaterial: 'Black strap (material not confirmed)',
+      calibre: 'Oris 704 (published reference specification)',
+      waterResistance: 'Not verified',
+    },
     note: 'A vintage Oris with a black dial, a red-tipped date pointer, small seconds and a black strap.',
     photos: [
       ['oris-6651-front.jpg', 'Front view of the Oris Pointer Date ref. 6651'],
@@ -197,13 +183,16 @@ const watches = [
     sold: true,
     price: 12000,
     condition: 8,
-    specifications: [
-      ['Model', 'Lord Marvel'],
-      ['Dealer product code', 'LB-260006'],
-      ['Movement', 'Manual winding'],
-      ['Case material', 'Steel'],
-      ['Year of production', '1966'],
-    ],
+    details: {
+      year: '1966',
+      caseSize: '35 mm diameter',
+      caseMaterial: 'Steel',
+      movement: 'Manual winding',
+      strapMaterial: 'Black textured strap (material not confirmed)',
+      calibre: 'Seiko 5740B',
+      waterResistance: 'Not verified',
+      included: 'No original box or papers',
+    },
     photos: [
       ['seiko-lord-marvel-5740-8000.jpg', 'Front view of the Seiko Lord Marvel on its black strap'],
       ['seiko-lord-marvel-5740-8000-dial.jpg', 'Close-up of the silver Seiko Lord Marvel dial'],
@@ -218,18 +207,16 @@ const watches = [
     sold: true,
     price: 8999,
     condition: 10,
-    note: 'The limited-edition Elvis Anniversary model was created for the 75th anniversary of Elvis Presley’s birth.',
-    specifications: [
-      ['Retail reference', 'H24615331'],
-      ['Edition year', '2010'],
-      ['Movement', 'ETA 2824-2 automatic'],
-      ['Case material', 'Gunmetal PVD-coated stainless steel'],
-      ['Case size', '45.5 × 46 mm (published)'],
-      ['Crystal', 'Sapphire'],
-      ['Dial', 'Black'],
-      ['Strap', 'Black rubber'],
-      ['Factory water-resistance rating', '50 m (5 bar)'],
-    ],
+    note: 'The limited-edition Elvis Anniversary model was created for the 75th anniversary of Elvis Presley’s birth. Retail reference H24615331.',
+    details: {
+      year: '2010 anniversary edition (exact production year not recorded)',
+      caseSize: '45.5 × 46 mm',
+      caseMaterial: 'Gunmetal PVD-coated stainless steel',
+      movement: 'Automatic',
+      strapMaterial: 'Black rubber',
+      calibre: 'ETA 2824-2',
+      waterResistance: '50 m (5 bar, original model rating; current resistance not verified)',
+    },
     photos: [
       ['hamilton-ventura-xxl-front.jpg', 'Front view of the Hamilton Ventura XXL on a cushion'],
     ],
@@ -243,11 +230,15 @@ const watches = [
     price: 12000,
     condition: 9,
     note: 'Men’s Aquaracer with a blue dial and date display. In full working order at the time of sale.',
-    specifications: [
-      ['Dial', 'Blue'],
-      ['Functions', 'Hours, minutes, seconds and date'],
-      ['Included', 'Box, papers and extra bracelet links'],
-    ],
+    details: {
+      caseSize: '39 mm diameter',
+      caseMaterial: 'Stainless steel',
+      movement: 'Quartz',
+      strapMaterial: 'Stainless steel bracelet',
+      calibre: 'ETA F06.111 (published reference specification)',
+      waterResistance: '300 m (30 bar, original model rating; current resistance not verified)',
+      included: 'Box, papers and extra bracelet links',
+    },
     photos: [
       ['tag-heuer-aquaracer-wap1112-front.jpg', 'Blue-dial TAG Heuer Aquaracer with its steel bracelet'],
     ],
@@ -666,6 +657,24 @@ function watchIntentLink(watch, intent) {
   return `/services/${watch.id}/?intent=${intent}`;
 }
 
+function watchSpecifications(watch) {
+  const { year, caseSize, caseMaterial, movement, strapMaterial, calibre, waterResistance, included } = watch.details;
+  const rows = [
+    ['Year of production', year],
+    ['Case size', caseSize],
+    ['Case material', caseMaterial],
+    ['Condition', Number.isFinite(watch.condition) ? watch.condition + '/10' : null],
+    ['Movement', movement],
+    ['Strap material', strapMaterial],
+    ...(calibre ? [['Calibre', calibre]] : []),
+    ['Water resistance', waterResistance],
+    ['Included', included],
+  ];
+  return `<dl class="watch-specifications" aria-label="Watch details">
+    ${rows.map(([label, value]) => `<div><dt>${label}</dt><dd>${value || 'Not recorded'}</dd></div>`).join('')}
+  </dl>`;
+}
+
 function detail(watch) {
   return `
     <article class="wrap detail">
@@ -685,13 +694,9 @@ function detail(watch) {
         <p class="kicker">${status(watch)}</p>
         <h1 class="page">${watch.name}</h1>
         <p><strong>${watchPrice(watch)}</strong></p>
-        ${Number.isFinite(watch.condition) ? `<p>Condition <strong>${watch.condition}/10</strong></p>` : ''}
         ${watch.reference ? `<p>Ref. ${watch.reference}</p>` : ''}
         ${watch.note ? `<p>${watch.note}</p>` : ''}
-        ${watch.specifications ? `
-          <dl class="watch-specifications">
-            ${watch.specifications.map(([label, value]) => `<div><dt>${label}</dt><dd>${value}</dd></div>`).join('')}
-          </dl>` : ''}
+        ${watchSpecifications(watch)}
         ${watch.sold ? '<a class="text-link" href="/archive/">View sold archive</a>' : `
           <div class="actions watch-actions">
             <div class="watch-actions-main">
