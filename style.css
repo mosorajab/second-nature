@@ -680,3 +680,45 @@ header nav a[href="/horology-news/"] { white-space: nowrap; }
   .home-page .hero-stage { padding-top: 48px; }
 }
 @keyframes announcement-scroll { to { transform: translateX(-50%); } }
+
+.news-reader .news-image { aspect-ratio: auto; min-height: 150px; }
+.news-reader .news-image img {
+  width: 100%;
+  height: auto;
+  max-height: min(640px, 72vh);
+  object-fit: contain;
+  background: #0c0b0b;
+}
+.news-reader .news-author { color: var(--muted); font-size: 14px; }
+.news-reader .news-intro { color: var(--ink); font-size: clamp(17px, 2.2vw, 21px); }
+.news-reader h3 { font-size: 22px; letter-spacing: -.035em; margin-bottom: 12px; }
+.news-specs {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 8px 20px;
+  border-block: 1px solid var(--line);
+  margin: 0 0 24px;
+  padding: 12px 0;
+}
+.news-specs dt { color: var(--muted); }
+.news-specs dd { margin: 0; }
+.news-photo-gallery { margin-block: 26px; }
+.news-photo-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+.news-photo-grid figure { margin: 0; }
+.news-photo-grid img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: contain;
+  background: #0c0b0b;
+}
+.news-photo-grid figcaption { color: var(--muted); font-size: 13px; margin-top: 5px; }
+.news-photo-gallery details { margin-top: 14px; }
+.news-photo-gallery details .news-photo-grid { margin-top: 14px; }
+@media (max-width: 480px) {
+  .news-photo-grid { grid-template-columns: 1fr; }
+}
