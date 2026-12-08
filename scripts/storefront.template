@@ -7,7 +7,7 @@
   <meta name="referrer" content="strict-origin">
   <!-- page metadata -->
   <meta name="theme-color" content="#000000">
-  <link rel="stylesheet" href="/style.css?v=hero-red-banner">
+  <link rel="stylesheet" href="/style.css?v=tighter-hero">
   <script defer src="/motion.js?v=deep-red-grey"></script>
   <script defer src="/app.js?v=matched-banner-speed"></script>
 </head>

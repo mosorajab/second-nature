@@ -72,9 +72,9 @@ main { min-height: 65svh; outline: none; }
 .home-page .bag { border-color: transparent; }
 .home-page .bag:hover { border-color: currentColor; }
 .hero {
-  --stage-height: max(460px, 64svh);
+  --stage-height: max(440px, 58svh);
   position: relative;
-  min-height: calc(var(--stage-height) + 5svh);
+  min-height: calc(var(--stage-height) + 2svh);
   background: var(--black);
   color: white;
 }
@@ -82,11 +82,11 @@ main { min-height: 65svh; outline: none; }
   position: sticky;
   top: 0;
   display: grid;
-  place-items: center;
+  place-items: end center;
   isolation: isolate;
   overflow: clip;
   min-height: var(--stage-height);
-  padding: 152px var(--gutter) 50px;
+  padding: 152px var(--gutter) 28px;
 }
 .hero-stage::before,
 .hero-stage::after,
@@ -413,8 +413,8 @@ dialog button { padding: 7px 16px; }
   .site-navigation { grid-template-columns: 1fr auto; row-gap: 5px; }
   header nav { grid-column: 1 / -1; grid-row: 2; justify-content: space-between; gap: 10px; }
   .wordmark { font-size: 21px; }
-  .hero { --stage-height: max(400px, 58svh); }
-  .hero-stage { padding-top: 160px; padding-bottom: 32px; }
+  .hero { --stage-height: max(390px, 54svh); }
+  .hero-stage { padding-top: 160px; padding-bottom: 24px; }
   .hero h1 { max-width: 13ch; font-size: clamp(42px, 10.7vw, 74px); margin-block: 12px 14px; }
 
   .service-band, .detail { grid-template-columns: 1fr; }
