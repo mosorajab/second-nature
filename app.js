@@ -702,13 +702,6 @@ function setupAnnouncement() {
       message.hidden = true;
     }
   }
-  const button = announcement.querySelector('.announcement-pause');
-  button.addEventListener('click', () => {
-    const paused = announcement.toggleAttribute('data-paused');
-    button.setAttribute('aria-label', paused ? 'Resume announcement scrolling' : 'Pause announcement scrolling');
-    button.firstElementChild.textContent = paused ? '▶' : 'Ⅱ';
-  });
-  button.hidden = false;
   announcement.setAttribute('data-ready', '');
 }
 
