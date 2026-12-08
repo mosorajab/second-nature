@@ -8,9 +8,9 @@
   <title>Buy or Enquire | Casio LTP-V007L-7B1</title>
   <meta name="robots" content="noindex">
   <meta name="theme-color" content="#000000">
-  <link rel="stylesheet" href="/style.css?v=storefront-security">
+  <link rel="stylesheet" href="/style.css?v=purchase-flow">
   <script defer src="/motion.js?v=deep-red-grey"></script>
-  <script defer src="/app.js?v=storefront-security"></script>
+  <script defer src="/app.js?v=purchase-flow"></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -53,30 +53,34 @@
     </defs>
   </svg>
   <main id="main" tabindex="-1">
-    <section class="wrap">
-      <p class="kicker">Personal service</p>
-      <h1 class="page">Buy or Enquire</h1>
-      <p><a class="text-link" href="/watch/casio-ltp-v007l-7b1/">Casio LTP-V007L-7B1</a></p>
+    <section class="wrap watch-request">
+      <a class="back" href="/watch/casio-ltp-v007l-7b1/">Back to watch</a>
+      <h1 class="page">Casio LTP-V007L-7B1</h1>
+      <p class="request-price">R899</p>
       <form class="form" method="post" action="https://api.web3forms.com/submit">
         <input type="hidden" name="access_key" value="a7a8fa6e-e7b8-4579-a239-7cba79d0f58a">
         <input type="hidden" name="subject" value="Second Nature enquiry: Casio LTP-V007L-7B1">
         <div hidden><input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off"></div>
 
           <input type="hidden" name="watch" value="Casio LTP-V007L-7B1">
-          <label>What would you like to do?
-            <select name="service" data-watch-intent required>
-              <option value="" selected disabled>Choose Buy or Enquire</option>
-              <option value="Buy">Buy</option>
-              <option value="Enquire">Enquire</option>
-            </select>
-          </label>
+          <fieldset class="request-intent">
+            <legend>What would you like to do?</legend>
+            <div class="request-options">
+              <label><input type="radio" name="service" value="Buy" data-watch-intent required><span>Buy</span></label>
+              <label><input type="radio" name="service" value="Enquire" data-watch-intent required><span>Enquire</span></label>
+            </div>
+          </fieldset>
+          <div class="payment-note" data-payment-note hidden>
+            <h2>Payment and reservation</h2>
+            <p>Once we confirm availability, we’ll email you our banking details for payment by EFT. Your 12-hour reservation starts when we send that email. If we haven’t received payment by then, the watch becomes available again.</p>
+          </div>
         <fieldset data-contact-details hidden disabled>
         <label>Your name<input name="name" autocomplete="name" maxlength="100" required></label>
         <label>Email address<input type="email" name="email" autocomplete="email" maxlength="200" required></label>
         <label>Phone number<input type="tel" name="phone" autocomplete="tel" maxlength="30" required></label>
-        <label>Your message<textarea name="message" maxlength="4000" required></textarea></label>
+        <label data-request-message>Your message<textarea name="message" maxlength="4000" required></textarea></label>
         <p class="preview-note">Your details are sent to Second Nature by email through Web3Forms.</p>
-        <button class="btn" type="submit">Send enquiry</button>
+        <button class="btn purchase-button" type="submit">Send enquiry</button>
         </fieldset>
         <p id="status" role="status"></p>
       </form>

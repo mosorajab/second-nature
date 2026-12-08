@@ -8,9 +8,9 @@
   <title>Consign a Watch | Second Nature</title>
   <meta name="robots" content="noindex">
   <meta name="theme-color" content="#000000">
-  <link rel="stylesheet" href="/style.css?v=storefront-security">
+  <link rel="stylesheet" href="/style.css?v=purchase-flow">
   <script defer src="/motion.js?v=deep-red-grey"></script>
-  <script defer src="/app.js?v=storefront-security"></script>
+  <script defer src="/app.js?v=purchase-flow"></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -72,7 +72,7 @@
         <label>Your name<input name="name" autocomplete="name" maxlength="100" required></label>
         <label>Email address<input type="email" name="email" autocomplete="email" maxlength="200" required></label>
         <label>Phone number<input type="tel" name="phone" autocomplete="tel" maxlength="30" required></label>
-        <label>About the watch<textarea name="message" maxlength="4000" required></textarea></label>
+        <label data-request-message>About the watch<textarea name="message" maxlength="4000" required></textarea></label>
         <p class="preview-note">Your details are sent to Second Nature by email through Web3Forms.</p>
         <button class="btn" type="submit">Send enquiry</button>
         </fieldset>

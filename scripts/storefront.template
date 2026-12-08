@@ -7,9 +7,9 @@
   <meta name="referrer" content="strict-origin">
   <!-- page metadata -->
   <meta name="theme-color" content="#000000">
-  <link rel="stylesheet" href="/style.css?v=storefront-security">
+  <link rel="stylesheet" href="/style.css?v=purchase-flow">
   <script defer src="/motion.js?v=deep-red-grey"></script>
-  <script defer src="/app.js?v=storefront-security"></script>
+  <script defer src="/app.js?v=purchase-flow"></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>

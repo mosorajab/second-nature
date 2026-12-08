@@ -480,6 +480,10 @@ function whatsappOrderLink(watch) {
   return 'https://wa.me/27714554980?text=' + encodeURIComponent(message);
 }
 
+function watchIntentLink(watch, intent) {
+  return `/services/${watch.id}/?intent=${intent}`;
+}
+
 function detail(watch) {
   return `
     <article class="wrap detail">
@@ -507,10 +511,15 @@ function detail(watch) {
             ${watch.specifications.map(([label, value]) => `<div><dt>${label}</dt><dd>${value}</dd></div>`).join('')}
           </dl>` : ''}
         ${watch.sold ? '<a class="text-link" href="/archive/">View sold archive</a>' : `
-          <div class="actions">
-            <a class="btn" href="/services/${watch.id}/">Buy or Enquire</a>
-            <a class="btn" href="${whatsappOrderLink(watch)}">Order on WhatsApp</a>
-            <button class="secondary" data-save="${watch.id}">${saved.includes(watch.id) ? 'Remove from saved' : 'Save watch'}</button>
+          <div class="actions watch-actions">
+            <div class="watch-actions-main">
+              <a class="btn purchase-button" href="${watchIntentLink(watch, 'buy')}">Buy this watch</a>
+              <a class="btn watch-outline" href="${watchIntentLink(watch, 'enquire')}">Enquire</a>
+            </div>
+            <div class="watch-actions-secondary">
+              <a class="watch-action-link" href="${whatsappOrderLink(watch)}">Order on WhatsApp</a>
+              <button type="button" class="watch-action-link" data-save="${watch.id}" aria-pressed="false">Save watch</button>
+            </div>
           </div>
           <p class="shipping-note">Nationwide shipping to door or locker</p>`}
       </div>
@@ -524,23 +533,27 @@ function services(id) {
   const watch = watches.find(item => item.id === id && !item.sold);
   const subject = watch ? 'Second Nature enquiry: ' + watch.name : 'New Second Nature enquiry';
   return `
-    <section class="wrap">
-      <p class="kicker">Personal service</p>
-      <h1 class="page">${watch ? 'Buy or Enquire' : 'Sourcing &amp; consignment'}</h1>
-      ${watch ? `<p><a class="text-link" href="/watch/${watch.id}/">${watch.name}</a></p>` : ''}
+    <section class="wrap${watch ? ' watch-request' : ''}">
+      ${watch ? `<a class="back" href="/watch/${watch.id}/">Back to watch</a>` : '<p class="kicker">Personal service</p>'}
+      <h1 class="page">${watch ? watch.name : 'Sourcing &amp; consignment'}</h1>
+      ${watch ? `<p class="request-price">${watchPrice(watch)}</p>` : ''}
       <form class="form" method="post" action="https://api.web3forms.com/submit">
         <input type="hidden" name="access_key" value="${web3FormsAccessKey}">
         <input type="hidden" name="subject" value="${subject}">
         <div hidden><input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off"></div>
         ${watch ? `
           <input type="hidden" name="watch" value="${watch.name}">
-          <label>What would you like to do?
-            <select name="service" data-watch-intent required>
-              <option value="" selected disabled>Choose Buy or Enquire</option>
-              <option value="Buy">Buy</option>
-              <option value="Enquire">Enquire</option>
-            </select>
-          </label>` : `
+          <fieldset class="request-intent">
+            <legend>What would you like to do?</legend>
+            <div class="request-options">
+              <label><input type="radio" name="service" value="Buy" data-watch-intent required><span>Buy</span></label>
+              <label><input type="radio" name="service" value="Enquire" data-watch-intent required><span>Enquire</span></label>
+            </div>
+          </fieldset>
+          <div class="payment-note" data-payment-note hidden>
+            <h2>Payment and reservation</h2>
+            <p>Once we confirm availability, we’ll email you our banking details for payment by EFT. Your 12-hour reservation starts when we send that email. If we haven’t received payment by then, the watch becomes available again.</p>
+          </div>` : `
           <label>How can we help?
             <select name="service">
               <option>Find a watch</option>
@@ -551,9 +564,9 @@ function services(id) {
         <label>Your name<input name="name" autocomplete="name" maxlength="100" required></label>
         <label>Email address<input type="email" name="email" autocomplete="email" maxlength="200" required></label>
         <label>Phone number<input type="tel" name="phone" autocomplete="tel" maxlength="30" required></label>
-        <label>${watch ? 'Your message' : 'About the watch'}<textarea name="message" maxlength="4000" required></textarea></label>
+        <label data-request-message>${watch ? 'Your message' : 'About the watch'}<textarea name="message" maxlength="4000" required></textarea></label>
         <p class="preview-note">Your details are sent to Second Nature by email through Web3Forms.</p>
-        <button class="btn" type="submit">Send enquiry</button>
+        <button class="btn${watch ? ' purchase-button' : ''}" type="submit">Send enquiry</button>
         </fieldset>
         <p id="status" role="status"></p>
       </form>
@@ -561,11 +574,13 @@ function services(id) {
 }
 
 function updateWatchIntent(form) {
-  const intent = form.querySelector('[data-watch-intent]');
-  if (!intent) return;
-  const buying = intent.value === 'Buy';
   const details = form.querySelector('[data-contact-details]');
-  details.hidden = details.disabled = !intent.value;
+  const intent = form.elements.service.value;
+  const buying = intent === 'Buy';
+  details.hidden = details.disabled = !intent;
+  form.querySelector('[data-payment-note]').hidden = !buying;
+  form.querySelector('[data-request-message]').hidden = buying;
+  form.elements.message.disabled = buying;
   form.elements.message.required = !buying;
   details.querySelector('button').textContent = buying ? 'Send purchase request' : 'Send enquiry';
 }
@@ -583,8 +598,9 @@ document.addEventListener('submit', async event => {
   if (!form.matches('.form')) return;
   event.preventDefault();
 
-  const intent = form.querySelector('[data-watch-intent]');
-  if (intent && !intent.value) return;
+  const watchRequest = Boolean(form.querySelector('[data-watch-intent]'));
+  const intent = form.elements.service.value;
+  if (watchRequest && !intent) return;
   const phone = form.elements.phone;
   const number = phone.value.trim();
   const digits = number.replace(/[^0-9]/g, '');
@@ -598,8 +614,8 @@ document.addEventListener('submit', async event => {
   button.disabled = true;
   status.textContent = 'Sending…';
   const payload = new FormData(form);
-  const buying = intent?.value === 'Buy';
-  if (intent) payload.set('subject', 'Second Nature ' + (buying ? 'purchase request: ' : 'enquiry: ') + payload.get('watch'));
+  const buying = watchRequest && intent === 'Buy';
+  if (watchRequest) payload.set('subject', 'Second Nature ' + (buying ? 'purchase request: ' : 'enquiry: ') + payload.get('watch'));
   try {
     const result = await fetch(form.action, {
       method: 'POST',
@@ -610,8 +626,13 @@ document.addEventListener('submit', async event => {
     const response = await result.json();
     if (!result.ok || response.success !== true) throw new Error('Email delivery was not accepted');
     form.reset();
-    updateWatchIntent(form);
-    status.textContent = buying ? 'Purchase request sent. Thank you.' : 'Enquiry sent. Thank you.';
+    if (watchRequest) {
+      form.elements.service.value = intent;
+      updateWatchIntent(form);
+    }
+    status.textContent = buying
+      ? 'Purchase request sent. We’ll email you to confirm availability and send banking details.'
+      : 'Enquiry sent. Thank you.';
   } catch {
     status.textContent = 'We couldn’t confirm delivery. Your details are still here if you’d like to try again.';
   } finally {
@@ -649,16 +670,65 @@ function startPage() {
     if (link.pathname === '/' + navPage + '/') link.setAttribute('aria-current', 'page');
   }
   document.body.classList.toggle('home-page', Boolean(main.querySelector('.hero')));
-  for (const button of main.querySelectorAll('[data-save]')) {
-    if (saved.includes(button.dataset.save)) button.textContent = 'Remove from saved';
+  const intentControl = main.querySelector('[data-watch-intent]');
+  if (intentControl) {
+    const intent = new URLSearchParams(location.search).get('intent');
+    if (intent === 'buy') intentControl.form.elements.service.value = 'Buy';
+    if (intent === 'enquire') intentControl.form.elements.service.value = 'Enquire';
+    updateWatchIntent(intentControl.form);
   }
   refreshSaved();
   window.setupHomeMotion(main);
   void loadWatchNews();
 }
 
-function refreshSaved(){document.querySelector('#count').textContent=saved.length;document.querySelector('#saved').innerHTML=saved.length?saved.map(id=>{const w=watches.find(x=>x.id===id);return '<div class="entry"><a class="text-link" href="/watch/'+id+'/">'+w.name+'</a> <button data-save="'+id+'">Remove</button></div>'}).join(''):'<p class="empty">Save a watch to revisit it here.</p>'}
-document.addEventListener('click',e=>{const b=e.target.closest('button');if(dialog.open&&e.target.closest('a'))dialog.close();if(!b)return;if(b.id==='bag'){refreshSaved();dialog.showModal()}if(b.id==='close')dialog.close();if(b.dataset.save){const id=b.dataset.save;saved=saved.includes(id)?saved.filter(x=>x!==id):[...saved,id];try{localStorage.setItem('sn-saved',JSON.stringify(saved))}catch{}refreshSaved();if(!dialog.open)b.textContent=saved.includes(id)?'Remove from saved':'Save watch'}});
+function refreshSaved() {
+  document.querySelector('#count').textContent = saved.length;
+  for (const button of main.querySelectorAll('[data-save]')) {
+    const active = saved.includes(button.dataset.save);
+    button.setAttribute('aria-pressed', String(active));
+    button.textContent = active ? 'Saved' : 'Save watch';
+  }
+  document.querySelector('#saved').innerHTML = saved.length
+    ? saved.map(id => {
+      const watch = watches.find(item => item.id === id);
+      return `<div class="entry saved-watch">
+        <div class="saved-watch-heading">
+          <div>
+            <a class="text-link" href="/watch/${id}/">${watch.name}</a>
+            <p>${watch.sold ? 'Sold · ' : ''}${watchPrice(watch)}</p>
+          </div>
+          <button type="button" class="watch-action-link" data-save="${id}" aria-label="Remove ${watch.name} from saved">Remove</button>
+        </div>
+        ${watch.sold ? '' : `<div class="watch-actions-main">
+          <a class="btn purchase-button" href="${watchIntentLink(watch, 'buy')}">Buy</a>
+          <a class="btn watch-outline" href="${watchIntentLink(watch, 'enquire')}">Enquire</a>
+        </div>`}
+      </div>`;
+    }).join('')
+    : '<p class="empty">Save a watch to revisit it here.</p>';
+}
+
+document.addEventListener('click', event => {
+  if (dialog.open && event.target.closest('a')) dialog.close();
+  const button = event.target.closest('button');
+  if (!button) return;
+  if (button.id === 'bag') {
+    refreshSaved();
+    dialog.showModal();
+  }
+  if (button.id === 'close') dialog.close();
+  const id = button.dataset.save;
+  if (!id) return;
+  const removedIndex = saved.indexOf(id);
+  saved = removedIndex >= 0 ? saved.filter(item => item !== id) : [...saved, id];
+  try { localStorage.setItem('sn-saved', JSON.stringify(saved)); } catch {}
+  refreshSaved();
+  if (dialog.open) {
+    const removeButtons = dialog.querySelectorAll('[data-save]');
+    (removeButtons[Math.min(removedIndex, removeButtons.length - 1)] || dialog.querySelector('#close')).focus();
+  }
+});
 main.addEventListener('click', event => {
   const button = event.target.closest('[data-photo]');
   if (!button) return;
