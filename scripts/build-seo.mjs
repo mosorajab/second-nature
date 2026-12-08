@@ -63,7 +63,7 @@ for (const watch of watches) {
       url,
       price: watch.price.toFixed(2),
       priceCurrency: 'ZAR',
-      itemCondition: 'https://schema.org/UsedCondition',
+      itemCondition: 'https://schema.org/' + (watch.condition === 'New' ? 'NewCondition' : 'UsedCondition'),
       availability: 'https://schema.org/' + (watch.sold ? 'SoldOut' : 'InStock'),
     },
   };

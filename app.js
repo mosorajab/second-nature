@@ -29,6 +29,7 @@ const watches = [
     reference: 'MTP-B190D-1BVDF',
     era: 'Modern',
     sold: false,
+    condition: 'New',
     price: 2999,
     note: 'A rectangular Casio Classic with a black Roman numeral dial, a stainless steel case and a matching bracelet.',
     details: {
@@ -38,6 +39,7 @@ const watches = [
       strapMaterial: 'Stainless steel bracelet',
       calibre: 'Casio module 5361',
       waterResistance: '50 m (5 bar, manufacturer rating)',
+      included: 'Watch and box',
     },
     photos: [
       ['casio-mtp-b190d-1b-cover.webp', 'Front view of the black-dial Casio MTP-B190D-1B on its stainless steel bracelet'],
@@ -61,6 +63,7 @@ const watches = [
       strapMaterial: 'Olive green strap (material not confirmed)',
       calibre: 'Seiko 63A (17 jewels)',
       waterResistance: 'Not verified',
+      included: 'Watch only',
     },
     photos: [
       ['seiko-6300-8000-front.jpg', 'Straight-on view of the Seiko 6300-8000 with its olive green strap'],
@@ -73,6 +76,7 @@ const watches = [
     reference: 'LTP-V007L-7B1',
     era: 'Modern',
     sold: false,
+    condition: 'New',
     price: 899,
     note: 'A slim rectangular Casio with a silver-tone Roman numeral dial and a black leather strap.',
     details: {
@@ -81,6 +85,7 @@ const watches = [
       movement: 'Quartz',
       strapMaterial: 'Black leather',
       waterResistance: 'Water resistant (depth rating not specified)',
+      included: 'Watch and box',
     },
     photos: [
       ['casio-ltp-v007l-7b1-front.webp', 'Front view of the Casio LTP-V007L-7B1 with black leather strap'],
@@ -93,6 +98,7 @@ const watches = [
     reference: 'LTP-V007D-7B',
     era: 'Modern',
     sold: false,
+    condition: 'New',
     price: 1299,
     note: 'A slim rectangular Casio with a silver-tone dial, black Roman numerals and a stainless steel bracelet.',
     details: {
@@ -101,6 +107,7 @@ const watches = [
       movement: 'Quartz',
       strapMaterial: 'Stainless steel bracelet',
       waterResistance: 'Water resistant (depth rating not specified)',
+      included: 'Watch and box',
     },
     photos: [
       ['casio-ltp-v007d-7b-front-hd.webp', 'Front view of the silver-tone Casio LTP-V007D-7B'],
@@ -663,7 +670,7 @@ function watchSpecifications(watch) {
     ['Year of production', year],
     ['Case size', caseSize],
     ['Case material', caseMaterial],
-    ['Condition', Number.isFinite(watch.condition) ? watch.condition + '/10' : null],
+    ['Condition', Number.isFinite(watch.condition) ? watch.condition + '/10' : watch.condition],
     ['Movement', movement],
     ['Strap material', strapMaterial],
     ...(calibre ? [['Calibre', calibre]] : []),
