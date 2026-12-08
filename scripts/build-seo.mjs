@@ -3,7 +3,7 @@ import { createContext, runInContext } from 'node:vm';
 
 const root = new URL('../', import.meta.url);
 const site = 'https://2ndnature.co.za';
-const instagram = 'https://www.instagram.com/secondsn4ture/';
+const instagram = 'https://www.instagram.com/secondnature.co.za/';
 const shell = await readFile(new URL('scripts/storefront.template', root), 'utf8');
 const app = await readFile(new URL('app.js', root), 'utf8');
 

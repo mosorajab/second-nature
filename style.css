@@ -394,17 +394,68 @@ h3 { font-weight: 450; line-height: 1.1; letter-spacing: -.055em; }
 .form textarea { min-height: 128px; resize: vertical; }
 .form .btn, .form #status { margin-top: 16px; }
 
-footer {
-  width: min(var(--content), calc(100% - 2 * var(--gutter)));
-  margin: auto;
-  padding-block: 36px 48px;
-  display: grid;
-  grid-template-columns: 1fr 1fr auto;
-  align-items: start;
-  gap: 20px;
-  border-top: 1px solid var(--line);
+.site-footer {
+  background: radial-gradient(ellipse at 8% 100%, #250c14, transparent 60%), #0b090a;
+  border-top: 1px solid #342328;
 }
-footer > span { font-size: 14px; color: var(--muted); }
+.footer-inner {
+  width: min(var(--content), calc(100% - 2 * var(--gutter)));
+  margin-inline: auto;
+}
+.footer-main {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, .75fr) minmax(0, 1fr);
+  align-items: start;
+  gap: clamp(22px, 5vw, 66px);
+  padding-block: clamp(42px, 6vw, 76px);
+}
+.footer-brand .wordmark {
+  display: inline-block;
+  font-size: clamp(30px, 4.1vw, 56px);
+}
+.footer-brand p { max-width: 29ch; margin-top: 12px; color: var(--muted); }
+.footer-main h2 {
+  margin-bottom: 12px;
+  font-size: 14px;
+  font-weight: 650;
+  letter-spacing: 0;
+}
+.footer-nav ul { display: grid; gap: 4px; padding: 0; margin: 0; list-style: none; }
+.footer-nav a, .footer-connect > a { font-size: 14px; color: #d4cdd0; }
+.footer-nav a { display: inline-block; padding-block: 4px; }
+.footer-nav a:hover, .footer-connect > a:hover, .footer-base a:hover {
+  color: var(--ink);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.footer-connect .footer-instagram {
+  display: flex;
+  width: fit-content;
+  max-width: 100%;
+  align-items: center;
+  gap: 12px;
+  margin-top: 15px;
+  padding: 9px 12px;
+  border: 1px solid #554049;
+  border-radius: 6px;
+  color: var(--ink);
+  line-height: 1.3;
+}
+.footer-instagram svg { flex: none; }
+.footer-instagram small { display: block; color: var(--muted); margin-top: 2px; }
+.footer-external-arrow { color: var(--muted); margin-inline-start: auto; }
+.footer-connect .footer-instagram:hover { border-color: #a38791; background: #ffffff0a; }
+.footer-base {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding-block: 17px 20px;
+  border-top: 1px solid #ffffff24;
+  color: var(--muted);
+  font-size: 13px;
+}
+.footer-base a { display: inline-flex; align-items: center; min-height: 36px; gap: 8px; }
 dialog { width: min(480px, 94vw); max-height: 85svh; overflow: auto; border: 1px solid var(--control-line); padding: 24px; background: var(--black); color: var(--ink); }
 dialog::backdrop { background: #0009; }
 dialog h2 { font-size: 36px; clear: both; padding-block: 20px; }
@@ -441,8 +492,12 @@ dialog button { padding: 7px 16px; }
   .section-heading { flex-wrap: wrap; }
   .entry { grid-template-columns: 1fr; gap: 6px 12px; }
   .entry > .kicker { grid-column: 1 / -1; }
-  footer { grid-template-columns: 1fr 1fr; }
-  footer .wordmark { grid-column: 1 / -1; }
+  .footer-main { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 26px 18px; }
+  .footer-brand { grid-column: 1 / -1; }
+}
+@media (max-width: 480px) {
+  .footer-main { grid-template-columns: minmax(0, 1fr); }
+  .footer-nav ul { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -457,8 +512,6 @@ dialog button { padding: 7px 16px; }
 
 .form [data-contact-details] { margin: 0; padding: 0; border: 0; min-width: 0; }
 
-.footer-instagram { grid-column: 1 / -1; display: inline-flex; align-items: center; gap: 7px; justify-self: start; font-size: 14px; color: var(--muted); }
-.footer-instagram:hover { color: var(--ink); }
 
 .home-page .horology-news .section-heading h2 { font-size: clamp(37.4px, 5.44vw, 74.8px); }
 .horology-news .section-heading { align-items: baseline; margin-bottom: 22px; }

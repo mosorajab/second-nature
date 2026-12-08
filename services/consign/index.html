@@ -8,11 +8,11 @@
   <title>Consign a Watch | Second Nature</title>
   <meta name="robots" content="noindex">
   <meta name="theme-color" content="#000000">
-  <link rel="stylesheet" href="/style.css?v=watch-reader">
+  <link rel="stylesheet" href="/style.css?v=storefront-footer">
   <script defer src="/motion.js?v=sticky-navigation"></script>
   <script defer src="/app.js?v=watch-reader"></script>
 </head>
-<body>
+<body id="top">
   <a class="skip" href="#main">Skip to content</a>
   <div class="announcement">
     <div class="announcement-window">
@@ -94,18 +94,41 @@
         <p id="status" role="status"></p>
       </form>
     </section></main>
-  <footer>
-    <a class="wordmark" href="/">Second Nature<span>.</span></a>
-    <span>Independent watch retailer<br>South Africa</span>
-    <a class="text-link" href="/services/">Sourcing &amp; consignment</a>
-    <a class="footer-instagram" href="https://www.instagram.com/secondsn4ture/" aria-label="Second Nature on Instagram, @secondsn4ture">
-      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true" focusable="false">
-        <rect x="3" y="3" width="18" height="18" rx="5"/>
-        <circle cx="12" cy="12" r="4"/>
-        <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/>
-      </svg>
-      @secondsn4ture
-    </a>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-main">
+        <div class="footer-brand">
+          <a class="wordmark" href="/">Second Nature<span>.</span></a>
+          <p>Vintage and modern watches, carefully sourced in South Africa.</p>
+        </div>
+        <nav class="footer-nav" aria-label="Footer">
+          <h2>Explore</h2>
+          <ul>
+            <li><a href="/collection/">The Collection</a></li>
+            <li><a href="/available/">Available watches</a></li>
+            <li><a href="/archive/">Sold archive</a></li>
+            <li><a href="/horology-news/">Watch News</a></li>
+          </ul>
+        </nav>
+        <div class="footer-connect">
+          <h2>Get in touch</h2>
+          <a href="/services/">Sourcing &amp; consignment</a>
+          <a class="footer-instagram" href="https://www.instagram.com/secondnature.co.za/">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true" focusable="false">
+              <rect x="3" y="3" width="18" height="18" rx="5"/>
+              <circle cx="12" cy="12" r="4"/>
+              <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/>
+            </svg>
+            <span>Instagram <small>@secondnature.co.za</small></span>
+            <span class="footer-external-arrow" aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </div>
+      <div class="footer-base">
+        <span>© Second Nature</span>
+        <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
+      </div>
+    </div>
   </footer>
   <dialog id="drawer" aria-labelledby="saved-title">
     <button id="close">Close</button>
