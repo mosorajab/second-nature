@@ -598,33 +598,22 @@ header nav a[href="/horology-news/"] { white-space: nowrap; }
 .payment-note p { color: #c5c5c5; font-size: 15px; }
 .form [data-request-message][hidden] { display: none; }
 
-.watch-filters {
-  display: grid;
-  grid-template-columns: minmax(190px, 2fr) repeat(2, minmax(110px, 1fr)) auto;
-  align-items: end;
-  gap: 12px;
-  max-width: 840px;
+.watch-sorts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
 }
-.watch-filters[hidden], [data-filter-gallery] .card[hidden] { display: none; }
-.watch-filters label { display: grid; gap: 5px; font-size: 14px; }
-.watch-filters input {
-  min-width: 0;
-  width: 100%;
+.watch-sorts[hidden] { display: none; }
+.watch-sorts button {
   min-height: 44px;
-  border: 1px solid var(--control-line);
+  padding: 8px 15px;
+  border-color: var(--control-line);
   border-radius: 6px;
-  background: var(--black);
-  color: var(--ink);
-  font: inherit;
-  font-size: 16px;
-  padding: 8px 10px;
+  font-size: 14px;
 }
-.watch-filters input::placeholder { color: var(--muted); }
-.watch-filters button { min-height: 44px; border-radius: 6px; font-size: 14px; }
-.watch-filter-status { margin-top: 10px; color: var(--muted); font-size: 14px; }
-.watch-filter-status + .gallery { margin-top: 16px; }
-@media (max-width: 760px) {
-  .watch-filters { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
-  .watch-filters label:first-child { grid-column: 1 / -1; }
-  .watch-filters button { justify-self: start; }
+.watch-sorts button[aria-pressed="true"] {
+  background: var(--ink);
+  color: var(--black);
+  border-color: var(--ink);
 }
+.watch-sorts + .gallery { margin-top: 16px; }

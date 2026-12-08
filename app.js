@@ -447,65 +447,41 @@ async function loadWatchNews() {
   }
 }
 
-function filterableGallery(items) {
+function sortableGallery(items) {
   if (!items.length) return '<p>No watches to show.</p>';
   return `
-    <form class="watch-filters" role="search" aria-label="Filter watches" hidden>
-      <label>Watch name
-        <input type="search" name="name" placeholder="e.g. Omega or Seiko" autocomplete="off">
-      </label>
-      <label>Min price (R)
-        <input type="number" name="min" min="0" step="any" inputmode="decimal" placeholder="No minimum">
-      </label>
-      <label>Max price (R)
-        <input type="number" name="max" min="0" step="any" inputmode="decimal" placeholder="No maximum">
-      </label>
-      <button type="reset" class="secondary">Clear filters</button>
-    </form>
-    <p class="watch-filter-status" role="status" hidden></p>
-    <div class="gallery collection-gallery" data-filter-gallery>${items.map(card).join('')}</div>`;
+    <div class="watch-sorts" role="group" aria-label="Sort watches" hidden>
+      <button type="button" class="secondary" data-sort="price-asc" aria-label="Price, low to high" aria-pressed="false">Price ↑</button>
+      <button type="button" class="secondary" data-sort="price-desc" aria-label="Price, high to low" aria-pressed="false">Price ↓</button>
+      <button type="button" class="secondary" data-sort="name-asc" aria-pressed="false">Name A–Z</button>
+      <button type="button" class="secondary" data-sort="name-desc" aria-pressed="false">Name Z–A</button>
+    </div>
+    <div class="gallery collection-gallery" data-sort-gallery>${items.map(card).join('')}</div>`;
 }
 
-function setupWatchFilters() {
-  const form = main.querySelector('.watch-filters');
-  if (!form) return;
-
-  const gallery = main.querySelector('[data-filter-gallery]');
-  const status = main.querySelector('.watch-filter-status');
+function setupWatchSort() {
+  const controls = main.querySelector('.watch-sorts');
+  if (!controls) return;
+  const gallery = main.querySelector('[data-sort-gallery]');
   const byPath = new Map(watches.map(watch => ['/watch/' + watch.id + '/', watch]));
-  const entries = [...gallery.querySelectorAll('.card')].map(link => {
-    const watch = byPath.get(link.pathname);
-    return { link, name: watch.name.toLowerCase(), price: watch.price };
-  });
-  const { name, min, max } = form.elements;
+  const entries = [...gallery.querySelectorAll('.card')].map(link => ({
+    link, watch: byPath.get(link.pathname),
+  }));
+  const names = new Intl.Collator('en-ZA', { sensitivity: 'base', numeric: true });
+  const buttons = [...controls.querySelectorAll('button[data-sort]')];
 
-  function update() {
-    const terms = name.value.toLowerCase().trim().split(/\s+/).filter(Boolean);
-    const minPrice = min.valueAsNumber;
-    const maxPrice = max.valueAsNumber;
-    if (minPrice > maxPrice) {
-      for (const { link } of entries) link.hidden = false;
-      status.textContent = 'Enter a maximum price at least as high as the minimum.';
-      return;
-    }
-
-    let count = 0;
-    for (const { link, name, price } of entries) {
-      const matches = terms.every(term => name.includes(term)) &&
-        (Number.isNaN(minPrice) || price >= minPrice) &&
-        (Number.isNaN(maxPrice) || price <= maxPrice);
-      link.hidden = !matches;
-      if (matches) count++;
-    }
-    status.textContent = count === 0 ? 'No watches match. Try a different name or price range.'
-      : count + (count === 1 ? ' watch' : ' watches');
+  for (const button of buttons) {
+    button.addEventListener('click', () => {
+      const [field, order] = button.dataset.sort.split('-');
+      const direction = order === 'asc' ? 1 : -1;
+      const sorted = [...entries].sort((a, b) => direction * (field === 'price'
+        ? a.watch.price - b.watch.price
+        : names.compare(a.watch.name, b.watch.name)));
+      gallery.append(...sorted.map(entry => entry.link));
+      for (const option of buttons) option.setAttribute('aria-pressed', String(option === button));
+    });
   }
-
-  form.addEventListener('input', update);
-  form.addEventListener('reset', () => queueMicrotask(update));
-  form.addEventListener('submit', event => event.preventDefault());
-  form.hidden = status.hidden = false;
-  update();
+  controls.hidden = false;
 }
 
 function collection(availableOnly = false) {
@@ -514,7 +490,7 @@ function collection(availableOnly = false) {
     <section class="wrap">
       <p class="kicker">Edition 001</p>
       <h1 class="page">${availableOnly ? 'Available watches' : 'Past &amp; Present'}</h1>
-       ${items.length ? filterableGallery(items) : '<p>No watches are currently in stock.</p>'}
+       ${items.length ? sortableGallery(items) : '<p>No watches are currently in stock.</p>'}
     </section>`;
 }
 
@@ -523,7 +499,7 @@ function archive() {
     <section class="wrap">
       <p class="kicker">Sold watches</p>
       <h1 class="page">The archive</h1>
-      ${filterableGallery(watches.filter(watch => watch.sold))}
+      ${sortableGallery(watches.filter(watch => watch.sold))}
     </section>`;
 }
 
@@ -739,7 +715,7 @@ function startPage() {
     updateWatchIntent(intentControl.form);
   }
   refreshSaved();
-  setupWatchFilters();
+  setupWatchSort();
   window.setupHomeMotion(main);
   void loadWatchNews();
 }
