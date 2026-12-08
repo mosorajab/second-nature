@@ -451,10 +451,10 @@ function sortableGallery(items) {
   if (!items.length) return '<p>No watches to show.</p>';
   return `
     <div class="watch-sorts" role="group" aria-label="Sort watches" hidden>
-      <button type="button" class="secondary" data-sort="price-asc" aria-label="Price, low to high" aria-pressed="false">Price ↑</button>
-      <button type="button" class="secondary" data-sort="price-desc" aria-label="Price, high to low" aria-pressed="false">Price ↓</button>
-      <button type="button" class="secondary" data-sort="name-asc" aria-pressed="false">Name A–Z</button>
-      <button type="button" class="secondary" data-sort="name-desc" aria-pressed="false">Name Z–A</button>
+      <button type="button" class="collection-link" data-sort="name-asc" aria-pressed="false"><span>Name A–Z</span></button>
+      <button type="button" class="collection-link" data-sort="name-desc" aria-pressed="false"><span>Name Z–A</span></button>
+      <button type="button" class="collection-link" data-sort="price-asc" aria-label="Price, low to high" aria-pressed="false"><span>Price</span><span class="collection-arrow" aria-hidden="true">↑</span></button>
+      <button type="button" class="collection-link" data-sort="price-desc" aria-label="Price, high to low" aria-pressed="false"><span>Price</span><span class="collection-arrow" aria-hidden="true">↓</span></button>
     </div>
     <div class="gallery collection-gallery" data-sort-gallery>${items.map(card).join('')}</div>`;
 }

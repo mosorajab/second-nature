@@ -601,21 +601,21 @@ header nav a[href="/horology-news/"] { white-space: nowrap; }
 .watch-sorts {
   display: flex;
   flex-wrap: wrap;
-  gap: 8px;
+  column-gap: clamp(16px, 3vw, 32px);
 }
 .watch-sorts[hidden] { display: none; }
-.watch-sorts button {
-  min-height: 44px;
-  padding: 8px 15px;
-  border-color: var(--control-line);
-  border-radius: 6px;
-  font-size: 14px;
+.watch-sorts .collection-link {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  gap: 5px;
+  color: var(--muted);
 }
-.watch-sorts button[aria-pressed="true"] {
-  background: var(--ink);
-  color: var(--black);
-  border-color: var(--ink);
-}
+.watch-sorts .collection-link:hover,
+.watch-sorts .collection-link:focus-visible,
+.watch-sorts .collection-link[aria-pressed="true"] { color: var(--ink); }
+.watch-sorts .collection-link[aria-pressed="true"] span:first-child { text-decoration-thickness: 2px; }
+.watch-sorts .collection-link:is(:hover, :focus-visible) .collection-arrow { transform: none; }
 .watch-sorts + .gallery { margin-top: 16px; }
 
 .form .request-whatsapp .btn { margin-top: 10px; }
