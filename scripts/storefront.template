@@ -7,7 +7,7 @@
   <meta name="referrer" content="strict-origin">
   <!-- page metadata -->
   <meta name="theme-color" content="#000000">
-  <link rel="stylesheet" href="/style.css?v=first-paint-sort">
+  <link rel="stylesheet" href="/style.css?v=plain-footer">
   <script defer src="/motion.js?v=sticky-navigation"></script>
   <script defer src="/app.js?v=first-paint-sort"></script>
 </head>

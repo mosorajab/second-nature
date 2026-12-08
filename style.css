@@ -393,8 +393,8 @@ h3 { font-weight: 450; line-height: 1.1; letter-spacing: -.055em; }
 .site-footer {
   position: relative;
   z-index: 1;
-  background: radial-gradient(ellipse at 8% 100%, #250c14, transparent 60%), #0b090a;
-  border-top: 1px solid #342328;
+  background: #0b090a;
+  border-top: 1px solid var(--line);
 }
 .footer-inner {
   width: min(var(--content), calc(100% - 2 * var(--gutter)));
