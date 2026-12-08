@@ -726,7 +726,9 @@ function setupAnnouncement() {
       duplicate.replaceChildren(...Array.from({ length: count }, () => message.cloneNode(true)));
       previousCount = count;
     }
-    track.style.setProperty('--announcement-duration', (messageWidth * count / 52) + 's');
+    // The brand strip moves one row of at least 868px in 30 seconds.
+    const brandSpeed = Math.max(window.innerWidth, 868) / 30;
+    track.style.setProperty('--announcement-duration', (messageWidth * count / brandSpeed) + 's');
   }
 
   fillBanner();
