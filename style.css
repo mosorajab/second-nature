@@ -634,6 +634,7 @@ header nav a[href="/horology-news/"] { white-space: nowrap; }
 }
 .announcement-window { flex: 1; min-width: 0; overflow: hidden; }
 .announcement-track { display: flex; }
+.announcement-group { display: flex; flex: 0 0 100%; }
 .announcement-message {
   flex: 1 0 100%;
   display: flex;
@@ -649,21 +650,23 @@ header nav a[href="/horology-news/"] { white-space: nowrap; }
   margin-inline-end: 24px;
   color: #dfaeb4;
 }
-.announcement-message[aria-hidden="true"] { display: none; }
+.announcement [aria-hidden="true"] { display: none; }
 @media (prefers-reduced-motion: no-preference) {
   .announcement[data-ready] .announcement-track {
     width: max-content;
-    min-width: 200%;
-    animation: announcement-scroll 26s linear infinite;
+    animation: announcement-scroll var(--announcement-duration, 26s) linear infinite;
   }
+  .announcement[data-ready] .announcement-group,
+  .announcement[data-ready] .announcement-message { display: flex; flex: 0 0 auto; }
   .announcement[data-ready] .announcement-message {
-    flex: 1 0 50%;
     flex-wrap: nowrap;
     white-space: nowrap;
-    min-width: max-content;
-    padding-inline: 26px;
+    padding-inline: 12px;
   }
-  .announcement[data-ready] .announcement-message[aria-hidden="true"] { display: flex; }
+  .announcement[data-ready] .announcement-message::after {
+    content: "•";
+    color: #dfaeb4;
+  }
   .announcement-window:hover .announcement-track { animation-play-state: paused; }
 }
 @media (prefers-reduced-motion: reduce) {

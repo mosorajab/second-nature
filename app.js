@@ -702,7 +702,37 @@ function setupAnnouncement() {
       message.hidden = true;
     }
   }
+  const viewport = announcement.querySelector('.announcement-window');
+  const track = announcement.querySelector('.announcement-track');
+  const group = announcement.querySelector('.announcement-group');
+  const message = announcement.querySelector('.announcement-message');
+  const duplicate = group.cloneNode(false);
+  duplicate.setAttribute('aria-hidden', 'true');
+  track.append(duplicate);
   announcement.setAttribute('data-ready', '');
+
+  let previousCount = 0;
+  function fillBanner() {
+    const messageWidth = message.getBoundingClientRect().width;
+    if (!messageWidth) return;
+    const count = Math.max(1, Math.ceil(viewport.clientWidth / messageWidth));
+    if (count !== previousCount) {
+      group.replaceChildren(message);
+      for (let index = 1; index < count; index++) {
+        const copy = message.cloneNode(true);
+        copy.setAttribute('aria-hidden', 'true');
+        group.append(copy);
+      }
+      duplicate.replaceChildren(...Array.from({ length: count }, () => message.cloneNode(true)));
+      previousCount = count;
+    }
+    track.style.setProperty('--announcement-duration', (messageWidth * count / 52) + 's');
+  }
+
+  fillBanner();
+  const observer = new ResizeObserver(fillBanner);
+  observer.observe(viewport);
+  observer.observe(message);
 }
 
 function startPage() {
