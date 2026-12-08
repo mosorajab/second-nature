@@ -81,7 +81,7 @@ const watches = [
     name: 'Swatch London 1948',
     reference: 'SCZ102',
     sold: false,
-    price: 3499,
+    price: 3250,
     condition: 10,
     specifications: [
       ['Collection', 'Historic Olympic Games'],
