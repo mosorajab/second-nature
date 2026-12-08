@@ -62,8 +62,6 @@ header nav a:hover, header nav a[aria-current] { border-color: currentColor; }
 main { min-height: 65svh; outline: none; }
 .home-page main { isolation: isolate; }
 .home-page header {
-  position: fixed;
-  inset: 0 0 auto;
   background: transparent;
   border-bottom-color: transparent;
   transition: background-color .25s, border-color .25s;
@@ -73,7 +71,7 @@ main { min-height: 65svh; outline: none; }
 .home-page .bag { border-color: transparent; }
 .home-page .bag:hover { border-color: currentColor; }
 .hero {
-  --stage-height: max(440px, 58svh);
+  --stage-height: max(336px, calc(58svh - 104px));
   position: relative;
   min-height: calc(var(--stage-height) + 2svh);
   color: white;
@@ -84,7 +82,7 @@ main { min-height: 65svh; outline: none; }
   display: grid;
   place-items: end center;
   min-height: var(--stage-height);
-  padding: 152px var(--gutter) 28px;
+  padding: 48px var(--gutter) 28px;
 }
 .home-art {
   position: fixed;
@@ -418,8 +416,8 @@ dialog button { padding: 7px 16px; }
   .site-navigation { grid-template-columns: 1fr auto; row-gap: 5px; }
   header nav { grid-column: 1 / -1; grid-row: 2; justify-content: space-between; gap: 10px; }
   .wordmark { font-size: 21px; }
-  .hero { --stage-height: max(390px, 54svh); }
-  .hero-stage { padding-top: 160px; padding-bottom: 24px; }
+  .hero { --stage-height: max(266px, calc(54svh - 124px)); }
+  .hero-stage { padding-top: 36px; padding-bottom: 24px; }
   .hero h1 { max-width: 13ch; font-size: clamp(42px, 10.7vw, 74px); margin-block: 12px 14px; }
 
   .service-band, .detail { grid-template-columns: 1fr; }
@@ -629,6 +627,8 @@ header nav a[href="/horology-news/"] { white-space: nowrap; }
 .form .request-whatsapp .btn { margin-top: 10px; }
 
 .announcement {
+  position: relative;
+  z-index: 6;
   display: flex;
   align-items: stretch;
   min-height: 38px;
@@ -676,6 +676,6 @@ header nav a[href="/horology-news/"] { white-space: nowrap; }
   .announcement-window:hover .announcement-track { animation-play-state: paused; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .home-page .hero-stage { padding-top: 190px; }
+  .home-page .hero-stage { padding-top: 48px; }
 }
 @keyframes announcement-scroll { to { transform: translateX(-50%); } }

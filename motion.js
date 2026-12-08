@@ -87,6 +87,7 @@ window.setupHomeMotion = main => {
   if (!hero) return;
 
   const preference = matchMedia('(prefers-reduced-motion: reduce)');
+  const announcement = document.querySelector('.announcement');
   const canvas = main.querySelector('.home-art .liquid');
   if (!canvas) return;
   const reveals = main.querySelectorAll('[data-reveal]');
@@ -117,9 +118,9 @@ window.setupHomeMotion = main => {
       const heroRect = hero.getBoundingClientRect();
       backdropVisible = main.getBoundingClientRect().bottom > 0;
       const distance = Math.max(1, heroRect.height * .85);
-      progress = Math.max(0, Math.min(1, -heroRect.top / distance));
+      progress = Math.max(0, Math.min(1, window.scrollY / distance));
       main.style.setProperty('--hero-progress', progress.toFixed(3));
-      document.body.classList.toggle('home-scrolled', heroRect.top < -110);
+      document.body.classList.toggle('home-scrolled', announcement.getBoundingClientRect().bottom <= 0);
       for (const image of drift) {
         const rect = image.getBoundingClientRect();
         const center = (rect.top + rect.height / 2 - viewport / 2) / viewport;
