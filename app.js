@@ -1,5 +1,76 @@
 const watches = [
   {
+    "id": "casio-f91wb-1a",
+    "name": "Casio F-91WB-1A",
+    "reference": "F-91WB-1A",
+    "era": "Modern",
+    "sold": false,
+    "condition": "New",
+    "price": 799,
+    "note": "A minimalist black take on Casio’s classic digital watch, with a lightweight resin case, a bio-based resin strap and an uncluttered LCD. Includes the box. Images show the catalogue model.",
+    "details": {
+      "caseSize": "38.2 × 35.2 × 8.5 mm (length × width × thickness)",
+      "caseMaterial": "Resin (case and bezel)",
+      "movement": "Digital quartz",
+      "strapMaterial": "Black bio-based resin",
+      "calibre": "Casio module 593",
+      "waterResistance": "Water resistant (manufacturer rating; depth not specified)",
+      "included": "Watch and box",
+      "additional": [
+        [
+          "Weight",
+          "21 g"
+        ],
+        [
+          "Glass",
+          "Resin glass"
+        ],
+        [
+          "Compatible band size",
+          "145–200 mm"
+        ],
+        [
+          "Battery life",
+          "Approx. 7 years on CR2016"
+        ],
+        [
+          "Stopwatch",
+          "1/100 second; capacity 59 min 59.99 sec; elapsed time, split time and first/second place times"
+        ],
+        [
+          "Alarm",
+          "Daily alarm and hourly time signal"
+        ],
+        [
+          "Light",
+          "Green LED"
+        ],
+        [
+          "Calendar",
+          "Auto-calendar (February fixed at 28 days)"
+        ],
+        [
+          "Accuracy",
+          "±30 seconds per month"
+        ],
+        [
+          "Timekeeping",
+          "12/24-hour format; hour, minute, second, PM, date and day"
+        ]
+      ]
+    },
+    "photos": [
+      [
+        "casio-f91wb-1a-front.webp",
+        "Front view of the black Casio F-91WB-1A"
+      ],
+      [
+        "casio-f91wb-1a-back.webp",
+        "Rear view of the Casio F-91WB-1A caseback and resin strap"
+      ]
+    ]
+  },
+  {
     id: 'swatch-n-igma-white-gw717',
     name: 'Swatch N-IGMA WHITE',
     reference: 'GW717',
@@ -812,6 +883,7 @@ function watchSpecifications(watch) {
     ['Strap material', strapMaterial],
     ...(calibre ? [['Calibre', calibre]] : []),
     ['Water resistance', waterResistance],
+    ...(watch.details.additional || []),
     ['Included', included],
   ];
   return `<dl class="watch-specifications" aria-label="Watch details">
