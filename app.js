@@ -50,7 +50,7 @@ const watches = [
     name: 'Seiko 6300-8000',
     reference: '6300-8000',
     sold: false,
-    price: 4999,
+    price: 4750,
     condition: 8.5,
     studioCover: false,
     thumbnail: ['seiko-6300-8000-thumbnail.webp', 'Seiko 6300-8000 dial and olive strap'],
