@@ -452,6 +452,123 @@ function newsGallery(story) {
   return gallery;
 }
 
+
+const newsSources = new Map(Object.entries({
+  'Hodinkee': 'hodinkee', 'Monochrome Watches': 'monochrome', 'Fratello': 'fratello',
+  'Revolution': 'revolution', 'Worn & Wound': 'wornandwound', 'Time+Tide': 'timeandtide',
+  'aBlogtoWatch': 'ablogtowatch', 'WatchTime': 'watchtime', 'SJX Watches': 'sjx',
+  'Quill & Pad': 'quillandpad', 'webChronos (Chronos Japan)': 'webchronos',
+  'Watch Media Online': 'watchmediaonline',
+}));
+let activeNewsReader;
+function renderNewsBlocks(blocks, cover) {
+  const body = document.createElement('div');
+  body.className = 'news-article-body';
+  const imageKey = value => {
+    try { const url = new URL(value); return url.hostname.replace(/^www\./, '') + url.pathname.replace(/^\/cdn-cgi\/image\/[^/]+/, '').replace(/-\d{2,5}x\d{2,5}(?=\.)/g, ''); }
+    catch { return ''; }
+  };
+  const seen = new Set(cover ? [imageKey(cover)] : []);
+  let list, figure, skipCaption = false;
+  function inline(target, parts) {
+    for (const part of Array.isArray(parts) ? parts : []) {
+      if (typeof part?.v !== 'string') continue;
+      const href = part.t === 'link' && safeNewsURL(part.href);
+      const tag = href ? 'a' : ({ strong: 'strong', em: 'em', code: 'code' })[part.t];
+      if (!tag || !['a', 'strong', 'em', 'code'].includes(tag)) {
+        target.append(document.createTextNode(part.v));
+        continue;
+      }
+      const element = document.createElement(tag);
+      element.textContent = part.v;
+      if (href) { element.href = href; element.rel = 'noopener noreferrer'; }
+      target.append(element);
+    }
+  }
+  for (const block of blocks) {
+    if (!block || typeof block.t !== 'string') continue;
+    if (block.t === 'li') {
+      const tag = block.ordered ? 'OL' : 'UL';
+      if (!list || list.tagName !== tag) {
+        list = document.createElement(tag.toLowerCase());
+        body.append(list);
+      }
+      const item = document.createElement('li');
+      inline(item, block.c);
+      if (item.textContent.trim()) list.append(item);
+      figure = undefined; skipCaption = false;
+      continue;
+    }
+    list = undefined;
+    if (block.t === 'caption') {
+      if (!skipCaption && figure) {
+        const caption = document.createElement('figcaption');
+        inline(caption, block.c);
+        if (caption.textContent.trim()) figure.append(caption);
+      }
+      continue;
+    }
+    figure = undefined; skipCaption = false;
+    if (block.t === 'img') {
+      const src = safeNewsURL(block.src);
+      const key = imageKey(src);
+      if (!src || seen.has(key)) { skipCaption = true; continue; }
+      seen.add(key);
+      figure = document.createElement('figure');
+      const image = document.createElement('img');
+      image.alt = typeof block.alt === 'string' ? block.alt : '';
+      image.loading = 'lazy';
+      image.decoding = 'async';
+      image.referrerPolicy = 'no-referrer';
+      const imageFigure = figure;
+      image.addEventListener('error', () => imageFigure.remove());
+      image.src = src;
+      figure.append(image);
+      body.append(figure);
+      continue;
+    }
+    const tag = block.t === 'h' ? 'h3' : ({ p: 'p', quote: 'blockquote', pre: 'pre' })[block.t];
+    if (!['h3', 'p', 'blockquote', 'pre'].includes(tag)) continue;
+    const element = document.createElement(tag);
+    if (block.t === 'pre') element.textContent = typeof block.v === 'string' ? block.v : '';
+    else inline(element, block.c);
+    if (element.textContent.trim()) body.append(element);
+  }
+  return body;
+}
+
+async function loadNewsArticleBody(article, story, status, fallback, publisher) {
+  const source = newsSources.get(story.source);
+  const id = story.mosaicId || (source && safeNewsURL(story.url) ? source + ':' + story.url : '');
+  if (!id || story.readable === false) {
+    status.remove(); fallback(); return;
+  }
+  const controller = new AbortController();
+  activeNewsReader = controller;
+  const timeout = setTimeout(() => controller.abort(), 22000);
+  try {
+    const response = await fetch('https://mosaicnews.co.za/api/article?id=' + encodeURIComponent(id), {
+      signal: controller.signal, credentials: 'omit', cache: 'no-store'
+    });
+    if (!response.ok) throw new Error('Reader unavailable');
+    const detail = await response.json();
+    if (!article.isConnected || activeNewsReader !== controller) return;
+    if (detail.reason || !Array.isArray(detail.blocks) || !detail.blocks.some(b => b?.t === 'p' && b.c?.some(part => typeof part?.v === 'string' && part.v.trim()))) throw new Error('No article text');
+    const body = renderNewsBlocks(detail.blocks, story.image);
+    if (!body.querySelector('p')) throw new Error('No readable paragraphs');
+    status.replaceWith(body);
+    if (publisher) publisher.textContent = 'Read original on ' + story.source;
+  } catch {
+    if (article.isConnected && activeNewsReader === controller) {
+      status.textContent = 'Full text is unavailable here. Read the original at the publisher.';
+      fallback();
+    }
+  } finally {
+    clearTimeout(timeout);
+    if (activeNewsReader === controller) activeNewsReader = undefined;
+  }
+}
+
 function showNewsArticle(grid, story) {
   const article = document.createElement('article');
   article.className = 'news-reader';
@@ -474,12 +591,20 @@ function showNewsArticle(grid, story) {
   }
   if (safeNewsURL(story.image)) article.append(newsImage(story, true));
 
-  const intro = story.summary || reader?.excerpt;
+  const status = document.createElement('p');
+  status.className = 'news-reading-status';
+  status.setAttribute('role', 'status');
+  status.textContent = 'Loading full article…';
+  article.append(status);
+  const fallback = () => {
+    const preview = document.createElement('div');
+    preview.className = 'news-article-body';
+    const intro = story.summary || reader?.excerpt;
   if (intro) {
     const summary = document.createElement('p');
     summary.className = 'news-intro';
     summary.textContent = intro;
-    article.append(summary);
+    preview.append(summary);
   }
   if (reader?.details?.length) {
     const heading = document.createElement('h3');
@@ -493,14 +618,17 @@ function showNewsArticle(grid, story) {
       description.textContent = value;
       details.append(term, description);
     }
-    article.append(heading, details);
+    preview.append(heading, details);
   }
   const gallery = newsGallery(story);
-  if (gallery) article.append(gallery);
+  if (gallery) preview.append(gallery);
+    if (preview.childElementCount) status.isConnected ? status.after(preview) : article.insertBefore(preview, publisher || null);
+  };
 
   const publisherURL = safeNewsURL(story.url);
+  let publisher;
   if (publisherURL) {
-    const publisher = document.createElement('a');
+    publisher = document.createElement('a');
     publisher.className = 'text-link';
     publisher.href = publisherURL;
     publisher.textContent = 'Read the full article on ' + story.source;
@@ -509,10 +637,13 @@ function showNewsArticle(grid, story) {
   grid.classList.add('news-grid--reading');
   grid.replaceChildren(article);
   document.title = story.title + ' | Horology News · Second Nature';
+  void loadNewsArticleBody(article, story, status, fallback, publisher);
 }
 
 let watchNewsRequest;
 async function loadWatchNews() {
+  activeNewsReader?.abort();
+  activeNewsReader = undefined;
   const grid = main.querySelector('[data-watch-news]');
   if (!grid) return;
   const selected = new URLSearchParams(location.search).get('article');
