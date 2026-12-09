@@ -4,6 +4,11 @@ on:
   schedule:
     - cron: '17,47 * * * *'
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/horology-news.yml'
+      - 'scripts/refresh-horology.mjs'
 
 permissions: {}
 
