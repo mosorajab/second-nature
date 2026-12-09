@@ -541,7 +541,8 @@ async function loadNewsArticleBody(article, story, status, fallback, publisher) 
   const source = newsSources.get(story.source);
   const id = story.mosaicId || (source && safeNewsURL(story.url) ? source + ':' + story.url : '');
   if (!id || story.readable === false) {
-    status.remove(); fallback(); return;
+    status.textContent = 'Full text is unavailable here. Read the original at the publisher.';
+    fallback(); return;
   }
   const controller = new AbortController();
   activeNewsReader = controller;
@@ -556,6 +557,14 @@ async function loadNewsArticleBody(article, story, status, fallback, publisher) 
     if (detail.reason || !Array.isArray(detail.blocks) || !detail.blocks.some(b => b?.t === 'p' && b.c?.some(part => typeof part?.v === 'string' && part.v.trim()))) throw new Error('No article text');
     const body = renderNewsBlocks(detail.blocks, story.image);
     if (!body.querySelector('p')) throw new Error('No readable paragraphs');
+    const author = typeof detail.byline === 'string' ? detail.byline.trim() : '';
+    if (author && !article.querySelector('.news-author')) {
+      const byline = document.createElement('p');
+      byline.className = 'news-author';
+      byline.textContent = /^by /i.test(author) ? author : 'By ' + author;
+      const title = article.querySelector('h2');
+      if (title) title.after(byline);
+    }
     status.replaceWith(body);
     if (publisher) publisher.textContent = 'Read original on ' + story.source;
   } catch {
@@ -600,29 +609,29 @@ function showNewsArticle(grid, story) {
     const preview = document.createElement('div');
     preview.className = 'news-article-body';
     const intro = story.summary || reader?.excerpt;
-  if (intro) {
-    const summary = document.createElement('p');
-    summary.className = 'news-intro';
-    summary.textContent = intro;
-    preview.append(summary);
-  }
-  if (reader?.details?.length) {
-    const heading = document.createElement('h3');
-    heading.textContent = 'Specs mentioned';
-    const details = document.createElement('dl');
-    details.className = 'news-specs';
-    for (const { label, value } of reader.details) {
-      const term = document.createElement('dt');
-      term.textContent = label;
-      const description = document.createElement('dd');
-      description.textContent = value;
-      details.append(term, description);
+    if (intro) {
+      const summary = document.createElement('p');
+      summary.className = 'news-intro';
+      summary.textContent = intro;
+      preview.append(summary);
     }
-    preview.append(heading, details);
-  }
-  const gallery = newsGallery(story);
-  if (gallery) preview.append(gallery);
-    if (preview.childElementCount) status.isConnected ? status.after(preview) : article.insertBefore(preview, publisher || null);
+    if (reader?.details?.length) {
+      const heading = document.createElement('h3');
+      heading.textContent = 'Specs mentioned';
+      const details = document.createElement('dl');
+      details.className = 'news-specs';
+      for (const { label, value } of reader.details) {
+        const term = document.createElement('dt');
+        term.textContent = label;
+        const description = document.createElement('dd');
+        description.textContent = value;
+        details.append(term, description);
+      }
+      preview.append(heading, details);
+    }
+    const gallery = newsGallery(story);
+    if (gallery) preview.append(gallery);
+    if (preview.childElementCount) status.after(preview);
   };
 
   const publisherURL = safeNewsURL(story.url);
