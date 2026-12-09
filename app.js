@@ -15,49 +15,7 @@ const watches = [
       "strapMaterial": "Black bio-based resin",
       "calibre": "Casio module 593",
       "waterResistance": "Water resistant (manufacturer rating; depth not specified)",
-      "included": "Watch and box",
-      "additional": [
-        [
-          "Weight",
-          "21 g"
-        ],
-        [
-          "Glass",
-          "Resin glass"
-        ],
-        [
-          "Compatible band size",
-          "145–200 mm"
-        ],
-        [
-          "Battery life",
-          "Approx. 7 years on CR2016"
-        ],
-        [
-          "Stopwatch",
-          "1/100 second; capacity 59 min 59.99 sec; elapsed time, split time and first/second place times"
-        ],
-        [
-          "Alarm",
-          "Daily alarm and hourly time signal"
-        ],
-        [
-          "Light",
-          "Green LED"
-        ],
-        [
-          "Calendar",
-          "Auto-calendar (February fixed at 28 days)"
-        ],
-        [
-          "Accuracy",
-          "±30 seconds per month"
-        ],
-        [
-          "Timekeeping",
-          "12/24-hour format; hour, minute, second, PM, date and day"
-        ]
-      ]
+      "included": "Watch and box"
     },
     "photos": [
       [
