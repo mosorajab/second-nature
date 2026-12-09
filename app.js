@@ -678,7 +678,62 @@ function showNewsArticle(grid, story) {
   void loadNewsArticleBody(article, story, status, fallback, publisher);
 }
 
+const newsFreshnessMs = 60 * 60 * 1000;
 let watchNewsRequest;
+let watchNewsRequestedAt = 0;
+async function fetchNewsJSON(url, timeout = 6000) {
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), timeout);
+  try {
+    const response = await fetch(url, { cache: 'no-store', credentials: 'omit', signal: controller.signal });
+    if (!response.ok) throw new Error('News feed unavailable');
+    return await response.json();
+  } finally {
+    clearTimeout(timer);
+  }
+}
+async function liveWatchStories(cached) {
+  const result = await fetchNewsJSON('https://mosaicnews.co.za/api/articles?topics=watches&limit=40');
+  if (!Array.isArray(result.articles)) throw new Error('Invalid news feed');
+  const text = value => typeof value === 'string' ? value.replace(/\s+/g, ' ').trim() : '';
+  const candidates = result.articles.filter(item => Array.isArray(item.topics) && item.topics.includes('watches') &&
+    typeof item.id === 'string' && text(item.title) && text(item.sourceName) &&
+    safeNewsURL(item.link) && Number.isFinite(Date.parse(item.publishedAt)))
+    .sort((a, b) => Date.parse(b.publishedAt) - Date.parse(a.publishedAt));
+  const selected = [...new Map(candidates.map(item => [item.link, item])).values()].slice(0, 30);
+  if (!selected.length) throw new Error('No live watch stories');
+  const byId = new Map(cached.map(story => [story.id, story]));
+  const stories = await Promise.all(selected.map(async item => {
+    const digest = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(item.link));
+    const id = Array.from(new Uint8Array(digest), byte => byte.toString(16).padStart(2, '0')).join('').slice(0, 18);
+    const previous = byId.get(id);
+    const words = text(item.summary).split(' ');
+    const summary = words.length > 24 ? words.slice(0, 24).join(' ').replace(/[,;:]$/, '') + '…' : words.join(' ');
+    return { ...previous, id, title: text(item.title), source: text(item.sourceName),
+      date: new Date(item.publishedAt).toISOString(), url: safeNewsURL(item.link),
+      image: safeNewsURL(item.image) || previous?.image || '', summary,
+      mosaicId: item.id, readable: Boolean(item.readable) };
+  }));
+  const merged = new Map(cached.map(story => [story.id, story]));
+  for (const story of stories) merged.set(story.id, story);
+  return [...merged.values()].sort((a, b) => Date.parse(b.date) - Date.parse(a.date)).slice(0, 30);
+}
+async function readWatchFeed() {
+  const [snapshot, status] = await Promise.all([
+    fetchNewsJSON('/data/horology-news.json?v=watch-reader').catch(() => []),
+    fetchNewsJSON('/data/horology-news-status.json').catch(() => null),
+  ]);
+  const cached = Array.isArray(snapshot) ? snapshot.filter(story => story && typeof story.id === 'string' &&
+    typeof story.title === 'string' && safeNewsURL(story.url) && Number.isFinite(Date.parse(story.date))) : [];
+  const lastCheck = Date.parse(status?.checkedAt);
+  if (cached.length && Number.isFinite(lastCheck) && Date.now() - lastCheck < newsFreshnessMs) return cached;
+  try {
+    return await liveWatchStories(cached);
+  } catch (error) {
+    if (cached.length) return cached;
+    throw error;
+  }
+}
 async function loadWatchNews() {
   activeNewsReader?.abort();
   activeNewsReader = undefined;
@@ -688,10 +743,10 @@ async function loadWatchNews() {
   const moreNews = grid.closest('.horology-news').querySelector('.news-more');
   if (moreNews) moreNews.hidden = Boolean(selected);
   try {
-    watchNewsRequest ||= fetch('/data/horology-news.json?v=watch-reader', { cache: 'no-cache' }).then(response => {
-      if (!response.ok) throw new Error('News feed unavailable');
-      return response.json();
-    });
+    if (!watchNewsRequest || Date.now() - watchNewsRequestedAt >= 5 * 60 * 1000) {
+      watchNewsRequestedAt = Date.now();
+      watchNewsRequest = readWatchFeed();
+    }
     const stories = await watchNewsRequest;
     if (!grid.isConnected) return;
     grid.closest('.horology-news').querySelector('.section-heading [data-news-navigation]')?.remove();
@@ -716,7 +771,7 @@ async function loadWatchNews() {
       return;
     }
     if (!preview) document.title = 'Horology News | Second Nature';
-    const cards = stories.slice(0, preview ? 3 : 15).map(story => {
+    const cards = stories.slice(0, preview ? 3 : 30).map(story => {
       const card = document.createElement('article');
       card.className = 'news-card';
       const link = document.createElement('a');

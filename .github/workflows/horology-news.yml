@@ -2,7 +2,7 @@ name: Refresh Horology News
 
 on:
   schedule:
-    - cron: '23 */2 * * *'
+    - cron: '17,47 * * * *'
   workflow_dispatch:
 
 permissions: {}
@@ -13,7 +13,7 @@ jobs:
   refresh:
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-    timeout-minutes: 4
+    timeout-minutes: 10
     permissions:
       contents: write
       pages: write
@@ -24,16 +24,26 @@ jobs:
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
         with:
           node-version: '24'
+      - run: node --check app.js && node --check scripts/refresh-horology.mjs
       - run: node scripts/refresh-horology.mjs
       - name: Publish the feed if it changed
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          git add data/horology-news.json
+          git add data/horology-news.json data/horology-news-status.json
           if git diff --cached --quiet; then exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "Refresh Horology News"
           gh auth setup-git
-          git push
-          gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds" --silent
+          for attempt in 1 2 3; do
+            if git push; then break; fi
+            if [ "$attempt" = 3 ]; then exit 1; fi
+            sleep "$((attempt * 3))"
+            git pull --rebase origin main
+          done
+          for attempt in 1 2 3; do
+            if gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds" --silent; then exit 0; fi
+            if [ "$attempt" = 3 ]; then exit 1; fi
+            sleep "$((attempt * 5))"
+          done

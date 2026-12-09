@@ -107,9 +107,9 @@ for (const page of pages) {
       JSON.stringify({ '@context': 'https://schema.org', '@graph': page.data }).replace(/</g, '\\u003c') + '</script>',
   ].filter(Boolean).join('\n  ');
   const body = renderPage(route, id);
-  const pageShell = route === 'horology-news' ? shell
+  const pageShell = (route === 'horology-news' || page.path === '/') ? shell
     .replace("connect-src 'self' https://api.web3forms.com;", "connect-src 'self' https://api.web3forms.com https://mosaicnews.co.za;")
-    .replace(/\/app\.js\?v=[^\"]+/, '/app.js?v=inventory-casio-sold-20261209')
+    .replace(/\/app\.js\?v=[^\"]+/, '/app.js?v=horology-reliability-20261209')
     .replace(/\/style\.css\?v=[^\"]+/, '/style.css?v=transparent-footer-20261209') : shell;
   const initialShell = page.path === '/' ? pageShell
     .replace('<body id="top">', '<body id="top" class="home-page">')
