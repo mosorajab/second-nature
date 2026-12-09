@@ -3,13 +3,26 @@ import { readFile, writeFile } from 'node:fs/promises';
 
 const mosaic = 'https://mosaicnews.co.za';
 const snapshot = new URL('../data/horology-news.json', import.meta.url);
-const maxArticles = 15;
+const statusFile = new URL('../data/horology-news-status.json', import.meta.url);
+const maxArticles = 30;
 const detailLifetime = 6 * 60 * 60 * 1000;
 
-async function getJSON(url, timeout) {
-  const response = await fetch(url, { signal: AbortSignal.timeout(timeout) });
-  if (!response.ok) throw new Error('Mosaic News responded with HTTP ' + response.status);
-  return response.json();
+async function getJSON(url, timeout, attempts = 3) {
+  for (let attempt = 1; attempt <= attempts; attempt++) {
+    try {
+      const response = await fetch(url, { signal: AbortSignal.timeout(timeout), cache: 'no-store' });
+      if (!response.ok) {
+        const error = new Error('Mosaic News responded with HTTP ' + response.status);
+        error.permanent = response.status >= 400 && response.status < 500 && ![408, 429].includes(response.status);
+        throw error;
+      }
+      return await response.json();
+    } catch (error) {
+      if (error.permanent || attempt === attempts) throw error;
+      console.warn('News API request failed; retrying', attempt, error.message);
+      await new Promise(resolve => setTimeout(resolve, attempt * 1500));
+    }
+  }
 }
 
 function httpsURL(value) {
@@ -81,8 +94,9 @@ function watchDetails(blocks) {
 
 const previousFile = await readFile(snapshot, 'utf8').catch(() => '[]');
 const previous = new Map(JSON.parse(previousFile).map(story => [story.id, story]));
-const { articles } = await getJSON(mosaic + '/api/articles?topics=watches&limit=40', 45000);
-const candidates = articles.filter(item => item.topics?.includes('watches') &&
+const { articles } = await getJSON(mosaic + '/api/articles?topics=watches&limit=40', 20000);
+if (!Array.isArray(articles)) throw new Error('Invalid watch news feed');
+const candidates = articles.filter(item => Array.isArray(item.topics) && item.topics.includes('watches') &&
   typeof item.id === 'string' && cleanText(item.title) && cleanText(item.sourceName) &&
   httpsURL(item.link) && Number.isFinite(Date.parse(item.publishedAt)))
   .sort((a, b) => Date.parse(b.publishedAt) - Date.parse(a.publishedAt));
@@ -107,7 +121,7 @@ async function prepare(item) {
   let reader = cached;
   if (!reader?.checkedAt || Date.now() - Date.parse(reader.checkedAt) >= detailLifetime) {
     try {
-      const detail = await getJSON(mosaic + '/api/article?id=' + encodeURIComponent(item.id), 18000);
+      const detail = await getJSON(mosaic + '/api/article?id=' + encodeURIComponent(item.id), 10000, 2);
       const blocks = Array.isArray(detail.blocks) ? detail.blocks : [];
       const lead = httpsURL(detail.leadImage);
       const images = articleImages(blocks, story.image || lead);
@@ -135,4 +149,6 @@ for (let index = 0; index < selected.length; index += 5) {
 }
 const output = JSON.stringify(stories, null, 2) + '\n';
 if (output !== previousFile) await writeFile(snapshot, output);
+const checkedAt = new Date().toISOString();
+await writeFile(statusFile, JSON.stringify({ checkedAt, articleCount: stories.length, newestArticleAt: stories[0].date }, null, 2) + '\n');
 console.log('Watch stories ready:', stories.length, 'with photos:', stories.reduce((total, story) => total + (story.reader?.images.length || 0), 0));
