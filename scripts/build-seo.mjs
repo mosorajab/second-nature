@@ -111,7 +111,10 @@ for (const page of pages) {
     .replace("connect-src 'self' https://api.web3forms.com;", "connect-src 'self' https://api.web3forms.com https://mosaicnews.co.za;")
     .replace(/\/app\.js\?v=[^\"]+/, '/app.js?v=inventory-casio-sold-20261209')
     .replace(/\/style\.css\?v=[^\"]+/, '/style.css?v=transparent-footer-20261209') : shell;
-  const html = pageShell.replace('<!-- page metadata -->', () => metadata)
+  const initialShell = page.path === '/' ? pageShell
+    .replace('<body id="top">', '<body id="top" class="home-page">')
+    .replace(/\/style\.css\?v=[^"]+/, '/style.css?v=clean-home-load-20261209') : pageShell;
+  const html = initialShell.replace('<!-- page metadata -->', () => metadata)
     .replace('<!-- page content -->', () => body);
   const directory = new URL('.' + page.path, root);
   await mkdir(directory, { recursive: true });
