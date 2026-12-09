@@ -296,7 +296,7 @@ function brandStrip() {
   </section>`;
 }
 
-const homepageWatchIds = ['seiko-6300-8000', 'swatch-london-1948', 'casio-ltp-v007l-7b1'];
+const homepageWatchIds = ['seiko-6300-8000', 'swatch-london-1948', 'swatch-n-igma-white-gw717'];
 const mobileHomepageWatchId = 'casio-ltp-v007d-7b';
 
 function home() {
