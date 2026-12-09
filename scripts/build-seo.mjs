@@ -26,13 +26,13 @@ const organization = {
   sameAs: [instagram],
 };
 const pages = [
-  { path: '/', title: 'Vintage & Pre-Owned Watches South Africa | Second Nature',
-    description: 'Second Nature is an independent South African watch retailer. Explore handpicked vintage and pre-owned watches, our sold archive, and watch sourcing and consignment.',
+  { path: '/', title: 'Vintage & Modern Watches South Africa | Second Nature',
+    description: 'Second Nature is an independent South African watch retailer. Explore handpicked vintage and modern watches, our sold archive, and watch sourcing and consignment.',
     data: [organization, { '@type': 'WebSite', name: 'Second Nature', url: site + '/' }] },
   { path: '/collection/', title: 'The Collection | Second Nature',
     description: 'Browse Edition 001 of the Second Nature collection, with vintage and modern watches from Casio, Swatch, Omega, Oris, Seiko, Hamilton and TAG Heuer.' },
-  { path: '/available/', title: 'Vintage & Pre-Owned Watches in Stock | Second Nature',
-    description: 'Explore vintage and pre-owned watches currently available from Second Nature in South Africa. See prices in rand, condition ratings and photos.' },
+  { path: '/available/', title: 'Vintage & Modern Watches in Stock | Second Nature',
+    description: 'Explore vintage and modern watches currently available from Second Nature in South Africa. See prices in rand, condition ratings and photos.' },
   { path: '/archive/', title: 'Sold Watch Archive | Second Nature',
     description: 'Explore sold watches from the Second Nature collection, with photos, reference numbers and specifications for Casio, Omega, Oris, Seiko, Hamilton and TAG Heuer.' },
   { path: '/services/', title: 'Watch Sourcing & Consignment South Africa | Second Nature',
