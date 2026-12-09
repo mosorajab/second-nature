@@ -98,6 +98,8 @@ async function prepare(item) {
     url: httpsURL(item.link),
     image: httpsURL(item.image),
     summary: shortExcerpt(item.summary),
+    mosaicId: item.id,
+    readable: Boolean(item.readable),
   };
   if (!item.readable) return story;
 
