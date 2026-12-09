@@ -110,7 +110,7 @@ for (const page of pages) {
   const pageShell = route === 'horology-news' ? shell
     .replace("connect-src 'self' https://api.web3forms.com;", "connect-src 'self' https://api.web3forms.com https://mosaicnews.co.za;")
     .replace(/\/app\.js\?v=[^\"]+/, '/app.js?v=full-news-reader-20261209')
-    .replace(/\/style\.css\?v=[^\"]+/, '/style.css?v=full-news-reader-20261209') : shell;
+    .replace(/\/style\.css\?v=[^\"]+/, '/style.css?v=transparent-footer-20261209') : shell;
   const html = pageShell.replace('<!-- page metadata -->', () => metadata)
     .replace('<!-- page content -->', () => body);
   const directory = new URL('.' + page.path, root);
