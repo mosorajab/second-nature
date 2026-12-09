@@ -34,7 +34,7 @@ const pages = [
   { path: '/available/', title: 'Vintage & Pre-Owned Watches in Stock | Second Nature',
     description: 'Explore vintage and pre-owned watches currently available from Second Nature in South Africa. See prices in rand, condition ratings and photos.' },
   { path: '/archive/', title: 'Sold Watch Archive | Second Nature',
-    description: 'Explore sold watches from the Second Nature collection, with photos, reference numbers and specifications for Omega, Oris, Seiko, Hamilton and TAG Heuer.' },
+    description: 'Explore sold watches from the Second Nature collection, with photos, reference numbers and specifications for Casio, Omega, Oris, Seiko, Hamilton and TAG Heuer.' },
   { path: '/services/', title: 'Watch Sourcing & Consignment South Africa | Second Nature',
     description: 'Get help finding a watch or selling one on consignment through Second Nature, an independent watch retailer in South Africa.' },
   { path: '/horology-news/', title: 'Horology News | Second Nature',
@@ -109,7 +109,7 @@ for (const page of pages) {
   const body = renderPage(route, id);
   const pageShell = route === 'horology-news' ? shell
     .replace("connect-src 'self' https://api.web3forms.com;", "connect-src 'self' https://api.web3forms.com https://mosaicnews.co.za;")
-    .replace(/\/app\.js\?v=[^\"]+/, '/app.js?v=inventory-f91wb-20261209')
+    .replace(/\/app\.js\?v=[^\"]+/, '/app.js?v=inventory-casio-sold-20261209')
     .replace(/\/style\.css\?v=[^\"]+/, '/style.css?v=transparent-footer-20261209') : shell;
   const html = pageShell.replace('<!-- page metadata -->', () => metadata)
     .replace('<!-- page content -->', () => body);

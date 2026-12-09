@@ -99,7 +99,7 @@ const watches = [
     name: 'Casio MTP-B190D-1B',
     reference: 'MTP-B190D-1BVDF',
     era: 'Modern',
-    sold: false,
+    sold: true,
     condition: 'New',
     price: 2999,
     note: 'A rectangular Casio Classic with a black Roman numeral dial, a stainless steel case and a matching bracelet.',
