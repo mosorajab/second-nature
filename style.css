@@ -98,12 +98,11 @@ main { min-height: 65svh; outline: none; }
 .home-art::before {
   content: '';
   z-index: -3;
-  inset: -8%;
+  /* Keep the first paint quiet until the WebGL canvas has drawn a frame. */
   background:
-    linear-gradient(120deg, var(--hero-red), #555555),
-    url('./assets/molten.jpg') center / cover;
-  background-blend-mode: color;
-  animation: liquid-fallback 18s ease-in-out infinite alternate;
+    radial-gradient(ellipse at 62% 42%, #210c14 0%, transparent 65%),
+    radial-gradient(ellipse at 24% 68%, #17171a 0%, transparent 65%),
+    #080709;
 }
 .home-art::after {
   content: '';
@@ -146,7 +145,6 @@ main { min-height: 65svh; outline: none; }
 .collection-arrow { line-height: 1; transition: transform .3s var(--ease); }
 .collection-link:hover .collection-arrow, .collection-link:focus-visible .collection-arrow { transform: translateX(4px); }
 
-@keyframes liquid-fallback { to { transform: translate(4%, -3%) scale(1.16) rotate(5deg); } }
 @keyframes hero-in { from { opacity: 0; } }
 
 .kicker {
