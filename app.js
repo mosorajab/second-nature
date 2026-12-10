@@ -157,7 +157,7 @@ const watches = [
     era: 'Modern',
     sold: false,
     condition: 'New',
-    price: 1299,
+    price: 1399,
     note: 'A slim rectangular Casio with a silver-tone dial, black Roman numerals and a stainless steel bracelet.',
     details: {
       caseSize: '31 × 22 × 7.5 mm (length × width × thickness)',
