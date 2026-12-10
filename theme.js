@@ -26,9 +26,12 @@
     if (!toggle) return;
     applyTheme(root.dataset.theme);
     toggle.hidden = false;
-    toggle.addEventListener('click', () => {
+    toggle.addEventListener('click', event => {
       const next = root.dataset.theme === 'light' ? 'dark' : 'light';
       applyTheme(next);
+      if (event.detail > 0 && (event.pointerType === 'touch' || matchMedia('(hover: none)').matches)) {
+        toggle.blur();
+      }
       try { localStorage.setItem(storageKey, next); } catch {}
     });
     window.addEventListener('storage', event => {

@@ -924,7 +924,9 @@ header nav a[href="/horology-news/"] { white-space: nowrap; }
   border: 0;
   border-radius: 50%;
 }
-.theme-toggle:hover { background: var(--active-surface); }
+@media (hover: hover) and (pointer: fine) {
+  .theme-toggle:hover { background: var(--active-surface); }
+}
 .theme-toggle svg { width: 19px; height: 19px; }
 .theme-toggle .theme-moon,
 :root[data-theme="light"] .theme-toggle .theme-sun { display: none; }
