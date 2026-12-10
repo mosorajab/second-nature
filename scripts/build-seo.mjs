@@ -127,9 +127,9 @@ for (const page of pages) {
       .replace(/\/app\.js\?v=[^"]+/, '/app.js?v=editorial-watch-actions-20261210') : storyShell;
   const sharedActionsShell = purchaseShell
     .replace(/\/style\.css\?v=[^"]+/, '/style.css?v=editorial-checkout-saved-20261210')
-    .replace(/\/app\.js\?v=[^"]+/, '/app.js?v=inventory-nigma-price-20261210');
+    .replace(/\/app\.js\?v=[^"]+/, '/app.js?v=inventory-casio-v007d-price-20261210');
   const inventoryShell = ['/collection/', '/archive/', '/watch/omega-swatch-moonswatch-mission-to-the-sun-so33j100/'].includes(page.path)
-    ? sharedActionsShell.replace(/\/app\.js\?v=[^"]+/, '/app.js?v=inventory-moonswatch-sun-20261210') : sharedActionsShell;
+    ? sharedActionsShell.replace(/\/app\.js\?v=[^"]+/, '/app.js?v=inventory-casio-v007d-price-20261210') : sharedActionsShell;
   const html = inventoryShell.replace('<!-- page metadata -->', () => metadata)
     .replace('<!-- page content -->', () => body);
   const directory = new URL('.' + page.path, root);
