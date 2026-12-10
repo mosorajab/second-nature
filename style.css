@@ -801,15 +801,18 @@ header nav a[href="/horology-news/"] { white-space: nowrap; }
   padding-top: clamp(18px, 2vw, 28px);
 }
 
-/* Editorial purchase actions — individual watch pages only. */
+/* Consistent editorial purchase actions. */
 .detail-copy .watch-actions { gap: 6px; }
-.detail-copy .watch-actions-main {
+.detail-copy .watch-actions-main,
+#saved .saved-watch .watch-actions-main {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
   gap: 4px;
   align-items: stretch;
 }
-.detail-copy .watch-actions-main .purchase-button {
+.detail-copy .watch-actions-main .purchase-button,
+.watch-request .form .purchase-button,
+#saved .saved-watch .purchase-button {
   position: relative;
   width: 100%;
   min-height: 52px;
@@ -819,16 +822,22 @@ header nav a[href="/horology-news/"] { white-space: nowrap; }
   color: #fff;
   font-weight: 500;
 }
-.detail-copy .watch-actions-main .purchase-button:hover {
+.detail-copy .watch-actions-main .purchase-button:hover,
+.watch-request .form .purchase-button:hover:not(:disabled),
+#saved .saved-watch .purchase-button:hover {
   background: #922b40;
   border-color: #922b40;
   color: #fff;
 }
-.detail-copy .purchase-arrow {
+.detail-copy .purchase-arrow,
+.watch-request .purchase-arrow,
+#saved .purchase-arrow {
   position: absolute;
   right: 17px;
 }
-.detail-copy .watch-whatsapp-link {
+.detail-copy .watch-whatsapp-link,
+.watch-request .watch-whatsapp-link,
+#saved .watch-whatsapp-link {
   display: flex;
   justify-content: center;
   align-items: center;
@@ -841,11 +850,34 @@ header nav a[href="/horology-news/"] { white-space: nowrap; }
   text-underline-offset: 4px;
 }
 .detail-copy .watch-whatsapp-link svg,
+.watch-request .watch-whatsapp-link svg,
+#saved .watch-whatsapp-link svg,
 .detail-copy .watch-actions-secondary svg { flex-shrink: 0; }
-.detail-copy .watch-whatsapp-link:hover {
+.detail-copy .watch-whatsapp-link:hover,
+.watch-request .watch-whatsapp-link:hover,
+#saved .watch-whatsapp-link:hover {
   color: var(--ink);
   text-decoration: underline;
 }
 .detail-copy .watch-actions-secondary { border-top: 1px solid var(--line); padding-top: 4px; }
 .detail-copy .watch-actions-secondary .watch-action-link { gap: 7px; }
 .detail-copy .watch-actions-secondary [aria-pressed="true"] svg { fill: currentColor; }
+
+/* Checkout and saved-watch controls. */
+.watch-request .request-whatsapp { margin-top: 4px; }
+.watch-request .form .purchase-button:disabled { cursor: wait; }
+#saved .saved-watch { grid-template-columns: minmax(0, 1fr); align-items: stretch; gap: 12px; }
+#saved .saved-watch-heading { gap: 12px; align-items: center; }
+#saved .saved-watch-heading > div { min-width: 0; }
+#saved .saved-watch-heading .text-link { overflow-wrap: anywhere; }
+#saved .saved-watch .purchase-button { font-size: 14px; padding-inline: 40px; }
+#saved .saved-watch .watch-action-link { flex-shrink: 0; padding-inline: 8px; font-size: 13px; }
+#drawer #close {
+  min-height: 44px;
+  padding: 8px 16px;
+  border: 1px solid var(--control-line);
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+}
+#drawer #close:hover { border-color: var(--ink); }

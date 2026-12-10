@@ -893,7 +893,7 @@ function whatsappOrderLink(watch) {
 }
 
 function whatsappBuyButton(watch) {
-  return `<a class="btn watch-outline" href="${whatsappOrderLink(watch)}">Buy on WhatsApp</a>`;
+  return `<a class="watch-whatsapp-link" href="${whatsappOrderLink(watch)}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20.5 11.7a8.5 8.5 0 0 1-12.7 7.4L3.5 20.5l1.4-4.2A8.5 8.5 0 1 1 20.5 11.7Z"/><path d="M9 8.4c.3-.4.8-.4 1 .1l.8 1.6c.1.3-.2.7-.6 1 .6 1.2 1.4 2 2.7 2.6.3-.4.7-.8 1-.7l1.6.8c.4.2.5.6.2 1-.5.7-1.2 1-2.1.8-3.1-.7-5.2-2.8-5.8-5.8-.1-.6.3-1.2 1.2-1.4Z"/></svg><span>Prefer to order via WhatsApp?</span></a>`;
 }
 
 function watchIntentLink(watch, intent) {
@@ -996,7 +996,7 @@ function services(id) {
         <label>Phone number<input type="tel" name="phone" autocomplete="tel" maxlength="30" required></label>
         <label data-request-message>${watch ? 'Your message' : 'About the watch'}<textarea name="message" maxlength="4000" required></textarea></label>
         <p class="preview-note">Your details are sent to Second Nature by email through Web3Forms.</p>
-        <button class="btn${watch ? ' purchase-button' : ''}" type="submit">Send enquiry</button>
+        ${watch ? `<button class="btn purchase-button" type="submit"><span data-submit-label>Send enquiry</span><svg class="purchase-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></button>` : '<button class="btn" type="submit">Send enquiry</button>'}
         </fieldset>
         ${watch ? `<div class="request-whatsapp" data-request-whatsapp hidden>${whatsappBuyButton(watch)}</div>` : ''}
         <p id="status" role="status"></p>
@@ -1014,7 +1014,8 @@ function updateWatchIntent(form) {
   form.querySelector('[data-request-message]').hidden = buying;
   form.elements.message.disabled = buying;
   form.elements.message.required = !buying;
-  details.querySelector('button').textContent = buying ? 'Send purchase request' : 'Send enquiry';
+  const submit = details.querySelector('button[type="submit"]');
+  (submit.querySelector('[data-submit-label]') || submit).textContent = buying ? 'Send purchase request' : 'Send enquiry';
 }
 
 document.addEventListener('change', event => {
@@ -1178,7 +1179,7 @@ function refreshSaved() {
           <button type="button" class="watch-action-link" data-save="${id}" aria-label="Remove ${watch.name} from saved">Remove</button>
         </div>
         ${watch.sold ? '' : `<div class="watch-actions-main">
-          <a class="btn purchase-button" href="${watchIntentLink(watch, 'buy')}">Buy</a>
+          <a class="btn purchase-button" href="${watchIntentLink(watch, 'buy')}"><span>Buy this watch</span><svg class="purchase-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
           ${whatsappBuyButton(watch)}
         </div>`}
       </div>`;
