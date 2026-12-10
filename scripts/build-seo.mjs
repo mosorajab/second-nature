@@ -119,7 +119,10 @@ for (const page of pages) {
   const storyShell = page.path === '/' ? displayShell
     .replace(/\/style\.css\?v=[^"]+/, '/style.css?v=home-section-spacing-20261210')
     .replace(/\/app\.js\?v=[^"]+/, '/app.js?v=our-story-20261210') : displayShell;
-  const html = storyShell.replace('<!-- page metadata -->', () => metadata)
+  const purchaseShell = route === 'watch' && watches.some(watch => watch.id === id && !watch.sold)
+    ? storyShell.replace(/\/style\.css\?v=[^"]+/, '/style.css?v=editorial-watch-actions-20261210')
+      .replace(/\/app\.js\?v=[^"]+/, '/app.js?v=editorial-watch-actions-20261210') : storyShell;
+  const html = purchaseShell.replace('<!-- page metadata -->', () => metadata)
     .replace('<!-- page content -->', () => body);
   const directory = new URL('.' + page.path, root);
   await mkdir(directory, { recursive: true });

@@ -800,3 +800,52 @@ header nav a[href="/horology-news/"] { white-space: nowrap; }
 .home-page .home-story {
   padding-top: clamp(18px, 2vw, 28px);
 }
+
+/* Editorial purchase actions — individual watch pages only. */
+.detail-copy .watch-actions { gap: 6px; }
+.detail-copy .watch-actions-main {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 4px;
+  align-items: stretch;
+}
+.detail-copy .watch-actions-main .purchase-button {
+  position: relative;
+  width: 100%;
+  min-height: 52px;
+  padding: 12px 44px;
+  border-color: #761d30;
+  background: #761d30;
+  color: #fff;
+  font-weight: 500;
+}
+.detail-copy .watch-actions-main .purchase-button:hover {
+  background: #922b40;
+  border-color: #922b40;
+  color: #fff;
+}
+.detail-copy .purchase-arrow {
+  position: absolute;
+  right: 17px;
+}
+.detail-copy .watch-whatsapp-link {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 8px 0;
+  color: #d4cdd0;
+  font-size: 14px;
+  text-align: center;
+  text-underline-offset: 4px;
+}
+.detail-copy .watch-whatsapp-link svg,
+.detail-copy .watch-actions-secondary svg { flex-shrink: 0; }
+.detail-copy .watch-whatsapp-link:hover {
+  color: var(--ink);
+  text-decoration: underline;
+}
+.detail-copy .watch-actions-secondary { border-top: 1px solid var(--line); padding-top: 4px; }
+.detail-copy .watch-actions-secondary .watch-action-link { gap: 7px; }
+.detail-copy .watch-actions-secondary [aria-pressed="true"] svg { fill: currentColor; }
