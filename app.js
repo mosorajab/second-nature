@@ -995,7 +995,7 @@ function services(id) {
         <label>Email address<input type="email" name="email" autocomplete="email" maxlength="200" required></label>
         <label>Phone number<input type="tel" name="phone" autocomplete="tel" maxlength="30" required></label>
         <label data-request-message>${watch ? 'Your message' : 'About the watch'}<textarea name="message" maxlength="4000" required></textarea></label>
-        <p class="preview-note">Your details are sent to Second Nature by email through Web3Forms.</p>
+        <p class="preview-note">Your details will be sent to Second Nature by email.</p>
         ${watch ? `<button class="btn purchase-button" type="submit"><span data-submit-label>Send enquiry</span><svg class="purchase-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></button>` : '<button class="btn" type="submit">Send enquiry</button>'}
         </fieldset>
         ${watch ? `<div class="request-whatsapp" data-request-whatsapp hidden>${whatsappBuyButton(watch)}</div>` : ''}
