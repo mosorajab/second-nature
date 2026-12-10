@@ -1,5 +1,34 @@
 const watches = [
   {
+    "id": "omega-swatch-moonswatch-mission-to-the-sun-so33j100",
+    "name": "Omega × Swatch MoonSwatch Mission to the Sun",
+    "reference": "SO33J100",
+    "era": "Modern",
+    "sold": true,
+    "price": 6000,
+    "condition": "Not recorded",
+    "note": "From the original 2022 Omega × Swatch MoonSwatch collection, this yellow Bioceramic chronograph features a golden sunbrushed dial, white subdials and orange chronograph accents. Catalogue images from Swatch.",
+    "details": {
+      "year": "2022 model (exact production year not recorded)",
+      "caseSize": "42 mm diameter × 13.25 mm thick; 47.3 mm lug to lug",
+      "caseMaterial": "Yellow Swatch Bioceramic",
+      "movement": "Quartz chronograph",
+      "strapMaterial": "White VELCRO® strap",
+      "waterResistance": "3 bar (manufacturer rating; current resistance not verified)",
+      "included": "Not recorded"
+    },
+    "photos": [
+      [
+        "https://static.swatch.com/images/product/SO33J100/sa200/SO33J100_sa200_er006.png",
+        "Official Swatch catalogue front view of Mission to the Sun"
+      ],
+      [
+        "https://static.swatch.com/images/product/SO33J100/li3/SO33J100_li3_ec001.jpg",
+        "Official Swatch catalogue image of Mission to the Sun on yellow sand"
+      ]
+    ]
+  },
+  {
     "id": "casio-f91wb-1a",
     "name": "Casio F-91WB-1A",
     "reference": "F-91WB-1A",
@@ -291,7 +320,8 @@ const watchPrice = watch => 'R' + watch.price.toLocaleString('en-GB', {
   maximumFractionDigits: 2,
 });
 const status = watch => (watch.era || 'Vintage') + (watch.sold ? ' · Sold' : '');
-const photo = ([file, alt], priority = false) => `<img src="/assets/${file}" alt="${alt}" ${priority ? 'fetchpriority="high"' : 'loading="lazy" decoding="async"'}>`;
+const watchPhotoUrl = file => file.startsWith('https://static.swatch.com/images/product/SO33J100/') ? file : '/assets/' + file;
+const photo = ([file, alt], priority = false) => `<img src="${watchPhotoUrl(file)}" alt="${alt}" ${priority ? 'fetchpriority="high"' : 'loading="lazy" decoding="async"'}>`;
 function watchDisplay(watch, frame, {priority = false, drift = false} = {}) {
   const thumbnail = frame === 'card-image' && watch.thumbnail;
   return `<div class="${frame} watch-photo" data-display="${watch.id}"${watch.studioCover === false && !thumbnail ? ' data-original' : ''}${drift ? ' data-drift' : ''}>
@@ -1216,7 +1246,7 @@ main.addEventListener('click', event => {
   const display = main.querySelector('.product-photo-current');
   display.toggleAttribute('data-original', watch.studioCover === false || photoIndex !== 0);
   const image = display.querySelector('img');
-  image.src = '/assets/' + file;
+  image.src = watchPhotoUrl(file);
   image.alt = alt;
   for (const option of main.querySelectorAll('[data-photo]')) {
     option.setAttribute('aria-pressed', String(option === button));
