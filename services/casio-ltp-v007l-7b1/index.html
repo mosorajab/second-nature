@@ -3,16 +3,17 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' https:; connect-src 'self' https://api.web3forms.com; form-action https://api.web3forms.com; base-uri 'none'; object-src 'none'; upgrade-insecure-requests">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://www.googletagmanager.com; style-src 'self'; font-src 'self'; img-src 'self' https:; connect-src 'self' https://api.web3forms.com https://www.googletagmanager.com https://*.google-analytics.com https://*.google.com; form-action https://api.web3forms.com; base-uri 'none'; object-src 'none'; upgrade-insecure-requests">
   <meta name="referrer" content="strict-origin">
   <title>Casio LTP-V007L-7B1 (Sold) | Second Nature</title>
   <meta name="robots" content="noindex">
   <meta name="theme-color" content="#000000">
   <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg?v=1">
   <script src="/theme.js?v=3"></script>
-  <link rel="stylesheet" href="/style.css?v=near-white-20261210">
+  <link rel="stylesheet" href="/style.css?v=analytics-preferences-20261210">
   <script defer src="/motion.js?v=near-white-20261210"></script>
-  <script defer src="/app.js?v=inventory-casio-v007d-price-20261210"></script>
+  <script defer src="/app.js?v=analytics-events-20261210"></script>
+  <script defer src="/analytics.js?v=1"></script>
 </head>
 <body id="top">
   <a class="skip" href="#main">Skip to content</a>
@@ -110,10 +111,19 @@
       </div>
       <div class="footer-base">
         <span>© Second Nature</span>
+        <button type="button" class="analytics-settings" hidden>Analytics preferences</button>
         <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
       </div>
     </div>
   </footer>
+  <aside class="analytics-preferences" aria-labelledby="analytics-title" hidden>
+    <h2 id="analytics-title">Analytics preferences</h2>
+    <p>Allow Google Analytics to help us understand visits and interactions with our site. You can change your choice in the footer. <a href="https://policies.google.com/technologies/partner-sites">How Google uses this data</a>.</p>
+    <div class="actions">
+      <button class="btn" type="button" data-analytics-choice="decline">Decline analytics</button>
+      <button class="btn" type="button" data-analytics-choice="allow">Allow analytics</button>
+    </div>
+  </aside>
   <dialog id="drawer" aria-labelledby="saved-title">
     <button id="close">Close</button>
     <h2 id="saved-title">Saved watches</h2>

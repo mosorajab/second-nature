@@ -111,7 +111,7 @@ for (const page of pages) {
   ].filter(Boolean).join('\n  ');
   const body = renderPage(route, id);
   const pageShell = (route === 'horology-news' || page.path === '/') ? shell
-    .replace("connect-src 'self' https://api.web3forms.com;", "connect-src 'self' https://api.web3forms.com https://mosaicnews.co.za;") : shell;
+    .replace("connect-src 'self' https://api.web3forms.com ", "connect-src 'self' https://api.web3forms.com https://mosaicnews.co.za ") : shell;
   const initialShell = page.path === '/' ? pageShell.replace('<body id="top">', '<body id="top" class="home-page">') : pageShell;
   const html = initialShell.replace('<!-- page metadata -->', () => metadata)
     .replace('<!-- page content -->', () => body);

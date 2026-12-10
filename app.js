@@ -1089,6 +1089,9 @@ document.addEventListener('submit', async event => {
     });
     const response = await result.json();
     if (!result.ok || response.success !== true) throw new Error('Email delivery was not accepted');
+    document.dispatchEvent(new CustomEvent('sn-request-accepted', {
+      detail: { watchRequest, intent: buying ? 'buy' : watchRequest ? 'enquire' : intent === 'Consign a watch' ? 'consignment' : 'sourcing' },
+    }));
     form.reset();
     if (watchRequest) {
       form.elements.service.value = intent;
