@@ -968,20 +968,21 @@ function detail(watch) {
         <p class="kicker">${status(watch)}</p>
         <h1 class="page">${watch.name}</h1>
         <p><strong>${watchPrice(watch)}</strong></p>
-        ${watch.reference ? `<p>Ref. ${watch.reference}</p>` : ''}
-        ${watch.note ? `<p>${watch.note}</p>` : ''}
-        ${watchSpecifications(watch)}
-        ${watch.sold ? '<a class="text-link" href="/archive/">View sold archive</a>' : `
+        ${watch.sold ? '' : `
           <div class="actions watch-actions">
             <div class="watch-actions-main">
               <a class="btn purchase-button" href="${watchIntentLink(watch, 'buy')}"><span>Buy this watch</span><svg class="purchase-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
               <a class="watch-whatsapp-link" href="${whatsappOrderLink(watch)}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20.5 11.7a8.5 8.5 0 0 1-12.7 7.4L3.5 20.5l1.4-4.2A8.5 8.5 0 1 1 20.5 11.7Z"/><path d="M9 8.4c.3-.4.8-.4 1 .1l.8 1.6c.1.3-.2.7-.6 1 .6 1.2 1.4 2 2.7 2.6.3-.4.7-.8 1-.7l1.6.8c.4.2.5.6.2 1-.5.7-1.2 1-2.1.8-3.1-.7-5.2-2.8-5.8-5.8-.1-.6.3-1.2 1.2-1.4Z"/></svg><span>Prefer to order via WhatsApp?</span></a>
             </div>
+            <p class="shipping-note">Nationwide shipping to door or locker</p>
             <div class="watch-actions-secondary">
               <button type="button" class="watch-action-link" data-save="${watch.id}" aria-pressed="false"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 4h12v16l-6-4-6 4z"/></svg><span data-save-label>Save watch</span></button>
             </div>
-          </div>
-          <p class="shipping-note">Nationwide shipping to door or locker</p>`}
+          </div>`}
+        ${watch.reference ? `<p>Ref. ${watch.reference}</p>` : ''}
+        ${watch.note ? `<p>${watch.note}</p>` : ''}
+        ${watchSpecifications(watch)}
+        ${watch.sold ? '<a class="text-link" href="/archive/">View sold archive</a>' : ''}
       </div>
     </article>`;
 }

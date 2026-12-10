@@ -558,7 +558,7 @@ header nav a[href="/horology-news/"] { white-space: nowrap; }
 }
 .collection-more { margin-top: 24px; }
 
-.detail-copy .actions:has(+ .shipping-note) { margin-bottom: 8px; }
+.detail-copy .watch-actions > .shipping-note { margin: 0 0 8px; }
 .shipping-note { color: var(--muted); font-size: 13px; }
 
 @media (min-width: 960px) {

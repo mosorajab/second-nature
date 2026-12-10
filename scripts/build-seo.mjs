@@ -122,11 +122,11 @@ for (const page of pages) {
   const storyShell = page.path === '/' ? displayShell
     .replace(/\/style\.css\?v=[^"]+/, '/style.css?v=home-section-spacing-20261210')
     .replace(/\/app\.js\?v=[^"]+/, '/app.js?v=our-story-20261210') : displayShell;
-  const purchaseShell = route === 'watch' && watches.some(watch => watch.id === id && !watch.sold)
-    ? storyShell.replace(/\/style\.css\?v=[^"]+/, '/style.css?v=editorial-watch-actions-20261210')
-      .replace(/\/app\.js\?v=[^"]+/, '/app.js?v=editorial-watch-actions-20261210') : storyShell;
-  const sharedActionsShell = purchaseShell
-    .replace(/\/style\.css\?v=[^"]+/, '/style.css?v=editorial-checkout-saved-20261210')
+  const isAvailableWatch = route === 'watch' && watches.some(watch => watch.id === id && !watch.sold);
+  const sharedActionsShell = storyShell
+    .replace(/\/style\.css\?v=[^"]+/, isAvailableWatch
+      ? '/style.css?v=watch-purchase-placement-20261210'
+      : '/style.css?v=editorial-checkout-saved-20261210')
     .replace(/\/app\.js\?v=[^"]+/, '/app.js?v=inventory-casio-v007d-price-20261210');
   const inventoryShell = ['/collection/', '/archive/', '/watch/omega-swatch-moonswatch-mission-to-the-sun-so33j100/'].includes(page.path)
     ? sharedActionsShell.replace(/\/app\.js\?v=[^"]+/, '/app.js?v=inventory-casio-v007d-price-20261210') : sharedActionsShell;
