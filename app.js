@@ -63,7 +63,7 @@ const watches = [
     reference: 'GW717',
     era: 'Modern',
     sold: false,
-    price: 1299,
+    price: 1399,
     condition: 7.5,
     note: 'A white Swatch with an exposed day and date display and a red seconds hand. Includes the original box. Images show the catalogue model.',
     details: {
