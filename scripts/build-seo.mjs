@@ -117,7 +117,7 @@ for (const page of pages) {
   const displayShell = ['/', '/collection/', '/available/', '/watch/swatch-london-1948/'].includes(page.path)
     ? initialShell.replace(/\/app\.js\?v=[^"]+/, '/app.js?v=swatch-london-cutout-20261210') : initialShell;
   const storyShell = page.path === '/' ? displayShell
-    .replace(/\/style\.css\?v=[^"]+/, '/style.css?v=home-heading-type-20261210')
+    .replace(/\/style\.css\?v=[^"]+/, '/style.css?v=home-section-spacing-20261210')
     .replace(/\/app\.js\?v=[^"]+/, '/app.js?v=our-story-20261210') : displayShell;
   const html = storyShell.replace('<!-- page metadata -->', () => metadata)
     .replace('<!-- page content -->', () => body);
