@@ -7,10 +7,11 @@
 
 :root {
   color-scheme: dark;
-  --black: #000;
+  --page: #000;
   --hero-red: #630d24;
   --ink: #f4f4f4;
   --muted: #a3a3a3;
+  --secondary-ink: #d4cdd0;
   --line: #303030;
   --control-line: #767676;
   --active-surface: #1a1a1a;
@@ -19,7 +20,7 @@
   --ease: cubic-bezier(.19, 1, .22, 1);
   font: 400 16px/1.55 Inter, "Helvetica Neue", Arial, sans-serif;
   color: var(--ink);
-  background: var(--black);
+  background: var(--page);
 }
 
 * { box-sizing: border-box; }
@@ -30,7 +31,7 @@ button, summary { cursor: pointer; }
 button { background: transparent; }
 button:disabled { opacity: .6; cursor: wait; }
 :focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
-.skip { position: fixed; left: 12px; top: -8em; z-index: 9; padding: 8px 12px; background: var(--black); color: var(--ink); }
+.skip { position: fixed; left: 12px; top: -8em; z-index: 9; padding: 8px 12px; background: var(--page); color: var(--ink); }
 .skip:focus { top: 8px; }
 
 header {
@@ -38,7 +39,7 @@ header {
   top: 0;
   z-index: 5;
   color: white;
-  background: var(--black);
+  background: var(--page);
   border-bottom: 1px solid #ffffff26;
 }
 .site-navigation {
@@ -410,7 +411,7 @@ h3 { font-weight: 450; line-height: 1.1; letter-spacing: -.055em; }
 .story p:not(.kicker) { font-size: 19px; line-height: 1.65; }
 .form { max-width: 640px; }
 .form label { display: block; margin: 24px 0 16px; }
-.form input, .form textarea, .form select { display: block; width: 100%; border: 1px solid var(--control-line); border-radius: 0; background: var(--black); padding: 12px; margin-top: 6px; }
+.form input, .form textarea, .form select { display: block; width: 100%; border: 1px solid var(--control-line); border-radius: 0; background: var(--page); padding: 12px; margin-top: 6px; }
 .form textarea { min-height: 128px; resize: vertical; }
 .form .btn, .form #status { margin-top: 16px; }
 
@@ -442,7 +443,7 @@ h3 { font-weight: 450; line-height: 1.1; letter-spacing: -.055em; }
   letter-spacing: 0;
 }
 .footer-nav ul { display: grid; gap: 4px; padding: 0; margin: 0; list-style: none; }
-.footer-nav a, .footer-connect > a { font-size: 14px; color: #d4cdd0; }
+.footer-nav a, .footer-connect > a { font-size: 14px; color: var(--secondary-ink); }
 .footer-nav a { display: inline-block; padding-block: 4px; }
 .footer-nav a:hover, .footer-connect > a:hover, .footer-base a:hover {
   color: var(--ink);
@@ -469,7 +470,7 @@ h3 { font-weight: 450; line-height: 1.1; letter-spacing: -.055em; }
   font-size: 13px;
 }
 .footer-base a { display: inline-flex; align-items: center; min-height: 36px; gap: 8px; }
-dialog { width: min(480px, 94vw); max-height: 85svh; overflow: auto; border: 1px solid var(--control-line); padding: 24px; background: var(--black); color: var(--ink); }
+dialog { width: min(480px, 94vw); max-height: 85svh; overflow: auto; border: 1px solid var(--control-line); padding: 24px; background: var(--page); color: var(--ink); }
 dialog::backdrop { background: #0009; }
 dialog h2 { font-size: 36px; clear: both; padding-block: 20px; }
 dialog button { padding: 7px 16px; }
@@ -615,11 +616,11 @@ header nav a[href="/horology-news/"] { white-space: nowrap; }
 }
 .btn.purchase-button {
   background: var(--ink);
-  color: var(--black);
+  color: var(--page);
   border-color: var(--ink);
   font-weight: 650;
 }
-.btn.purchase-button:hover { background: #d5d5d5; border-color: #d5d5d5; color: var(--black); }
+.btn.purchase-button:hover { background: #d5d5d5; border-color: #d5d5d5; color: var(--page); }
 .btn.purchase-button:disabled { opacity: .65; }
 .btn.watch-outline { border-color: var(--control-line); }
 .watch-actions-secondary { gap: 20px; }
@@ -805,7 +806,7 @@ header nav a[href="/horology-news/"] { white-space: nowrap; }
   display: grid;
   gap: 18px;
   max-width: 64ch;
-  color: #d4cdd0;
+  color: var(--secondary-ink);
   font-size: clamp(16px, 1.6vw, 19px);
   line-height: 1.65;
 }
@@ -868,7 +869,7 @@ header nav a[href="/horology-news/"] { white-space: nowrap; }
   gap: 8px;
   min-height: 44px;
   padding: 8px 0;
-  color: #d4cdd0;
+  color: var(--secondary-ink);
   font-size: 14px;
   text-align: center;
   text-underline-offset: 4px;
@@ -905,3 +906,81 @@ header nav a[href="/horology-news/"] { white-space: nowrap; }
   font-weight: 500;
 }
 #drawer #close:hover { border-color: var(--ink); }
+
+.header-actions {
+  grid-column: 3;
+  grid-row: 1;
+  justify-self: end;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+.theme-toggle:not([hidden]) {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+}
+.theme-toggle:hover { background: var(--active-surface); }
+.theme-toggle svg { width: 19px; height: 19px; }
+.theme-toggle .theme-moon,
+:root[data-theme="light"] .theme-toggle .theme-sun { display: none; }
+:root[data-theme="light"] .theme-toggle .theme-moon { display: block; }
+@media (max-width: 760px) {
+  .header-actions { grid-column: 2; gap: 3px; }
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
+  --page: #efebe0;
+  --ink: #292922;
+  --muted: #5b514c;
+  --secondary-ink: var(--muted);
+  --line: #bfb5aa;
+  --control-line: #7f7168;
+  --active-surface: #e3d9cd;
+  --light-accent: #84273b;
+}
+:root[data-theme="light"] :is(header, .hero, .hero-copy .kicker, .hero-description, .announcement) {
+  color: var(--ink);
+}
+:root[data-theme="light"] :is(.announcement, header, .footer-base) { border-color: var(--line); }
+:root[data-theme="light"] .home-page header { border-color: transparent; }
+:root[data-theme="light"] .home-page.home-scrolled header { background: var(--page); border-color: var(--line); }
+:root[data-theme="light"] .home-art::before {
+  background:
+    radial-gradient(ellipse at 74% 35%, #e3c8cb, transparent 65%),
+    radial-gradient(ellipse at 24% 70%, #ddd1c0, transparent 65%),
+    var(--page);
+}
+:root[data-theme="light"] .home-art::after {
+  background:
+    linear-gradient(rgb(239 235 224 / calc(.7 * var(--hero-progress, 0))), rgb(239 235 224 / calc(.7 * var(--hero-progress, 0)))),
+    linear-gradient(90deg, #efebe0e6, #efebe01a);
+}
+:root[data-theme="light"] .brand-strip { background: #efebe0eb; border-color: var(--line); }
+:root[data-theme="light"] .brand-logo--swatch { filter: none; }
+:root[data-theme="light"] :is(.brand-logo--seiko, .brand-logo--hamilton, .brand-logo--oris, .brand-logo--casio, .brand-logo--omega) {
+  filter: brightness(0);
+}
+
+:root[data-theme="light"] .watch-photo {
+  background: radial-gradient(ellipse at 50% 38%, #a08b89, #6c565a 85%);
+}
+:root[data-theme="light"] .watch-photo-image { filter: drop-shadow(3px 7px 7px #24161d79); }
+:root[data-theme="light"] .watch-photo[data-original] .watch-photo-image { filter: none; }
+:root[data-theme="light"] .card-caption .sold-label,
+:root[data-theme="light"] .news-card a:hover :is(h2, h3) { color: var(--light-accent); }
+:root[data-theme="light"] :is(.footer-nav a, .footer-connect > a, .home-story-copy, .payment-note p, .watch-whatsapp-link, .bag span) {
+  color: var(--muted);
+}
+:root[data-theme="light"] :is(.payment-note, .news-reader .news-image img, .news-photo-grid img) { background: var(--active-surface); }
+:root[data-theme="light"] :is(.btn:not(.purchase-button), .secondary, dialog button):hover,
+:root[data-theme="light"] .tabs [aria-pressed="true"] { color: var(--ink); }
+:root[data-theme="light"] .btn.purchase-button:hover { color: #fff; background: #922b40; border-color: #922b40; }
+@media (max-width: 760px) {
+  :root[data-theme="light"] header .bag { border-color: var(--control-line); }
+}

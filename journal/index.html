@@ -9,8 +9,9 @@
   <meta name="robots" content="noindex">
   <meta name="theme-color" content="#000000">
   <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg?v=1">
-  <link rel="stylesheet" href="/style.css?v=editorial-checkout-saved-20261210">
-  <script defer src="/motion.js?v=sticky-navigation"></script>
+  <script src="/theme.js?v=1"></script>
+  <link rel="stylesheet" href="/style.css?v=light-mode-20261210">
+  <script defer src="/motion.js?v=light-mode-20261210"></script>
   <script defer src="/app.js?v=inventory-casio-v007d-price-20261210"></script>
 </head>
 <body id="top">
@@ -33,7 +34,18 @@
       <nav aria-label="Main">
         <a href="/collection/">collection</a><a href="/available/">available</a><a href="/archive/">archive</a><a href="/horology-news/">horology news</a>
       </nav>
-      <button class="bag" id="bag" aria-label="Open saved watches">saved <span id="count">0</span></button>
+      <div class="header-actions">
+        <button class="bag" id="bag" aria-label="Open saved watches">saved <span id="count">0</span></button>
+        <button class="theme-toggle" type="button" aria-label="Switch to light mode" hidden>
+          <svg class="theme-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" aria-hidden="true" focusable="false">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2.5v2m0 15v2M2.5 12h2m15 0h2M5.28 5.28l1.42 1.42m10.6 10.6 1.42 1.42m0-13.44L17.3 6.7M6.7 17.3l-1.42 1.42"/>
+          </svg>
+          <svg class="theme-moon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+            <path d="M20.9 14.2A8.98 8.98 0 0 1 9.8 3.1a9.05 9.05 0 1 0 11.1 11.1Z"/>
+          </svg>
+        </button>
+      </div>
     </div>
   </header>
   <svg width="0" height="0" aria-hidden="true" class="photo-definitions">

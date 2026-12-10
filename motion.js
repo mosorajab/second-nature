@@ -8,7 +8,7 @@ function liquidRenderer(canvas) {
     [gl.FRAGMENT_SHADER, `
       precision mediump float;
       uniform vec2 size;
-      uniform float time, scroll;
+      uniform float time, scroll, lightMode;
       void main(){
         vec2 uv = gl_FragCoord.xy / size;
         vec2 p = (uv - .5) * vec2(size.x / size.y, 1.);
@@ -32,7 +32,12 @@ function liquidRenderer(canvas) {
         float vignette = 1.-.58*smoothstep(.24,1.,length((uv-.5)*1.55));
         float halo = exp(-abs(r-.29)*19.)*.08;
         float grain = fract(sin(dot(gl_FragCoord.xy, vec2(12.9898,78.233)))*43758.5453)*.017;
-        gl_FragColor = vec4((vec3(.017,.017,.019) + hue*(gloss + halo))*vignette + grain, 1.);
+        vec3 dark = (vec3(.017,.017,.019) + hue*(gloss + halo))*vignette + grain;
+        vec3 paper = vec3(.937,.922,.878);
+        vec3 print = mix(vec3(.50,.26,.32), vec3(.48,.45,.43), blend);
+        float impression = min(.42, (ridge*.38 + silk*.16 + halo) * vignette);
+        vec3 light = mix(paper, print, impression) - grain*.26;
+        gl_FragColor = vec4(mix(dark, light, lightMode), 1.);
       }`]
   ];
   for (const [type, source] of sources) {
@@ -55,6 +60,7 @@ function liquidRenderer(canvas) {
   const size = gl.getUniformLocation(program, 'size');
   const time = gl.getUniformLocation(program, 'time');
   const scroll = gl.getUniformLocation(program, 'scroll');
+  const lightMode = gl.getUniformLocation(program, 'lightMode');
   return {
     draw(seconds, progress) {
       const displayWidth = canvas.clientWidth;
@@ -70,6 +76,7 @@ function liquidRenderer(canvas) {
       gl.uniform2f(size, width, height);
       gl.uniform1f(time, seconds);
       gl.uniform1f(scroll, progress);
+      gl.uniform1f(lightMode, document.documentElement.dataset.theme === 'light' ? 1 : 0);
       gl.drawArrays(gl.TRIANGLES, 0, 3);
       canvas.classList.add('rendered');
     },
@@ -147,6 +154,7 @@ window.setupHomeMotion = main => {
   window.addEventListener('scroll', schedule, options);
   window.addEventListener('resize', schedule, options);
   document.addEventListener('visibilitychange', schedule, options);
+  document.addEventListener('sn-theme-change', schedule, options);
   preference.addEventListener('change', schedule, options);
   canvas.addEventListener('webglcontextlost', event => {
     event.preventDefault();

@@ -111,26 +111,9 @@ for (const page of pages) {
   ].filter(Boolean).join('\n  ');
   const body = renderPage(route, id);
   const pageShell = (route === 'horology-news' || page.path === '/') ? shell
-    .replace("connect-src 'self' https://api.web3forms.com;", "connect-src 'self' https://api.web3forms.com https://mosaicnews.co.za;")
-    .replace(/\/app\.js\?v=[^\"]+/, '/app.js?v=inventory-ltp-v007l-sold-20261210')
-    .replace(/\/style\.css\?v=[^\"]+/, '/style.css?v=transparent-footer-20261209') : shell;
-  const initialShell = page.path === '/' ? pageShell
-    .replace('<body id="top">', '<body id="top" class="home-page">')
-    .replace(/\/style\.css\?v=[^"]+/, '/style.css?v=clean-home-load-20261209') : pageShell;
-  const displayShell = ['/', '/collection/', '/available/', '/watch/swatch-london-1948/'].includes(page.path)
-    ? initialShell.replace(/\/app\.js\?v=[^"]+/, '/app.js?v=swatch-london-cutout-20261210') : initialShell;
-  const storyShell = page.path === '/' ? displayShell
-    .replace(/\/style\.css\?v=[^"]+/, '/style.css?v=home-section-spacing-20261210')
-    .replace(/\/app\.js\?v=[^"]+/, '/app.js?v=our-story-20261210') : displayShell;
-  const isAvailableWatch = route === 'watch' && watches.some(watch => watch.id === id && !watch.sold);
-  const sharedActionsShell = storyShell
-    .replace(/\/style\.css\?v=[^"]+/, isAvailableWatch
-      ? '/style.css?v=watch-purchase-placement-20261210'
-      : '/style.css?v=editorial-checkout-saved-20261210')
-    .replace(/\/app\.js\?v=[^"]+/, '/app.js?v=inventory-swatch-gw717-price-20261210');
-  const inventoryShell = ['/collection/', '/archive/', '/watch/omega-swatch-moonswatch-mission-to-the-sun-so33j100/'].includes(page.path)
-    ? sharedActionsShell.replace(/\/app\.js\?v=[^"]+/, '/app.js?v=inventory-swatch-gw717-price-20261210') : sharedActionsShell;
-  const html = inventoryShell.replace('<!-- page metadata -->', () => metadata)
+    .replace("connect-src 'self' https://api.web3forms.com;", "connect-src 'self' https://api.web3forms.com https://mosaicnews.co.za;") : shell;
+  const initialShell = page.path === '/' ? pageShell.replace('<body id="top">', '<body id="top" class="home-page">') : pageShell;
+  const html = initialShell.replace('<!-- page metadata -->', () => metadata)
     .replace('<!-- page content -->', () => body);
   const directory = new URL('.' + page.path, root);
   await mkdir(directory, { recursive: true });
