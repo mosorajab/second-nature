@@ -50,7 +50,7 @@ for (const watch of watches) {
   const description = watch.name + ' ref. ' + watch.reference + '. '
     + (watch.sold ? 'Sold watch from the Second Nature archive.' : 'Available from Second Nature in South Africa for ' + 'R' + watch.price.toFixed(2) + '.')
     + (Number.isFinite(watch.condition) ? ' View photos, specifications and the ' + watch.condition + '/10 condition rating.' : ' View photos and specifications.');
-  const images = watch.photos.map(([file]) => site + '/assets/' + file);
+  const images = watch.photos.map(([file]) => site + '/assets/' + (file === 'swatch-london-1948-display.svg' ? 'swatch-london-1948-cutout.webp' : file));
   const product = {
     '@type': 'Product',
     name: watch.name,
