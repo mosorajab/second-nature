@@ -50,7 +50,7 @@ for (const watch of watches) {
   const description = watch.name + ' ref. ' + watch.reference + '. '
     + (watch.sold ? 'Sold watch from the Second Nature archive.' : 'Available from Second Nature in South Africa for ' + 'R' + watch.price.toFixed(2) + '.')
     + (Number.isFinite(watch.condition) ? ' View photos, specifications and the ' + watch.condition + '/10 condition rating.' : ' View photos and specifications.');
-  const images = watch.photos.map(([file]) => site + '/assets/' + file);
+  const images = watch.photos.map(([file]) => site + '/assets/' + (file === 'swatch-london-1948-display.svg' ? 'swatch-london-1948-cutout.webp' : file));
   const product = {
     '@type': 'Product',
     name: watch.name,
@@ -114,7 +114,9 @@ for (const page of pages) {
   const initialShell = page.path === '/' ? pageShell
     .replace('<body id="top">', '<body id="top" class="home-page">')
     .replace(/\/style\.css\?v=[^"]+/, '/style.css?v=clean-home-load-20261209') : pageShell;
-  const html = initialShell.replace('<!-- page metadata -->', () => metadata)
+  const displayShell = ['/', '/collection/', '/available/', '/watch/swatch-london-1948/'].includes(page.path)
+    ? initialShell.replace(/\/app\.js\?v=[^"]+/, '/app.js?v=swatch-london-cutout-20261210') : initialShell;
+  const html = displayShell.replace('<!-- page metadata -->', () => metadata)
     .replace('<!-- page content -->', () => body);
   const directory = new URL('.' + page.path, root);
   await mkdir(directory, { recursive: true });
