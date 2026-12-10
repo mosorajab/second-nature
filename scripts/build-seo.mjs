@@ -124,7 +124,7 @@ for (const page of pages) {
       .replace(/\/app\.js\?v=[^"]+/, '/app.js?v=editorial-watch-actions-20261210') : storyShell;
   const sharedActionsShell = purchaseShell
     .replace(/\/style\.css\?v=[^"]+/, '/style.css?v=editorial-checkout-saved-20261210')
-    .replace(/\/app\.js\?v=[^"]+/, '/app.js?v=editorial-checkout-saved-20261210');
+    .replace(/\/app\.js\?v=[^"]+/, '/app.js?v=inventory-nigma-price-20261210');
   const html = sharedActionsShell.replace('<!-- page metadata -->', () => metadata)
     .replace('<!-- page content -->', () => body);
   const directory = new URL('.' + page.path, root);
