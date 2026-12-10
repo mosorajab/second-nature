@@ -116,7 +116,10 @@ for (const page of pages) {
     .replace(/\/style\.css\?v=[^"]+/, '/style.css?v=clean-home-load-20261209') : pageShell;
   const displayShell = ['/', '/collection/', '/available/', '/watch/swatch-london-1948/'].includes(page.path)
     ? initialShell.replace(/\/app\.js\?v=[^"]+/, '/app.js?v=swatch-london-cutout-20261210') : initialShell;
-  const html = displayShell.replace('<!-- page metadata -->', () => metadata)
+  const storyShell = page.path === '/' ? displayShell
+    .replace(/\/style\.css\?v=[^"]+/, '/style.css?v=our-story-20261210')
+    .replace(/\/app\.js\?v=[^"]+/, '/app.js?v=our-story-20261210') : displayShell;
+  const html = storyShell.replace('<!-- page metadata -->', () => metadata)
     .replace('<!-- page content -->', () => body);
   const directory = new URL('.' + page.path, root);
   await mkdir(directory, { recursive: true });
