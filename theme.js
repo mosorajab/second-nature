@@ -9,7 +9,7 @@
   function applyTheme(theme) {
     const light = theme === 'light';
     root.dataset.theme = light ? 'light' : 'dark';
-    if (themeColor) themeColor.content = light ? '#efebe0' : '#000000';
+    if (themeColor) themeColor.content = light ? '#faf9f7' : '#000000';
     if (toggle) {
       const label = light ? 'Switch to dark mode' : 'Switch to light mode';
       toggle.setAttribute('aria-label', label);

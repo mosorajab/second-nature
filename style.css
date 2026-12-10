@@ -937,13 +937,14 @@ header nav a[href="/horology-news/"] { white-space: nowrap; }
 
 :root[data-theme="light"] {
   color-scheme: light;
-  --page: #efebe0;
+  --light-page-rgb: 250 249 247;
+  --page: rgb(var(--light-page-rgb));
   --ink: #292922;
   --muted: #5b514c;
   --secondary-ink: var(--muted);
-  --line: #bfb5aa;
+  --line: #c5beba;
   --control-line: #7f7168;
-  --active-surface: #e3d9cd;
+  --active-surface: #eeebe8;
   --light-accent: #84273b;
 }
 :root[data-theme="light"] :is(header, .hero, .hero-copy .kicker, .hero-description, .announcement) {
@@ -954,16 +955,16 @@ header nav a[href="/horology-news/"] { white-space: nowrap; }
 :root[data-theme="light"] .home-page.home-scrolled header { background: var(--page); border-color: var(--line); }
 :root[data-theme="light"] .home-art::before {
   background:
-    radial-gradient(ellipse at 74% 35%, #e3c8cb, transparent 65%),
-    radial-gradient(ellipse at 24% 70%, #ddd1c0, transparent 65%),
+    radial-gradient(ellipse at 74% 35%, #ead5d8, transparent 65%),
+    radial-gradient(ellipse at 24% 70%, #e8e3dd, transparent 65%),
     var(--page);
 }
 :root[data-theme="light"] .home-art::after {
   background:
-    linear-gradient(rgb(239 235 224 / calc(.7 * var(--hero-progress, 0))), rgb(239 235 224 / calc(.7 * var(--hero-progress, 0)))),
-    linear-gradient(90deg, #efebe0e6, #efebe01a);
+    linear-gradient(rgb(var(--light-page-rgb) / calc(.7 * var(--hero-progress, 0))), rgb(var(--light-page-rgb) / calc(.7 * var(--hero-progress, 0)))),
+    linear-gradient(90deg, rgb(var(--light-page-rgb) / 90%), rgb(var(--light-page-rgb) / 10%));
 }
-:root[data-theme="light"] .brand-strip { background: #efebe0eb; border-color: var(--line); }
+:root[data-theme="light"] .brand-strip { background: rgb(var(--light-page-rgb) / 92%); border-color: var(--line); }
 :root[data-theme="light"] .brand-logo--swatch { filter: none; }
 :root[data-theme="light"] :is(.brand-logo--seiko, .brand-logo--hamilton, .brand-logo--oris, .brand-logo--casio, .brand-logo--omega) {
   filter: brightness(0);

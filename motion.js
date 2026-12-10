@@ -33,7 +33,7 @@ function liquidRenderer(canvas) {
         float halo = exp(-abs(r-.29)*19.)*.08;
         float grain = fract(sin(dot(gl_FragCoord.xy, vec2(12.9898,78.233)))*43758.5453)*.017;
         vec3 dark = (vec3(.017,.017,.019) + hue*(gloss + halo))*vignette + grain;
-        vec3 paper = vec3(.937,.922,.878);
+        vec3 paper = vec3(250.,249.,247.) / 255.;
         vec3 print = mix(vec3(.50,.26,.32), vec3(.48,.45,.43), blend);
         float impression = min(.42, (ridge*.38 + silk*.16 + halo) * vignette);
         vec3 light = mix(paper, print, impression) - grain*.26;
