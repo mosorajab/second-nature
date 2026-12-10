@@ -16,7 +16,7 @@ const context = createContext({ window: placeholder, document: {
 const browserStart = '\nstartPage();';
 if (!app.trimEnd().endsWith(browserStart)) throw new Error('Storefront startup call changed');
 runInContext(app.slice(0, app.lastIndexOf(browserStart)), context);
-const { watches, stories, renderPage } = runInContext('({ watches, stories, renderPage })', context);
+const { watches, stories, renderPage, watchPhotoUrl } = runInContext('({ watches, stories, renderPage, watchPhotoUrl })', context);
 
 const organization = {
   '@type': 'Organization',
@@ -50,7 +50,10 @@ for (const watch of watches) {
   const description = watch.name + ' ref. ' + watch.reference + '. '
     + (watch.sold ? 'Sold watch from the Second Nature archive.' : 'Available from Second Nature in South Africa for ' + 'R' + watch.price.toFixed(2) + '.')
     + (Number.isFinite(watch.condition) ? ' View photos, specifications and the ' + watch.condition + '/10 condition rating.' : ' View photos and specifications.');
-  const images = watch.photos.map(([file]) => site + '/assets/' + (file === 'swatch-london-1948-display.svg' ? 'swatch-london-1948-cutout.webp' : file));
+  const images = watch.photos.map(([file]) => {
+    const image = watchPhotoUrl(file === 'swatch-london-1948-display.svg' ? 'swatch-london-1948-cutout.webp' : file);
+    return image.startsWith('https://') ? image : site + image;
+  });
   const product = {
     '@type': 'Product',
     name: watch.name,
@@ -125,7 +128,9 @@ for (const page of pages) {
   const sharedActionsShell = purchaseShell
     .replace(/\/style\.css\?v=[^"]+/, '/style.css?v=editorial-checkout-saved-20261210')
     .replace(/\/app\.js\?v=[^"]+/, '/app.js?v=inventory-nigma-price-20261210');
-  const html = sharedActionsShell.replace('<!-- page metadata -->', () => metadata)
+  const inventoryShell = ['/collection/', '/archive/', '/watch/omega-swatch-moonswatch-mission-to-the-sun-so33j100/'].includes(page.path)
+    ? sharedActionsShell.replace(/\/app\.js\?v=[^"]+/, '/app.js?v=inventory-moonswatch-sun-20261210') : sharedActionsShell;
+  const html = inventoryShell.replace('<!-- page metadata -->', () => metadata)
     .replace('<!-- page content -->', () => body);
   const directory = new URL('.' + page.path, root);
   await mkdir(directory, { recursive: true });
