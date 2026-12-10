@@ -982,5 +982,6 @@ header nav a[href="/horology-news/"] { white-space: nowrap; }
 :root[data-theme="light"] .tabs [aria-pressed="true"] { color: var(--ink); }
 :root[data-theme="light"] .btn.purchase-button:hover { color: #fff; background: #922b40; border-color: #922b40; }
 @media (max-width: 760px) {
-  :root[data-theme="light"] header .bag { border-color: var(--control-line); }
+  :root[data-theme="light"] header .bag { border-color: transparent; }
+  :root[data-theme="light"] header .bag:hover { text-decoration: underline; }
 }
