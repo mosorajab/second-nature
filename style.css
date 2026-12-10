@@ -241,7 +241,12 @@ h3 { font-weight: 450; line-height: 1.1; letter-spacing: -.055em; }
 }
 .edition-heading { margin-bottom: clamp(18px, 2.6vw, 36px); }
 .edition-heading .kicker { margin-bottom: 8px; }
-.edition h2 { font-size: clamp(35.7px, 4.59vw, 64.6px); font-weight: 300; }
+.home-page #edition-title,
+.home-page #news-title,
+.home-page #our-story-title {
+  font-size: clamp(36px, 4vw, 54px);
+  font-weight: 300;
+}
 .watch-gallery {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -500,7 +505,6 @@ dialog button { padding: 7px 16px; }
 .form [data-contact-details] { margin: 0; padding: 0; border: 0; min-width: 0; }
 
 
-.home-page .horology-news .section-heading h2 { font-size: clamp(37.4px, 5.44vw, 74.8px); }
 .horology-news .section-heading { align-items: baseline; margin-bottom: 22px; }
 .news-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 25px 18px; }
 .news-card { min-width: 0; border-bottom: 1px solid var(--line); padding-bottom: 14px; }
@@ -774,7 +778,6 @@ header nav a[href="/horology-news/"] { white-space: nowrap; }
   padding-block: clamp(44px, 6vw, 84px);
 }
 .home-story-heading .kicker { margin-bottom: 12px; }
-.home-story-heading h2 { font-size: clamp(37.4px, 5.44vw, 74.8px); }
 .home-story-copy {
   display: grid;
   gap: 18px;
