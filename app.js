@@ -104,7 +104,7 @@ const watches = [
     name: 'Casio LTP-V007L-7B1',
     reference: 'LTP-V007L-7B1',
     era: 'Modern',
-    sold: false,
+    sold: true,
     condition: 'New',
     price: 899,
     note: 'A slim rectangular Casio with a silver-tone Roman numeral dial and a black leather strap.',
