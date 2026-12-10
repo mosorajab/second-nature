@@ -763,3 +763,27 @@ header nav a[href="/horology-news/"] { white-space: nowrap; }
 .news-article-body figcaption { margin-top: 8px; }
 .news-article-body blockquote { margin: 1.4em 0; padding-left: 16px; border-left: 2px solid var(--line); line-height: 1.7; }
 .news-article-body pre { overflow: auto; white-space: pre-wrap; }
+
+/* Homepage — Our story */
+.home-story {
+  border-top: 1px solid var(--line);
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr);
+  align-items: start;
+  gap: clamp(28px, 6vw, 88px);
+  padding-block: clamp(44px, 6vw, 84px);
+}
+.home-story-heading .kicker { margin-bottom: 12px; }
+.home-story-heading h2 { font-size: clamp(37.4px, 5.44vw, 74.8px); }
+.home-story-copy {
+  display: grid;
+  gap: 18px;
+  max-width: 64ch;
+  color: #d4cdd0;
+  font-size: clamp(16px, 1.6vw, 19px);
+  line-height: 1.65;
+}
+.home-story-copy p:first-child { color: var(--ink); }
+@media (max-width: 760px) {
+  .home-story { grid-template-columns: minmax(0, 1fr); gap: 24px; }
+}

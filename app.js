@@ -361,7 +361,18 @@ function home() {
       </div>
       <div class="collection-more"><a class="collection-link" href="/collection/"><span>View all watches</span> <span class="collection-arrow" aria-hidden="true">→</span></a></div>
     </section>
-    ${watchNews(true)}`;
+    ${watchNews(true)}
+    <section class="wrap home-story" aria-labelledby="our-story-title">
+      <div class="home-story-heading">
+        <p class="kicker">Second Nature</p>
+        <h2 id="our-story-title">Our story</h2>
+      </div>
+      <div class="home-story-copy">
+        <p>Second Nature is an independent watch collector and dealer based in KwaZulu-Natal, South Africa. Our appreciation for horology is backed by over eight years of experience in the watch industry.</p>
+        <p>Every vintage and pre-owned timepiece is carefully inspected, serviced where necessary and subject to quality and functionality checks before being offered for sale.</p>
+        <p>Our collection brings together vintage and modern watches, with an emphasis on thoughtful design, individuality and lasting character. We believe a great watch is defined by more than its price or the name on its dial.</p>
+      </div>
+    </section>`;
 }
 
 function watchNews(preview = false) {
