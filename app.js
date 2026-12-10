@@ -795,11 +795,15 @@ async function loadWatchNews() {
   }
 }
 
-function sortableGallery(items) {
+function sortableGallery(items, nameDescending = false) {
   if (!items.length) return '<p>No watches to show.</p>';
+  if (nameDescending) {
+    const names = new Intl.Collator('en-ZA', { sensitivity: 'base', numeric: true });
+    items = [...items].sort((a, b) => names.compare(b.name, a.name));
+  }
   return `
     <div class="watch-sorts" role="group" aria-label="Sort watches">
-      <button type="button" class="collection-link" disabled data-sort="name" aria-pressed="false"><span>Name</span><span data-sort-direction>A–Z</span></button>
+      <button type="button" class="collection-link" disabled data-sort="name" aria-pressed="${nameDescending}"><span>Name</span><span data-sort-direction>${nameDescending ? 'Z–A' : 'A–Z'}</span></button>
       <button type="button" class="collection-link" disabled data-sort="price" aria-label="Price, low to high" aria-pressed="false"><span>Price</span><span data-sort-direction aria-hidden="true">↑</span></button>
       <button type="button" class="collection-link" disabled data-sort="type" aria-pressed="false"><span>Type</span><span data-sort-direction>Vintage first</span></button>
     </div>
@@ -850,7 +854,7 @@ function collection(availableOnly = false) {
     <section class="wrap">
       <p class="kicker">Edition 001</p>
       <h1 class="page">${availableOnly ? 'Available watches' : 'The Collection'}</h1>
-       ${items.length ? sortableGallery(items) : '<p>No watches are currently in stock.</p>'}
+       ${items.length ? sortableGallery(items, availableOnly) : '<p>No watches are currently in stock.</p>'}
     </section>`;
 }
 
