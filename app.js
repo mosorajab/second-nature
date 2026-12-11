@@ -468,7 +468,7 @@ function home() {
 }
 
 function watchNews(preview = false) {
-  return `<section class="wrap horology-news" aria-labelledby="news-title">
+  return `<section class="wrap horology-news${preview ? '' : ' horology-news-index'}" aria-labelledby="news-title">
     <div class="section-heading">
       ${preview ? '<h2 id="news-title">Watch News</h2><a class="text-link" href="/horology-news/">Horology News</a>'
         : '<h1 class="page" id="news-title">Horology News</h1>'}
@@ -906,9 +906,9 @@ function sortableGallery(items, nameDescending = false) {
   }
   return `
     <div class="watch-sorts" role="group" aria-label="Sort watches">
-      <button type="button" class="collection-link" disabled data-sort="name" aria-pressed="${nameDescending}"><span>Name</span><span data-sort-direction>${nameDescending ? 'Z–A' : 'A–Z'}</span></button>
-      <button type="button" class="collection-link" disabled data-sort="price" aria-label="Price, low to high" aria-pressed="false"><span>Price</span><span data-sort-direction aria-hidden="true">↑</span></button>
-      <button type="button" class="collection-link" disabled data-sort="type" aria-pressed="false"><span>Type</span><span data-sort-direction>Vintage first</span></button>
+      <button type="button" class="watch-sort" disabled data-sort="name" aria-pressed="${nameDescending}"><span>Name</span><span data-sort-direction>${nameDescending ? 'Z–A' : 'A–Z'}</span></button>
+      <button type="button" class="watch-sort" disabled data-sort="price" aria-pressed="false"><span>Price</span><span data-sort-direction>Low to high</span></button>
+      <button type="button" class="watch-sort" disabled data-sort="type" aria-pressed="false"><span>Type</span><span data-sort-direction>Vintage first</span></button>
     </div>
     <div class="gallery collection-gallery" data-sort-gallery>${items.map(card).join('')}</div>`;
 }
@@ -929,7 +929,7 @@ function setupWatchSort() {
   const typeRank = watch => watch.era === 'Modern' ? 1 : 0;
   const sorts = {
     name: { labels: ['A–Z', 'Z–A'], compare: (a, b) => names.compare(a.name, b.name) },
-    price: { labels: ['↑', '↓'], compare: (a, b) => a.price - b.price },
+    price: { labels: ['Low to high', 'High to low'], compare: (a, b) => a.price - b.price },
     type: { labels: ['Vintage first', 'Modern first'], compare: (a, b) => typeRank(a) - typeRank(b) },
   };
 
@@ -944,7 +944,6 @@ function setupWatchSort() {
       const sorted = [...entries].sort((a, b) => direction * compare(a, b));
       gallery.append(...sorted.map(entry => entry.link));
       button.querySelector('[data-sort-direction]').textContent = labels[order];
-      if (field === 'price') button.setAttribute('aria-label', order === 0 ? 'Price, low to high' : 'Price, high to low');
       for (const option of buttons) option.setAttribute('aria-pressed', String(option === button));
     });
     button.disabled = false;
@@ -954,7 +953,7 @@ function setupWatchSort() {
 function collection(availableOnly = false) {
   const items = availableOnly ? watches.filter(watch => !watch.sold) : watches;
   return `
-    <section class="wrap">
+    <section class="wrap catalog-page">
       <p class="kicker">Edition 001</p>
       <h1 class="page">${availableOnly ? 'Available watches' : 'The Collection'}</h1>
        ${items.length ? sortableGallery(items, availableOnly) : '<p>No watches are currently in stock.</p>'}
@@ -963,7 +962,7 @@ function collection(availableOnly = false) {
 
 function archive() {
   return `
-    <section class="wrap">
+    <section class="wrap catalog-page">
       <p class="kicker">Sold watches</p>
       <h1 class="page">The archive</h1>
       ${sortableGallery(watches.filter(watch => watch.sold))}

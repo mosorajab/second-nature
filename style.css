@@ -676,23 +676,57 @@ header nav a[href="/horology-news/"] { white-space: nowrap; }
 .form [data-request-message][hidden] { display: none; }
 
 .watch-sorts {
+  display: inline-flex;
+  max-width: 100%;
+  border-block: 1px solid var(--line);
+}
+.watch-sort {
   display: flex;
-  flex-wrap: wrap;
-  column-gap: clamp(16px, 3vw, 32px);
-}
-.watch-sorts .collection-link {
-  margin: 0;
-  padding: 0;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 6px 16px;
   border: 0;
-  gap: 5px;
-  color: var(--muted);
+  font-size: 13px;
+  font-weight: 650;
+  line-height: 1.2;
 }
-.watch-sorts .collection-link:hover,
-.watch-sorts .collection-link:focus-visible,
-.watch-sorts .collection-link[aria-pressed="true"] { color: var(--ink); }
-.watch-sorts .collection-link[aria-pressed="true"] span:first-child { text-decoration-thickness: 2px; }
-.watch-sorts [data-sort-direction] { font-size: .88em; font-weight: 500; }
+.watch-sort + .watch-sort { border-inline-start: 1px solid var(--line); }
+.watch-sort [data-sort-direction] {
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+.watch-sort[data-sort="name"] [data-sort-direction] { min-width: 3ch; }
+.watch-sort:is([data-sort="price"], [data-sort="type"]) [data-sort-direction] { min-width: 11ch; }
+.watch-sort[aria-pressed="true"] {
+  background: var(--active-surface);
+  box-shadow: inset 0 -2px var(--ink);
+}
+.watch-sort[aria-pressed="true"] [data-sort-direction] { color: var(--ink); }
+.watch-sort:focus-visible { outline-offset: -3px; }
+@media (hover: hover) {
+  .watch-sort:hover { background: var(--active-surface); }
+}
 .watch-sorts + .gallery { margin-top: 16px; }
+@media (max-width: 760px) {
+  :is(.catalog-page, .horology-news-index) { padding-block-start: 26px; }
+  :is(.catalog-page, .horology-news-index) h1.page {
+    font-size: clamp(32px, 8.6vw, 42px);
+    line-height: 1.08;
+    letter-spacing: -.055em;
+  }
+  .catalog-page > .kicker { font-size: 11px; }
+  .catalog-page h1.page { margin-block: 6px 14px; }
+  .horology-news-index h1.page { margin: 0; }
+  .horology-news-index .section-heading { margin-bottom: 16px; }
+  .watch-sorts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .watch-sort { flex-direction: column; gap: 3px; min-height: 46px; padding-inline: 4px; }
+  .watch-sort [data-sort-direction] { min-width: 0; font-size: 11px; }
+  .watch-sorts + .gallery { margin-top: 12px; }
+}
 
 .form .request-whatsapp .btn { margin-top: 10px; }
 
