@@ -1,6 +1,7 @@
 const watches = [
   {
     id: 'swatch-wild-laugh-gj117',
+    hidden: true,
     name: 'Swatch Gent Wild Laugh',
     reference: 'GJ117',
     sold: false,
@@ -24,6 +25,7 @@ const watches = [
   },
   {
     id: 'swatch-oongawah-gk193',
+    hidden: true,
     name: 'Swatch Gent Oongawah!',
     reference: 'GK193',
     sold: false,
@@ -357,7 +359,7 @@ const watches = [
       ['tag-heuer-aquaracer-wap1112-front.jpg', 'Blue-dial TAG Heuer Aquaracer with its steel bracelet'],
     ],
   },
-];
+].filter(watch => !watch.hidden);
 const stories=[
  {id:'reading-a-dial',title:'Reading a dial',tag:'Design notes',paragraphs:['Start with the hands. Their shape, length and contrast against the dial determine how quickly the time comes into focus. A minute hand that reaches the outer track makes the smallest divisions easy to read.','Then look at the spaces between the elements. Applied markers catch light differently from printed numerals. A date window interrupts the rhythm of the hours. Those choices can make two watches of the same diameter feel entirely different on the wrist.']},
  {id:'condition',title:'What a condition report should tell you',tag:'Buying pre-owned',paragraphs:['Begin with the exact watch on offer. A useful report pairs close photographs with observations about the case edges, crystal, dial, hands and bracelet. Ask for the marks you would see in daylight, including the ones a studio light might hide.','Read the service history separately. A dated invoice can establish what work a watchmaker carried out. An undocumented service leaves a question for the buyer. Water resistance and timekeeping each need their own dated test if a seller makes a claim about them.']}
