@@ -983,8 +983,9 @@ function whatsappOrderLink(watch) {
   return 'https://wa.me/27714554980?text=' + encodeURIComponent(message);
 }
 
-function whatsappBuyButton(watch) {
-  return `<a class="watch-whatsapp-link" href="${whatsappOrderLink(watch)}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20.5 11.7a8.5 8.5 0 0 1-12.7 7.4L3.5 20.5l1.4-4.2A8.5 8.5 0 1 1 20.5 11.7Z"/><path d="M9 8.4c.3-.4.8-.4 1 .1l.8 1.6c.1.3-.2.7-.6 1 .6 1.2 1.4 2 2.7 2.6.3-.4.7-.8 1-.7l1.6.8c.4.2.5.6.2 1-.5.7-1.2 1-2.1.8-3.1-.7-5.2-2.8-5.8-5.8-.1-.6.3-1.2 1.2-1.4Z"/></svg><span>Prefer to order via WhatsApp?</span></a>`;
+function whatsappBuyButton(watch, { compact = false } = {}) {
+  const label = compact ? 'Order via WhatsApp' : 'Prefer to order via WhatsApp?';
+  return `<a class="watch-whatsapp-link${compact ? ' watch-action-link' : ''}" href="${whatsappOrderLink(watch)}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20.5 11.7a8.5 8.5 0 0 1-12.7 7.4L3.5 20.5l1.4-4.2A8.5 8.5 0 1 1 20.5 11.7Z"/><path d="M9 8.4c.3-.4.8-.4 1 .1l.8 1.6c.1.3-.2.7-.6 1 .6 1.2 1.4 2 2.7 2.6.3-.4.7-.8 1-.7l1.6.8c.4.2.5.6.2 1-.5.7-1.2 1-2.1.8-3.1-.7-5.2-2.8-5.8-5.8-.1-.6.3-1.2 1.2-1.4Z"/></svg><span>${label}</span></a>`;
 }
 
 function watchIntentLink(watch, intent) {
@@ -1032,13 +1033,9 @@ function detail(watch) {
         ${arrivalNotice(watch) ? `<p class="arrival-note">${arrivalNotice(watch)}</p>` : ''}
         ${watch.sold ? '' : `
           <div class="actions watch-actions">
-            <div class="watch-actions-main">
-              <a class="btn purchase-button" href="${watchIntentLink(watch, 'buy')}"><span>Buy this watch</span><svg class="purchase-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
-              <p class="buy-process-note">Request to buy. We’ll confirm availability and email you the EFT details.</p>
-              <a class="watch-whatsapp-link" href="${whatsappOrderLink(watch)}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20.5 11.7a8.5 8.5 0 0 1-12.7 7.4L3.5 20.5l1.4-4.2A8.5 8.5 0 1 1 20.5 11.7Z"/><path d="M9 8.4c.3-.4.8-.4 1 .1l.8 1.6c.1.3-.2.7-.6 1 .6 1.2 1.4 2 2.7 2.6.3-.4.7-.8 1-.7l1.6.8c.4.2.5.6.2 1-.5.7-1.2 1-2.1.8-3.1-.7-5.2-2.8-5.8-5.8-.1-.6.3-1.2 1.2-1.4Z"/></svg><span>Prefer to order via WhatsApp?</span></a>
-            </div>
-            <p class="shipping-note">Nationwide shipping to door or locker · <a href="/delivery-returns/">Delivery &amp; returns</a></p>
+            <a class="btn purchase-button" href="${watchIntentLink(watch, 'buy')}"><span>Buy this watch</span><svg class="purchase-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
             <div class="watch-actions-secondary">
+              ${whatsappBuyButton(watch, { compact: true })}
               <button type="button" class="watch-action-link" data-save="${watch.id}" aria-pressed="false"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 4h12v16l-6-4-6 4z"/></svg><span data-save-label>Save watch</span></button>
             </div>
           </div>`}
@@ -1088,9 +1085,13 @@ function purchaseDeliveryFields() {
         </label>
       </fieldset>
       <fieldset class="delivery-fields" data-delivery-option="Locker pickup" hidden disabled>
-        <label class="delivery-field-wide">Preferred locker or pickup point
-          <input name="locker_location" maxlength="150" required>
-        </label>
+        <div class="delivery-field-wide">
+          <div class="delivery-field-label">
+            <label for="locker-location">Preferred locker or pickup point</label>
+            <a class="pickup-locator" href="https://thecourierguy.co.za/drop-off-locator/" target="_blank" rel="noopener noreferrer" aria-label="Find Courier Guy points (opens in a new tab)">Find Courier Guy points</a>
+          </div>
+          <input id="locker-location" name="locker_location" maxlength="150" required>
+        </div>
         <label class="delivery-field-wide">Town or city
           <input name="locker_city" maxlength="100" required>
         </label>

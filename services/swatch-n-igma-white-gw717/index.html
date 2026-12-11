@@ -10,7 +10,7 @@
   <meta name="theme-color" content="#000000">
   <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg?v=1">
   <script src="/theme.js?v=3"></script>
-  <link rel="stylesheet" href="/style.css?v=purchase-delivery-20261211">
+  <link rel="stylesheet" href="/style.css?v=listing-actions-20261212">
   <script defer src="/motion.js?v=near-white-20261210"></script>
   <script defer src="/app.js?v=purchase-delivery-20261211"></script>
   <script defer src="/analytics.js?v=1"></script>
@@ -144,9 +144,13 @@
         </label>
       </fieldset>
       <fieldset class="delivery-fields" data-delivery-option="Locker pickup" hidden disabled>
-        <label class="delivery-field-wide">Preferred locker or pickup point
-          <input name="locker_location" maxlength="150" required>
-        </label>
+        <div class="delivery-field-wide">
+          <div class="delivery-field-label">
+            <label for="locker-location">Preferred locker or pickup point</label>
+            <a class="pickup-locator" href="https://thecourierguy.co.za/drop-off-locator/" target="_blank" rel="noopener noreferrer" aria-label="Find Courier Guy points (opens in a new tab)">Find Courier Guy points</a>
+          </div>
+          <input id="locker-location" name="locker_location" maxlength="150" required>
+        </div>
         <label class="delivery-field-wide">Town or city
           <input name="locker_city" maxlength="100" required>
         </label>
@@ -174,6 +178,7 @@
             <li><a href="/available/">Available watches</a></li>
             <li><a href="/archive/">Sold archive</a></li>
             <li><a href="/horology-news/">Watch News</a></li>
+            <li><a href="/delivery-returns/">Delivery &amp; returns</a></li>
           </ul>
         </nav>
         <div class="footer-connect">

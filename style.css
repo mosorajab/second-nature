@@ -585,9 +585,6 @@ header nav a[href="/horology-news/"] { white-space: nowrap; }
 }
 .collection-more { margin-top: 24px; }
 
-.detail-copy .watch-actions > .shipping-note { margin: 0 0 8px; }
-.shipping-note { color: var(--muted); font-size: 13px; }
-
 @media (min-width: 960px) {
   .collection-gallery { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .collection-gallery .card-caption { flex-wrap: wrap; justify-content: flex-start; gap: 5px 12px; }
@@ -605,11 +602,15 @@ header nav a[href="/horology-news/"] { white-space: nowrap; }
 }
 
 /* Watch listing and saved watch actions */
-.watch-actions { display: grid; gap: 9px; }
-.watch-actions-main, .watch-actions-secondary {
+.watch-actions {
+  display: grid;
+  gap: 2px;
+  margin-block: 16px 12px;
+}
+.watch-actions-secondary {
   display: flex;
   flex-wrap: wrap;
-  gap: 8px;
+  gap: 0 20px;
   align-items: center;
 }
 .btn.purchase-button, .btn.watch-outline {
@@ -625,7 +626,6 @@ header nav a[href="/horology-news/"] { white-space: nowrap; }
 .btn.purchase-button:hover { background: #d5d5d5; border-color: #d5d5d5; color: var(--page); }
 .btn.purchase-button:disabled { opacity: .65; }
 .btn.watch-outline { border-color: var(--control-line); }
-.watch-actions-secondary { gap: 20px; }
 .watch-actions .watch-action-link, #saved .watch-action-link {
   display: inline-flex;
   align-items: center;
@@ -674,6 +674,14 @@ header nav a[href="/horology-news/"] { white-space: nowrap; }
 }
 .form .delivery-fields label { margin: 0; font-size: 14px; }
 .delivery-field-wide { grid-column: 1 / -1; }
+.delivery-field-label {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 4px 12px;
+}
+.pickup-locator { font-size: 13px; text-decoration: underline; text-underline-offset: 3px; }
 .request-delivery .optional-field, .request-delivery .preview-note { color: var(--muted); font-size: 13px; }
 .request-delivery .preview-note { margin-top: 12px; }
 .payment-note {
@@ -879,15 +887,13 @@ header nav a[href="/horology-news/"] { white-space: nowrap; }
 }
 
 /* Consistent editorial purchase actions. */
-.detail-copy .watch-actions { gap: 6px; }
-.detail-copy .watch-actions-main,
 #saved .saved-watch .watch-actions-main {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
   gap: 4px;
   align-items: stretch;
 }
-.detail-copy .watch-actions-main .purchase-button,
+.detail-copy .watch-actions > .purchase-button,
 .watch-request .form .purchase-button,
 #saved .saved-watch .purchase-button {
   position: relative;
@@ -899,7 +905,7 @@ header nav a[href="/horology-news/"] { white-space: nowrap; }
   color: #fff;
   font-weight: 500;
 }
-.detail-copy .watch-actions-main .purchase-button:hover,
+.detail-copy .watch-actions > .purchase-button:hover,
 .watch-request .form .purchase-button:hover:not(:disabled),
 #saved .saved-watch .purchase-button:hover {
   background: #922b40;
@@ -912,7 +918,6 @@ header nav a[href="/horology-news/"] { white-space: nowrap; }
   position: absolute;
   right: 17px;
 }
-.detail-copy .watch-whatsapp-link,
 .watch-request .watch-whatsapp-link,
 #saved .watch-whatsapp-link {
   display: flex;
@@ -926,18 +931,15 @@ header nav a[href="/horology-news/"] { white-space: nowrap; }
   text-align: center;
   text-underline-offset: 4px;
 }
-.detail-copy .watch-whatsapp-link svg,
 .watch-request .watch-whatsapp-link svg,
 #saved .watch-whatsapp-link svg,
 .detail-copy .watch-actions-secondary svg { flex-shrink: 0; }
-.detail-copy .watch-whatsapp-link:hover,
 .watch-request .watch-whatsapp-link:hover,
 #saved .watch-whatsapp-link:hover {
   color: var(--ink);
   text-decoration: underline;
 }
-.detail-copy .watch-actions-secondary { border-top: 1px solid var(--line); padding-top: 4px; }
-.detail-copy .watch-actions-secondary .watch-action-link { gap: 7px; }
+.watch-actions-secondary .watch-action-link { gap: 7px; }
 .detail-copy .watch-actions-secondary [aria-pressed="true"] svg { fill: currentColor; }
 
 /* Checkout and saved-watch controls. */
@@ -1184,13 +1186,6 @@ header nav a[href="/horology-news/"] { white-space: nowrap; }
   gap: 10px 20px;
 }
 .sold-watch-links a:first-child { font-weight: 650; }
-.detail-copy .buy-process-note {
-  margin: 7px 0 2px;
-  color: var(--muted);
-  text-align: center;
-  font-size: 13px;
-}
-.shipping-note a { text-decoration: underline; text-underline-offset: 3px; }
 .payment-note ol { margin: 0 0 12px; padding-left: 1.35em; color: var(--secondary-ink); font-size: 15px; }
 .payment-note li + li { margin-top: 6px; }
 .delivery-info h2 { margin-top: 26px; font-size: clamp(24px, 3vw, 34px); }

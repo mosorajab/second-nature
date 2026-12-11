@@ -9,7 +9,7 @@
   <meta name="theme-color" content="#000000">
   <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg?v=1">
   <script src="/theme.js?v=3"></script>
-  <link rel="stylesheet" href="/style.css?v=purchase-delivery-20261211">
+  <link rel="stylesheet" href="/style.css?v=listing-actions-20261212">
   <script defer src="/motion.js?v=near-white-20261210"></script>
   <script defer src="/app.js?v=purchase-delivery-20261211"></script>
   <script defer src="/analytics.js?v=1"></script>
@@ -185,6 +185,7 @@
             <li><a href="/available/">Available watches</a></li>
             <li><a href="/archive/">Sold archive</a></li>
             <li><a href="/horology-news/">Watch News</a></li>
+            <li><a href="/delivery-returns/">Delivery &amp; returns</a></li>
           </ul>
         </nav>
         <div class="footer-connect">
