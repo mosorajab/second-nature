@@ -1100,7 +1100,7 @@ header nav a[href="/horology-news/"] { white-space: nowrap; }
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 0 clamp(14px, 2.25vw, 28px);
+  gap: 0 18px;
   margin-top: 12px;
 }
 .hero-shopping-links .collection-link { margin-top: 0; }
@@ -1113,6 +1113,21 @@ header nav a[href="/horology-news/"] { white-space: nowrap; }
   font-weight: 500;
   text-decoration: underline;
   text-underline-offset: .24em;
+}
+@media (min-width: 761px) {
+  .hero-shopping-links { column-gap: 28px; }
+  .hero-shopping-links .text-link { position: relative; }
+  .hero-shopping-links .text-link::before {
+    content: '';
+    position: absolute;
+    inset-inline-start: -14px;
+    inset-block-start: calc(50% - 7px);
+    width: 1px;
+    height: 14px;
+    background: currentColor;
+    opacity: .28;
+    pointer-events: none;
+  }
 }
 .sold-watch-links {
   display: flex;
