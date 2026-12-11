@@ -425,7 +425,10 @@ function home() {
             <p class="kicker">Independent watch retailer</p>
             <h1 id="hero-title">intentionally sourced</h1>
             <p class="hero-description">Timepieces chosen for their character, craftsmanship and enduring design.</p>
-            <a class="collection-link" href="/collection/"><span>Explore the collection</span> <span class="collection-arrow" aria-hidden="true">→</span></a>
+            <div class="hero-shopping-links">
+              <a class="collection-link" href="/collection/"><span>Explore the collection</span> <span class="collection-arrow" aria-hidden="true">→</span></a>
+              <a class="text-link" href="/available/">Shop available watches</a>
+            </div>
           </div>
         </div>
       </div>
@@ -1026,9 +1029,10 @@ function detail(watch) {
           <div class="actions watch-actions">
             <div class="watch-actions-main">
               <a class="btn purchase-button" href="${watchIntentLink(watch, 'buy')}"><span>Buy this watch</span><svg class="purchase-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
+              <p class="buy-process-note">Request to buy. We’ll confirm availability and email you the EFT details.</p>
               <a class="watch-whatsapp-link" href="${whatsappOrderLink(watch)}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20.5 11.7a8.5 8.5 0 0 1-12.7 7.4L3.5 20.5l1.4-4.2A8.5 8.5 0 1 1 20.5 11.7Z"/><path d="M9 8.4c.3-.4.8-.4 1 .1l.8 1.6c.1.3-.2.7-.6 1 .6 1.2 1.4 2 2.7 2.6.3-.4.7-.8 1-.7l1.6.8c.4.2.5.6.2 1-.5.7-1.2 1-2.1.8-3.1-.7-5.2-2.8-5.8-5.8-.1-.6.3-1.2 1.2-1.4Z"/></svg><span>Prefer to order via WhatsApp?</span></a>
             </div>
-            <p class="shipping-note">Nationwide shipping to door or locker</p>
+            <p class="shipping-note">Nationwide shipping to door or locker · <a href="/delivery-returns/">Delivery &amp; returns</a></p>
             <div class="watch-actions-secondary">
               <button type="button" class="watch-action-link" data-save="${watch.id}" aria-pressed="false"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 4h12v16l-6-4-6 4z"/></svg><span data-save-label>Save watch</span></button>
             </div>
@@ -1037,7 +1041,7 @@ function detail(watch) {
         ${watch.note ? `<p>${watch.note}</p>` : ''}
         ${watchSpecifications(watch)}
         ${watch.referenceGallery ? `<a class="text-link" href="${watch.referenceGallery}">Reference photos, including the caseback (another example)</a>` : ''}
-        ${watch.sold ? '<a class="text-link" href="/archive/">View sold archive</a>' : ''}
+        ${watch.sold ? '<div class="sold-watch-links"><a class="text-link" href="/available/">Shop available watches</a><a class="text-link" href="/archive/">View sold archive</a></div>' : ''}
       </div>
     </article>`;
 }
@@ -1068,8 +1072,13 @@ function services(id) {
             </div>
           </fieldset>
           <div class="payment-note" data-payment-note hidden>
-            <h2>Payment and reservation</h2>
-            <p>Once we confirm availability, we’ll email you our banking details for payment by EFT. Your 12-hour reservation starts when we send that email. If we haven’t received payment by then, the watch becomes available again.</p>
+            <h2>How buying works</h2>
+            <ol>
+              <li>Send your purchase request using the form below.</li>
+              <li>We confirm availability and email you the banking details for EFT.</li>
+              <li>Pay within 12 hours of that email to keep your reservation. If payment doesn’t arrive in time, the watch becomes available again.</li>
+            </ol>
+            <a class="text-link" href="/delivery-returns/">Delivery &amp; returns</a>
           </div>` : `
           <label>How can we help?
             <select name="service">
@@ -1163,6 +1172,18 @@ document.addEventListener('submit', async event => {
   }
 });
 
+function deliveryReturns() {
+  return `
+    <section class="wrap story delivery-info" aria-labelledby="delivery-title">
+      <h1 class="page" id="delivery-title">Delivery &amp; returns</h1>
+      <h2>Delivery in South Africa</h2>
+      <p>We ship nationwide to your door or a locker. Orders over R1,999 qualify for free nationwide delivery. Ask us for your delivery estimate and any shipping cost before paying.</p>
+      <h2>Returns and order queries</h2>
+      <p>For help with a return or an order you’ve received, contact us on WhatsApp with the watch model and your order reference.</p>
+      <a class="text-link" href="https://wa.me/27714554980">Contact us on WhatsApp</a>
+    </section>`;
+}
+
 function renderPage(page, id) {
   const watch = watches.find(item => item.id === id);
   if (page === 'collection') return collection();
@@ -1172,6 +1193,7 @@ function renderPage(page, id) {
   if (page === 'horology-news') return watchNews();
   if (page === 'journal') return id ? journal(id) : watchNews();
   if (page === 'archive') return archive();
+  if (page === 'delivery-returns') return deliveryReturns();
   return home();
 }
 

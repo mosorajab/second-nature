@@ -1095,3 +1095,39 @@ header nav a[href="/horology-news/"] { white-space: nowrap; }
   --photo-height: 88%;
   --photo-mask: url("#swatch-gj117-clip");
 }
+
+.hero-shopping-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0 clamp(14px, 2.25vw, 28px);
+  margin-top: 12px;
+}
+.hero-shopping-links .collection-link { margin-top: 0; }
+.hero-shopping-links .text-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  border: 0;
+  padding: 0;
+  font-weight: 500;
+  text-decoration: underline;
+  text-underline-offset: .24em;
+}
+.sold-watch-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 20px;
+}
+.sold-watch-links a:first-child { font-weight: 650; }
+.detail-copy .buy-process-note {
+  margin: 7px 0 2px;
+  color: var(--muted);
+  text-align: center;
+  font-size: 13px;
+}
+.shipping-note a { text-decoration: underline; text-underline-offset: 3px; }
+.payment-note ol { margin: 0 0 12px; padding-left: 1.35em; color: var(--secondary-ink); font-size: 15px; }
+.payment-note li + li { margin-top: 6px; }
+.delivery-info h2 { margin-top: 26px; font-size: clamp(24px, 3vw, 34px); }
