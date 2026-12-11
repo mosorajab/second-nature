@@ -1089,3 +1089,8 @@ header nav a[href="/horology-news/"] { white-space: nowrap; }
 }
 .card-caption .arrival-note { grid-column: 1 / -1; flex-basis: 100%; }
 .watch-request .arrival-note { margin-block: -16px 20px; }
+
+[data-display="swatch-wild-laugh-gj117"] {
+  --photo-height: 88%;
+  --photo-mask: url("#swatch-gj117-clip");
+}

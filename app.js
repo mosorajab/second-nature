@@ -1,5 +1,28 @@
 const watches = [
   {
+    id: 'swatch-wild-laugh-gj117',
+    name: 'Swatch Gent Wild Laugh',
+    reference: 'GJ117',
+    sold: false,
+    arrivalDate: '2026-12-15',
+    price: 2999,
+    condition: 'Original protective sticker still on the crystal',
+    note: 'A collectible Swatch Gent Artist Special designed by Chinese contemporary artist Yue Minjun for the 1996 Artists collection. Four of his signature laughing faces fill the dial, framed by a translucent yellow case and a blue strap with red stars. This example still has its original protective sticker on the crystal and comes with its original box.',
+    details: {
+      year: '1996 Artists collection',
+      caseSize: 'Approx. 34 mm wide × 39.2 mm long × 8.75 mm thick',
+      caseMaterial: 'Translucent yellow plastic',
+      movement: 'Swiss quartz',
+      strapMaterial: 'Blue plastic with red stars',
+      waterResistance: '3 bar (original rating; current resistance unverified)',
+      additional: [['Crystal', 'Acrylic']],
+      included: 'Watch and original box',
+    },
+    photos: [
+      ['swatch-gj117-front.jpg', 'Swatch Wild Laugh GJ117 with Yue Minjun’s illustrated dial and blue star-patterned strap'],
+    ],
+  },
+  {
     id: 'swatch-oongawah-gk193',
     name: 'Swatch Gent Oongawah!',
     reference: 'GK193',
