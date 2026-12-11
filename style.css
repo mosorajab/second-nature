@@ -913,26 +913,30 @@ header nav a[href="/horology-news/"] { white-space: nowrap; }
   justify-self: end;
   display: flex;
   align-items: center;
-  gap: 9px;
+  gap: 2px;
 }
 .theme-toggle:not([hidden]) {
   display: grid;
   place-items: center;
+  flex: 0 0 44px;
   width: 44px;
   height: 44px;
   padding: 0;
   border: 0;
-  border-radius: 50%;
+  border-radius: 4px;
+  color: var(--muted);
 }
 @media (hover: hover) and (pointer: fine) {
-  .theme-toggle:hover { background: var(--active-surface); }
+  .theme-toggle:hover { color: var(--ink); }
 }
-.theme-toggle svg { width: 19px; height: 19px; }
+.theme-toggle:focus-visible { color: var(--ink); outline-offset: -4px; }
+.theme-toggle svg { display: block; width: 20px; height: 20px; }
 .theme-toggle .theme-moon,
 :root[data-theme="light"] .theme-toggle .theme-sun { display: none; }
 :root[data-theme="light"] .theme-toggle .theme-moon { display: block; }
 @media (max-width: 760px) {
-  .header-actions { grid-column: 2; gap: 3px; }
+  .header-actions { grid-column: 2; gap: 0; }
+  header .bag { padding-inline: 9px; }
 }
 
 :root[data-theme="light"] {
