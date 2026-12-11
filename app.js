@@ -85,6 +85,7 @@ const watches = [
     "sold": false,
     "condition": "New",
     "price": 799,
+    "seoDescription": "New boxed Casio F-91WB-1A digital watch with an uncluttered LCD, black resin case and lightweight bio-based resin strap.",
     "note": "A minimalist black take on Casio’s classic digital watch, with a lightweight resin case, a bio-based resin strap and an uncluttered LCD. Includes the box. Images show the catalogue model.",
     "details": {
       "caseSize": "38.2 × 35.2 × 8.5 mm (length × width × thickness)",
@@ -115,6 +116,7 @@ const watches = [
     sold: false,
     price: 1399,
     condition: 8.5,
+    seoDescription: 'Swatch N-IGMA WHITE GW717 with exposed day and date discs, a red seconds hand and the original box.',
     note: 'A white Swatch with an exposed day and date display and a red seconds hand. Includes the original box. Images show the catalogue model.',
     details: {
       year: '2021 model (exact production year not recorded)',
@@ -135,6 +137,7 @@ const watches = [
     id: 'casio-mtp-b190d-1b',
     name: 'Casio MTP-B190D-1B',
     reference: 'MTP-B190D-1BVDF',
+    titleReference: 'MTP-B190D-1B',
     era: 'Modern',
     sold: true,
     condition: 'New',
@@ -160,6 +163,7 @@ const watches = [
     sold: false,
     price: 4750,
     condition: 8.5,
+    seoDescription: 'Vintage Seiko 6300-8000 with a 17-jewel hand-wound movement, silver-tone dial and olive-green strap.',
     studioCover: false,
     thumbnail: ['seiko-6300-8000-studio-source.jpg', 'Seiko 6300-8000 dial and olive strap'],
     note: 'A vintage hand wound Seiko with a silver-tone dial, applied baton markers and an olive green strap.',
@@ -208,6 +212,7 @@ const watches = [
     sold: false,
     condition: 'New',
     price: 1399,
+    seoDescription: 'New boxed Casio LTP-V007D-7B with a rectangular case, black Roman numerals and a stainless steel bracelet.',
     note: 'A slim rectangular Casio with a silver-tone dial, black Roman numerals and a stainless steel bracelet.',
     details: {
       caseSize: '31 × 22 × 7.5 mm (length × width × thickness)',
@@ -230,6 +235,7 @@ const watches = [
     sold: false,
     price: 3250,
     condition: 10,
+    seoDescription: 'Swatch London 1948 SCZ102 Olympic chronograph with a blue dial and the original box with a 1996 purchase stamp.',
     details: {
       year: '1994 model (exact production year not recorded)',
       caseSize: 'Approx. 36–37 mm diameter',

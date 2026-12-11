@@ -16,7 +16,8 @@ const context = createContext({ window: placeholder, document: {
 const browserStart = '\nstartPage();';
 if (!app.trimEnd().endsWith(browserStart)) throw new Error('Storefront startup call changed');
 runInContext(app.slice(0, app.lastIndexOf(browserStart)), context);
-const { watches, stories, renderPage, watchPhotoUrl } = runInContext('({ watches, stories, renderPage, watchPhotoUrl })', context);
+const { watches, stories, renderPage, watchPhotoUrl, watchPrice } = runInContext(
+  '({ watches, stories, renderPage, watchPhotoUrl, watchPrice })', context);
 
 const organization = {
   '@type': 'Organization',
@@ -45,15 +46,22 @@ const pages = [
   { path: '/services/consign/', title: 'Consign a Watch | Second Nature', noindex: true },
 ];
 
+const normalizeModel = value => value.normalize('NFKC').toUpperCase().replace(/[‐‑‒–—−]/g, '-');
+
 for (const watch of watches) {
   const path = '/watch/' + watch.id + '/';
   const url = site + path;
-  const title = watch.name + ' ' + watch.reference + (watch.sold ? ' (Sold)' : '') + ' | Second Nature';
-  const description = watch.name + ' ref. ' + watch.reference + '. '
-    + (watch.sold ? 'Sold watch from the Second Nature archive.' :
-      (watch.arrivalDate ? 'Available to request from Second Nature in South Africa for ' : 'Available from Second Nature in South Africa for ')
-        + 'R' + watch.price.toFixed(2) + '.')
-    + (Number.isFinite(watch.condition) ? ' View photos, specifications and the ' + watch.condition + '/10 condition rating.' : ' View photos and specifications.');
+  const reference = watch.titleReference ?? watch.reference;
+  const nameParts = normalizeModel(watch.name).match(/[A-Z0-9]+(?:[-/][A-Z0-9]+)*/g) ?? [];
+  const addReference = reference && !nameParts.includes(normalizeModel(reference));
+  const title = watch.name + (addReference ? ' ' + reference : '') + (watch.sold ? ' (Sold)' : '') + ' | Second Nature';
+  const model = watch.name + (addReference ? ' ref. ' + reference : '');
+  const availability = watch.sold ? 'Sold watch from the Second Nature archive.'
+    : (watch.arrivalDate ? 'Available to request' : 'Available') + ' in South Africa for ' + watchPrice(watch) + '.';
+  const description = !watch.sold && watch.seoDescription
+    ? watch.seoDescription + ' ' + availability
+    : model + '. ' + availability
+      + (Number.isFinite(watch.condition) ? ' View photos, specifications and the ' + watch.condition + '/10 condition rating.' : ' View photos and specifications.');
   const images = watch.photos.map(([file]) => {
     const image = watchPhotoUrl(file);
     return image.startsWith('https://') ? image : site + image;
