@@ -267,8 +267,7 @@ h3 { font-weight: 450; line-height: 1.1; letter-spacing: -.055em; }
 .edition-heading { margin-bottom: clamp(18px, 2.6vw, 36px); }
 .edition-heading .kicker { margin-bottom: 8px; }
 .home-page #edition-title,
-.home-page #news-title,
-.home-page #our-story-title {
+.home-page #news-title {
   font-size: clamp(36px, 4vw, 54px);
   font-weight: 300;
 }
@@ -799,23 +798,30 @@ header nav a[href="/horology-news/"] { white-space: nowrap; }
 /* Homepage — Our story */
 .home-story {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr);
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   align-items: start;
-  gap: clamp(28px, 6vw, 88px);
-  padding-block: clamp(44px, 6vw, 84px);
+  gap: clamp(24px, 6vw, 88px);
+  border-top: 1px solid var(--line);
+  padding-block: clamp(26px, 4vw, 48px) clamp(36px, 5vw, 68px);
 }
-.home-story-heading .kicker { margin-bottom: 12px; }
+.home-story-heading .kicker { margin-bottom: 10px; }
+.home-story h2 {
+  max-width: 14ch;
+  font-size: clamp(36px, 4.6vw, 62px);
+  font-weight: 350;
+  line-height: 1.05;
+  text-wrap: balance;
+}
 .home-story-copy {
   display: grid;
-  gap: 18px;
-  max-width: 64ch;
+  gap: 14px;
+  max-width: 50ch;
   color: var(--secondary-ink);
-  font-size: clamp(16px, 1.6vw, 19px);
+  font-size: clamp(16px, 1.45vw, 18px);
   line-height: 1.65;
 }
-.home-story-copy p:first-child { color: var(--ink); }
 @media (max-width: 760px) {
-  .home-story { grid-template-columns: minmax(0, 1fr); gap: 24px; }
+  .home-story { grid-template-columns: minmax(0, 1fr); gap: 16px; }
 }
 
 /* Equal spacing between the three homepage sections. */
@@ -824,9 +830,6 @@ header nav a[href="/horology-news/"] { white-space: nowrap; }
 }
 .home-page .horology-news {
   padding-block: clamp(18px, 2vw, 28px);
-}
-.home-page .home-story {
-  padding-top: clamp(18px, 2vw, 28px);
 }
 
 /* Consistent editorial purchase actions. */
