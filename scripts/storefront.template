@@ -9,9 +9,9 @@
   <meta name="theme-color" content="#000000">
   <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg?v=1">
   <script src="/theme.js?v=3"></script>
-  <link rel="stylesheet" href="/style.css?v=watch-cutouts-20261211">
+  <link rel="stylesheet" href="/style.css?v=swatch-gk193-20261211">
   <script defer src="/motion.js?v=near-white-20261210"></script>
-  <script defer src="/app.js?v=analytics-events-20261210"></script>
+  <script defer src="/app.js?v=swatch-gk193-20261211"></script>
   <script defer src="/analytics.js?v=1"></script>
 </head>
 <body id="top">
@@ -50,6 +50,20 @@
   </header>
   <svg width="0" height="0" aria-hidden="true" class="photo-definitions">
     <defs>
+      <clipPath id="swatch-gk193-clip" clipPathUnits="objectBoundingBox">
+        <path transform="scale(.00078125 .001070663812)" d="
+          M 523,0 H 732 C 731,70 740,128 746,162 C 751,189 757,209 759,226
+          C 765,231 769,240 773,255 C 784,293 801,323 819,351
+          C 840,384 853,411 860,445 L 872,445 Q 878,447 878,461
+          L 876,484 Q 874,495 868,495 H 861
+          C 855,544 843,578 823,611 C 802,645 785,684 778,713
+          L 771,740 C 773,756 767,782 765,798 C 760,847 760,891 755,934
+          H 527 C 528,879 520,835 513,795 C 509,773 506,751 500,740
+          C 495,728 491,704 486,685 C 480,665 469,639 449,607
+          C 424,570 408,527 408,483 C 406,438 423,391 445,353
+          C 467,319 482,284 490,252 Q 494,235 504,232
+          C 508,193 516,157 521,119 C 525,80 528,34 523,0 Z"/>
+      </clipPath>
       <clipPath id="swatch-gw717-studio-clip" clipPathUnits="objectBoundingBox">
         <path transform="scale(0.000976562500 .00078125)" clip-rule="evenodd" d="
           M 417,162 H 602 Q 613,162 615,173
@@ -148,7 +162,7 @@
         <div class="footer-connect">
           <h2>Get in touch</h2>
           <a href="/services/">Sourcing &amp; consignment</a>
-          <a class="footer-instagram" href="https://www.instagram.com/secondnature.co.za/">Instagram <span>@secondnature.co.za</span></a>
+          <a class="footer-instagram" href="https://www.instagram.com/secondnatureza/">Instagram <span>@secondnatureza</span></a>
         </div>
       </div>
       <div class="footer-base">

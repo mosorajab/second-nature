@@ -1077,3 +1077,15 @@ header nav a[href="/horology-news/"] { white-space: nowrap; }
   --photo-y: -51%;
   --photo-mask: url("#oris-6651-studio-clip");
 }
+
+[data-display="swatch-oongawah-gk193"] {
+  --photo-height: 88%;
+  --photo-mask: url("#swatch-gk193-clip");
+}
+.arrival-note {
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 550;
+}
+.card-caption .arrival-note { grid-column: 1 / -1; flex-basis: 100%; }
+.watch-request .arrival-note { margin-block: -16px 20px; }

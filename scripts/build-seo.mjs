@@ -3,7 +3,7 @@ import { createContext, runInContext } from 'node:vm';
 
 const root = new URL('../', import.meta.url);
 const site = 'https://2ndnature.co.za';
-const instagram = 'https://www.instagram.com/secondnature.co.za/';
+const instagram = 'https://www.instagram.com/secondnatureza/';
 const shell = await readFile(new URL('scripts/storefront.template', root), 'utf8');
 const app = await readFile(new URL('app.js', root), 'utf8');
 
@@ -48,7 +48,9 @@ for (const watch of watches) {
   const url = site + path;
   const title = watch.name + ' ' + watch.reference + (watch.sold ? ' (Sold)' : '') + ' | Second Nature';
   const description = watch.name + ' ref. ' + watch.reference + '. '
-    + (watch.sold ? 'Sold watch from the Second Nature archive.' : 'Available from Second Nature in South Africa for ' + 'R' + watch.price.toFixed(2) + '.')
+    + (watch.sold ? 'Sold watch from the Second Nature archive.' :
+      (watch.arrivalDate ? 'Available to request from Second Nature in South Africa for ' : 'Available from Second Nature in South Africa for ')
+        + 'R' + watch.price.toFixed(2) + '.')
     + (Number.isFinite(watch.condition) ? ' View photos, specifications and the ' + watch.condition + '/10 condition rating.' : ' View photos and specifications.');
   const images = watch.photos.map(([file]) => {
     const image = watchPhotoUrl(file === 'swatch-london-1948-display.svg' ? 'swatch-london-1948-cutout.webp' : file);
@@ -67,7 +69,8 @@ for (const watch of watches) {
       price: watch.price.toFixed(2),
       priceCurrency: 'ZAR',
       itemCondition: 'https://schema.org/' + (watch.condition === 'New' ? 'NewCondition' : 'UsedCondition'),
-      availability: 'https://schema.org/' + (watch.sold ? 'SoldOut' : 'InStock'),
+      availability: 'https://schema.org/' + (watch.sold ? 'SoldOut' : watch.arrivalDate ? 'PreOrder' : 'InStock'),
+      ...(!watch.sold && watch.arrivalDate ? { availabilityStarts: watch.arrivalDate } : {}),
     },
   };
   const list = watch.sold ? { name: 'Sold Watch Archive', item: site + '/archive/' }

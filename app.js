@@ -1,5 +1,29 @@
 const watches = [
   {
+    id: 'swatch-oongawah-gk193',
+    name: 'Swatch Gent Oongawah!',
+    reference: 'GK193',
+    sold: false,
+    arrivalDate: '2026-12-15',
+    price: 3499,
+    condition: 9.5,
+    note: 'A vintage collector’s Swatch from the Spring/Summer 1995 Gent collection, with a comic-style jungle dial, a clear case and a leopard-print leather strap. Includes the watch and box.',
+    referenceGallery: 'https://www.etsy.com/listing/1338276946/s476-vintage-1995-swatch-oongawah-gk193',
+    details: {
+      year: '1995 collection',
+      caseSize: 'Approx. 34 mm diameter × 8.8 mm thick',
+      caseMaterial: 'Clear plastic',
+      movement: 'Swiss quartz (hours, minutes and seconds)',
+      strapMaterial: 'Leopard-print leather',
+      waterResistance: '3 bar (original rating; current resistance unverified)',
+      additional: [['Crystal', 'Acrylic'], ['Clasp', 'Pin buckle']],
+      included: 'Watch and box',
+    },
+    photos: [
+      ['swatch-gk193-front.jpg', 'Swatch Gent Oongawah GK193 illustrated dial and leopard-print leather strap'],
+    ],
+  },
+  {
     "id": "omega-swatch-moonswatch-mission-to-the-sun-so33j100",
     "name": "Omega × Swatch MoonSwatch Mission to the Sun",
     "reference": "SO33J100",
@@ -322,6 +346,9 @@ const watchPrice = watch => 'R' + watch.price.toLocaleString('en-GB', {
   maximumFractionDigits: 2,
 });
 const status = watch => (watch.era || 'Vintage') + (watch.sold ? ' · Sold' : '');
+const arrivalNotice = watch => !watch.sold && watch.arrivalDate
+  ? `Available from <time datetime="${watch.arrivalDate}">${new Date(watch.arrivalDate).toLocaleDateString('en-ZA', { day: 'numeric', month: 'long', timeZone: 'Africa/Johannesburg' })}</time>`
+  : '';
 const watchPhotoUrl = file => file.startsWith('https://static.swatch.com/images/product/SO33J100/') ? file : '/assets/' + file;
 const photo = ([file, alt], priority = false) => `<img src="${watchPhotoUrl(file)}" alt="${alt}" ${priority ? 'fetchpriority="high"' : 'loading="lazy" decoding="async"'}>`;
 function watchDisplay(watch, frame, {priority = false, drift = false} = {}) {
@@ -333,7 +360,7 @@ function watchDisplay(watch, frame, {priority = false, drift = false} = {}) {
 const card = watch => `
   <a class="card" href="/watch/${watch.id}/" data-price="${watch.price}" data-era="${watch.era || 'Vintage'}">
     ${watchDisplay(watch, 'card-image')}
-    <div class="card-caption"><h3>${watch.name}</h3><span class="kicker">${watch.era || 'Vintage'}${watch.sold ? ' · <strong class="sold-label">Sold</strong>' : ''} · ${watchPrice(watch)}</span></div>
+    <div class="card-caption"><h3>${watch.name}</h3><span class="kicker">${watch.era || 'Vintage'}${watch.sold ? ' · <strong class="sold-label">Sold</strong>' : ''} · ${watchPrice(watch)}</span>${arrivalNotice(watch) ? `<span class="arrival-note">${arrivalNotice(watch)}</span>` : ''}</div>
   </a>`;
 
 const brands = [
@@ -970,6 +997,7 @@ function detail(watch) {
         <p class="kicker">${status(watch)}</p>
         <h1 class="page">${watch.name}</h1>
         <p><strong>${watchPrice(watch)}</strong></p>
+        ${arrivalNotice(watch) ? `<p class="arrival-note">${arrivalNotice(watch)}</p>` : ''}
         ${watch.sold ? '' : `
           <div class="actions watch-actions">
             <div class="watch-actions-main">
@@ -984,6 +1012,7 @@ function detail(watch) {
         ${watch.reference ? `<p>Ref. ${watch.reference}</p>` : ''}
         ${watch.note ? `<p>${watch.note}</p>` : ''}
         ${watchSpecifications(watch)}
+        ${watch.referenceGallery ? `<a class="text-link" href="${watch.referenceGallery}">Reference photos, including the caseback (another example)</a>` : ''}
         ${watch.sold ? '<a class="text-link" href="/archive/">View sold archive</a>' : ''}
       </div>
     </article>`;
@@ -1000,6 +1029,7 @@ function services(id) {
       ${watch ? `<a class="back" href="/watch/${watch.id}/">Back to watch</a>` : '<p class="kicker">Personal service</p>'}
       <h1 class="page">${watch ? watch.name : 'Sourcing &amp; consignment'}</h1>
       ${watch ? `<p class="request-price">${watchPrice(watch)}</p>` : ''}
+      ${watch && arrivalNotice(watch) ? `<p class="arrival-note">${arrivalNotice(watch)}</p>` : ''}
       <form class="form" method="post" action="https://api.web3forms.com/submit">
         <input type="hidden" name="access_key" value="${web3FormsAccessKey}">
         <input type="hidden" name="subject" value="${subject}">
