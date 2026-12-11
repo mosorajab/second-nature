@@ -1100,24 +1100,26 @@ header nav a[href="/horology-news/"] { white-space: nowrap; }
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 0 18px;
+  gap: 0 clamp(12px, 4vw, 18px);
   margin-top: 12px;
 }
-.hero-shopping-links .collection-link { margin-top: 0; }
-.hero-shopping-links .text-link {
+.hero-shopping-links a {
   display: inline-flex;
   align-items: center;
   min-height: 44px;
-  border: 0;
-  padding: 0;
-  font-weight: 500;
+  font-size: clamp(14px, 3.75vw, 15px);
+  font-weight: 650;
+  line-height: 1.4;
   text-decoration: underline;
+  text-decoration-thickness: 1px;
   text-underline-offset: .24em;
 }
+.hero-shopping-links a:hover,
+.hero-shopping-links a:focus-visible { text-decoration-thickness: 2px; }
 @media (min-width: 761px) {
   .hero-shopping-links { column-gap: 28px; }
-  .hero-shopping-links .text-link { position: relative; }
-  .hero-shopping-links .text-link::before {
+  .hero-shopping-links a + a { position: relative; }
+  .hero-shopping-links a + a::before {
     content: '';
     position: absolute;
     inset-inline-start: -14px;

@@ -426,8 +426,8 @@ function home() {
             <h1 id="hero-title">intentionally sourced</h1>
             <p class="hero-description">Timepieces chosen for their character, craftsmanship and enduring design.</p>
             <div class="hero-shopping-links">
-              <a class="collection-link" href="/collection/"><span>Explore the collection</span></a>
-              <a class="text-link" href="/available/">Shop available watches</a>
+              <a href="/collection/">Explore the collection</a>
+              <a href="/available/">Shop available watches</a>
             </div>
           </div>
         </div>
