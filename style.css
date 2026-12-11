@@ -1000,16 +1000,46 @@ header nav a[href="/horology-news/"] { white-space: nowrap; }
   position: fixed;
   z-index: 8;
   inset: auto var(--gutter) max(16px, env(safe-area-inset-bottom)) auto;
-  width: min(370px, calc(100% - 2 * var(--gutter)));
-  padding: 16px 18px;
-  border: 1px solid var(--control-line);
+  width: min(400px, calc(100% - 2 * var(--gutter)));
+  padding: clamp(16px, 4vw, 24px);
+  border: 1px solid var(--line);
+  border-top-color: var(--control-line);
   background: var(--page);
   color: var(--ink);
-  box-shadow: 0 8px 35px #0002;
+  box-shadow: 0 10px 40px #0004;
   font-size: 14px;
 }
-.analytics-preferences h2 { font-size: 16px; }
-.analytics-preferences p { margin-block: 5px 10px; color: var(--muted); }
-.analytics-preferences a { text-decoration: underline; }
-.analytics-preferences .actions { margin: 0; }
-.analytics-preferences .btn { padding-inline: 14px; min-height: 44px; }
+.analytics-preferences h2 {
+  font-size: 21px;
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -.035em;
+}
+.analytics-preferences p { margin-block: 8px 16px; color: var(--muted); }
+.analytics-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 12px;
+  border-top: 1px solid var(--line);
+  padding-top: 12px;
+}
+.analytics-actions button {
+  min-height: 44px;
+  border: 0;
+  padding: 0 4px;
+  font-size: 13px;
+  font-weight: 600;
+}
+.analytics-actions button:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.analytics-actions [data-analytics-choice="allow"] {
+  margin-inline-start: auto;
+  padding-inline: 12px;
+  background: var(--ink);
+  color: var(--page);
+}
+.analytics-actions [data-analytics-choice="allow"]:focus-visible { outline-color: var(--ink); }
