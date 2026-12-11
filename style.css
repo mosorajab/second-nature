@@ -335,6 +335,11 @@ h3 { font-weight: 450; line-height: 1.1; letter-spacing: -.055em; }
   transform: translateY(calc(var(--image-drift, 0%) * .48));
   transition: scale .7s var(--ease);
 }
+.watch-photo.card-image {
+  background:
+    radial-gradient(ellipse at 74% 40%, #a62d4070, transparent 62%),
+    linear-gradient(125deg, #1b050b 3%, #54121f 52%, #270710 100%);
+}
 .card:hover .watch-photo-image { scale: 1.045; }
 .watch-photo .watch-photo-image img {
   display: block;
@@ -978,6 +983,14 @@ header nav a[href="/horology-news/"] { white-space: nowrap; }
   background: radial-gradient(ellipse at 50% 38%, #a08b89, #6c565a 85%);
 }
 :root[data-theme="light"] .watch-photo-image { filter: drop-shadow(3px 7px 7px #24161d79); }
+:root[data-theme="light"] .watch-photo.card-image {
+  background:
+    radial-gradient(ellipse at 72% 34%, #dfd0e693, transparent 64%),
+    linear-gradient(125deg, #85728f 3%, #aa97b4 54%, #897590 100%);
+}
+:root[data-theme="light"] .card-image .watch-photo-image {
+  filter: drop-shadow(3px 7px 8px #392b4966);
+}
 :root[data-theme="light"] .watch-photo[data-original] .watch-photo-image { filter: none; }
 :root[data-theme="light"] .card-caption .sold-label,
 :root[data-theme="light"] .news-card a:hover :is(h2, h3) { color: var(--light-accent); }
