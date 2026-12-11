@@ -3,6 +3,7 @@ import { createContext, runInContext } from 'node:vm';
 
 const root = new URL('../', import.meta.url);
 const site = 'https://2ndnature.co.za';
+const siteName = 'Second Nature';
 const instagram = 'https://www.instagram.com/secondnatureza/';
 const shell = await readFile(new URL('scripts/storefront.template', root), 'utf8');
 const app = await readFile(new URL('app.js', root), 'utf8');
@@ -20,19 +21,27 @@ const { watches, stories, renderPage, watchPhotoUrl, watchPrice } = runInContext
   '({ watches, stories, renderPage, watchPhotoUrl, watchPrice })', context);
 
 const organization = {
-  '@type': 'Organization',
+  '@type': 'OnlineStore',
   '@id': site + '/#organization',
-  name: 'Second Nature',
+  name: siteName,
   url: site + '/',
+  logo: site + '/assets/favicon.svg',
   sameAs: [instagram],
 };
 const pages = [
-  { path: '/', title: 'Vintage & Modern Watches South Africa | Second Nature',
-    description: 'Second Nature is an independent South African watch retailer. Explore handpicked vintage and modern watches, our sold archive, and watch sourcing and consignment.',
-    data: [organization, { '@type': 'WebSite', name: 'Second Nature', url: site + '/' }] },
+  { path: '/', title: 'Second Nature | Vintage & Modern Watches in South Africa',
+    description: 'Second Nature is an independent South African watch retailer. Shop handpicked vintage and modern watches and browse our sold archive by model and reference.',
+    data: [organization, {
+      '@type': 'WebSite',
+      '@id': site + '/#website',
+      name: siteName,
+      alternateName: new URL(site).hostname,
+      url: site + '/',
+      publisher: { '@id': organization['@id'] },
+    }] },
   { path: '/collection/', title: 'The Collection | Second Nature',
     description: 'Browse Edition 001 of the Second Nature collection, with vintage and modern watches from Casio, Swatch, Omega, Oris, Seiko, Hamilton and TAG Heuer.' },
-  { path: '/available/', title: 'Vintage & Modern Watches in Stock | Second Nature',
+  { path: '/available/', title: 'Watches for Sale in South Africa | Second Nature',
     description: 'Explore vintage and modern watches currently available from Second Nature in South Africa. See prices in rand, condition ratings and photos.' },
   { path: '/archive/', title: 'Sold Watch Archive | Second Nature',
     description: 'Explore sold watches from the Second Nature collection, with photos, reference numbers and specifications for Casio, Omega, Oris, Seiko, Hamilton and TAG Heuer.' },
@@ -58,7 +67,7 @@ for (const watch of watches) {
   const model = watch.name + (addReference ? ' ref. ' + reference : '');
   const availability = watch.sold ? 'Sold watch from the Second Nature archive.'
     : (watch.arrivalDate ? 'Available to request' : 'Available') + ' in South Africa for ' + watchPrice(watch) + '.';
-  const description = !watch.sold && watch.seoDescription
+  const description = watch.seoDescription
     ? watch.seoDescription + ' ' + availability
     : model + '. ' + availability
       + (Number.isFinite(watch.condition) ? ' View photos, specifications and the ' + watch.condition + '/10 condition rating.' : ' View photos and specifications.');
@@ -68,16 +77,19 @@ for (const watch of watches) {
   });
   const product = {
     '@type': 'Product',
+    '@id': url + '#product',
     name: watch.name,
     url,
     image: images,
     description,
     mpn: watch.reference,
+    ...(watch.brand ? { brand: { '@type': 'Brand', name: watch.brand } } : {}),
     offers: {
       '@type': 'Offer',
       url,
       price: watch.price.toFixed(2),
       priceCurrency: 'ZAR',
+      seller: { '@type': 'OnlineStore', '@id': organization['@id'], name: siteName },
       itemCondition: 'https://schema.org/' + (watch.condition === 'New' ? 'NewCondition' : 'UsedCondition'),
       availability: 'https://schema.org/' + (watch.sold ? 'SoldOut' : watch.arrivalDate ? 'PreOrder' : 'InStock'),
       ...(!watch.sold && watch.arrivalDate ? { availabilityStarts: watch.arrivalDate } : {}),
@@ -115,6 +127,7 @@ for (const page of pages) {
     '<title>' + escape(page.title) + '</title>',
     page.noindex ? '<meta name="robots" content="noindex">' : '<link rel="canonical" href="' + canonical + '">',
     page.description && '<meta name="description" content="' + escape(page.description) + '">',
+    !page.noindex && '<meta property="og:site_name" content="' + escape(siteName) + '">',
     !page.noindex && '<meta property="og:title" content="' + escape(page.title) + '">',
     !page.noindex && '<meta property="og:description" content="' + escape(page.description) + '">',
     !page.noindex && '<meta property="og:url" content="' + canonical + '">',

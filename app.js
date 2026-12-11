@@ -1,6 +1,7 @@
 const watches = [
   {
     id: 'swatch-wild-laugh-gj117',
+    brand: 'Swatch',
     hidden: true,
     name: 'Swatch Gent Wild Laugh',
     reference: 'GJ117',
@@ -25,6 +26,7 @@ const watches = [
   },
   {
     id: 'swatch-oongawah-gk193',
+    brand: 'Swatch',
     hidden: true,
     name: 'Swatch Gent Oongawah!',
     reference: 'GK193',
@@ -50,6 +52,8 @@ const watches = [
   },
   {
     "id": "omega-swatch-moonswatch-mission-to-the-sun-so33j100",
+    "brand": "Swatch",
+    "seoDescription": "Omega × Swatch Mission to the Sun SO33J100 with a yellow Bioceramic case and golden dial.",
     "name": "Omega × Swatch MoonSwatch Mission to the Sun",
     "reference": "SO33J100",
     "era": "Modern",
@@ -79,6 +83,7 @@ const watches = [
   },
   {
     "id": "casio-f91wb-1a",
+    "brand": "Casio",
     "name": "Casio F-91WB-1A",
     "reference": "F-91WB-1A",
     "era": "Modern",
@@ -86,7 +91,7 @@ const watches = [
     "condition": "New",
     "price": 799,
     "seoDescription": "New boxed Casio F-91WB-1A digital watch with an uncluttered LCD, black resin case and lightweight bio-based resin strap.",
-    "note": "A minimalist black take on Casio’s classic digital watch, with a lightweight resin case, a bio-based resin strap and an uncluttered LCD. Includes the box. Images show the catalogue model.",
+    "note": "A black version of Casio’s classic digital watch with an uncluttered LCD and a lightweight bio-based resin strap. The case is 35.2 mm wide and 8.5 mm thick. New with box. Images show the catalogue model.",
     "details": {
       "caseSize": "38.2 × 35.2 × 8.5 mm (length × width × thickness)",
       "caseMaterial": "Resin (case and bezel)",
@@ -109,6 +114,7 @@ const watches = [
   },
   {
     id: 'swatch-n-igma-white-gw717',
+    brand: 'Swatch',
     thumbnail: ['swatch-gw717-studio-source.jpg', 'Front view of the Swatch N-IGMA WHITE with its white strap'],
     name: 'Swatch N-IGMA WHITE',
     reference: 'GW717',
@@ -117,7 +123,7 @@ const watches = [
     price: 1399,
     condition: 8.5,
     seoDescription: 'Swatch N-IGMA WHITE GW717 with exposed day and date discs, a red seconds hand and the original box.',
-    note: 'A white Swatch with an exposed day and date display and a red seconds hand. Includes the original box. Images show the catalogue model.',
+    note: 'The 34 mm N-IGMA WHITE puts the day and date discs on display. A red seconds hand stands out against the white case and silicone strap. This quartz model is from Swatch’s 2021 range and includes the original box. Images show the catalogue model.',
     details: {
       year: '2021 model (exact production year not recorded)',
       caseSize: '34.00 mm diameter × 8.75 mm thick; 39.20 mm lug to lug',
@@ -135,6 +141,8 @@ const watches = [
   },
   {
     id: 'casio-mtp-b190d-1b',
+    brand: 'Casio',
+    seoDescription: 'Casio MTP-B190D-1B with a rectangular steel case, black Roman numeral dial and matching bracelet.',
     name: 'Casio MTP-B190D-1B',
     reference: 'MTP-B190D-1BVDF',
     titleReference: 'MTP-B190D-1B',
@@ -158,6 +166,7 @@ const watches = [
   },
   {
     id: 'seiko-6300-8000',
+    brand: 'Seiko',
     name: 'Seiko 6300-8000',
     reference: '6300-8000',
     sold: false,
@@ -166,7 +175,7 @@ const watches = [
     seoDescription: 'Vintage Seiko 6300-8000 with a 17-jewel hand-wound movement, silver-tone dial and olive-green strap.',
     studioCover: false,
     thumbnail: ['seiko-6300-8000-studio-source.jpg', 'Seiko 6300-8000 dial and olive strap'],
-    note: 'A vintage hand wound Seiko with a silver-tone dial, applied baton markers and an olive green strap.',
+    note: 'This vintage Seiko dates to approximately the late 1970s. Its 17-jewel calibre 63A is wound by hand, and the approximately 37 mm steel case frames a silver-tone dial with applied baton markers. Shown on its olive-green strap. Watch only.',
     details: {
       year: 'Late 1970s (approximate)',
       caseSize: 'Approx. 37 mm diameter, excluding crown',
@@ -184,6 +193,8 @@ const watches = [
   },
   {
     id: 'casio-ltp-v007l-7b1',
+    brand: 'Casio',
+    seoDescription: 'Casio LTP-V007L-7B1 with a slim rectangular case, black Roman numerals and leather strap.',
     name: 'Casio LTP-V007L-7B1',
     reference: 'LTP-V007L-7B1',
     era: 'Modern',
@@ -206,6 +217,7 @@ const watches = [
   },
   {
     id: 'casio-ltp-v007d-7b',
+    brand: 'Casio',
     name: 'Casio LTP-V007D-7B',
     reference: 'LTP-V007D-7B',
     era: 'Modern',
@@ -213,7 +225,7 @@ const watches = [
     condition: 'New',
     price: 1399,
     seoDescription: 'New boxed Casio LTP-V007D-7B with a rectangular case, black Roman numerals and a stainless steel bracelet.',
-    note: 'A slim rectangular Casio with a silver-tone dial, black Roman numerals and a stainless steel bracelet.',
+    note: 'A compact rectangular quartz watch with a silver-tone dial and black Roman numerals. The case is 22 mm wide and 7.5 mm thick, paired with a stainless steel bracelet. New with box.',
     details: {
       caseSize: '31 × 22 × 7.5 mm (length × width × thickness)',
       caseMaterial: 'Chrome-plated metal',
@@ -230,6 +242,7 @@ const watches = [
   },
   {
     id: 'swatch-london-1948',
+    brand: 'Swatch',
     name: 'Swatch London 1948',
     reference: 'SCZ102',
     sold: false,
@@ -245,7 +258,7 @@ const watches = [
       waterResistance: '3 bar (original model rating; current resistance not verified)',
       included: 'Original box with proof-of-purchase stamp dated 1996',
     },
-    note: 'A vintage Swatch chronograph with a blue Olympic Games dial, three subdials and a printed strap. Includes the original box with a proof-of-purchase stamp dated 1996.',
+    note: 'A 1994 Swatch chronograph model commemorating the London 1948 Olympic Games. Three subdials sit against a blue dial, framed by a translucent case and printed strap. This example includes the original box with a proof-of-purchase stamp dated 1996.',
     photos: [
       ['swatch-scz102-straight-on.jpg', 'Straight-on view of the Swatch London 1948 Olympic chronograph, ref. SCZ102'],
       ['swatch-london-1948-strap.jpg', 'Swatch London 1948 dial and printed strap'],
@@ -255,6 +268,8 @@ const watches = [
   },
   {
     id: 'omega-bumper-2421-1',
+    brand: 'Omega',
+    seoDescription: '1947 Omega Bumper Automatic 2421/1 with a 35 mm steel case, calibre 332 and a leather strap.',
     name: 'Omega Bumper Automatic',
     reference: '2421/1',
     era: 'Vintage',
@@ -277,6 +292,8 @@ const watches = [
   },
   {
     id: 'oris-pointer-date-6651',
+    brand: 'Oris',
+    seoDescription: 'Vintage Oris Pointer Date 6651 with a black dial, red-tipped date pointer and small seconds.',
     thumbnail: ['oris-6651-studio-source.jpg', 'Front view of the Oris Pointer Date ref. 6651'],
     name: 'Oris Pointer Date',
     reference: '6651',
@@ -300,6 +317,8 @@ const watches = [
   },
   {
     id: 'seiko-lord-marvel-5740-8000',
+    brand: 'Seiko',
+    seoDescription: '1966 Seiko Lord Marvel 5740-8000 with a hand-wound movement and 35 mm steel case.',
     name: 'Seiko Lord Marvel',
     reference: '5740-8000',
     sold: true,
@@ -323,6 +342,8 @@ const watches = [
   },
   {
     id: 'hamilton-ventura-xxl-h246150',
+    brand: 'Hamilton',
+    seoDescription: 'Hamilton Ventura XXL H246150 Elvis Anniversary edition with an automatic movement and triangular case.',
     name: 'Hamilton Ventura XXL',
     reference: 'H246150',
     era: 'Modern',
@@ -345,6 +366,8 @@ const watches = [
   },
   {
     id: 'tag-heuer-aquaracer-wap1112',
+    brand: 'TAG Heuer',
+    seoDescription: 'TAG Heuer Aquaracer WAP1112 with a blue dial, quartz movement, box, papers and extra bracelet links.',
     name: 'TAG Heuer Aquaracer',
     reference: 'WAP1112',
     era: 'Modern',
@@ -430,7 +453,7 @@ function home() {
           <div class="hero-copy">
             <p class="kicker">Independent watch retailer</p>
             <h1 id="hero-title">intentionally sourced</h1>
-            <p class="hero-description">Timepieces chosen for their character, craftsmanship and enduring design.</p>
+            <p class="hero-description">Vintage and modern watches, handpicked by Second Nature in South Africa.</p>
             <div class="hero-shopping-links">
               <a href="/collection/">Explore the collection</a>
               <a href="/available/">Shop available watches</a>
@@ -1012,6 +1035,9 @@ function watchSpecifications(watch) {
 }
 
 function detail(watch) {
+  const alternatives = watch.sold
+    ? watches.filter(item => !item.sold && item.brand === watch.brand).slice(0, 2)
+    : [];
   return `
     <article class="wrap detail">
       <div class="product-photo">
@@ -1026,7 +1052,7 @@ function detail(watch) {
         ` : ''}
       </div>
       <div class="detail-copy">
-        <a class="back" href="/collection/">Collection</a>
+        <a class="back" href="${watch.sold ? '/archive/' : '/available/'}">${watch.sold ? 'Sold watch archive' : 'Available watches'}</a>
         <p class="kicker">${watch.era || 'Vintage'}${watch.sold ? ' · <span class="sold-label">Sold</span>' : ''}</p>
         <h1 class="page">${watch.name}</h1>
         <p><strong>${watchPrice(watch)}</strong></p>
@@ -1042,8 +1068,13 @@ function detail(watch) {
         ${watch.reference ? `<p>Ref. ${watch.reference}</p>` : ''}
         ${watch.note ? `<p>${watch.note}</p>` : ''}
         ${watchSpecifications(watch)}
+        ${Number.isFinite(watch.condition) ? '<p><a class="text-link" href="/journal/condition/">What to look for in a condition report</a></p>' : ''}
         ${watch.referenceGallery ? `<a class="text-link" href="${watch.referenceGallery}">Reference photos, including the caseback (another example)</a>` : ''}
-        ${watch.sold ? '<div class="sold-watch-links"><a class="text-link" href="/available/">Shop available watches</a><a class="text-link" href="/archive/">View sold archive</a></div>' : ''}
+        ${watch.sold ? `
+          <nav class="sold-watch-links" aria-label="Continue shopping">
+            <a class="text-link" href="/available/">Shop available watches</a>
+            ${alternatives.map(item => `<a class="text-link" href="/watch/${item.id}/">${item.name}</a>`).join('')}
+          </nav>` : ''}
       </div>
     </article>`;
 }
