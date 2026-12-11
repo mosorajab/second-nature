@@ -993,7 +993,7 @@ header nav a[href="/horology-news/"] { white-space: nowrap; }
   filter: drop-shadow(3px 7px 8px #392b4966);
 }
 :root[data-theme="light"] .watch-photo[data-original] .watch-photo-image { filter: none; }
-:root[data-theme="light"] .card-caption .sold-label,
+:root[data-theme="light"] .sold-label { color: #d11232; }
 :root[data-theme="light"] .news-card a:hover :is(h2, h3) { color: var(--light-accent); }
 :root[data-theme="light"] :is(.footer-nav a, .footer-connect > a, .home-story-copy, .payment-note p, .watch-whatsapp-link, .bag span) {
   color: var(--muted);

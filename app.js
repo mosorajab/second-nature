@@ -1021,7 +1021,7 @@ function detail(watch) {
       </div>
       <div class="detail-copy">
         <a class="back" href="/collection/">Collection</a>
-        <p class="kicker">${status(watch)}</p>
+        <p class="kicker">${watch.era || 'Vintage'}${watch.sold ? ' · <span class="sold-label">Sold</span>' : ''}</p>
         <h1 class="page">${watch.name}</h1>
         <p><strong>${watchPrice(watch)}</strong></p>
         ${arrivalNotice(watch) ? `<p class="arrival-note">${arrivalNotice(watch)}</p>` : ''}
