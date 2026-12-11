@@ -64,7 +64,7 @@ const watches = [
     era: 'Modern',
     sold: false,
     price: 1399,
-    condition: 7.5,
+    condition: 8.5,
     note: 'A white Swatch with an exposed day and date display and a red seconds hand. Includes the original box. Images show the catalogue model.',
     details: {
       year: '2021 model (exact production year not recorded)',
