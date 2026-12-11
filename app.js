@@ -273,7 +273,7 @@ const watches = [
     name: 'Oris Pointer Date',
     reference: '6651',
     sold: true,
-    price: 6500,
+    price: 7500,
     condition: 8,
     details: {
       year: '1950s (estimated from reference)',
