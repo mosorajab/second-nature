@@ -10,9 +10,9 @@
   <meta name="theme-color" content="#000000">
   <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg?v=1">
   <script src="/theme.js?v=3"></script>
-  <link rel="stylesheet" href="/style.css?v=buying-guide-20261211">
+  <link rel="stylesheet" href="/style.css?v=purchase-delivery-20261211">
   <script defer src="/motion.js?v=near-white-20261210"></script>
-  <script defer src="/app.js?v=swatch-visibility-20261211"></script>
+  <script defer src="/app.js?v=purchase-delivery-20261211"></script>
   <script defer src="/analytics.js?v=1"></script>
 </head>
 <body id="top">
@@ -89,7 +89,7 @@
         <input type="hidden" name="access_key" value="a7a8fa6e-e7b8-4579-a239-7cba79d0f58a">
         <input type="hidden" name="subject" value="Second Nature enquiry: Casio F-91WB-1A">
         <div hidden><input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off"></div>
-        
+
           <input type="hidden" name="watch" value="Casio F-91WB-1A">
           <fieldset class="request-intent">
             <legend>What would you like to do?</legend>
@@ -111,6 +111,48 @@
         <label>Your name<input name="name" autocomplete="name" maxlength="100" required></label>
         <label>Email address<input type="email" name="email" autocomplete="email" maxlength="200" required></label>
         <label>Phone number<input type="tel" name="phone" autocomplete="tel" maxlength="30" required></label>
+
+    <fieldset class="request-delivery" data-request-delivery hidden disabled>
+      <legend>Delivery details</legend>
+      <div class="request-options">
+        <label><input type="radio" name="delivery_method" value="Door delivery" checked><span>Door delivery</span></label>
+        <label><input type="radio" name="delivery_method" value="Locker pickup"><span>Locker pickup</span></label>
+      </div>
+      <fieldset class="delivery-fields" data-delivery-option="Door delivery">
+        <label class="delivery-field-wide">Street address
+          <input name="street_address" autocomplete="shipping address-line1" maxlength="150" required>
+        </label>
+        <label class="delivery-field-wide">Flat, unit or complex <span class="optional-field">(optional)</span>
+          <input name="address_line_2" autocomplete="shipping address-line2" maxlength="150">
+        </label>
+        <label class="delivery-field-wide">Suburb or area <span class="optional-field">(optional)</span>
+          <input name="suburb" autocomplete="shipping address-level3" maxlength="100">
+        </label>
+        <label>Town or city
+          <input name="delivery_city" autocomplete="shipping address-level2" maxlength="100" required>
+        </label>
+        <label>Postal code
+          <input name="postal_code" autocomplete="shipping postal-code" inputmode="numeric" pattern="[0-9]{4}" maxlength="4" required>
+        </label>
+        <label class="delivery-field-wide">Province
+          <select name="province" autocomplete="shipping address-level1" required>
+            <option value="">Select province</option>
+            <option>Eastern Cape</option><option>Free State</option><option>Gauteng</option>
+            <option>KwaZulu-Natal</option><option>Limpopo</option><option>Mpumalanga</option>
+            <option>North West</option><option>Northern Cape</option><option>Western Cape</option>
+          </select>
+        </label>
+      </fieldset>
+      <fieldset class="delivery-fields" data-delivery-option="Locker pickup" hidden disabled>
+        <label class="delivery-field-wide">Preferred locker or pickup point
+          <input name="locker_location" maxlength="150" required>
+        </label>
+        <label class="delivery-field-wide">Town or city
+          <input name="locker_city" maxlength="100" required>
+        </label>
+      </fieldset>
+      <p class="preview-note">We’ll use these details to arrange delivery within South Africa if your order goes ahead.</p>
+    </fieldset>
         <label data-request-message>Your message<textarea name="message" maxlength="4000" required></textarea></label>
         <p class="preview-note">Your details will be sent to Second Nature by email.</p>
         <button class="btn purchase-button" type="submit"><span data-submit-label>Send enquiry</span><svg class="purchase-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></button>

@@ -1054,6 +1054,51 @@ function detail(watch) {
 function journal(id){let s=stories.find(x=>x.id===id);if(s)return '<article class="wrap story"><a class="back" href="/journal/">Journal</a><p class="kicker">'+s.tag+'</p><h1 class="page">'+s.title+'</h1>'+s.paragraphs.map(p=>'<p>'+p+'</p>').join('')+'</article>';return '<section class="wrap"><span class="kicker">Second Nature</span><h1 class="page">Journal</h1>'+storyLinks()+'</section>'}
 const web3FormsAccessKey = 'a7a8fa6e-e7b8-4579-a239-7cba79d0f58a';
 
+function purchaseDeliveryFields() {
+  return `
+    <fieldset class="request-delivery" data-request-delivery hidden disabled>
+      <legend>Delivery details</legend>
+      <div class="request-options">
+        <label><input type="radio" name="delivery_method" value="Door delivery" checked><span>Door delivery</span></label>
+        <label><input type="radio" name="delivery_method" value="Locker pickup"><span>Locker pickup</span></label>
+      </div>
+      <fieldset class="delivery-fields" data-delivery-option="Door delivery">
+        <label class="delivery-field-wide">Street address
+          <input name="street_address" autocomplete="shipping address-line1" maxlength="150" required>
+        </label>
+        <label class="delivery-field-wide">Flat, unit or complex <span class="optional-field">(optional)</span>
+          <input name="address_line_2" autocomplete="shipping address-line2" maxlength="150">
+        </label>
+        <label class="delivery-field-wide">Suburb or area <span class="optional-field">(optional)</span>
+          <input name="suburb" autocomplete="shipping address-level3" maxlength="100">
+        </label>
+        <label>Town or city
+          <input name="delivery_city" autocomplete="shipping address-level2" maxlength="100" required>
+        </label>
+        <label>Postal code
+          <input name="postal_code" autocomplete="shipping postal-code" inputmode="numeric" pattern="[0-9]{4}" maxlength="4" required>
+        </label>
+        <label class="delivery-field-wide">Province
+          <select name="province" autocomplete="shipping address-level1" required>
+            <option value="">Select province</option>
+            <option>Eastern Cape</option><option>Free State</option><option>Gauteng</option>
+            <option>KwaZulu-Natal</option><option>Limpopo</option><option>Mpumalanga</option>
+            <option>North West</option><option>Northern Cape</option><option>Western Cape</option>
+          </select>
+        </label>
+      </fieldset>
+      <fieldset class="delivery-fields" data-delivery-option="Locker pickup" hidden disabled>
+        <label class="delivery-field-wide">Preferred locker or pickup point
+          <input name="locker_location" maxlength="150" required>
+        </label>
+        <label class="delivery-field-wide">Town or city
+          <input name="locker_city" maxlength="100" required>
+        </label>
+      </fieldset>
+      <p class="preview-note">We’ll use these details to arrange delivery within South Africa if your order goes ahead.</p>
+    </fieldset>`;
+}
+
 function services(id) {
   const watch = watches.find(item => item.id === id && !item.sold);
   const subject = watch ? 'Second Nature enquiry: ' + watch.name : 'New Second Nature enquiry';
@@ -1095,6 +1140,7 @@ function services(id) {
         <label>Your name<input name="name" autocomplete="name" maxlength="100" required></label>
         <label>Email address<input type="email" name="email" autocomplete="email" maxlength="200" required></label>
         <label>Phone number<input type="tel" name="phone" autocomplete="tel" maxlength="30" required></label>
+        ${watch ? purchaseDeliveryFields() : ''}
         <label data-request-message>${watch ? 'Your message' : 'About the watch'}<textarea name="message" maxlength="4000" required></textarea></label>
         <p class="preview-note">Your details will be sent to Second Nature by email.</p>
         ${watch ? `<button class="btn purchase-button" type="submit"><span data-submit-label>Send enquiry</span><svg class="purchase-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></button>` : '<button class="btn" type="submit">Send enquiry</button>'}
@@ -1105,13 +1151,25 @@ function services(id) {
     </section>`;
 }
 
+function updateDeliveryMethod(form) {
+  const method = form.elements.delivery_method.value;
+  for (const option of form.querySelectorAll('[data-delivery-option]')) {
+    option.hidden = option.disabled = option.dataset.deliveryOption !== method;
+  }
+}
+
 function updateWatchIntent(form) {
   const details = form.querySelector('[data-contact-details]');
+  const delivery = form.querySelector('[data-request-delivery]');
   const intent = form.elements.service.value;
   const buying = intent === 'Buy';
   details.hidden = details.disabled = !intent;
   form.querySelector('[data-payment-note]').hidden = !buying;
   form.querySelector('[data-request-whatsapp]').hidden = !buying;
+  if (delivery) {
+    delivery.hidden = delivery.disabled = !buying;
+    updateDeliveryMethod(form);
+  }
   form.querySelector('[data-request-message]').hidden = buying;
   form.elements.message.disabled = buying;
   form.elements.message.required = !buying;
@@ -1121,6 +1179,7 @@ function updateWatchIntent(form) {
 
 document.addEventListener('change', event => {
   if (event.target.matches('[data-watch-intent]')) updateWatchIntent(event.target.form);
+  if (event.target.matches('[data-request-delivery] input[name="delivery_method"]')) updateDeliveryMethod(event.target.form);
 });
 
 document.addEventListener('input', event => {
