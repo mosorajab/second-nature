@@ -53,7 +53,7 @@ for (const watch of watches) {
         + 'R' + watch.price.toFixed(2) + '.')
     + (Number.isFinite(watch.condition) ? ' View photos, specifications and the ' + watch.condition + '/10 condition rating.' : ' View photos and specifications.');
   const images = watch.photos.map(([file]) => {
-    const image = watchPhotoUrl(file === 'swatch-london-1948-display.svg' ? 'swatch-london-1948-cutout.webp' : file);
+    const image = watchPhotoUrl(file);
     return image.startsWith('https://') ? image : site + image;
   });
   const product = {

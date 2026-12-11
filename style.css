@@ -365,9 +365,7 @@ h3 { font-weight: 450; line-height: 1.1; letter-spacing: -.055em; }
 }
 [data-display="swatch-london-1948"] {
   --photo-height: 88%;
-  --photo-x: -48%;
-  --photo-y: -55%;
-  --photo-mask: none;
+  --photo-mask: url("#swatch-scz102-clip");
 }
 [data-display="oris-pointer-date-6651"] {
   --photo-height: 153%;
