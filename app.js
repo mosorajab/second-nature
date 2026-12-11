@@ -59,6 +59,7 @@ const watches = [
   },
   {
     id: 'swatch-n-igma-white-gw717',
+    thumbnail: ['swatch-gw717-studio-source.jpg', 'Front view of the Swatch N-IGMA WHITE with its white strap'],
     name: 'Swatch N-IGMA WHITE',
     reference: 'GW717',
     era: 'Modern',
@@ -111,7 +112,7 @@ const watches = [
     price: 4750,
     condition: 8.5,
     studioCover: false,
-    thumbnail: ['seiko-6300-8000-thumbnail.webp', 'Seiko 6300-8000 dial and olive strap'],
+    thumbnail: ['seiko-6300-8000-studio-source.jpg', 'Seiko 6300-8000 dial and olive strap'],
     note: 'A vintage hand wound Seiko with a silver-tone dial, applied baton markers and an olive green strap.',
     details: {
       year: 'Late 1970s (approximate)',
@@ -221,6 +222,7 @@ const watches = [
   },
   {
     id: 'oris-pointer-date-6651',
+    thumbnail: ['oris-6651-studio-source.jpg', 'Front view of the Oris Pointer Date ref. 6651'],
     name: 'Oris Pointer Date',
     reference: '6651',
     sold: true,

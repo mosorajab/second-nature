@@ -1060,3 +1060,20 @@ header nav a[href="/horology-news/"] { white-space: nowrap; }
   color: var(--page);
 }
 .analytics-actions [data-analytics-choice="allow"]:focus-visible { outline-color: var(--ink); }
+
+/* The studio originals use tighter, antialiased masks on collection cards. */
+.card-image[data-display="swatch-n-igma-white-gw717"] {
+  --photo-height: 121%;
+  --photo-mask: url("#swatch-gw717-studio-clip");
+}
+.card-image[data-display="seiko-6300-8000"] {
+  --photo-height: 121%;
+  --photo-y: -51%;
+  --photo-mask: url("#seiko-6300-8000-studio-clip");
+}
+.card-image[data-display="oris-pointer-date-6651"] {
+  --photo-height: 127%;
+  --photo-x: -51%;
+  --photo-y: -51%;
+  --photo-mask: url("#oris-6651-studio-clip");
+}
