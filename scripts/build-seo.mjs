@@ -49,7 +49,7 @@ const pages = [
   { path: '/services/', title: 'Watch Sourcing & Consignment South Africa | Second Nature',
     description: 'Get help finding a watch or selling one on consignment through Second Nature, an independent watch retailer in South Africa.' },
   { path: '/delivery-returns/', title: 'Delivery & Returns | Second Nature',
-    description: 'Nationwide watch delivery to your door or a locker in South Africa, and how to contact Second Nature for help with an order or return.' },
+    description: 'See Second Nature’s South African delivery rates, how to get an international shipping quote, and how to get help with an order or return.' },
   { path: '/horology-news/', title: 'Horology News | Second Nature',
     description: 'Browse recent watch releases, reviews and watchmaking stories from the sources in Mosaic News.' },
   { path: '/journal/', title: 'Journal | Second Nature', noindex: true },

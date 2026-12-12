@@ -1305,7 +1305,9 @@ function deliveryReturns() {
     <section class="wrap story delivery-info" aria-labelledby="delivery-title">
       <h1 class="page" id="delivery-title">Delivery &amp; returns</h1>
       <h2>Delivery in South Africa</h2>
-      <p>We ship nationwide to your door or a locker. Orders over R1,999 qualify for free nationwide delivery. Ask us for your delivery estimate and any shipping cost before paying.</p>
+      <p>We deliver nationwide to your door or a pickup locker. Shipping to major centres starts at R99, and orders over R1,999 qualify for free delivery within South Africa. Any delivery charge will appear on your invoice before you pay.</p>
+      <h2>International shipping</h2>
+      <p>Send us your full delivery address and we’ll calculate the shipping cost and include it on your invoice.</p>
       <h2>Returns and order queries</h2>
       <p>For help with a return or an order you’ve received, contact us on WhatsApp with the watch model and your order reference.</p>
       <a class="text-link" href="https://wa.me/27714554980">Contact us on WhatsApp</a>
