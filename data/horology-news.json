@@ -1,5 +1,420 @@
 [
   {
+    "id": "80b97852d357336fc9",
+    "title": "In Conversation With Van Cleef & Arpels’ Rainer Bernard: The Art Of Hiding Complexity",
+    "source": "Fratello",
+    "date": "2026-12-12T10:00:48.000Z",
+    "url": "https://www.fratellowatches.com/interview-van-cleef-arpels-rainer-bernard/",
+    "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/VCA-cover.jpg",
+    "summary": "In conversation with Fratello, Rainer Bernard, director of watchmaking research and development at Van Cleef & Arpels, reveals why storytelling takes precedence over flaunting…",
+    "mosaicId": "fratello:https://www.fratellowatches.com/interview-van-cleef-arpels-rainer-bernard/",
+    "readable": true,
+    "alternateImage": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/10/Van-Cleef-Arpels-Director-of-Watchmaking-Development-Rainer-Bernard.jpg",
+    "reader": {
+      "byline": "Catherine Bishop",
+      "lead": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/VCA-cover.jpg",
+      "images": [
+        {
+          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/10/Van-Cleef-Arpels-Director-of-Watchmaking-Development-Rainer-Bernard.jpg",
+          "alt": "Van Cleef & Arpels Director of Watchmaking Development Rainer Bernard"
+        },
+        {
+          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2024/11/vca_lady-arpels-brise-ete-zoom-01-03fe007e106660848fe6e060090a133d-1920.jpeg",
+          "alt": ""
+        },
+        {
+          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/04/Van-Cleef-Arpels-Midnight-Watches-and-Wonders-2026-3.jpg",
+          "alt": "Van Cleef & Arpels Midnight Jour Nuit Phase de Lune rotor in tweezers"
+        },
+        {
+          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/VCA-mist-images-5.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2025/05/VCARPES700-Lady-Arpels-Pont-des-Amoureux-Clair-de-lune-CUP-%C2%A9-Van-Cleef-_-Arpels-SA-2024-Clement-Rousset-e1797061894774.jpg",
+          "alt": "Van Cleef & Arpels Lady Arpels Pont des Amoureux Clair de lune diagonal view"
+        },
+        {
+          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2025/05/Lady-Arpels-Pont-des-Amoureux-Clair-de-lune-Face-2-%C2%A9-Van-Cleef-_-Arpels-SA-2024-Clement-Rousset-e1746590587453.jpg",
+          "alt": "Van Cleef & Arpels Lady Arpels Pont des Amoureux Clair de lune head on"
+        },
+        {
+          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2025/05/VCARPERV00-Lady-Arpels-Bal-des-Amoureux-Automate-CUP-2-%C2%A9-Van-Cleef-_-Arpels-SA-2024-Clement-Rousset.jpg",
+          "alt": "Van Cleef & Arpels Lady Arpels Bal des Amoureux Automate diagonal view"
+        },
+        {
+          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/04/Van-Cleef-Arpels-Midnight-Watches-and-Wonders-2026-33.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/VCA-mist-images-7-e1797061827147.jpg",
+          "alt": "Van Cleef & Arpels Midnight Planétarium head on"
+        },
+        {
+          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/VCA-mist-images-4-e1797061774469.jpg",
+          "alt": "Van Cleef & Arpels Lady Arpels Heures Florales Cerisier head on"
+        },
+        {
+          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2024/11/Van-Cleef-Arpels-Lady-Arpels-Jour-Enchante-scaled.jpeg",
+          "alt": "Van Cleef & Arpels Lady Arpels Jour Enchanté"
+        },
+        {
+          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/VCA-mist-images-11-e1797062384678.jpg",
+          "alt": "Van Cleef & Arpels Fleurs d'Hawaï"
+        },
+        {
+          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/VCA-mist-images-1.jpg",
+          "alt": "Van Cleef & Arpels Pivoine Secret Watch"
+        },
+        {
+          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/04/Van-Cleef-Arpels-Midnight-Watches-and-Wonders-2026-23.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/04/Van-Cleef-Arpels-Midnight-Watches-and-Wonders-2026-25.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/04/Van-Cleef-Arpels-Midnight-Watches-and-Wonders-2026-8.jpg",
+          "alt": "Assembling the Van Cleef & Arpels Midnight Jour Nuit Phase de Lune"
+        },
+        {
+          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/04/Van-Cleef-Arpels-Midnight-Watches-and-Wonders-2026-19-e1776248180267.jpg",
+          "alt": "Van Cleef & Arpels Midnight Heure d’ici & Heure d’ailleurs head on"
+        },
+        {
+          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/04/Van-Cleef-Arpels-Midnight-Watches-and-Wonders-2026-47.jpg",
+          "alt": "Van Cleef & Arpels Midnight Jour Nuit Phase de Lune"
+        },
+        {
+          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/VCA-mist-images-2-e1797062776692.jpg",
+          "alt": "Lady Arpels Planétarium head on"
+        },
+        {
+          "src": "https://i0.wp.com/www.fratellowatches.com/cdn-cgi/image/anim%3Dfalse/wp-content/uploads/2026/12/VCA-mist-images-6.jpg?w=501&h=699&ssl=1",
+          "alt": "Van Cleef & Arpels Fleur de Lotus Mystérieuse"
+        },
+        {
+          "src": "https://i0.wp.com/www.fratellowatches.com/cdn-cgi/image/anim%3Dfalse/wp-content/uploads/2026/12/VCA-mist-images-9-e1797062917765.jpg?w=491&h=699&ssl=1",
+          "alt": "Van Cleef & Arpels À Cheval"
+        },
+        {
+          "src": "https://i0.wp.com/www.fratellowatches.com/cdn-cgi/image/anim%3Dfalse/wp-content/uploads/2026/12/VCA-mist-images-3.jpg?w=996&h=685&ssl=1",
+          "alt": "Van Cleef & Arpels Two Butterfly Between the Finger ring"
+        }
+      ],
+      "excerpt": "In conversation with Fratello, Rainer Bernard, director of watchmaking research and development at Van Cleef & Arpels, reveals why storytelling takes precedence over flaunting…",
+      "details": [],
+      "checkedAt": "2026-12-12T10:32:31.882Z"
+    }
+  },
+  {
+    "id": "77cf743e3afc2fc64e",
+    "title": "The Petrolhead Corner – Aston Martin And Fernando Alonso Take To… the Dakar?!?",
+    "source": "Monochrome Watches",
+    "date": "2026-12-12T09:35:22.000Z",
+    "url": "https://monochrome-watches.com/the-petrolhead-corner-aston-martin-dreadnought-fernando-alonso-dakar-2027-prodrive-loeb-moraes-coma/",
+    "image": "https://monochrome-watches.com/app/uploads/2026/12/Aston-Martin-Dreadnought-Dakar-2027-Fernando-Alonso-Sebastien-Loeb-Lucas-Moraes-Featured-600x237.jpg",
+    "summary": "British car manufacturer Aston Martin is famous for a lot of things, but off-roading is not really one of them. You’re more likely to…",
+    "mosaicId": "monochrome:https://monochrome-watches.com/the-petrolhead-corner-aston-martin-dreadnought-fernando-alonso-dakar-2027-prodrive-loeb-moraes-coma/",
+    "readable": true,
+    "alternateImage": "https://monochrome-watches.com/app/uploads/2026/12/Aston-Martin-Dreadnought-Dakar-2027-Fernando-Alonso-Sebastien-Loeb-Lucas-Moraes-Featured.jpg",
+    "reader": {
+      "byline": "Robin Nooy",
+      "lead": "https://monochrome-watches.com/app/uploads/2026/12/Aston-Martin-Dreadnought-Dakar-2027-Fernando-Alonso-Sebastien-Loeb-Lucas-Moraes-Featured.jpg",
+      "images": [
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2026/12/Aston-Martin-Dreadnought-Dakar-2027-Fernando-Alonso-Sebastien-Loeb-Lucas-Moraes-4.jpg",
+          "alt": "Two-time Formula 1 World Champion and two-time 24 Hours of Le Mans winner Fernando Alonso will compete in the 2027 Dakar with the Aston Martin Dreadnought."
+        },
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2026/02/Aston-Martin-Aramco-F1-Team-AMR26-Fernado-Alonso-Lance-Stroll-3.jpg",
+          "alt": "The Aston Martin F1 Team AMR26 as piloted by Fernando Alonso and Lance Stroll for this year's Formula 1 season."
+        },
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2026/12/Aston-Martin-Dreadnought-Dakar-2027-Fernando-Alonso-Sebastien-Loeb-Lucas-Moraes-5.jpg",
+          "alt": "Fernando Alonso has set his sights on competing in the Dakar once more, as he gears up for the 2027 edition with Aston Martin."
+        },
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2026/12/Le-Mans-2018-Winner-Toyota-Gazoo-Racing-TS050-Hybrid-Fernando-Alsono-Sebastien-Buemi-Kazuki-Nakajima-F1.com_.jpg",
+          "alt": "Fernando Alonso, Kazuki Nakajima and Sébastien Buemo win the 2018 Le Mans 24 Hours with the Toyota Gazoo Racing TS050 Hybrid - F1.com."
+        },
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2026/12/Aston-Martin-Dreadnought-Dakar-2027-Fernando-Alonso-Sebastien-Loeb-Lucas-Moraes-3.jpg",
+          "alt": "The Aston Martin Dreadnought has the best looking spoiler on a Dakar car ever."
+        },
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2026/12/Aston-Martin-Dreadnought-Dakar-2027-Fernando-Alonso-Sebastien-Loeb-Lucas-Moraes-1.jpg",
+          "alt": "Aston Martin will compete in the 2027 Dakar with three Dreadnought cars and an all-star line-up of drivers and navigators."
+        },
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2026/12/Aston-Martin-Dreadnought-Dakar-2027-Fernando-Alonso-Sebastien-Loeb-Lucas-Moraes-2.jpg",
+          "alt": "Fernando Alonso will team-up with 7-time Dakar motorcycle winner Marc Coma, with 9-time World Rally Champion Sébastien Loeb and current World Rally Raid Champion Lucas Moraes pilot"
+        },
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2026/12/Dakar-2027-route.jpg",
+          "alt": "The route of the 2027 edition of the Dakar Rally."
+        }
+      ],
+      "excerpt": "British car manufacturer Aston Martin is famous for a lot of things, but off-roading is not really one of them. You’re more likely to…",
+      "details": [],
+      "checkedAt": "2026-12-12T10:32:31.066Z"
+    }
+  },
+  {
+    "id": "72c4fef1d26c794638",
+    "title": "BVLGARI Aluminium Special Edition Titanium Chronograph & GMT Watches Hands-On",
+    "source": "aBlogtoWatch",
+    "date": "2026-12-12T08:01:48.000Z",
+    "url": "https://www.ablogtowatch.com/bvlgari-aluminium-special-edition-titanium-chronograph-gmt-watches-hands-on/",
+    "image": "https://www.ablogtowatch.com/wp-content/uploads/2026/11/Bulgari-Aluminium-Titanium-Chronograph-GMT-watches-17-768x346.jpg",
+    "summary": "For 2026, Bulgari covertly introduced two “special edition” titanium versions of its Aluminium watches. The pieces are excellent, but the naming conventions are not.…",
+    "mosaicId": "ablogtowatch:https://www.ablogtowatch.com/bvlgari-aluminium-special-edition-titanium-chronograph-gmt-watches-hands-on/",
+    "readable": true,
+    "alternateImage": "https://www.ablogtowatch.com/wp-content/uploads/2026/11/Bulgari-Aluminium-Titanium-Chronograph-GMT-watches-17.jpg",
+    "reader": {
+      "byline": "Ariel Adams",
+      "lead": "https://www.ablogtowatch.com/wp-content/uploads/2026/11/Bulgari-Aluminium-Titanium-Chronograph-GMT-watches-17.jpg",
+      "images": [
+        {
+          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/11/Bulgari-Aluminium-Titanium-Chronograph-GMT-watches-3-1536x1229.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/11/Bulgari-Aluminium-Titanium-Chronograph-GMT-watches-18-1536x1025.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/11/Bulgari-Aluminium-Titanium-Chronograph-GMT-watches-9-1536x2048.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/11/Bulgari-Aluminium-Titanium-Chronograph-GMT-watches-19-1536x1025.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/11/Bulgari-Aluminium-Titanium-Chronograph-GMT-watches-1-1536x2048.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/11/Bulgari-Aluminium-Titanium-Chronograph-GMT-watches-12-1536x2048.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/11/Bulgari-Aluminium-Titanium-Chronograph-GMT-watches-15-1536x2048.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/11/Bulgari-Aluminium-Titanium-Chronograph-GMT-watches-16-1366x2048.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/11/Bulgari-Aluminium-Titanium-Chronograph-GMT-watches-14-1229x1536.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/11/Bulgari-Aluminium-Titanium-Chronograph-GMT-watches-13-1536x1025.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/11/Bulgari-Aluminium-Titanium-Chronograph-GMT-watches-11-1536x2048.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/11/Bulgari-Aluminium-Titanium-Chronograph-GMT-watches-10-1536x1025.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/11/Bulgari-Aluminium-Titanium-Chronograph-GMT-watches-8-1536x864.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/11/Bulgari-Aluminium-Titanium-Chronograph-GMT-watches-7-1536x864.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/11/Bulgari-Aluminium-Titanium-Chronograph-GMT-watches-6-1536x1229.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/11/Bulgari-Aluminium-Titanium-Chronograph-GMT-watches-5-1536x1025.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/11/Bulgari-Aluminium-Titanium-Chronograph-GMT-watches-4-1536x2048.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/11/Bulgari-Aluminium-Titanium-Chronograph-GMT-watches-2-1536x1025.jpg",
+          "alt": ""
+        }
+      ],
+      "excerpt": "For 2026, Bulgari covertly introduced two “special edition” titanium versions of its Aluminium watches. The pieces are excellent, but the naming conventions are not.…",
+      "details": [
+        {
+          "label": "Case thickness",
+          "value": "12.4 mm · 9.7 mm"
+        },
+        {
+          "label": "Water resistance",
+          "value": "100 m"
+        }
+      ],
+      "checkedAt": "2026-12-12T10:32:32.690Z"
+    }
+  },
+  {
+    "id": "e9aa2da796b36fde93",
+    "title": "Is the Grand Seiko SLGH031 White Birch the new king of the catalogue?",
+    "source": "Time+Tide",
+    "date": "2026-12-12T07:01:38.000Z",
+    "url": "https://timeandtidewatches.com/grand-seiko-slgh031-white-birch-hands-on/",
+    "image": "https://timeandtidewatches.com/wp-content/uploads/2026/12/Grand-Seiko-SLGH031-White-Birch-2.jpg",
+    "summary": "The Grand Seiko SLGH031 White Birch is not all that different from the original SLGH005, yet the minor updates are really major.",
+    "mosaicId": "timeandtide:https://timeandtidewatches.com/grand-seiko-slgh031-white-birch-hands-on/",
+    "readable": true,
+    "alternateImage": "https://timeandtidewatches.com/wp-content/uploads/2026/12/Grand-Seiko-SLGH031-White-Birch-11-1000x563.jpg.webp",
+    "reader": {
+      "byline": "Zach Blass",
+      "lead": "https://timeandtidewatches.com/wp-content/uploads/2026/12/Grand-Seiko-SLGH031-White-Birch-2.jpg",
+      "images": [
+        {
+          "src": "https://timeandtidewatches.com/wp-content/uploads/2026/12/Grand-Seiko-SLGH031-White-Birch-11-1000x563.jpg.webp",
+          "alt": "Grand Seiko SLGH031 White Birch 11"
+        },
+        {
+          "src": "https://timeandtidewatches.com/wp-content/uploads/2026/12/Grand-Seiko-SLGH031-White-Birch-8-1000x563.jpg.webp",
+          "alt": "Grand Seiko SLGH031 White Birch 8"
+        },
+        {
+          "src": "https://timeandtidewatches.com/wp-content/uploads/2026/12/Grand-Seiko-SLGH031-White-Birch-4-1000x562.jpg.webp",
+          "alt": "Grand Seiko SLGH031 White Birch 4"
+        },
+        {
+          "src": "https://timeandtidewatches.com/wp-content/uploads/2026/12/Grand-Seiko-SLGH031-White-Birch-3-1000x563.jpg.webp",
+          "alt": "Grand Seiko SLGH031 White Birch 3"
+        },
+        {
+          "src": "https://timeandtidewatches.com/wp-content/uploads/2026/12/Grand-Seiko-SLGH031-White-Birch-7-1000x563.jpg.webp",
+          "alt": "Grand Seiko SLGH031 White Birch 7"
+        },
+        {
+          "src": "https://timeandtidewatches.com/wp-content/uploads/2026/12/Grand-Seiko-SLGH031-White-Birch-9-1000x563.jpg.webp",
+          "alt": "Grand Seiko SLGH031 White Birch 9"
+        },
+        {
+          "src": "https://timeandtidewatches.com/wp-content/uploads/2026/12/Grand-Seiko-SLGH031-White-Birch-5-1000x563.jpg.webp",
+          "alt": "Grand Seiko SLGH031 White Birch 5"
+        },
+        {
+          "src": "https://timeandtidewatches.com/wp-content/uploads/2026/12/Grand-Seiko-SLGH031-White-Birch-6-1000x563.jpg.webp",
+          "alt": "Grand Seiko SLGH031 White Birch 6"
+        },
+        {
+          "src": "https://timeandtidewatches.com/wp-content/uploads/2026/12/Grand-Seiko-SLGH031-White-Birch-10-1000x563.jpg.webp",
+          "alt": "Grand Seiko SLGH031 White Birch 10"
+        }
+      ],
+      "excerpt": "12.12.26",
+      "details": [
+        {
+          "label": "Case diameter",
+          "value": "40 mm"
+        },
+        {
+          "label": "Case thickness",
+          "value": "11.7 mm"
+        },
+        {
+          "label": "Water resistance",
+          "value": "100 m"
+        },
+        {
+          "label": "Power reserve",
+          "value": "80 hours"
+        }
+      ],
+      "checkedAt": "2026-12-12T10:32:31.940Z"
+    }
+  },
+  {
+    "id": "266f96e4b207b45c40",
+    "title": "The Watch Industry Wants You To Be A Collector, But Who Do You Want To Be?",
+    "source": "Fratello",
+    "date": "2026-12-12T06:00:12.000Z",
+    "url": "https://www.fratellowatches.com/the-watch-industry-wants-you-to-be-a-collector/",
+    "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Collectors-Collage.jpg",
+    "summary": "“This limited-edition tourbillon was created for the collector.” If I had a penny every time I heard a brand executive say this, I could…",
+    "mosaicId": "fratello:https://www.fratellowatches.com/the-watch-industry-wants-you-to-be-a-collector/",
+    "readable": true,
+    "alternateImage": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Omega-Speedmaster-Professional-310.30.42.50.04.001-white-dial-6.jpg",
+    "reader": {
+      "byline": "Lex Stolk",
+      "lead": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Collectors-Collage.jpg",
+      "images": [
+        {
+          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Omega-Speedmaster-Professional-310.30.42.50.04.001-white-dial-6.jpg",
+          "alt": "Flatlay of the Omega Speedmaster Professional 310.30.42.50.04.001"
+        },
+        {
+          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Panerai-Submersible-Tourbillon-GMT-Luna-Rossa-Experience-Edition.jpg",
+          "alt": "Flatlay of the Panerai Submersible Tourbillon GMT Luna Rossa Experience Edition"
+        },
+        {
+          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Hublot-Classic-Fusion-Chronograph-Orlinski-Titanium.jpg",
+          "alt": "Flatlay of the Hublot Classic Fusion Chronograph Orlinski Titanium"
+        },
+        {
+          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/A.-Lange-Sohne-Datograph-Perpetual-Tourbillon-Honeygold-Lumen.jpg",
+          "alt": "Flatlay of the 2026 A. Lange & Söhne Datograph Perpetual Tourbillon Honeygold Lumen"
+        },
+        {
+          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Angelus-Chronographe-Telemetre.jpg",
+          "alt": "Flatlay of the Angelus Chronographe Telemetre"
+        },
+        {
+          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Breguet.jpg",
+          "alt": "Flatlay of the Breguet Classique Tourbillon 7357 in platinum and Breguet Gold"
+        },
+        {
+          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Girard-Perregaux-Neo-Constant-Escapement.jpg",
+          "alt": "Girard Perregaux Neo Constant Escapement in pink gold"
+        },
+        {
+          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Rolex-Cosmograph-Daytona-ref.-126502-0001-1.jpg",
+          "alt": "Rolex Cosmograph Daytona ref. 126502-0001 with a Grand Feu enemal dial"
+        },
+        {
+          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/FP-Journe-Souscription-No.-13.jpg",
+          "alt": "The F.P. Journe nr. 13 Souscription Tourbillon Souverain"
+        },
+        {
+          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Czapek-Quai-des-Bergues.jpg",
+          "alt": "Flatlay of the Czapek Quai des Bergues"
+        },
+        {
+          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Oris-Holstein-Edition-2026.jpg",
+          "alt": "Flatlay of the Oris Hölstein Edition 2026"
+        },
+        {
+          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Fleming-Series-1-Tantalum.jpg",
+          "alt": "Flatlay of the Fleming Series 1 Tantalum"
+        },
+        {
+          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Chronoswiss-Retrograde-Delphis-Art-Deco.jpg",
+          "alt": "The retr-modern Chronoswiss Retrograde Delphis Art Deco"
+        },
+        {
+          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/MBF-MAD-3-Blue.jpg",
+          "alt": "propped up MB&F MAD 3 Blue"
+        }
+      ],
+      "excerpt": "“This limited-edition tourbillon was created for the collector.” If I had a penny every time I heard a brand executive say this, I could…",
+      "details": [],
+      "checkedAt": "2026-12-12T10:32:32.200Z"
+    }
+  },
+  {
     "id": "fa3af6cafd9c0cbf1c",
     "title": "The SUPERLATIVE Podcast: Rethinking The Traditional Watch Marketplace With Daniel Cheek of WatchLink",
     "source": "aBlogtoWatch",
@@ -28,35 +443,13 @@
     "summary": "A. Lange & Söhne chronographs balance the extremes of what is possible and what is perfect. The result is mechanical harmony.",
     "mosaicId": "hodinkee:https://www.hodinkee.com/articles/all-roads-lead-to-lange",
     "readable": true,
-    "alternateImage": "https://framerusercontent.com/assets/za9LZCVQf212RTbysWk6Fq62TE.webp",
     "reader": {
       "byline": "Hodinkee",
-      "lead": "https://framerusercontent.com/assets/za9LZCVQf212RTbysWk6Fq62TE.webp",
-      "images": [
-        {
-          "src": "https://framerusercontent.com/images/dLTaJTx6kxXFPhuXZFKEwyGW8uc.svg?scale-down-to=512&width=900&height=188",
-          "alt": ""
-        },
-        {
-          "src": "https://framerusercontent.com/images/mNd2VXxNHgubaK8Km3DwQq3L6kM.webp?scale-down-to=512&width=3000&height=2000",
-          "alt": ""
-        },
-        {
-          "src": "https://framerusercontent.com/images/JlK5vOCcJOnYiiQxyHOvoCguR0.webp?scale-down-to=1024&width=5730&height=9806",
-          "alt": ""
-        },
-        {
-          "src": "https://framerusercontent.com/images/DA6shHAxM1TGFCPMTR2DR1TBrs.webp?scale-down-to=1024&width=5728&height=9660",
-          "alt": ""
-        },
-        {
-          "src": "https://framerusercontent.com/images/FD5wIu1Gom9jsJH4EgEm7jtsgs.webp?scale-down-to=1024&width=5728&height=9718",
-          "alt": ""
-        }
-      ],
-      "excerpt": "In partnership with",
+      "lead": "",
+      "images": [],
+      "excerpt": "",
       "details": [],
-      "checkedAt": "2026-12-11T20:08:56.101Z"
+      "checkedAt": "2026-12-12T10:32:33.299Z"
     }
   },
   {
@@ -97,7 +490,7 @@
       ],
       "excerpt": "Editor’s Note: to round out the year, we’re bringing back our “My Year in Watches” series, in which our team reflects on the year…",
       "details": [],
-      "checkedAt": "2026-12-11T20:08:55.936Z"
+      "checkedAt": "2026-12-12T10:32:33.199Z"
     }
   },
   {
@@ -110,52 +503,13 @@
     "summary": "Autodromo celebrates 15 years with their first Swiss Made offering, and a healthy dose of color and sparkle.",
     "mosaicId": "hodinkee:https://www.hodinkee.com/articles/autodromo-barchetta",
     "readable": true,
-    "alternateImage": "https://hodinkee.imgix.net/uploads/articles/f347fa7c-d2ae-4bf0-ba1b-075fc5da00cb/P1024783.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1200&h=630&fit=crop",
     "reader": {
       "byline": "Griffin Bartsch",
-      "lead": "https://hodinkee.imgix.net/uploads/articles/f347fa7c-d2ae-4bf0-ba1b-075fc5da00cb/P1024783.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1200&h=630&fit=crop",
-      "images": [
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/dee3dc05-99c0-44b4-b098-8d441320ec85/P1024811.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "Autodromo Barchetta"
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/48f9a3b9-7201-4968-be31-6eca745fcc8a/P1024793.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "Autodromo Barchetta"
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/c048a689-b49c-4a2b-848c-381706660544/P1024802.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "Autodromo Barchetta"
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/7d2307f6-7699-4179-83c1-1f3890d69b35/P1024779.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "Autodromo Barchetta"
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/0db80554-4a91-4652-955e-9d3763d14810/P1024832.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "Autodromo Barchetta"
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/72dae63f-4aee-4512-a3c1-2b1dca52024f/P1024821.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "Autodromo Barchetta"
-        }
-      ],
-      "excerpt": "Autodromo spent the last few years staying relatively quiet until earlier this year, when the automotive-inspired micro brand launched the funky and fun ani-digi…",
-      "details": [
-        {
-          "label": "Case diameter",
-          "value": "10.7 mm"
-        },
-        {
-          "label": "Case thickness",
-          "value": "10.7 mm"
-        },
-        {
-          "label": "Water resistance",
-          "value": "50 m"
-        }
-      ],
-      "checkedAt": "2026-12-11T20:08:55.948Z"
+      "lead": "",
+      "images": [],
+      "excerpt": "",
+      "details": [],
+      "checkedAt": "2026-12-12T10:32:33.290Z"
     }
   },
   {
@@ -168,262 +522,13 @@
     "summary": "After twenty years of Poetic Complications, a day at the manufacture reveals just how much serious engineering it takes to make a fairy look…",
     "mosaicId": "hodinkee:https://www.hodinkee.com/articles/behind-the-poetic-complications-at-les-ateliers-horlogers-van-cleef-and-arpels",
     "readable": true,
-    "alternateImage": "https://hodinkee.imgix.net/uploads/articles/99e46a7d-a421-4906-bcdd-1c9c28b53155/Behind-The-Poetic-Complications-At-Les-Ateliers-Horlogers-Van-Cleef-Arpels.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1200&h=630&fit=crop",
     "reader": {
       "byline": "Tim Vaux",
-      "lead": "https://hodinkee.imgix.net/uploads/articles/99e46a7d-a421-4906-bcdd-1c9c28b53155/Behind-The-Poetic-Complications-At-Les-Ateliers-Horlogers-Van-Cleef-Arpels.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1200&h=630&fit=crop",
-      "images": [
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/60ac8a33-0777-4d9f-85af-6c617e3277c7/VCA-1.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "Behind The Poetic Complications At Les Ateliers Horlogers Van Cleef & Arpels",
-          "caption": "Les Ateliers Horlogers de Van Cleef & Arpels in Meyrin, Switzerland."
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/b4bb5b33-11eb-4c8a-89d2-8e8ecee350b2/2.jpeg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "Behind The Poetic Complications At Les Ateliers Horlogers Van Cleef & Arpels",
-          "caption": "The Lady Arpels Pont des Amoureux complete with 734 stones."
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/427a83cf-9950-4377-80ec-805e8b9bacee/VCA-3.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "Behind The Poetic Complications At Les Ateliers Horlogers Van Cleef & Arpels",
-          "caption": "A vintage Van Cleef on display at the manufacture."
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/5d271304-27e4-43ea-9bda-be8c138e9f9f/VCA-4.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "Behind The Poetic Complications At Les Ateliers Horlogers Van Cleef & Arpels",
-          "caption": "The Lady Arpels Centenaire."
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/2b1cfe94-cdad-454f-a789-e5166087fd60/5.jpeg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "Behind The Poetic Complications At Les Ateliers Horlogers Van Cleef & Arpels",
-          "caption": "Les Ateliers Horlogers de Van Cleef & Arpels in Meyrin, Switzerland."
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/bd8b9d26-cff6-4dd9-8055-2d81ebc91a74/6.jpeg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "Behind The Poetic Complications At Les Ateliers Horlogers Van Cleef & Arpels",
-          "caption": "Behind this solid caseback sits remarkable watchmaking, all hidden from view."
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/a5441e4d-3ac2-42b1-b65c-a6622d3cbe67/VCA-7.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "Behind The Poetic Complications At Les Ateliers Horlogers Van Cleef & Arpels",
-          "caption": "A very special moment with an impressive Poetic Complications spread."
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/6876dbab-1cc4-40e7-99a7-588e0613f33c/8.jpeg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "Behind The Poetic Complications At Les Ateliers Horlogers Van Cleef & Arpels"
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/15bbabac-bb6a-4e48-98dc-c080a93dac59/9.jpeg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "Behind The Poetic Complications At Les Ateliers Horlogers Van Cleef & Arpels"
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/ac129af3-a28f-4ca2-b67b-d30c859c6d3e/10.jpeg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "Behind The Poetic Complications At Les Ateliers Horlogers Van Cleef & Arpels",
-          "caption": "Now this was a personal highlight, the Lady Arpels Heures Florales - comprising 533 components, 166 of them on the dial alone."
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/3ba815be-7f07-4d64-b2c0-6f22ea8ae521/10.5.jpeg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "Behind The Poetic Complications At Les Ateliers Horlogers Van Cleef & Arpels",
-          "caption": "The side reveals the minutes…"
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/b1d32058-4042-437b-8136-7dca5cbd59fb/VCA-11.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "Behind The Poetic Complications At Les Ateliers Horlogers Van Cleef & Arpels",
-          "caption": "Inspired by Linnaeus's flower clock, the dial tells the hour by the number of flowers that are open. The flowers follow three different opening…"
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/d8206cb7-c247-42b7-b3bf-d2addbe9de7a/VCA-12.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "Behind The Poetic Complications At Les Ateliers Horlogers Van Cleef & Arpels",
-          "caption": "The watch was five years in development, and features a spring-charged barrel with a centrifugal regulator to control how fast the flowers opens, a…"
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/9e3795d7-c88a-4ac6-bce0-5e6277d4dd95/13.jpeg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "Behind The Poetic Complications At Les Ateliers Horlogers Van Cleef & Arpels",
-          "caption": "The Lady Arpels Jour Nuit Fée Ondine features a fairy sitting on a lily pad above a pond while a sun crosses the sky…"
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/50d822df-b457-4675-9316-bea0dcc45678/14.jpeg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "Behind The Poetic Complications At Les Ateliers Horlogers Van Cleef & Arpels"
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/df9a4bb1-6b08-4640-b165-3adb3a94e142/15.jpeg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "Behind The Poetic Complications At Les Ateliers Horlogers Van Cleef & Arpels"
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/470b8676-40f0-4701-9ec1-31c398f8e230/16.jpeg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "Behind The Poetic Complications At Les Ateliers Horlogers Van Cleef & Arpels",
-          "caption": "Façonné is a high-relief enameling technique actually developed and patented by Van Cleef which actually creates sculpted, three-dimensional forms."
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/37f03c4b-7fdd-48d0-9492-8e97551f7064/17.jpeg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "Behind The Poetic Complications At Les Ateliers Horlogers Van Cleef & Arpels",
-          "caption": "Take a look at the fairies foot which sits below the water."
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/c3acc889-668a-47d5-ba92-c45eaf2f9bec/17.5.jpeg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "Behind The Poetic Complications At Les Ateliers Horlogers Van Cleef & Arpels",
-          "caption": "The automaton's lily pad alone needed about 60 separately enamelled strips, each a different length and fitted precisely."
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/c9d1e9de-a3b9-40a9-8710-1d0a2c1ff153/18.jpeg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "Behind The Poetic Complications At Les Ateliers Horlogers Van Cleef & Arpels"
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/91259dff-845b-45b2-9de5-3214b1b28207/19.jpeg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "Behind The Poetic Complications At Les Ateliers Horlogers Van Cleef & Arpels"
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/f417478e-d376-48af-a0be-bdbb2a37a0b2/20.jpeg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "Behind The Poetic Complications At Les Ateliers Horlogers Van Cleef & Arpels",
-          "caption": "Various examples of dials from VC follow."
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/709f3324-fbee-4f56-99b7-2b55db887a5f/21.jpeg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "Behind The Poetic Complications At Les Ateliers Horlogers Van Cleef & Arpels"
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/e1c0bca0-5962-47b0-8f22-ae97bc50e456/VCA-22.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "Behind The Poetic Complications At Les Ateliers Horlogers Van Cleef & Arpels"
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/70c924d5-be3f-4409-946f-85af15d1d462/23.jpeg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "Behind The Poetic Complications At Les Ateliers Horlogers Van Cleef & Arpels"
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/08841cda-f42c-49fc-bb13-0279989e9b2c/24.jpeg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "Behind The Poetic Complications At Les Ateliers Horlogers Van Cleef & Arpels",
-          "caption": "Before heading to the room where it all happens, sadly no images were allowed here."
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/e3599da8-2127-40f4-9a77-801ed37d6381/25.jpeg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "Behind The Poetic Complications At Les Ateliers Horlogers Van Cleef & Arpels",
-          "caption": "The Lady Lucky Spring Butterfly was launched in 2026 - As the minutes pass, an open-winged butterfly travels up the retrograde scale towards its…"
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/c9e90528-ba80-4662-be1f-3e359b14193d/26.jpeg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "Behind The Poetic Complications At Les Ateliers Horlogers Van Cleef & Arpels",
-          "caption": "Time for a showstopper: the Lady Arpels Pont des Amoureux."
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/9fd0013d-8f4b-4a26-880f-88ec6702cf35/27.jpeg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "Behind The Poetic Complications At Les Ateliers Horlogers Van Cleef & Arpels",
-          "caption": "If you were curious, that’s 639 pink sapphires totalling 18.83 ct on the bracelet alone."
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/68c71d02-0c0e-4eac-a791-15d478d6afda/28.jpeg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "Behind The Poetic Complications At Les Ateliers Horlogers Van Cleef & Arpels"
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/194a88ce-8bc3-4d24-bd2b-386212a552aa/VCA-29.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "Behind The Poetic Complications At Les Ateliers Horlogers Van Cleef & Arpels"
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/988bdc5f-69c7-48d6-a8da-d3a9e53e705e/VCA-30.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "Behind The Poetic Complications At Les Ateliers Horlogers Van Cleef & Arpels",
-          "caption": "The wonderful contrast of a very industrial building housing such beauty inside."
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/406789cb-dea7-427a-a8f5-b04dc0ce876b/31.jpeg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "Behind The Poetic Complications At Les Ateliers Horlogers Van Cleef & Arpels",
-          "caption": "Speaking of which: The Lady Arpels Papillon Automate - here the butterfly beats its wings one to four times in a row depending on…"
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/3456d8e8-07e7-4f71-86f5-9438e416d0ea/32.jpeg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "Behind The Poetic Complications At Les Ateliers Horlogers Van Cleef & Arpels",
-          "caption": "A 19-sided sequence wheel controls the randomness, so the flutters never fall into an obvious rhythm."
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/590383fe-89e2-4c7e-8329-fbf68d01f140/VCA-33.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "Behind The Poetic Complications At Les Ateliers Horlogers Van Cleef & Arpels",
-          "caption": "Okay, time for another personal highlight: The Lady Arpels Brise d'Été. Timekeeping is handled by the butterflies, but it's the flowers of interest here…"
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/dc1832a6-dc41-44ad-b93b-7d0c06820acd/VCA-34.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "Behind The Poetic Complications At Les Ateliers Horlogers Van Cleef & Arpels",
-          "caption": "Here the team showed us a rare glimpse behind the dial of this watch to show us how those flowers moving actually works."
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/14ba98ce-11ac-4d5f-9a51-c2b43dbb8b2a/VCA-35.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "Behind The Poetic Complications At Les Ateliers Horlogers Van Cleef & Arpels"
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/1eb866a8-6aa3-4b1c-b18b-bd8eccfdb322/VCA-36.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "Behind The Poetic Complications At Les Ateliers Horlogers Van Cleef & Arpels"
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/44c63d3f-9a36-42fc-a4cd-fe549825d4a0/37.jpeg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "Behind The Poetic Complications At Les Ateliers Horlogers Van Cleef & Arpels",
-          "caption": "But on the caseback? It's all hidden. Four years of development went into this, by the way."
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/aac72cd1-99ae-4191-b5cf-4711edfb36e3/38.jpeg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "Behind The Poetic Complications At Les Ateliers Horlogers Van Cleef & Arpels"
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/5feb342d-9f49-4e18-be9a-4d7494731ba8/39.jpeg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "Behind The Poetic Complications At Les Ateliers Horlogers Van Cleef & Arpels",
-          "caption": "The Lady Arpels Jour Nuit Oiseaux de Paradis."
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/207e2131-c037-4154-a9f3-d4047aad14fd/VCA-40.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "Behind The Poetic Complications At Les Ateliers Horlogers Van Cleef & Arpels"
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/054a19e1-5c8a-48a4-abd7-99a521627f4e/VCA-41.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "Behind The Poetic Complications At Les Ateliers Horlogers Van Cleef & Arpels"
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/65f89090-4ba6-4cec-a0f2-ae205cf1683e/42.jpeg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "Behind The Poetic Complications At Les Ateliers Horlogers Van Cleef & Arpels",
-          "caption": "As is the Midnight Planétarium - The Sun sits at the centre with the five planets visible to the naked eye, Mercury, Venus, Mars…"
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/be9baf32-f491-4484-886b-3aa0df528eb6/VCA-43.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "Behind The Poetic Complications At Les Ateliers Horlogers Van Cleef & Arpels",
-          "caption": "Okay, one more personal highlight – inside this Lady Arpels Zodiaque Lumineux, a vibrating ceramic strip powers four to six tiny LEDs, which light…"
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/63f59433-683a-45df-bd0f-2f1c6f34c03a/44.jpeg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "Behind The Poetic Complications At Les Ateliers Horlogers Van Cleef & Arpels",
-          "caption": "The Lady Arpels Bal des Amoureux Automate – when many think of Van Cleef and its watchmaking, it's this watch. In 2025 it won…"
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/1200173d-210d-4d87-809c-87ba63af36fb/VCA-45.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "Behind The Poetic Complications At Les Ateliers Horlogers Van Cleef & Arpels",
-          "caption": "On the Midnight Jour Nuit Phase de Lune, Two discs are stacked under the dial. One carries the sun and moon through a 24-hour…"
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/b1ae35eb-f919-4a03-b78a-6e22011fe2e8/VCA-46.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "Behind The Poetic Complications At Les Ateliers Horlogers Van Cleef & Arpels",
-          "caption": "The Lady Arpels Ballerine Musicale Émeraude is a real show: At the press of a button the curtain rises at six o’clock and the…"
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/285c7eba-057d-4a0a-9305-bbf1396f731b/47.jpeg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "Behind The Poetic Complications At Les Ateliers Horlogers Van Cleef & Arpels",
-          "caption": "This idea was conceived ten years before launch, and took a total of seven years in development."
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/ff7fbfcf-c76f-4f38-a52e-4c96a3b90f9f/VCA-48.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "Behind The Poetic Complications At Les Ateliers Horlogers Van Cleef & Arpels",
-          "caption": "Once again, beauty meets brutalism in the walls of VCA."
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/2cb0dcfc-8e6e-4233-a723-f0697ad384ac/49.jpeg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "Behind The Poetic Complications At Les Ateliers Horlogers Van Cleef & Arpels"
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/e55b0a9c-365d-43b2-ad3c-1c7e0337ad70/50.jpeg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "Behind The Poetic Complications At Les Ateliers Horlogers Van Cleef & Arpels"
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/2b05274a-8063-4561-a16e-c9fe7518ba37/51.jpeg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "Behind The Poetic Complications At Les Ateliers Horlogers Van Cleef & Arpels",
-          "caption": "And with that, it's time to leave."
-        }
-      ],
-      "excerpt": "Tim Vaux",
+      "lead": "",
+      "images": [],
+      "excerpt": "",
       "details": [],
-      "checkedAt": "2026-12-11T20:08:56.151Z"
+      "checkedAt": "2026-12-12T10:32:33.339Z"
     }
   },
   {
@@ -489,7 +594,7 @@
           "value": "40 hours"
         }
       ],
-      "checkedAt": "2026-12-11T20:08:57.529Z"
+      "checkedAt": "2026-12-12T10:32:34.800Z"
     }
   },
   {
@@ -502,82 +607,13 @@
     "summary": "All that and more in this week's edition of Hodinkee's What's Selling Where column.",
     "mosaicId": "hodinkee:https://www.hodinkee.com/articles/an-aquastar-benthos-500-a-corum-buckingham-an-audemars-piguet-meridian-and-more",
     "readable": true,
-    "alternateImage": "https://hodinkee.imgix.net/uploads/articles/7bfcc36c-ddec-4386-b7fb-9490f0960ea1/An-Aquastar-Benthos-500-A-Corum-Buckingham-An-Audemars-Piguet-Meridian-And-More.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1200&h=630&fit=crop",
     "reader": {
       "byline": "Weston Cutter",
-      "lead": "https://hodinkee.imgix.net/uploads/articles/7bfcc36c-ddec-4386-b7fb-9490f0960ea1/An-Aquastar-Benthos-500-A-Corum-Buckingham-An-Audemars-Piguet-Meridian-And-More.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1200&h=630&fit=crop",
-      "images": [
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/f921023f-31b5-4898-aa77-63cf79b27d73/Cartier-Paris-Ceinture.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "An Aquastar Benthos 500, A Corum Buckingham, An Audemars Piguet Meridian, And More",
-          "caption": "Photo courtesy of Drouot."
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/eda5bf80-3eb7-42b5-87b8-7bffeb8f0c14/Aquastar-Benthos-500-1.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "An Aquastar Benthos 500, A Corum Buckingham, An Audemars Piguet Meridian, And More",
-          "caption": "Photo courtesy of Drouot."
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/0360898c-62c8-489d-b7f9-d1163c6730ed/Aquastar-Benthos-500-2.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "An Aquastar Benthos 500, A Corum Buckingham, An Audemars Piguet Meridian, And More",
-          "caption": "Photo courtesy of Drouot."
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/3334daf2-e75a-4989-acfa-795b929dfbc1/Tudor-9421-0-1.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "An Aquastar Benthos 500, A Corum Buckingham, An Audemars Piguet Meridian, And More",
-          "caption": "The Tudor Automatic Chrono-Time 9421/0. Photo courtesy of Drouot."
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/d2ef4007-2495-4572-a826-99799b8f987f/Tudor-79170-1.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "An Aquastar Benthos 500, A Corum Buckingham, An Audemars Piguet Meridian, And More",
-          "caption": "The Tudor Automatic Chrono-Time 79170. Photo courtesy of Drouot."
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/08fa7909-449f-431a-8fe2-2031b2df666d/79170-2.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "An Aquastar Benthos 500, A Corum Buckingham, An Audemars Piguet Meridian, And More",
-          "caption": "Photo courtesy of Drouot."
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/04a5aa0b-5584-43cf-85db-b2fa24211f1f/A-Pair-of-Tudor-Big-Blocks-1.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "An Aquastar Benthos 500, A Corum Buckingham, An Audemars Piguet Meridian, And More"
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/2fb4db63-f91c-4fae-8064-41383295860b/A-Pair-of-Tudor-Big-Blocks-2.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "An Aquastar Benthos 500, A Corum Buckingham, An Audemars Piguet Meridian, And More"
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/a40b6e55-32b0-4e6d-8809-86a43f510f64/Corum-Buckingham-1.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "An Aquastar Benthos 500, A Corum Buckingham, An Audemars Piguet Meridian, And More",
-          "caption": "Photo courtesy of Drouot."
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/bbde2808-ade0-4267-a051-d5b17a15ca9e/Audemars-Piguet-Meridian-1.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "An Aquastar Benthos 500, A Corum Buckingham, An Audemars Piguet Meridian, And More",
-          "caption": "Photo courtesy of Menta Watches."
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/f6ebdfd2-36b6-4bde-b9f5-2bf719b6ac85/Audemars-Piguet-Meridian-2.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "An Aquastar Benthos 500, A Corum Buckingham, An Audemars Piguet Meridian, And More",
-          "caption": "Photo courtesy of Menta Watches."
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/1c62a9a9-5b26-4533-8824-14e1e7f11733/Audemars-Piguet-Meridian-3.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "An Aquastar Benthos 500, A Corum Buckingham, An Audemars Piguet Meridian, And More",
-          "caption": "Photo courtesy of Menta Watches."
-        }
-      ],
-      "excerpt": "If you, like me, are already starting to feel the season's press acutely, what with the seasonal asks, the holiday parties, Nutcracker performances, and…",
-      "details": [
-        {
-          "label": "Case diameter",
-          "value": "40 mm"
-        },
-        {
-          "label": "Case thickness",
-          "value": "16 mm · 14.5 mm"
-        }
-      ],
-      "checkedAt": "2026-12-11T20:08:57.677Z"
+      "lead": "",
+      "images": [],
+      "excerpt": "",
+      "details": [],
+      "checkedAt": "2026-12-12T10:32:35.245Z"
     }
   },
   {
@@ -622,7 +658,7 @@
       ],
       "excerpt": "Montblanc and Minerva have operated as one entity since 2007, after parent company Richemont acquired the latter. What does it mean now that Minerva…",
       "details": [],
-      "checkedAt": "2026-12-11T20:08:58.009Z"
+      "checkedAt": "2026-12-12T10:32:35.444Z"
     }
   },
   {
@@ -683,7 +719,7 @@
       ],
       "excerpt": "In the pantheon of American motorsports figures, there’s one name that consistently stands above all others: Shelby. Carroll Shelby’s eponymous company would help to…",
       "details": [],
-      "checkedAt": "2026-12-11T20:08:59.084Z"
+      "checkedAt": "2026-12-12T10:32:36.472Z"
     }
   },
   {
@@ -729,7 +765,7 @@
           "value": "50 m"
         }
       ],
-      "checkedAt": "2026-12-11T20:08:57.607Z"
+      "checkedAt": "2026-12-12T10:32:35.014Z"
     }
   },
   {
@@ -799,7 +835,7 @@
           "value": "100 m"
         }
       ],
-      "checkedAt": "2026-12-11T20:09:01.089Z"
+      "checkedAt": "2026-12-12T10:32:37.804Z"
     }
   },
   {
@@ -885,7 +921,7 @@
           "value": "38 hours"
         }
       ],
-      "checkedAt": "2026-12-11T20:08:59.863Z"
+      "checkedAt": "2026-12-12T10:32:37.332Z"
     }
   },
   {
@@ -931,7 +967,7 @@
           "value": "68 hours"
         }
       ],
-      "checkedAt": "2026-12-11T20:08:59.339Z"
+      "checkedAt": "2026-12-12T10:32:36.777Z"
     }
   },
   {
@@ -984,7 +1020,7 @@
       ],
       "excerpt": "How does it work, and what is it for?",
       "details": [],
-      "checkedAt": "2026-12-11T20:09:00.471Z"
+      "checkedAt": "2026-12-12T10:32:37.235Z"
     }
   },
   {
@@ -1050,7 +1086,7 @@
           "value": "65 hours"
         }
       ],
-      "checkedAt": "2026-12-11T20:08:59.442Z"
+      "checkedAt": "2026-12-12T10:32:36.732Z"
     }
   },
   {
@@ -1160,7 +1196,7 @@
           "value": "60 hours"
         }
       ],
-      "checkedAt": "2026-12-11T20:09:02.174Z"
+      "checkedAt": "2026-12-12T10:32:38.826Z"
     }
   },
   {
@@ -1261,7 +1297,7 @@
       ],
       "excerpt": "I’ve been writing about watches for over a decade, and in the seven-plus years that I’ve known my wife, never once has she suggested…",
       "details": [],
-      "checkedAt": "2026-12-11T20:09:01.959Z"
+      "checkedAt": "2026-12-12T10:32:38.690Z"
     }
   },
   {
@@ -1335,7 +1371,7 @@
           "value": "65 hours · 70 hours"
         }
       ],
-      "checkedAt": "2026-12-11T20:09:02.458Z"
+      "checkedAt": "2026-12-12T10:32:39.023Z"
     }
   },
   {
@@ -1401,7 +1437,7 @@
           "value": "65 hours"
         }
       ],
-      "checkedAt": "2026-12-11T20:09:04.097Z"
+      "checkedAt": "2026-12-12T10:32:39.051Z"
     }
   },
   {
@@ -1451,7 +1487,7 @@
           "value": "13.9 mm"
         }
       ],
-      "checkedAt": "2026-12-11T20:09:01.640Z"
+      "checkedAt": "2026-12-12T10:32:38.094Z"
     }
   },
   {
@@ -1508,7 +1544,7 @@
       ],
       "excerpt": "11.12.26",
       "details": [],
-      "checkedAt": "2026-12-11T20:09:05.754Z"
+      "checkedAt": "2026-12-12T10:32:40.222Z"
     }
   },
   {
@@ -1578,7 +1614,7 @@
           "value": "300 m"
         }
       ],
-      "checkedAt": "2026-12-11T20:09:04.714Z"
+      "checkedAt": "2026-12-12T10:32:39.495Z"
     }
   },
   {
@@ -1632,7 +1668,7 @@
           "value": "40 hours"
         }
       ],
-      "checkedAt": "2026-12-11T20:09:06.214Z"
+      "checkedAt": "2026-12-12T10:32:41.064Z"
     }
   },
   {
@@ -1690,7 +1726,7 @@
           "value": "100 m"
         }
       ],
-      "checkedAt": "2026-12-11T20:09:04.657Z"
+      "checkedAt": "2026-12-12T10:32:39.581Z"
     }
   },
   {
@@ -1732,446 +1768,7 @@
           "value": "75 mm"
         }
       ],
-      "checkedAt": "2026-12-11T20:09:04.790Z"
-    }
-  },
-  {
-    "id": "f39f9462ab96561925",
-    "title": "Hands-on – Eight Days with the Bulgari Octo Finissimo Skeleton 8 Days DLC-titanium",
-    "source": "Monochrome Watches",
-    "date": "2026-12-10T17:00:00.000Z",
-    "url": "https://monochrome-watches.com/hands-on-review-bulgari-octo-finissimo-skeleton-8-days-dlc-titanium-specs-price/",
-    "image": "https://monochrome-watches.com/app/uploads/2026/12/Bulgari-Octo-Finissimo-Skeleton-8-Days-Review-Featured-600x237.jpg",
-    "summary": "Like many watch enthusiasts, I have always had a fascination with, and a particular curiosity about, the Octo Finissimo. I have followed the entire…",
-    "mosaicId": "monochrome:https://monochrome-watches.com/hands-on-review-bulgari-octo-finissimo-skeleton-8-days-dlc-titanium-specs-price/",
-    "readable": true,
-    "alternateImage": "https://monochrome-watches.com/app/uploads/2026/12/Bulgari-Octo-Finissimo-Skeleton-8-Days-Review-Featured.jpg",
-    "reader": {
-      "byline": "Xavier Markl",
-      "lead": "https://monochrome-watches.com/app/uploads/2026/12/Bulgari-Octo-Finissimo-Skeleton-8-Days-Review-Featured.jpg",
-      "images": [
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/12/Bulgari-Octo-Finissimo-Skeleton-8-Days-Review-6.jpg",
-          "alt": "The Bulgari Octo Finissimo Skeleton 8 Days has a black DLC-coated titanium case of just 5.95mm thin."
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/03/2026-Bulgari-Octo-Finissimo-Automatic-37mm-video-review-4.jpg",
-          "alt": "The Bulgari Octo Finissimo Automatic 37"
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/03/2026-Bulgari-Octo-Finissimo-Minute-Repeater-37mm-Review-3.jpg",
-          "alt": "The Bulgari Octo Finissimo Minute Repeater 37, the world's thinnest minute repeater watch."
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2024/04/Bulgari-Octo-Finissimo-Ultra-COSC-1.70mm-worlds-thinnest-mechanical-watch-video-review-8.jpg",
-          "alt": "The Bulgari Octo Finissimo Ultra COSC is the second thinnest watch in the world, with a case that's just 1.70mm in height."
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2020/01/Jean-Christophe-Babin-CEO-of-Bvlgari-Interview-LVMH-Watch-Week.jpg",
-          "alt": "Jean-Christophe Babin CEO Bvlgari Interview LVMH Watch Week"
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2023/12/Interview-Fabrizio-Buonamassa-Stigliani-Bulgari-x-Gran-Turismo-partnership-aluminium-chronograph-x-bulgari-vision-GT-hypercar-3.jpg",
-          "alt": "Fabrizio Buonamassa Stigliani"
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2025/11/Video-Review-Bulgari-Octo-Finissimo-Ultra-Tourbillon-thinnest-tourbillon-in-the-world-1.jpg",
-          "alt": "",
-          "caption": "The 1.70mm case of the Octo Finissimo Ultra COSC."
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/12/Bulgari-Octo-Finissimo-Skeleton-8-Days-Review-8.jpg",
-          "alt": "The architectural design of the Bulgari Octo Finissimo Skeleton 8 Days stands out thanks to its black and gold colourscheme."
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/12/Bulgari-Octo-Finissimo-Skeleton-8-Days-Review-7.jpg",
-          "alt": "The in-house Calibre BVL 199 SK is the biggest part of the Bulgari Octo Finissimo Skeleton 8 Days' appeal."
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/12/Bulgari-Octo-Finissimo-Skeleton-8-Days-Review-2.jpg",
-          "alt": "The fully openworked dial of the Bulgari Octo Finissimo Skeleton 8 Days reveals all of the details of the manually wound movement inside."
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/12/Bulgari-Octo-Finissimo-Skeleton-8-Days-Review-9.jpg",
-          "alt": "On the wrist, the Bulgari Octo Finissimo Skeleton 8 Days feels light, comfortable and very sleek."
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/12/Bulgari-Octo-Finissimo-Skeleton-8-Days-Review-3.jpg",
-          "alt": "The classic pairing of black and gold in the Bulgari Octo Finissimo Skeleton 8 Days evokes the spirit of the famous John Player Special Lotus F1 cars."
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/12/Bulgari-Octo-Finissimo-Skeleton-8-Days-Review-5.jpg",
-          "alt": "The movement of the Bulgari Octo Finissimo Skeleton 8 Days is cut into four sections, with the large barrel in the top right corner."
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/12/Bulgari-Octo-Finissimo-Skeleton-8-Days-Review-4.jpg",
-          "alt": "The back of the Bulgari Octo Finissimo Skeleton 8 Days reveals yet more details of the manually wound movement."
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/12/Bulgari-Octo-Finissimo-Skeleton-8-Days-Review-1.jpg",
-          "alt": "The Bulgari Octo Finissimo Skeleton 8 Days tells time with gold coloured hands and markers suspended over the openworked movement."
-        }
-      ],
-      "excerpt": "Like many watch enthusiasts, I have always had a fascination with, and a particular curiosity about, the Octo Finissimo. I have followed the entire…",
-      "details": [
-        {
-          "label": "Case diameter",
-          "value": "40 mm"
-        }
-      ],
-      "checkedAt": "2026-12-11T20:09:06.585Z"
-    }
-  },
-  {
-    "id": "c5e3d47d9a8070b87c",
-    "title": "Hands-On: Chopard's Worldwide Look At Racing, With The Mille Miglia Chronograph LE Series",
-    "source": "Hodinkee",
-    "date": "2026-12-10T17:00:00.000Z",
-    "url": "https://www.hodinkee.com/articles/chopards-worldwide-look-at-racing-with-the-mille-miglia-chronograph-le-series",
-    "image": "https://hodinkee.imgix.net/uploads/articles/42777464-38b3-4278-829f-1cc29d4aed0b/20261029_ChopardUSLimitedEdition_002.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=2000",
-    "summary": "In the U.S., we got our own limited edition, but we take a look at all six from around the world.",
-    "mosaicId": "hodinkee:https://www.hodinkee.com/articles/chopards-worldwide-look-at-racing-with-the-mille-miglia-chronograph-le-series",
-    "readable": true,
-    "alternateImage": "https://hodinkee.imgix.net/uploads/articles/42777464-38b3-4278-829f-1cc29d4aed0b/20261029_ChopardUSLimitedEdition_002.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1200&h=630&fit=crop",
-    "reader": {
-      "byline": "Mark Kauzlarich",
-      "lead": "https://hodinkee.imgix.net/uploads/articles/42777464-38b3-4278-829f-1cc29d4aed0b/20261029_ChopardUSLimitedEdition_002.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1200&h=630&fit=crop",
-      "images": [
-        {
-          "src": "https://hodinkee.imgix.net/uploads/images/2958decf-a157-46fb-9937-c4bf1e4ca919/markkauzlarich-v2-hires.png?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&h=36&w=36&dpr=2",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/8542ab5f-20bc-40b6-8fe8-e5385f6a3085/20261029_ChopardUSLimitedEdition_007.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "Mille Miglia Chronograph LE Series"
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/fbf41a9a-27e8-4148-a718-68a2532bdcc6/20261029_ChopardUSLimitedEdition_005.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "Mille Miglia Chronograph LE Series"
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/279e9494-0a03-447f-b5e9-727b45597d30/20261029_ChopardUSLimitedEdition_010.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "Mille Miglia Chronograph LE Series"
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/55d30f86-39d9-49ca-86f6-5141b03d855d/20261029_ChopardUSLimitedEdition_019.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "Mille Miglia Chronograph LE Series"
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/d1430bf1-1d36-4337-9d64-f753b414f849/20261029_ChopardUSLimitedEdition_017-1.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "Mille Miglia Chronograph LE Series"
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/b3d922cc-4632-43fc-9829-0e6cb61f5f1e/20261029_ChopardUSLimitedEdition_013.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/60015a7b-3436-462d-8b1b-39ff3e5057b2/20261103_ChopardTour_359-1.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "Mille Miglia Chronograph LE Series"
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/ca6c9a59-26c1-4320-97d2-1067bea47585/20261103_ChopardTour_361-1.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "Mille Miglia Chronograph LE Series"
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/b33afb4a-16fa-45ee-90ad-3382c1e4c197/20261103_ChopardTour_364.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/97bfa16f-98b2-4319-86dc-0122dff9f8a1/20261103_ChopardTour_366.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/5b1e75a1-68e3-4d6b-9d6c-453c7cd58695/20261103_ChopardTour_365.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/ba88be03-2418-40dd-863b-53c50fdf9af9/20261103_ChopardTour_363.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/82cbf8d4-d928-4355-86a2-c6aa12e66f8a/20261103_ChopardTour_362.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/92c59c8e-88e1-4d64-aeb2-533afee918dd/20261103_ChopardTour_368.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/398d033e-6a37-45a5-948d-dee41bd800cc/20261103_ChopardTour_367.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/4f45dce5-2213-4b5a-a307-a2c211f63818/20261103_ChopardTour_369.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/57f97453-b6d0-417d-90ad-c4f1149310cf/20261029_ChopardUSLimitedEdition_020.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "Mille Miglia Chronograph LE Series"
-        }
-      ],
-      "excerpt": "Back in October, Chopard released the latest in its automotive-themed Mille Miglia chronograph series, this time for the American market. The new Mille Miglia…",
-      "details": [
-        {
-          "label": "Power reserve",
-          "value": "54 hours"
-        }
-      ],
-      "checkedAt": "2026-12-11T20:09:06.699Z"
-    }
-  },
-  {
-    "id": "8be254504fda276961",
-    "title": "The Maen Jump Hour is now part of the permanent collection – and available in the T+T Shop",
-    "source": "Time+Tide",
-    "date": "2026-12-10T15:01:26.000Z",
-    "url": "https://timeandtidewatches.com/maen-grand-tonneau-jump-hour-hands-on/",
-    "image": "https://timeandtidewatches.com/wp-content/uploads/2026/12/Maen-Grand-Tonneau-Jump-Hour-42.jpg",
-    "summary": "The Maen Grand Tonneau Jump Hour returns to the catalogue, with four variants – all of which are now part of the permanent collection.",
-    "mosaicId": "timeandtide:https://timeandtidewatches.com/maen-grand-tonneau-jump-hour-hands-on/",
-    "readable": true,
-    "alternateImage": "https://timeandtidewatches.com/wp-content/uploads/2026/12/Maen-Grand-Tonneau-Jump-Hour-3-1000x668.jpg.webp",
-    "reader": {
-      "byline": "Zach Blass",
-      "lead": "https://timeandtidewatches.com/wp-content/uploads/2026/12/Maen-Grand-Tonneau-Jump-Hour-42.jpg",
-      "images": [
-        {
-          "src": "https://timeandtidewatches.com/wp-content/uploads/2026/12/Maen-Grand-Tonneau-Jump-Hour-3-1000x668.jpg.webp",
-          "alt": "Maen Grand Tonneau Jump Hour 3"
-        },
-        {
-          "src": "https://timeandtidewatches.com/wp-content/uploads/2026/12/Maen-Grand-Tonneau-Jump-Hour-25-1000x668.jpg.webp",
-          "alt": "Maen Grand Tonneau Jump Hour 25"
-        },
-        {
-          "src": "https://timeandtidewatches.com/wp-content/uploads/2026/12/Maen-Grand-Tonneau-Jump-Hour-23-1000x668.jpg.webp",
-          "alt": "Maen Grand Tonneau Jump Hour 23"
-        },
-        {
-          "src": "https://timeandtidewatches.com/wp-content/uploads/2026/12/Maen-Grand-Tonneau-Jump-Hour-26-1000x668.jpg.webp",
-          "alt": "Maen Grand Tonneau Jump Hour 26"
-        },
-        {
-          "src": "https://timeandtidewatches.com/wp-content/uploads/2026/12/Maen-Grand-Tonneau-Jump-Hour-12-1000x668.jpg.webp",
-          "alt": "Maen Grand Tonneau Jump Hour 12"
-        },
-        {
-          "src": "https://timeandtidewatches.com/wp-content/uploads/2026/12/Maen-Grand-Tonneau-Jump-Hour-all-dials-1000x654.jpg.webp",
-          "alt": "Maen Grand Tonneau Jump Hour all dials"
-        },
-        {
-          "src": "https://timeandtidewatches.com/wp-content/uploads/2026/12/Maen-Grand-Tonneau-Jump-Hour-29-1000x668.jpg.webp",
-          "alt": "Maen Grand Tonneau Jump Hour 29"
-        },
-        {
-          "src": "https://timeandtidewatches.com/wp-content/uploads/2026/12/Maen-Grand-Tonneau-Jump-Hour-20-1000x668.jpg.webp",
-          "alt": "Maen Grand Tonneau Jump Hour 20"
-        },
-        {
-          "src": "https://timeandtidewatches.com/wp-content/uploads/2026/12/Maen-Grand-Tonneau-Jump-Hour-36-1000x668.jpg.webp",
-          "alt": "Maen Grand Tonneau Jump Hour 36"
-        },
-        {
-          "src": "https://timeandtidewatches.com/wp-content/uploads/2026/12/Maen-Grand-Tonneau-Jump-Hour-39-1000x668.jpg.webp",
-          "alt": "Maen Grand Tonneau Jump Hour 39"
-        }
-      ],
-      "excerpt": "11.12.26",
-      "details": [
-        {
-          "label": "Case thickness",
-          "value": "9.7 mm"
-        },
-        {
-          "label": "Water resistance",
-          "value": "50 m"
-        },
-        {
-          "label": "Power reserve",
-          "value": "38 hours"
-        }
-      ],
-      "checkedAt": "2026-12-11T20:09:06.745Z"
-    }
-  },
-  {
-    "id": "c07547a2b20c6eb8f6",
-    "title": "A Day to Remember",
-    "source": "Revolution",
-    "date": "2026-12-10T15:00:27.000Z",
-    "url": "https://revolutionwatch.com/a-day-to-remember/",
-    "image": "https://revolutionwatch.com/wp-content/uploads/2026/10/11-Rolex-Day-Date.jpg",
-    "summary": "",
-    "mosaicId": "revolution:https://revolutionwatch.com/a-day-to-remember/",
-    "readable": true,
-    "alternateImage": "https://revolutionwatch.com/wp-content/uploads/2026/10/13-Rolex-Day-Date.jpg",
-    "reader": {
-      "byline": "Joyceline Tully",
-      "lead": "https://revolutionwatch.com/wp-content/uploads/2026/10/11-Rolex-Day-Date.jpg",
-      "images": [
-        {
-          "src": "https://revolutionwatch.com/wp-content/uploads/2026/10/13-Rolex-Day-Date.jpg",
-          "alt": "Lyndon B. Johnson was the first US President to wear the Day-Date in office"
-        },
-        {
-          "src": "https://revolutionwatch.com/wp-content/uploads/2026/10/16-Rolex-Day-Date.jpg",
-          "alt": "Arnold Palmer wearing a Rolex Day Date (Image: blog.arnoldpalmer.com)"
-        },
-        {
-          "src": "https://revolutionwatch.com/wp-content/uploads/2026/11/33-Rolex-Day-Date.jpg",
-          "alt": "Jay-Z spotted with an yellow gold Rolex Day-Date during a match between Milwaukee Bucks and Los Angeles Lakers (Image: NBA Instagram)"
-        },
-        {
-          "src": "https://revolutionwatch.com/wp-content/uploads/2026/11/21-Rolex-Day-Date.jpg",
-          "alt": "Rolex Oyster Perpetual Day-Date 40 in 18ct Jubilee Gold with a light green aventurine dial or gold-leaf dial"
-        },
-        {
-          "src": "https://revolutionwatch.com/wp-content/uploads/2026/09/Revolution-Banner-Mobile-41.png",
-          "alt": "Rolex Ref. 8171 aka ‘Padellone’ and Ref. 6062, a triple calendar with moonphase watch housed in a 36mm Oyster case (Image: Phillips)"
-        },
-        {
-          "src": "https://revolutionwatch.com/wp-content/uploads/2026/11/34-Rolex-Day-Date.jpg",
-          "alt": "First Generation Rolex Oyster Perpetual Day-Date Ref. 6511 (Image: Antiquorum)"
-        },
-        {
-          "src": "https://revolutionwatch.com/wp-content/uploads/2026/10/03-Rolex-Day-Date.jpg",
-          "alt": "A rare Rolex Day-Date Ref. 6613 in platinum with diamond-set bezel, Eastern Arabic day and date, and circular satin finish on the dial"
-        },
-        {
-          "src": "https://revolutionwatch.com/wp-content/uploads/2026/10/08-Rolex-Day-Date.jpg",
-          "alt": "2022’s Day-Date in platinum with a fluted bezel, a first for Rolex at the time. Platinum is notoriously tough to work with, and previous platinum iterations featured a smooth polis"
-        },
-        {
-          "src": "https://revolutionwatch.com/wp-content/uploads/2026/11/35-Rolex-Day-Date.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://revolutionwatch.com/wp-content/uploads/2026/10/10-Rolex-Day-Date.jpg",
-          "alt": "The Rolex Day-Date with burgundy Stella dial, baguette diamond hour markers and a President bracelet with bezel-set baguette diamonds on the center links and round-cut diamonds on "
-        },
-        {
-          "src": "https://revolutionwatch.com/wp-content/uploads/2026/10/05-Rolex-Day-Date.jpg",
-          "alt": "The glorious universe of the Day-Date is built on a diverse configuration of dials and markers. Pictured here is a pearlized white mother-of-pearl dial paired with diamond-set hour"
-        },
-        {
-          "src": "https://revolutionwatch.com/wp-content/uploads/2026/11/22-Rolex-Day-Date.jpg",
-          "alt": "Rolex Day-Date 36 Emoji Puzzle Dial"
-        },
-        {
-          "src": "https://revolutionwatch.com/wp-content/uploads/2026/10/06-Rolex-Day-Date.jpg",
-          "alt": "Rolex Day-Date Ref. 18059 “Rainbow Khanjar” in white gold with multi-colored sapphires and diamonds, red “Khanjar” symbol on the caseback, made for the Sultanate of Oman"
-        },
-        {
-          "src": "https://revolutionwatch.com/wp-content/uploads/2026/10/02-Rolex-Day-Date.jpg",
-          "alt": "The Day-Date Ref. 6611, the first to bear the revered title “Superlative Chronometer Officially Certified”"
-        },
-        {
-          "src": "https://revolutionwatch.com/wp-content/uploads/2026/10/04-Rolex-Day-Date.jpg",
-          "alt": "A trio of Rolex Day-Dates in the private collection of Revolution’s Director of Partnerships and Video Content, Constant Kwong: (from left) Ref. 1807 featuring a textured bark fini"
-        },
-        {
-          "src": "https://revolutionwatch.com/wp-content/uploads/2019/11/11-Sotheby-Auction-12-Nov.jpg",
-          "alt": "Rolex 'Stella' Day-Date Ref. 18038. Yellow gold wristwatch with day, date and blue Stella dial, circa 1986"
-        },
-        {
-          "src": "https://revolutionwatch.com/wp-content/uploads/2026/11/24-Rolex-Day-Date.jpg",
-          "alt": "Rolex Day-Date Oysterquartz Ref. 19018 (Image: Antiquorum)"
-        },
-        {
-          "src": "https://revolutionwatch.com/wp-content/uploads/2019/02/17-Rolex-Day-Date.jpg",
-          "alt": "Rolex Day-Date Ref. 118209 (Image: Antiquorum)"
-        },
-        {
-          "src": "https://revolutionwatch.com/wp-content/uploads/2026/11/25-Rolex-Day-Date.jpg",
-          "alt": "Caliber 3155"
-        },
-        {
-          "src": "https://revolutionwatch.com/wp-content/uploads/2025/03/05-Domination-of-Rolex.jpg",
-          "alt": "Rolex Oyster Perpetual Day-Date 40 in white gold"
-        },
-        {
-          "src": "https://revolutionwatch.com/wp-content/uploads/2026/10/07-Rolex-Day-Date.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://revolutionwatch.com/wp-content/uploads/2026/10/01-Rolex-Day-Date.jpg",
-          "alt": "Rolex Oyster Perpetual Day-Date 40 Jubilee Gold with green aventurine stone dial (©Revolution)"
-        },
-        {
-          "src": "https://revolutionwatch.com/wp-content/uploads/2026/10/09-Rolex-Day-Date.jpg",
-          "alt": "A rare Rolex Oysterquartz Day-Date Ref. 19018 in yellow gold with a burlwood dial"
-        },
-        {
-          "src": "https://revolutionwatch.com/wp-content/uploads/2026/11/23-Rolex-Day-Date.jpg",
-          "alt": "Rolex Day-Date 40 in platinum"
-        }
-      ],
-      "excerpt": "Lyndon Johnson wore one when he first entered the White House in 1963. So did Ford, Clinton and Trump, who has flashed his solid…",
-      "details": [
-        {
-          "label": "Case diameter",
-          "value": "38 mm"
-        },
-        {
-          "label": "Power reserve",
-          "value": "70 hours"
-        }
-      ],
-      "checkedAt": "2026-12-11T20:09:08.044Z"
-    }
-  },
-  {
-    "id": "897b11b50c4e4ee15e",
-    "title": "Introducing: Dennison x Worn & Wound Experimental Series",
-    "source": "Hodinkee",
-    "date": "2026-12-10T15:00:00.000Z",
-    "url": "https://www.hodinkee.com/articles/dennison-x-worn-and-wound-experimental-series",
-    "image": "https://hodinkee.imgix.net/uploads/articles/2e4bb3f3-3ca8-480c-8662-3e979ae27efa/Header-Image.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=2000",
-    "summary": "Worn & Wound and Dennison breathe new life into the ALD Dual Time with a trio of festive and handsome new watches.",
-    "mosaicId": "hodinkee:https://www.hodinkee.com/articles/dennison-x-worn-and-wound-experimental-series",
-    "readable": true,
-    "alternateImage": "https://hodinkee.imgix.net/uploads/articles/2e4bb3f3-3ca8-480c-8662-3e979ae27efa/Header-Image.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1200&h=630&fit=crop",
-    "reader": {
-      "byline": "Griffin Bartsch",
-      "lead": "https://hodinkee.imgix.net/uploads/articles/2e4bb3f3-3ca8-480c-8662-3e979ae27efa/Header-Image.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1200&h=630&fit=crop",
-      "images": [
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/de15752c-1d03-4189-8fa6-1f776781ffa7/DENNISON_X_WW__TRIO_3.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "Dennison x Worn & Wound",
-          "caption": "Dennison x Worn & Wound Experimental Series"
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/204392ba-b7ee-4420-8b83-9833142a72a3/DENNISON_X_WW_ORDER_2.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "Dennison x Worn & Wound",
-          "caption": "Dennison x Worn & Wound Experimental Series Order/Chaos"
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/66f44d94-2eb1-4970-9870-973dcb340fd7/DENNISON_X_WW_NATURE_7.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "Dennison x Worn & Wound",
-          "caption": "Dennison x Worn & Wound Experimental Series Nature/Nurture"
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/9655c0e5-1924-4187-bb0f-5d1016b139a7/DENNISON_X_WW_DENSITY_1.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "Dennison x Worn & Wound",
-          "caption": "Dennison x Worn & Wound Experimental Series Density/Space"
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/84aa1cf5-489c-4b27-b63d-3ee49ad782e3/Order_B_Full.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": ""
-        }
-      ],
-      "excerpt": "Dennison has teamed up with Worn & Wound to create a trio of limited-edition watches. Dubbed the Dennison x Worn & Wound Experimental Series…",
-      "details": [
-        {
-          "label": "Case thickness",
-          "value": "6.1 mm"
-        },
-        {
-          "label": "Water resistance",
-          "value": "30 m"
-        }
-      ],
-      "checkedAt": "2026-12-11T20:09:07.315Z"
+      "checkedAt": "2026-12-12T10:32:39.437Z"
     }
   }
 ]
