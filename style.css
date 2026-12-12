@@ -731,13 +731,14 @@ header nav a[href="/horology-news/"] { white-space: nowrap; }
   .watch-sort:hover { background: var(--active-surface); }
 }
 .watch-sorts + .gallery { margin-top: 16px; }
+:is(.catalog-page, .horology-news-index) h1.page {
+  font-size: clamp(30px, 5.4vw, 72px);
+  font-weight: 450;
+  line-height: 1.08;
+  letter-spacing: -.055em;
+}
 @media (max-width: 760px) {
   :is(.catalog-page, .horology-news-index) { padding-block-start: 26px; }
-  :is(.catalog-page, .horology-news-index) h1.page {
-    font-size: clamp(32px, 8.6vw, 42px);
-    line-height: 1.08;
-    letter-spacing: -.055em;
-  }
   .catalog-page > .kicker { font-size: 11px; }
   .catalog-page h1.page { margin-block: 6px 14px; }
   .horology-news-index h1.page { margin: 0; }
