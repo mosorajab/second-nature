@@ -391,7 +391,21 @@ const watches = [
 ].filter(watch => !watch.hidden);
 const stories=[
  {id:'reading-a-dial',title:'Reading a dial',tag:'Design notes',paragraphs:['Start with the hands. Their shape, length and contrast against the dial determine how quickly the time comes into focus. A minute hand that reaches the outer track makes the smallest divisions easy to read.','Then look at the spaces between the elements. Applied markers catch light differently from printed numerals. A date window interrupts the rhythm of the hours. Those choices can make two watches of the same diameter feel entirely different on the wrist.']},
- {id:'condition',title:'What a condition report should tell you',tag:'Buying pre-owned',paragraphs:['Begin with the exact watch on offer. A useful report pairs close photographs with observations about the case edges, crystal, dial, hands and bracelet. Ask for the marks you would see in daylight, including the ones a studio light might hide.','Read the service history separately. A dated invoice can establish what work a watchmaker carried out. An undocumented service leaves a question for the buyer. Water resistance and timekeeping each need their own dated test if a seller makes a claim about them.']}
+ {
+   id: 'condition',
+   title: 'What a condition report should tell you',
+   tag: 'Buying pre-owned',
+   paragraphs: [
+     'Start with photos of the exact watch. Look closely at the case edges, crystal, dial, hands, and strap or bracelet. If a mark is hard to judge, ask for a photo in natural light.',
+     'Check service history and performance separately from the condition score. A dated service invoice shows what work was done. If a listing makes claims about timekeeping or water resistance, look for dated test results.',
+   ],
+   grades: [
+     ['9–10', 'Like new', 'Little to no visible wear. Subtle natural ageing may be present.'],
+     ['8 to under 9', 'Very light wear', 'Small signs of wear you’ll usually only notice on close inspection.'],
+     ['7 to under 8', 'Light wear', 'Minor marks and signs of ageing, such as faint scratches or light handling wear.'],
+     ['5.5 to under 7', 'Normal wear', 'Visible marks and ageing consistent with regular use.'],
+   ],
+ },
 ];
 const main=document.querySelector('main'),dialog=document.querySelector('dialog');
 let saved=[];try{saved=JSON.parse(localStorage.getItem('sn-saved')||'[]').filter(id=>watches.some(w=>w.id===id))}catch{}
@@ -1079,7 +1093,25 @@ function detail(watch) {
     </article>`;
 }
 
-function journal(id){let s=stories.find(x=>x.id===id);if(s)return '<article class="wrap story"><a class="back" href="/journal/">Journal</a><p class="kicker">'+s.tag+'</p><h1 class="page">'+s.title+'</h1>'+s.paragraphs.map(p=>'<p>'+p+'</p>').join('')+'</article>';return '<section class="wrap"><span class="kicker">Second Nature</span><h1 class="page">Journal</h1>'+storyLinks()+'</section>'}
+function journal(id) {
+  const story = stories.find(item => item.id === id);
+  if (!story) return '<section class="wrap"><span class="kicker">Second Nature</span><h1 class="page">Journal</h1>' + storyLinks() + '</section>';
+  return `
+    <article class="wrap story">
+      <a class="back" href="/journal/">Journal</a>
+      <p class="kicker">${story.tag}</p>
+      <h1 class="page">${story.title}</h1>
+      ${story.paragraphs.map(paragraph => `<p>${paragraph}</p>`).join('')}
+      ${story.grades ? `
+        <section class="condition-scale" aria-labelledby="condition-scale-title">
+          <h2 id="condition-scale-title">How we grade condition</h2>
+          <p>We score condition out of 10. The minimum grade for a watch we sell is 5.5/10.</p>
+          <dl class="watch-specifications">
+            ${story.grades.map(([grade, label, description]) => `<div><dt>${grade}</dt><dd><strong>${label}.</strong> ${description}</dd></div>`).join('')}
+          </dl>
+        </section>` : ''}
+    </article>`;
+}
 const web3FormsAccessKey = 'a7a8fa6e-e7b8-4579-a239-7cba79d0f58a';
 
 function purchaseDeliveryFields() {

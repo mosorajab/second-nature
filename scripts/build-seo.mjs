@@ -113,7 +113,7 @@ for (const story of stories) {
     title: story.title + ' | Second Nature Journal',
     description: story.id === 'reading-a-dial'
       ? 'Learn to read a watch dial by looking at hand length, dial markings and the placement of the date window.'
-      : 'Learn what to look for in a pre-owned watch condition report, from clear photographs to documented service history.',
+      : 'Understand Second Nature’s watch condition grades, from like new to normal wear, and learn what to check in photos, service records and test results.',
   });
 }
 
