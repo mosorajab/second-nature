@@ -4,6 +4,7 @@ import { createContext, runInContext } from 'node:vm';
 const root = new URL('../', import.meta.url);
 const site = 'https://2ndnature.co.za';
 const siteName = 'Second Nature';
+const brandPreview = site + '/assets/second-nature-share.png';
 const instagram = 'https://www.instagram.com/secondnatureza/';
 const shell = await readFile(new URL('scripts/storefront.template', root), 'utf8');
 const app = await readFile(new URL('app.js', root), 'utf8');
@@ -123,6 +124,7 @@ function escape(value) {
 for (const page of pages) {
   const [route, id] = page.path.split('/').slice(1);
   const canonical = site + page.path;
+  const usesBrandPreview = !page.image && !page.noindex;
   const metadata = [
     '<title>' + escape(page.title) + '</title>',
     page.noindex ? '<meta name="robots" content="noindex">' : '<link rel="canonical" href="' + canonical + '">',
@@ -131,7 +133,11 @@ for (const page of pages) {
     !page.noindex && '<meta property="og:title" content="' + escape(page.title) + '">',
     !page.noindex && '<meta property="og:description" content="' + escape(page.description) + '">',
     !page.noindex && '<meta property="og:url" content="' + canonical + '">',
-    page.image && '<meta property="og:image" content="' + page.image + '">',
+    !page.noindex && '<meta property="og:image" content="' + escape(page.image || brandPreview) + '">',
+    usesBrandPreview && '<meta property="og:image:type" content="image/png">',
+    usesBrandPreview && '<meta property="og:image:width" content="1200">',
+    usesBrandPreview && '<meta property="og:image:height" content="630">',
+    usesBrandPreview && '<meta property="og:image:alt" content="Second Nature annual-ring logo">',
     page.data && '<script type="application/ld+json">' +
       JSON.stringify({ '@context': 'https://schema.org', '@graph': page.data }).replace(/</g, '\\u003c') + '</script>',
   ].filter(Boolean).join('\n  ');
