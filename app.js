@@ -1308,9 +1308,11 @@ function deliveryReturns() {
       <p>We deliver nationwide to your door or a pickup locker. Shipping to major centres starts at R99, and orders over R1,999 qualify for free delivery within South Africa. Any delivery charge will appear on your invoice before you pay.</p>
       <h2>International shipping</h2>
       <p>Send us your full delivery address and we’ll calculate the shipping cost and include it on your invoice.</p>
-      <h2>Returns and order queries</h2>
-      <p>For help with a return or an order you’ve received, contact us on WhatsApp with the watch model and your order reference.</p>
-      <a class="text-link" href="https://wa.me/27714554980">Contact us on WhatsApp</a>
+      <h2>Returns and order support</h2>
+      <p>If the watch you receive differs from its listing, we’ll help arrange a return. Please inspect your watch on arrival and report any discrepancies or transit damage within 24 hours of delivery so we can look into it promptly.</p>
+      <p>Damage caused by mishandling, misuse or neglect after delivery is excluded. Your statutory rights still apply, including remedies for faulty goods and any applicable cooling-off period for online purchases.</p>
+      <p>For order support, message us on WhatsApp with your order reference, the watch model and photos of the issue, if available.</p>
+      <a class="text-link" href="https://wa.me/27714554980">Get support on WhatsApp</a>
     </section>`;
 }
 
