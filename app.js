@@ -241,7 +241,7 @@ const watches = [
     name: 'Seiko 6300-8000',
     reference: '6300-8000',
     sold: false,
-    price: 4750,
+    price: 4250,
     condition: 8.5,
     seoDescription: 'Vintage Seiko 6300-8000 with a 17-jewel hand-wound movement, silver-tone dial and olive-green strap.',
     studioCover: false,
