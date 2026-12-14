@@ -3,6 +3,7 @@ const watches = [
     id: 'swatch-musicall-katarina-witt-slz105',
     brand: 'Swatch',
     name: 'Swatch MusiCall Katarina Witt',
+    studioGallery: true,
     reference: 'SLZ105',
     sold: false,
     price: 2399,
@@ -19,14 +20,15 @@ const watches = [
       included: 'Packaging and accessories to be confirmed',
     },
     photos: [
-      ['swatch-slz105-front.avif', 'Swatch MusiCall Katarina Witt SLZ105 front view'],
-      ['swatch-slz105-back.avif', 'Swatch MusiCall Katarina Witt SLZ105 reverse view'],
+      ['swatch-slz105-close.avif', 'Swatch MusiCall Katarina Witt SLZ105 dial and case close-up'],
+      ['swatch-slz105-full.avif', 'Swatch MusiCall Katarina Witt SLZ105 full-length front view'],
     ],
   },
   {
     id: 'swatch-dancing-hands-supp101',
     brand: 'Swatch',
     name: 'Swatch Dancing Hands',
+    studioGallery: true,
     reference: 'SUPP101',
     era: 'Modern',
     sold: false,
@@ -45,8 +47,8 @@ const watches = [
     },
     photos: [
       ['swatch-supp101-front.jpg', 'Swatch Dancing Hands SUPP101 front view'],
-      ['swatch-supp101-view-2.avif', 'Swatch Dancing Hands SUPP101 gallery view 2'],
-      ['swatch-supp101-view-3.avif', 'Swatch Dancing Hands SUPP101 gallery view 3'],
+      ['swatch-supp101-view-2.avif', 'Swatch Dancing Hands SUPP101 full-length front view'],
+      ['swatch-supp101-view-3.avif', 'Swatch Dancing Hands SUPP101 angled view'],
     ],
   },
   {
@@ -488,10 +490,10 @@ const arrivalNotice = watch => !watch.sold && watch.arrivalDate
   : '';
 const watchPhotoUrl = file => file.startsWith('https://static.swatch.com/images/product/SO33J100/') ? file : '/assets/' + file;
 const photo = ([file, alt], priority = false) => `<img src="${watchPhotoUrl(file)}" alt="${alt}" ${priority ? 'fetchpriority="high"' : 'loading="lazy" decoding="async"'}>`;
-function watchDisplay(watch, frame, {priority = false, drift = false} = {}) {
+function watchDisplay(watch, frame, {priority = false, drift = false, galleryPhoto = watch.photos[0]} = {}) {
   const thumbnail = frame === 'card-image' && watch.thumbnail;
   return `<div class="${frame} watch-photo" data-display="${watch.id}"${watch.studioCover === false && !thumbnail ? ' data-original' : ''}${drift ? ' data-drift' : ''}>
-    <div class="watch-photo-image">${photo(thumbnail || watch.photos[0], priority)}</div>
+    <div class="watch-photo-image">${photo(thumbnail || galleryPhoto, priority)}</div>
   </div>`;
 }
 const card = watch => `
@@ -1129,7 +1131,7 @@ function detail(watch) {
         <div class="photo-picker" role="group" aria-label="Watch photos">
           ${watch.photos.map(([file, alt], index) => `
             <button type="button" data-photo="${index}" data-watch="${watch.id}" aria-label="${alt}" aria-pressed="${index === 0}">
-              ${photo([file, ''])}
+              ${watch.studioGallery ? watchDisplay(watch, 'photo-picker-preview', {galleryPhoto: [file, '']}) : photo([file, ''])}
             </button>`).join('')}
         </div>
         ` : ''}
@@ -1527,7 +1529,7 @@ main.addEventListener('click', event => {
   const photoIndex = Number(button.dataset.photo);
   const [file, alt] = watch.photos[photoIndex];
   const display = main.querySelector('.product-photo-current');
-  display.toggleAttribute('data-original', watch.studioCover === false || photoIndex !== 0);
+  display.toggleAttribute('data-original', watch.studioCover === false || (!watch.studioGallery && photoIndex !== 0));
   const image = display.querySelector('img');
   image.src = watchPhotoUrl(file);
   image.alt = alt;

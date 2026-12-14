@@ -1192,3 +1192,39 @@ header nav a[href="/horology-news/"] { white-space: nowrap; }
 :is(.delivery-info, .condition-scale) h2 { margin-top: 26px; font-size: clamp(24px, 3vw, 34px); }
 .condition-scale .watch-specifications { max-width: 36rem; }
 .condition-scale .watch-specifications div { grid-template-columns: minmax(6.5rem, 1fr) minmax(0, 3fr); }
+
+/* These catalogue photos share the studio backdrop at every gallery position. */
+.watch-photo .watch-photo-image img {
+  -webkit-mask: var(--swatch-photo-mask) center / 100% 100% no-repeat;
+  mask: var(--swatch-photo-mask) center / 100% 100% no-repeat;
+}
+.watch-photo img[src$="/swatch-supp101-front.jpg"] {
+  --swatch-photo-mask: url("./assets/swatch-supp101-cover-mask.svg");
+  --photo-height: 95%;
+  --photo-y: -45.6%;
+}
+.watch-photo img[src$="/swatch-slv100-front.jpg"] {
+  --swatch-photo-mask: url("./assets/swatch-slv100-cover-mask.svg");
+  --photo-height: 123%;
+  --photo-x: -50.8%;
+  --photo-y: -50.6%;
+}
+.watch-photo img[src$="/swatch-slz105-close.avif"] {
+  --swatch-photo-mask: url("./assets/swatch-slz105-cover-mask.svg");
+  --photo-height: 118%;
+  --photo-y: -50.1%;
+}
+.watch-photo img[src$="/swatch-slz105-full.avif"] {
+  --swatch-photo-mask: url("./assets/swatch-slz105-full-mask.svg");
+}
+.watch-photo img[src$="/swatch-supp101-view-2.avif"] {
+  --swatch-photo-mask: url("./assets/swatch-supp101-full-mask.svg");
+  --photo-x: -50.7%;
+}
+.watch-photo img[src$="/swatch-supp101-view-3.avif"] {
+  --swatch-photo-mask: url("./assets/swatch-supp101-angle-mask.svg");
+}
+.photo-picker-preview {
+  width: 100%;
+  height: 100%;
+}
