@@ -1461,106 +1461,127 @@ header nav a[href="/horology-news/"] { white-space: nowrap; }
 .footer-base a[href="#top"] > span[aria-hidden="true"] { display: none; }
 
 
-/* Floating Gallery V2 — preserve the liquid canvas and existing colour system. */
-.home-page .hero {
-  --stage-height: clamp(420px, 55svh, 575px);
-}
-.home-page .hero-stage {
-  min-height: var(--stage-height);
-  padding-block: 24px 30px;
-}
+
+/* Floating Gallery V3 — a quieter, balanced homepage composition. */
+.home-page .hero { --stage-height: clamp(350px, 48svh, 460px); min-height: var(--stage-height); }
+.home-page .hero-stage { position: relative; min-height: var(--stage-height); padding-block: 22px 28px; place-items: center; }
 .home-page .hero-content {
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1.08fr);
-  gap: clamp(12px, 2vw, 36px);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: center;
+  gap: clamp(20px, 4vw, 56px);
+  transform: none;
 }
-.home-page .hero-copy { position: relative; z-index: 1; }
-.home-page .hero h1 { font-size: clamp(46px, 6.3vw, 96px); max-width: 12ch; line-height: .96; }
-.home-page .hero-watch { align-self: center; gap: 4px; }
-.home-page .hero-watch .watch-photo { aspect-ratio: 5 / 4; max-height: 475px; --photo-height: 135%; }
-.home-page .hero-watch .watch-photo-image { filter: drop-shadow(8px 22px 19px #17070a88); }
-:root[data-theme="light"] .home-page .hero-watch .watch-photo-image { filter: drop-shadow(7px 18px 18px #392b4950); }
+.home-page .hero-copy { position: relative; z-index: 1; padding-block: 12px; }
+.home-page .hero h1 {
+  font-size: clamp(42px, 5.8vw, 82px);
+  max-width: none;
+  line-height: .97;
+  margin-block: 0 13px;
+}
+.home-page .hero h1 span { display: block; }
+.home-page .hero-description { font-size: clamp(15px, 1.5vw, 18px); }
+.home-page .hero-shopping-links { margin-top: 5px; }
+.home-page .hero-shopping-links a { font-weight: 500; }
+.home-page .hero-watch { width: min(100%, 425px); justify-self: center; gap: 7px; }
+.home-page .hero-watch .watch-photo { aspect-ratio: 5 / 4; max-height: 350px; --photo-height: 125%; }
+.home-page .hero-watch .watch-photo-image { filter: drop-shadow(7px 18px 17px #17070a80); }
+:root[data-theme="light"] .home-page .hero-watch .watch-photo-image { filter: drop-shadow(6px 15px 14px #392b4950); }
 .home-page .hero-watch-label { font-size: 11px; line-height: 1.5; }
-.home-page .edition { padding-block: clamp(30px, 5vw, 72px) clamp(22px, 4vw, 54px); }
-.home-page #edition-title { font-size: clamp(32px, 4vw, 52px); }
-.home-page .edition-carousel { --carousel-gap: clamp(14px, 2.4vw, 34px); }
-.home-page .edition-carousel .watch-photo.card-image { aspect-ratio: 1 / 1; }
+.home-page .edition { padding-block: clamp(26px, 4vw, 52px) clamp(20px, 3vw, 42px); }
+.home-page .edition-heading { margin-bottom: clamp(10px, 1.6vw, 22px); }
+.home-page :is(#edition-title, #news-title) { font-size: clamp(27px, 3.2vw, 43px); font-weight: 350; }
+.home-page .edition-carousel { --carousel-gap: clamp(18px, 2.6vw, 36px); }
+.home-page .edition-carousel .watch-photo.card-image { aspect-ratio: 4 / 3; }
 .home-page .edition-carousel .watch-photo[data-original] { background: transparent; }
-.home-page .watch-study .card-caption { padding-block: 8px 12px; gap: 5px; }
-.home-page .watch-study h3 { font-size: clamp(16px, 1.55vw, 21px); line-height: 1.3; letter-spacing: -.035em; }
+.home-page .watch-study .card-caption { align-content: start; padding-block: 8px 10px; gap: 5px; }
+.home-page .watch-study h3 {
+  font-size: clamp(15px, 1.5vw, 21px);
+  line-height: 1.3;
+  letter-spacing: -.035em;
+  min-height: 2.6em;
+}
 .home-page .home-card-meta {
   display: flex;
-  justify-content: space-between;
   align-items: baseline;
+  justify-content: space-between;
   gap: 8px;
   color: var(--muted);
   font-size: 12px;
   font-variant-numeric: tabular-nums;
 }
 .home-page .home-card-meta span:last-child { color: var(--ink); white-space: nowrap; }
+.home-page .collection-more { margin-top: 6px; }
 .home-page .collection-more .collection-link { font-weight: 450; font-size: 14px; }
-.home-page .home-object { padding-block: clamp(20px, 4vw, 56px); }
-.home-page .object-photo .watch-photo { max-height: 450px; --photo-height: 130%; }
+.home-page .home-object {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(20px, 4vw, 56px);
+  align-items: center;
+  padding-block: clamp(18px, 3vw, 42px);
+}
+.home-page .object-photo { width: min(100%, 395px); justify-self: center; }
+.home-page .object-photo .watch-photo { aspect-ratio: 5 / 4; max-height: 320px; --photo-height: 124%; }
+.home-page .object-copy { gap: 11px; }
+.home-page .object-copy h2 { font-size: clamp(29px, 4vw, 54px); line-height: 1.04; }
 .home-page .object-copy .kicker, .home-page .home-story-heading .kicker { text-transform: none; letter-spacing: .04em; }
 .home-page .home-story {
-  grid-template-columns: minmax(0, 1fr) minmax(0, .8fr);
-  align-items: center;
-  gap: clamp(24px, 7vw, 90px);
-  padding-block: clamp(32px, 5vw, 72px);
-}
-.home-page .home-story h2 { max-width: 22ch; font-size: clamp(28px, 3.7vw, 52px); }
-.home-page .home-story-heading .text-link { margin-top: 20px; }
-.home-page .home-detail-photo {
   display: block;
-  aspect-ratio: 4 / 3;
-  overflow: hidden;
-  position: relative;
-  mask-image: radial-gradient(ellipse at center, black 46%, #000d 66%, transparent 100%);
+  padding-block: clamp(38px, 6vw, 80px);
+  text-align: center;
 }
-.home-page .home-detail-photo img {
-  display: block;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: center;
-  transition: transform .8s var(--ease);
+.home-page .home-story-heading { width: min(100%, 720px); margin-inline: auto; }
+.home-page .home-story h2 {
+  max-width: 26ch;
+  margin-inline: auto;
+  font-size: clamp(27px, 3.5vw, 47px);
+  line-height: 1.14;
+  text-wrap: balance;
 }
-.home-page .home-detail-photo:focus-visible { mask-image: none; }
-.home-page .footer-main { padding-block: clamp(30px, 4vw, 54px); }
+.home-page .home-story-heading .text-link { margin-top: 17px; }
+.home-page .horology-news { padding-block: clamp(22px, 3vw, 42px) clamp(32px, 5vw, 60px); }
+.home-page .horology-news .section-heading { margin-bottom: 16px; }
+.home-page .news-card a { grid-template-columns: minmax(0, .72fr) minmax(0, 1fr); column-gap: clamp(18px, 4vw, 48px); }
+.home-page .news-image { max-width: 320px; }
+.home-page .footer-main { padding-block: clamp(28px, 4vw, 52px); }
 .home-page .footer-brand .wordmark { font-weight: 400; font-size: clamp(30px, 3.8vw, 48px); }
 .home-page .footer-main h2 { font-weight: 500; }
 .home-page .footer-nav ul { gap: 2px; }
 .home-page .footer-base { gap: 10px; flex-wrap: wrap; }
 @media (hover: hover) and (prefers-reduced-motion: no-preference) {
   .home-page .watch-study .watch-photo-image { transition: scale .8s var(--ease), translate .8s var(--ease); }
-  .home-page .watch-study:hover .watch-photo-image { scale: 1.045; translate: 0 -4px; }
-  .home-page .home-detail-photo:hover img { transform: scale(1.04); }
+  .home-page .watch-study:hover .watch-photo-image { scale: 1.035; translate: 0 -3px; }
 }
 @media (prefers-reduced-motion: no-preference) {
-  .home-page .hero-watch .watch-photo { animation: sn-hover-in-air 9s ease-in-out infinite; }
-  @keyframes sn-hover-in-air { 0%, 100% { translate: 0 0; } 50% { translate: 0 -8px; } }
+  .home-page .hero-watch .watch-photo { animation: sn-hover-in-air 12s ease-in-out infinite; }
+  @keyframes sn-hover-in-air { 0%, 100% { translate: 0 0; } 50% { translate: 0 -5px; } }
 }
 @media (max-width: 760px) {
   .home-page .hero { --stage-height: auto; min-height: 0; }
-  .home-page .hero-stage { position: relative; min-height: 0; padding-block: 24px 20px; }
-  .home-page .hero-content { grid-template-columns: minmax(0, 1fr); gap: 0; }
-  .home-page .hero-copy { padding-block: 0 4px; }
-  .home-page .hero h1 { font-size: clamp(42px, 10.5vw, 70px); max-width: 12ch; margin-block: 0 9px; }
-  .home-page .hero-description { font-size: 15px; }
-  .home-page .hero-shopping-links { margin-top: 2px; }
+  .home-page .hero-stage { min-height: 0; padding-block: 25px 20px; }
+  .home-page .hero-content { grid-template-columns: minmax(0, 1fr); gap: 4px; }
+  .home-page .hero-copy { padding: 0; text-align: center; }
+  .home-page .hero h1 { font-size: clamp(40px, 10vw, 68px); margin-block: 0 9px; }
+  .home-page .hero-description { font-size: 15px; margin-inline: auto; }
+  .home-page .hero-shopping-links { justify-content: center; margin-top: 0; }
   .home-page .hero-shopping-links a { font-size: 13px; }
-  .home-page .hero-watch { width: min(100%, 420px); justify-self: center; }
-  .home-page .hero-watch .watch-photo { aspect-ratio: 5 / 4; max-height: clamp(220px, 63vw, 330px); --photo-height: 122%; }
+  .home-page .hero-watch { width: min(100%, 300px); }
+  .home-page .hero-watch .watch-photo { aspect-ratio: 5 / 4; max-height: clamp(185px, 57vw, 245px); --photo-height: 122%; }
   .home-page .edition-carousel { --carousel-gap: 12px; }
-  .home-page .edition-carousel .watch-photo.card-image { aspect-ratio: 4 / 5; }
-  .home-page .watch-study h3 { font-size: clamp(15px, 3.9vw, 18px); }
-  .home-page .home-card-meta { font-size: 11px; flex-wrap: wrap; column-gap: 5px; row-gap: 0; }
-  .home-page .home-object { grid-template-columns: minmax(0, 1fr) minmax(0, .9fr); gap: 14px; }
-  .home-page .object-photo .watch-photo { aspect-ratio: 3 / 4; --photo-height: 120%; }
-  .home-page .object-copy h2 { font-size: clamp(26px, 7vw, 44px); }
-  .home-page .home-story { grid-template-columns: minmax(0, 1fr); gap: 16px; }
-  .home-page .home-detail-photo { width: min(100%, 460px); justify-self: center; aspect-ratio: 16 / 10; }
+  .home-page .edition-carousel .watch-photo.card-image { aspect-ratio: 1 / 1; }
+  .home-page .watch-study h3 { font-size: clamp(14px, 3.8vw, 18px); }
+  .home-page .home-card-meta { font-size: 11px; gap: 3px 5px; flex-wrap: wrap; }
+  .home-page .home-object { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 12px; }
+  .home-page .object-photo .watch-photo { aspect-ratio: 3 / 4; --photo-height: 114%; }
+  .home-page .object-copy { gap: 8px; }
+  .home-page .object-copy h2 { font-size: clamp(25px, 6.5vw, 42px); }
+  .home-page .home-story { padding-block: 36px 42px; }
+  .home-page .home-story h2 { font-size: clamp(25px, 6.5vw, 38px); }
+  .home-page .news-card a { grid-template-columns: minmax(0, 36%) minmax(0, 1fr); gap: 5px 12px; }
   .home-page .footer-main { gap: 20px; }
 }
+@media (max-width: 360px) {
+  .home-page .hero h1 { font-size: 37px; }
+  .home-page .home-object .text-link { font-size: 11px; }
+}
 @media (prefers-reduced-motion: reduce) {
-  .home-page .hero-watch .watch-photo, .home-page .home-detail-photo img { animation: none; transition: none; }
+  .home-page .hero-watch .watch-photo { animation: none; }
 }

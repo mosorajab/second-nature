@@ -569,7 +569,7 @@ function home() {
       <div class="hero-stage">
         <div class="hero-content">
           <div class="hero-copy">
-            <h1 id="hero-title">intentionally sourced</h1>
+            <h1 id="hero-title"><span>intentionally</span> <span>sourced</span></h1>
             <p class="hero-description">vintage and modern watches</p>
             <div class="hero-shopping-links">
               <a href="/available/">Shop available watches</a>
@@ -617,17 +617,15 @@ function home() {
       <div class="object-copy">
         <p class="kicker">From the archive</p>
         <h2 id="object-title">The Pointer Date.</h2>
-        <p>A different way of reading time.</p>
         <a class="text-link" href="/watch/oris-pointer-date-6651/">Discover the Oris 6651</a>
       </div>
     </section>
     <section class="wrap home-story" aria-labelledby="our-story-title">
       <div class="home-story-heading">
-        <p class="kicker">Second Nature · South Africa</p>
+        <p class="kicker">Independent watch retailer · South Africa</p>
         <h2 id="our-story-title">Timepieces chosen for their character, craftsmanship and enduring design.</h2>
         <a class="text-link" href="/services/">Sourcing &amp; consignment</a>
       </div>
-      <a class="home-detail-photo" href="/watch/seiko-6300-8000/" aria-label="See the Seiko 6300-8000 in detail"><img src="/assets/seiko-6300-8000-angle.jpg" alt="Angled detail of the silver Seiko 6300-8000 dial and case" loading="lazy" decoding="async"></a>
     </section>
     ${watchNews(true)}`;
 }
