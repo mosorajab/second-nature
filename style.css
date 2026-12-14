@@ -1687,3 +1687,70 @@ header nav a[href="/horology-news/"] { white-space: nowrap; }
 }
 .home-page .arrivals-all { flex: none; font-size: 13px; }
 @media (max-width: 760px) { .home-page .arrivals-all { font-size: 12px; } }
+
+/* A compact editorial interlude between arrivals and favourites. */
+.home-page .horology-news {
+  padding-block: clamp(18px, 3vw, 36px);
+}
+.home-page .horology-news .section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+  margin-bottom: clamp(12px, 2vw, 22px);
+}
+.home-page .horology-news .section-heading .text-link { flex: none; font-size: 13px; }
+.home-page .horology-news .news-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(16px, 2.8vw, 32px);
+}
+.home-page .horology-news .news-card { padding: 0; min-width: 0; }
+.home-page .horology-news .news-card a {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: auto auto 1fr;
+  align-items: start;
+  gap: 7px;
+}
+.home-page .horology-news .news-image {
+  grid-row: auto;
+  width: 100%;
+  max-width: none;
+  aspect-ratio: 16 / 9;
+}
+.home-page .horology-news .news-card .kicker {
+  margin: 0;
+  align-self: start;
+  font-size: 11px;
+  letter-spacing: .045em;
+  line-height: 1.4;
+}
+.home-page .horology-news .news-card h3 {
+  max-width: none;
+  font-size: clamp(15px, 1.55vw, 21px);
+  font-weight: 450;
+  line-height: 1.3;
+  overflow-wrap: anywhere;
+}
+.home-page .home-favourites { padding-top: clamp(18px, 3vw, 36px); }
+@media (max-width: 760px) {
+  .home-page .horology-news { padding-block: 18px; }
+  .home-page .horology-news .section-heading { margin-bottom: 10px; }
+  .home-page .horology-news .section-heading .text-link { font-size: 12px; }
+  .home-page .horology-news .news-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+  }
+  .home-page .horology-news .news-card { padding-block: 10px; }
+  .home-page .horology-news .news-card + .news-card { border-top: 1px solid var(--line); }
+  .home-page .horology-news .news-card a {
+    grid-template-columns: minmax(0, 31%) minmax(0, 1fr);
+    grid-template-rows: auto 1fr;
+    gap: 4px 13px;
+    align-items: start;
+  }
+  .home-page .horology-news .news-image { grid-row: span 2; aspect-ratio: 4 / 3; align-self: center; }
+  .home-page .horology-news .news-card .kicker { align-self: end; font-size: 10px; }
+  .home-page .horology-news .news-card h3 { font-size: clamp(14px, 3.8vw, 18px); }
+  .home-page .home-favourites { padding-top: 16px; }
+}

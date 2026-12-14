@@ -599,6 +599,7 @@ function home() {
         ${recentWatches.length > 1 ? `<div class="arrivals-index">${recentWatches.slice(1).map(watch => homeArrivalCard(watch)).join('')}</div>` : ''}
       </div>
     </section>
+    ${watchNews(true)}
     ${homeFavourites()}
     <section class="wrap home-story" aria-labelledby="our-story-title">
       <div class="home-story-heading">
@@ -606,8 +607,7 @@ function home() {
         <h2 id="our-story-title">Timepieces chosen for their character, craftsmanship and enduring design.</h2>
         <a class="text-link" href="/services/">Sourcing &amp; consignment</a>
       </div>
-    </section>
-    ${watchNews(true)}`;
+    </section>`;
 }
 
 function watchNews(preview = false) {
@@ -1017,7 +1017,7 @@ async function loadWatchNews() {
       return;
     }
     if (!preview) document.title = 'Horology News | Second Nature';
-    const cards = stories.slice(0, preview ? 1 : 30).map(story => {
+    const cards = stories.slice(0, preview ? 3 : 30).map(story => {
       const card = document.createElement('article');
       card.className = 'news-card';
       const link = document.createElement('a');
