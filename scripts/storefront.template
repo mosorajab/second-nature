@@ -9,9 +9,9 @@
   <meta name="theme-color" content="#000000">
   <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg?v=1">
   <script src="/theme.js?v=3"></script>
-  <link rel="stylesheet" href="/style.css?v=floating-gallery-arrivals-grid-20261214">
+  <link rel="stylesheet" href="/style.css?v=floating-gallery-arrivals-edit-20261214">
   <script defer src="/motion.js?v=near-white-20261210"></script>
-  <script defer src="/app.js?v=floating-gallery-arrivals-grid-20261214"></script>
+  <script defer src="/app.js?v=floating-gallery-arrivals-edit-20261214"></script>
   <script defer src="/analytics.js?v=1"></script>
 </head>
 <body id="top">

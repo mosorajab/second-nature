@@ -1631,60 +1631,59 @@ header nav a[href="/horology-news/"] { white-space: nowrap; }
   .home-page .horology-news { padding-top: 14px; }
 }
 
-/* Homepage arrivals: a fixed, borderless exhibition rather than a carousel. */
+
+/* New arrivals: a compact editorial feature with a short, scannable index. */
+.home-page .arrivals-heading { margin-bottom: clamp(10px, 1.5vw, 20px); }
+.home-page .arrivals-edit {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr);
+  align-items: center;
+  gap: clamp(20px, 4vw, 64px);
+}
+.home-page .arrival-object {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(12px, 2vw, 26px);
+  min-width: 0;
+}
+.home-page .arrival-object .watch-photo.card-image { background: transparent; aspect-ratio: 1 / 1; }
+.home-page .arrival-feature .watch-photo.card-image { aspect-ratio: 4 / 5; max-height: 280px; }
+.home-page .arrival-copy { display: grid; gap: 6px; min-width: 0; }
+.home-page .arrival-copy h3 { font-weight: 450; font-size: clamp(17px, 2.1vw, 30px); line-height: 1.18; letter-spacing: -.045em; overflow-wrap: anywhere; }
+.home-page .arrival-eyebrow { color: var(--muted); font-size: 12px; }
+.home-page .arrival-meta { display: flex; flex-wrap: wrap; align-items: baseline; gap: 3px 14px; color: var(--muted); font-size: 12px; font-variant-numeric: tabular-nums; }
+.home-page .arrival-meta span:last-child { color: var(--ink); white-space: nowrap; }
+.home-page .arrivals-index { display: grid; align-content: center; min-width: 0; }
+.home-page .arrival-compact {
+  grid-template-columns: clamp(70px, 9vw, 112px) minmax(0, 1fr);
+  gap: clamp(12px, 2vw, 24px);
+  padding-block: 9px;
+}
+.home-page .arrival-compact + .arrival-compact { border-top: 1px solid var(--line); }
+.home-page .arrival-compact .arrival-copy h3 { font-size: clamp(15px, 1.5vw, 21px); }
+.home-page .arrival-compact .arrival-copy { gap: 4px; }
+.home-page .arrival-object:hover h3 { text-decoration: underline; text-underline-offset: .2em; }
+.home-page .edition { padding-bottom: clamp(18px, 3vw, 38px); }
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .home-page .arrival-object:hover .watch-photo-image { scale: 1.035; }
+}
+@media (max-width: 760px) {
+  .home-page .arrivals-edit { grid-template-columns: minmax(0, 1fr); gap: 5px; }
+  .home-page .arrival-feature { grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: 14px; }
+  .home-page .arrival-feature .watch-photo.card-image { aspect-ratio: 1 / 1; max-height: 200px; }
+  .home-page .arrival-copy h3 { font-size: clamp(20px, 5.3vw, 27px); }
+  .home-page .arrival-eyebrow, .home-page .arrival-meta { font-size: 11px; }
+  .home-page .arrival-compact { grid-template-columns: 68px minmax(0, 1fr); gap: 15px; padding-block: 6px; }
+  .home-page .arrival-compact .arrival-copy h3 { font-size: clamp(14px, 4vw, 17px); }
+  .home-page .edition { padding-bottom: 18px; }
+}
+
 .home-page .arrivals-heading {
   display: flex;
   justify-content: space-between;
   align-items: baseline;
   gap: 12px;
-  margin-bottom: clamp(8px, 1.5vw, 18px);
 }
 .home-page .arrivals-all { flex: none; font-size: 13px; }
-.home-page .arrivals-grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  column-gap: clamp(16px, 3vw, 42px);
-  row-gap: clamp(18px, 3vw, 36px);
-}
-.home-page .arrivals-grid .watch-study {
-  display: grid;
-  grid-template-rows: auto 1fr;
-  min-width: 0;
-}
-.home-page .arrivals-grid .watch-photo.card-image {
-  background: transparent;
-  aspect-ratio: 4 / 3;
-}
-.home-page .arrivals-grid .watch-study .card-caption {
-  display: grid;
-  grid-template-rows: 1fr auto;
-  align-items: start;
-  align-content: start;
-  gap: 4px;
-  padding-block: 5px 8px;
-}
-.home-page .arrivals-grid .watch-study h3 {
-  min-height: 0;
-  font-size: clamp(15px, 1.55vw, 21px);
-  line-height: 1.3;
-  text-wrap: pretty;
-  overflow-wrap: anywhere;
-}
-.home-page .arrivals-grid .home-card-meta { align-self: end; }
-.home-page .edition { padding-bottom: clamp(24px, 3.2vw, 44px); }
-@media (max-width: 760px) {
-  .home-page .arrivals-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    column-gap: 16px;
-    row-gap: 14px;
-  }
-  .home-page .arrivals-grid .watch-photo.card-image { aspect-ratio: 5 / 4; }
-  .home-page .arrivals-grid .watch-study h3 { font-size: clamp(14px, 3.8vw, 18px); }
-  .home-page .arrivals-grid .home-card-meta { font-size: 11px; }
-  .home-page .arrivals-all { font-size: 12px; }
-  .home-page .edition { padding-bottom: 24px; }
-}
-@media (max-width: 350px) {
-  .home-page .arrivals-heading { gap: 8px; }
-  .home-page .arrivals-all { font-size: 11px; }
-}
+@media (max-width: 760px) { .home-page .arrivals-all { font-size: 12px; } }

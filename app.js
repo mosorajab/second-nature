@@ -530,10 +530,15 @@ const homepageFavourites = [
   ['seiko-lord-marvel-5740-8000', 'Raised numerals give this 1966 Seiko its character.'],
 ];
 
-function homeWatchCard(watch) {
-  return `<a class="watch-study" href="/watch/${watch.id}/" data-reveal>
-    ${watchDisplay(watch, 'card-image', {drift: true})}
-    <div class="card-caption"><h3>${watch.name}</h3><span class="home-card-meta"><span>${watch.era || 'Vintage'}</span><span>${watchPrice(watch)}</span></span>${arrivalNotice(watch) ? `<span class="arrival-note">${arrivalNotice(watch)}</span>` : ''}</div>
+function homeArrivalCard(watch, featured = false) {
+  return `<a class="arrival-object${featured ? ' arrival-feature' : ' arrival-compact'}" href="/watch/${watch.id}/">
+    ${watchDisplay(watch, 'card-image')}
+    <div class="arrival-copy">
+      ${featured ? '<span class="arrival-eyebrow">Latest addition</span>' : ''}
+      <h3>${watch.name}</h3>
+      <div class="arrival-meta"><span>${watch.era || 'Vintage'}</span><span>${watchPrice(watch)}</span></div>
+      ${arrivalNotice(watch) ? `<span class="arrival-note">${arrivalNotice(watch)}</span>` : ''}
+    </div>
   </a>`;
 }
 
@@ -559,7 +564,7 @@ function homeFavourites() {
 
 function home() {
   // Catalogue entries are inserted at the top when new watches are listed.
-  const recentWatches = watches.filter(watch => !watch.sold && watch.id !== 'seiko-6300-8000').slice(0, 6);
+  const recentWatches = watches.filter(watch => !watch.sold && watch.id !== 'seiko-6300-8000' && !homepageFavourites.some(([id]) => id === watch.id)).slice(0, 3);
   return `
     <div class="home-art" aria-hidden="true">
       <canvas class="liquid"></canvas>
@@ -589,8 +594,9 @@ function home() {
         <h2 id="edition-title">New arrivals</h2>
         <a class="text-link arrivals-all" href="/collection/">View all watches</a>
       </div>
-      <div class="arrivals-grid">
-        ${recentWatches.map(homeWatchCard).join('')}
+      <div class="arrivals-edit" data-reveal>
+        ${recentWatches.length ? homeArrivalCard(recentWatches[0], true) : ''}
+        ${recentWatches.length > 1 ? `<div class="arrivals-index">${recentWatches.slice(1).map(watch => homeArrivalCard(watch)).join('')}</div>` : ''}
       </div>
     </section>
     ${homeFavourites()}
