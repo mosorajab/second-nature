@@ -538,14 +538,13 @@ function homeWatchCard(watch) {
 }
 
 function homeFavourites() {
-  const cards = homepageFavourites.flatMap(([id, note]) => {
+  const cards = homepageFavourites.flatMap(([id]) => {
     const watch = watches.find(item => item.id === id);
     if (!watch) return [];
     return [`<a class="favourite-card" href="/watch/${watch.id}/" data-reveal>
       ${watchDisplay(watch, 'card-image')}
       <div class="card-caption favourite-caption">
         <h3>${watch.name}</h3>
-        <p>${note}</p>
         <span class="kicker">${watch.sold ? '<strong class="sold-label">Sold</strong>' : 'Available'}</span>
       </div>
     </a>`];
@@ -607,18 +606,7 @@ function home() {
       <div class="edition-carousel-progress" aria-hidden="true" hidden><span></span></div>
       <div class="collection-more"><a class="collection-link" href="/collection/"><span>View all watches</span></a></div>
     </section>
-    <section class="wrap home-object" aria-labelledby="object-title" data-reveal>
-      <a class="object-photo" href="/watch/oris-pointer-date-6651/" aria-label="Discover the Oris Pointer Date">
-        <div class="card-image watch-photo" data-display="oris-pointer-date-6651" data-drift>
-          <div class="watch-photo-image"><img src="/assets/oris-6651-studio-source.jpg" alt="Front view of the Oris Pointer Date ref. 6651" loading="lazy" decoding="async"></div>
-        </div>
-      </a>
-      <div class="object-copy">
-        <p class="kicker">From the archive</p>
-        <h2 id="object-title">The Pointer Date.</h2>
-        <a class="text-link" href="/watch/oris-pointer-date-6651/">Discover the Oris 6651</a>
-      </div>
-    </section>
+    ${homeFavourites()}
     <section class="wrap home-story" aria-labelledby="our-story-title">
       <div class="home-story-heading">
         <p class="kicker">Independent watch retailer · South Africa</p>
