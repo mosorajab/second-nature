@@ -96,9 +96,9 @@ main { min-height: 65svh; outline: none; }
   }
 }
 .hero {
-  --stage-height: max(336px, calc(58svh - 104px));
+  --stage-height: max(282px, calc(52svh - 104px));
   position: relative;
-  min-height: calc(var(--stage-height) + 2svh);
+  min-height: calc(var(--stage-height) + 1svh);
   color: white;
 }
 .hero-stage {
@@ -107,7 +107,7 @@ main { min-height: 65svh; outline: none; }
   display: grid;
   place-items: end center;
   min-height: var(--stage-height);
-  padding: 48px var(--gutter) 28px;
+  padding: 40px var(--gutter) 16px;
 }
 .home-art {
   position: fixed;
@@ -150,8 +150,8 @@ main { min-height: 65svh; outline: none; }
 .hero-copy .kicker { color: #d0d0d0; }
 .hero h1 {
   max-width: 12ch;
-  margin: 18px 0 20px;
-  font-size: clamp(52px, 6.9vw, 106px);
+  margin: 13px 0 12px;
+  font-size: clamp(44px, 5.85vw, 90px);
   line-height: .93;
   letter-spacing: -.065em;
   font-weight: 400;
@@ -232,23 +232,22 @@ h3 { font-weight: 450; line-height: 1.1; letter-spacing: -.055em; }
 .brand-row li {
   display: grid;
   place-items: center;
-  height: clamp(68px, 8vw, 96px);
+  height: clamp(49px, 5vw, 62px);
 }
 .brand-logo {
   display: block;
-  width: 100px;
-  height: 30px;
+  width: 86px;
+  height: 24px;
   object-fit: contain;
-  opacity: .83;
+  opacity: .78;
+  filter: brightness(0) invert(1);
 }
-.brand-logo--tag-heuer { width: 51px; height: 40px; }
-.brand-logo--oris { width: 93px; height: 40px; }
-.brand-logo--omega { width: 80px; height: 42px; }
-.brand-logo--swatch,
-.brand-logo--seiko,
-.brand-logo--hamilton,
-.brand-logo--oris { filter: invert(1) grayscale(1); }
-.brand-logo--casio { filter: grayscale(1) brightness(4); }
+.brand-logo--hamilton { width: 81px; }
+.brand-logo--casio { width: 73px; }
+.brand-logo--oris { width: 76px; height: 32px; }
+.brand-logo--omega { width: 66px; height: 33px; }
+.brand-logo--swatch { filter: grayscale(1) invert(1); }
+.brand-logo--tag-heuer { width: 35px; height: 31px; filter: grayscale(1); }
 @media (prefers-reduced-motion: no-preference) {
   .brand-window { mask-image: linear-gradient(to right, transparent, #000 7%, #000 90%, transparent); }
   .brand-track { animation: brand-scroll 30s linear infinite; }
@@ -526,9 +525,9 @@ dialog button { padding: 7px 16px; }
   .site-navigation { grid-template-columns: 1fr auto; row-gap: 5px; }
   header nav { grid-column: 1 / -1; grid-row: 2; justify-content: space-between; gap: 10px; }
   .wordmark { font-size: 21px; }
-  .hero { --stage-height: max(266px, calc(54svh - 124px)); }
-  .hero-stage { padding-top: 36px; padding-bottom: 24px; }
-  .hero h1 { max-width: 13ch; font-size: clamp(42px, 10.7vw, 74px); margin-block: 12px 14px; }
+  .hero { --stage-height: max(245px, calc(47svh - 124px)); }
+  .hero-stage { padding-top: 32px; padding-bottom: 16px; }
+  .hero h1 { max-width: 13ch; font-size: clamp(42px, 10.7vw, 74px); margin-block: 12px; }
 
   .detail { grid-template-columns: 1fr; }
   .watch-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px 12px; }
@@ -833,9 +832,6 @@ header nav a[href="/horology-news/"] { white-space: nowrap; }
     padding-inline: 32px;
   }
 }
-@media (prefers-reduced-motion: reduce) {
-  .home-page .hero-stage { padding-top: 48px; }
-}
 @keyframes announcement-scroll { to { transform: translateX(-50%); } }
 
 .news-reader .news-image { aspect-ratio: auto; min-height: 150px; }
@@ -1067,10 +1063,8 @@ header nav a[href="/horology-news/"] { white-space: nowrap; }
     linear-gradient(90deg, rgb(var(--light-page-rgb) / 90%), rgb(var(--light-page-rgb) / 10%));
 }
 :root[data-theme="light"] .brand-strip { background: rgb(var(--light-page-rgb) / 92%); border-color: var(--line); }
-:root[data-theme="light"] .brand-logo--swatch { filter: none; }
-:root[data-theme="light"] :is(.brand-logo--seiko, .brand-logo--hamilton, .brand-logo--oris, .brand-logo--casio, .brand-logo--omega) {
-  filter: brightness(0);
-}
+:root[data-theme="light"] .brand-logo { filter: brightness(0); }
+:root[data-theme="light"] :is(.brand-logo--swatch, .brand-logo--tag-heuer) { filter: grayscale(1); }
 
 :root[data-theme="light"] .watch-photo {
   background: radial-gradient(ellipse at 50% 38%, #a08b89, #6c565a 85%);
@@ -1192,8 +1186,8 @@ header nav a[href="/horology-news/"] { white-space: nowrap; }
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 0 clamp(12px, 4vw, 18px);
-  margin-top: 12px;
+  gap: 0 clamp(16px, 3vw, 30px);
+  margin-top: 7px;
 }
 .hero-shopping-links a {
   display: inline-flex;
@@ -1202,27 +1196,12 @@ header nav a[href="/horology-news/"] { white-space: nowrap; }
   font-size: clamp(14px, 3.75vw, 15px);
   font-weight: 650;
   line-height: 1.4;
-  text-decoration: underline;
   text-decoration-thickness: 1px;
   text-underline-offset: .24em;
 }
+.hero-shopping-links a:first-child,
 .hero-shopping-links a:hover,
-.hero-shopping-links a:focus-visible { text-decoration-thickness: 2px; }
-@media (min-width: 761px) {
-  .hero-shopping-links { column-gap: 28px; }
-  .hero-shopping-links a + a { position: relative; }
-  .hero-shopping-links a + a::before {
-    content: '';
-    position: absolute;
-    inset-inline-start: -14px;
-    inset-block-start: calc(50% - 7px);
-    width: 1px;
-    height: 14px;
-    background: currentColor;
-    opacity: .28;
-    pointer-events: none;
-  }
-}
+.hero-shopping-links a:focus-visible { text-decoration-line: underline; }
 .sold-watch-links {
   display: flex;
   flex-wrap: wrap;
