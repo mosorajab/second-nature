@@ -21,9 +21,9 @@
   <meta name="theme-color" content="#000000">
   <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg?v=1">
   <script src="/theme.js?v=3"></script>
-  <link rel="stylesheet" href="/style.css?v=swatch-studio-20261214">
+  <link rel="stylesheet" href="/style.css?v=edition-carousel-20261214">
   <script defer src="/motion.js?v=near-white-20261210"></script>
-  <script defer src="/app.js?v=swatch-studio-20261214"></script>
+  <script defer src="/app.js?v=edition-carousel-20261214"></script>
   <script defer src="/analytics.js?v=1"></script>
 </head>
 <body id="top" class="home-page">
@@ -187,35 +187,104 @@
   </section>
     <section class="wrap edition" aria-labelledby="edition-title">
       <div class="edition-heading" data-reveal>
-        <p class="kicker">Edition 001</p>
-        <h2 id="edition-title">The Collection</h2>
+        <div>
+          <p class="kicker">Edition 001</p>
+          <h2 id="edition-title">The Collection</h2>
+        </div>
+        <div class="edition-carousel-controls" hidden>
+          <button type="button" data-carousel-step="-1" aria-label="Previous watches" aria-controls="edition-carousel" aria-disabled="true">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5m6 6-6-6 6-6"/></svg>
+          </button>
+          <button type="button" data-carousel-step="1" aria-label="Next watches" aria-controls="edition-carousel">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+          </button>
+        </div>
       </div>
-      <div class="watch-gallery">
-
-          <a class="watch-study" href="/watch/seiko-6300-8000/" data-reveal>
-            <div class="card-image watch-photo" data-display="seiko-6300-8000" data-drift>
+      <div class="watch-gallery edition-mobile-gallery">
+        <a class="watch-study" href="/watch/seiko-6300-8000/" data-reveal>
+    <div class="card-image watch-photo" data-display="seiko-6300-8000" data-drift>
     <div class="watch-photo-image"><img src="/assets/seiko-6300-8000-studio-source.jpg" alt="Seiko 6300-8000 dial and olive strap" loading="lazy" decoding="async"></div>
   </div>
-            <div class="card-caption"><h3>Seiko 6300-8000</h3><span class="kicker">Vintage · R4,750</span></div>
-          </a>
-          <a class="watch-study" href="/watch/swatch-london-1948/" data-reveal>
-            <div class="card-image watch-photo" data-display="swatch-london-1948" data-drift>
+    <div class="card-caption"><h3>Seiko 6300-8000</h3><span class="kicker">Vintage · R4,750</span></div>
+  </a><a class="watch-study" href="/watch/swatch-london-1948/" data-reveal>
+    <div class="card-image watch-photo" data-display="swatch-london-1948" data-drift>
     <div class="watch-photo-image"><img src="/assets/swatch-scz102-straight-on.jpg" alt="Straight-on view of the Swatch London 1948 Olympic chronograph, ref. SCZ102" loading="lazy" decoding="async"></div>
   </div>
-            <div class="card-caption"><h3>Swatch London 1948</h3><span class="kicker">Vintage · R3,250</span></div>
-          </a>
-          <a class="watch-study" href="/watch/swatch-n-igma-white-gw717/" data-reveal>
-            <div class="card-image watch-photo" data-display="swatch-n-igma-white-gw717" data-drift>
+    <div class="card-caption"><h3>Swatch London 1948</h3><span class="kicker">Vintage · R3,250</span></div>
+  </a><a class="watch-study" href="/watch/swatch-n-igma-white-gw717/" data-reveal>
+    <div class="card-image watch-photo" data-display="swatch-n-igma-white-gw717" data-drift>
     <div class="watch-photo-image"><img src="/assets/swatch-gw717-studio-source.jpg" alt="Front view of the Swatch N-IGMA WHITE with its white strap" loading="lazy" decoding="async"></div>
   </div>
-            <div class="card-caption"><h3>Swatch N-IGMA WHITE</h3><span class="kicker">Modern · R1,399</span></div>
-          </a>
-          <a class="watch-study watch-study--mobile" href="/watch/casio-ltp-v007d-7b/" data-reveal>
-            <div class="card-image watch-photo" data-display="casio-ltp-v007d-7b" data-drift>
+    <div class="card-caption"><h3>Swatch N-IGMA WHITE</h3><span class="kicker">Modern · R1,399</span></div>
+  </a><a class="watch-study" href="/watch/casio-ltp-v007d-7b/" data-reveal>
+    <div class="card-image watch-photo" data-display="casio-ltp-v007d-7b" data-drift>
     <div class="watch-photo-image"><img src="/assets/casio-ltp-v007d-7b-front-hd.webp" alt="Front view of the silver-tone Casio LTP-V007D-7B" loading="lazy" decoding="async"></div>
   </div>
-            <div class="card-caption"><h3>Casio LTP-V007D-7B</h3><span class="kicker">Modern · R1,399</span></div>
-          </a>
+    <div class="card-caption"><h3>Casio LTP-V007D-7B</h3><span class="kicker">Modern · R1,399</span></div>
+  </a>
+      </div>
+      <div class="watch-gallery edition-carousel" id="edition-carousel" tabindex="0" role="region" aria-label="Recently added watches">
+        <a class="watch-study" href="/watch/swatch-musicall-katarina-witt-slz105/" data-reveal>
+    <div class="card-image watch-photo" data-display="swatch-musicall-katarina-witt-slz105" data-drift>
+    <div class="watch-photo-image"><img src="/assets/swatch-slz105-close.avif" alt="Swatch MusiCall Katarina Witt SLZ105 dial and case close-up" loading="lazy" decoding="async"></div>
+  </div>
+    <div class="card-caption"><h3>Swatch MusiCall Katarina Witt</h3><span class="kicker">Vintage · R2,399</span></div>
+  </a><a class="watch-study" href="/watch/swatch-dancing-hands-supp101/" data-reveal>
+    <div class="card-image watch-photo" data-display="swatch-dancing-hands-supp101" data-drift>
+    <div class="watch-photo-image"><img src="/assets/swatch-supp101-front.jpg" alt="Swatch Dancing Hands SUPP101 front view" loading="lazy" decoding="async"></div>
+  </div>
+    <div class="card-caption"><h3>Swatch Dancing Hands</h3><span class="kicker">Modern · R1,999</span></div>
+  </a><a class="watch-study" href="/watch/swatch-musicall-wired-slv100/" data-reveal>
+    <div class="card-image watch-photo" data-display="swatch-musicall-wired-slv100" data-drift>
+    <div class="watch-photo-image"><img src="/assets/swatch-slv100-front.jpg" alt="Swatch MusiCall Wired SLV100 with comic-style alarm dial and purple and yellow strap" loading="lazy" decoding="async"></div>
+  </div>
+    <div class="card-caption"><h3>Swatch MusiCall Wired</h3><span class="kicker">Vintage · R2,499</span></div>
+  </a><a class="watch-study" href="/watch/swatch-wild-laugh-gj117/" data-reveal>
+    <div class="card-image watch-photo" data-display="swatch-wild-laugh-gj117" data-drift>
+    <div class="watch-photo-image"><img src="/assets/swatch-gj117-front.jpg" alt="Swatch Wild Laugh GJ117 with Yue Minjun’s illustrated dial and blue star-patterned strap" loading="lazy" decoding="async"></div>
+  </div>
+    <div class="card-caption"><h3>Swatch Gent Wild Laugh</h3><span class="kicker">Vintage · R2,999</span></div>
+  </a><a class="watch-study" href="/watch/swatch-oongawah-gk193/" data-reveal>
+    <div class="card-image watch-photo" data-display="swatch-oongawah-gk193" data-drift>
+    <div class="watch-photo-image"><img src="/assets/swatch-gk193-front.jpg" alt="Swatch Gent Oongawah GK193 illustrated dial and leopard-print leather strap" loading="lazy" decoding="async"></div>
+  </div>
+    <div class="card-caption"><h3>Swatch Gent Oongawah!</h3><span class="kicker">Vintage · R3,499</span></div>
+  </a><a class="watch-study" href="/watch/omega-swatch-moonswatch-mission-to-the-sun-so33j100/" data-reveal>
+    <div class="card-image watch-photo" data-display="omega-swatch-moonswatch-mission-to-the-sun-so33j100" data-drift>
+    <div class="watch-photo-image"><img src="https://static.swatch.com/images/product/SO33J100/sa200/SO33J100_sa200_er006.png" alt="Official Swatch catalogue front view of Mission to the Sun" loading="lazy" decoding="async"></div>
+  </div>
+    <div class="card-caption"><h3>Omega × Swatch MoonSwatch Mission to the Sun</h3><span class="kicker">Modern · Sold · R6,000</span></div>
+  </a><a class="watch-study" href="/watch/casio-f91wb-1a/" data-reveal>
+    <div class="card-image watch-photo" data-display="casio-f91wb-1a" data-drift>
+    <div class="watch-photo-image"><img src="/assets/casio-f91wb-1a-front.webp" alt="Front view of the black Casio F-91WB-1A" loading="lazy" decoding="async"></div>
+  </div>
+    <div class="card-caption"><h3>Casio F-91WB-1A</h3><span class="kicker">Modern · R799</span></div>
+  </a><a class="watch-study" href="/watch/swatch-n-igma-white-gw717/" data-reveal>
+    <div class="card-image watch-photo" data-display="swatch-n-igma-white-gw717" data-drift>
+    <div class="watch-photo-image"><img src="/assets/swatch-gw717-studio-source.jpg" alt="Front view of the Swatch N-IGMA WHITE with its white strap" loading="lazy" decoding="async"></div>
+  </div>
+    <div class="card-caption"><h3>Swatch N-IGMA WHITE</h3><span class="kicker">Modern · R1,399</span></div>
+  </a><a class="watch-study" href="/watch/casio-mtp-b190d-1b/" data-reveal>
+    <div class="card-image watch-photo" data-display="casio-mtp-b190d-1b" data-drift>
+    <div class="watch-photo-image"><img src="/assets/casio-mtp-b190d-1b-cover.webp" alt="Front view of the black-dial Casio MTP-B190D-1B on its stainless steel bracelet" loading="lazy" decoding="async"></div>
+  </div>
+    <div class="card-caption"><h3>Casio MTP-B190D-1B</h3><span class="kicker">Modern · Sold · R2,999</span></div>
+  </a><a class="watch-study" href="/watch/seiko-6300-8000/" data-reveal>
+    <div class="card-image watch-photo" data-display="seiko-6300-8000" data-drift>
+    <div class="watch-photo-image"><img src="/assets/seiko-6300-8000-studio-source.jpg" alt="Seiko 6300-8000 dial and olive strap" loading="lazy" decoding="async"></div>
+  </div>
+    <div class="card-caption"><h3>Seiko 6300-8000</h3><span class="kicker">Vintage · R4,750</span></div>
+  </a><a class="watch-study" href="/watch/casio-ltp-v007l-7b1/" data-reveal>
+    <div class="card-image watch-photo" data-display="casio-ltp-v007l-7b1" data-drift>
+    <div class="watch-photo-image"><img src="/assets/casio-ltp-v007l-7b1-front.webp" alt="Front view of the Casio LTP-V007L-7B1 with black leather strap" loading="lazy" decoding="async"></div>
+  </div>
+    <div class="card-caption"><h3>Casio LTP-V007L-7B1</h3><span class="kicker">Modern · Sold · R899</span></div>
+  </a><a class="watch-study" href="/watch/casio-ltp-v007d-7b/" data-reveal>
+    <div class="card-image watch-photo" data-display="casio-ltp-v007d-7b" data-drift>
+    <div class="watch-photo-image"><img src="/assets/casio-ltp-v007d-7b-front-hd.webp" alt="Front view of the silver-tone Casio LTP-V007D-7B" loading="lazy" decoding="async"></div>
+  </div>
+    <div class="card-caption"><h3>Casio LTP-V007D-7B</h3><span class="kicker">Modern · R1,399</span></div>
+  </a>
       </div>
       <div class="collection-more"><a class="collection-link" href="/collection/"><span>View all watches</span> <span class="collection-arrow" aria-hidden="true">→</span></a></div>
     </section>

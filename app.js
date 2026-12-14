@@ -523,11 +523,19 @@ function brandStrip() {
   </section>`;
 }
 
-const homepageWatchIds = ['seiko-6300-8000', 'swatch-london-1948', 'swatch-n-igma-white-gw717'];
-const mobileHomepageWatchId = 'casio-ltp-v007d-7b';
+const mobileHomepageWatchIds = ['seiko-6300-8000', 'swatch-london-1948', 'swatch-n-igma-white-gw717', 'casio-ltp-v007d-7b'];
+
+function homeWatchCard(watch) {
+  return `<a class="watch-study" href="/watch/${watch.id}/" data-reveal>
+    ${watchDisplay(watch, 'card-image', {drift: true})}
+    <div class="card-caption"><h3>${watch.name}</h3><span class="kicker">${status(watch)} · ${watchPrice(watch)}</span></div>
+  </a>`;
+}
 
 function home() {
-  const featured = [...homepageWatchIds, mobileHomepageWatchId].flatMap(id => watches.filter(watch => watch.id === id));
+  const mobileWatches = mobileHomepageWatchIds.flatMap(id => watches.filter(watch => watch.id === id));
+  // Catalogue entries are inserted at the top when new watches are listed.
+  const recentWatches = watches.slice(0, 12);
   return `
     <div class="home-art" aria-hidden="true">
       <canvas class="liquid"></canvas>
@@ -550,15 +558,24 @@ function home() {
     ${brandStrip()}
     <section class="wrap edition" aria-labelledby="edition-title">
       <div class="edition-heading" data-reveal>
-        <p class="kicker">Edition 001</p>
-        <h2 id="edition-title">The Collection</h2>
+        <div>
+          <p class="kicker">Edition 001</p>
+          <h2 id="edition-title">The Collection</h2>
+        </div>
+        <div class="edition-carousel-controls" hidden>
+          <button type="button" data-carousel-step="-1" aria-label="Previous watches" aria-controls="edition-carousel" aria-disabled="true">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5m6 6-6-6 6-6"/></svg>
+          </button>
+          <button type="button" data-carousel-step="1" aria-label="Next watches" aria-controls="edition-carousel">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+          </button>
+        </div>
       </div>
-      <div class="watch-gallery">
-        ${featured.map(watch => `
-          <a class="watch-study${watch.id === mobileHomepageWatchId ? ' watch-study--mobile' : ''}" href="/watch/${watch.id}/" data-reveal>
-            ${watchDisplay(watch, 'card-image', {drift: true})}
-            <div class="card-caption"><h3>${watch.name}</h3><span class="kicker">${status(watch)} · ${watchPrice(watch)}</span></div>
-          </a>`).join('')}
+      <div class="watch-gallery edition-mobile-gallery">
+        ${mobileWatches.map(homeWatchCard).join('')}
+      </div>
+      <div class="watch-gallery edition-carousel" id="edition-carousel" tabindex="0" role="region" aria-label="Recently added watches">
+        ${recentWatches.map(homeWatchCard).join('')}
       </div>
       <div class="collection-more"><a class="collection-link" href="/collection/"><span>View all watches</span> <span class="collection-arrow" aria-hidden="true">→</span></a></div>
     </section>
@@ -1443,6 +1460,37 @@ function setupAnnouncement() {
   observer.observe(message);
 }
 
+function setupEditionCarousel() {
+  const carousel = main.querySelector('#edition-carousel');
+  if (!carousel) return;
+
+  const controls = main.querySelector('.edition-carousel-controls');
+  const [previous, next] = controls.querySelectorAll('button');
+  const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+
+  function updateControls() {
+    const maxScroll = carousel.scrollWidth - carousel.clientWidth;
+    controls.hidden = maxScroll <= 1;
+    previous.setAttribute('aria-disabled', String(carousel.scrollLeft <= 1));
+    next.setAttribute('aria-disabled', String(carousel.scrollLeft >= maxScroll - 1));
+  }
+
+  for (const button of [previous, next]) {
+    button.addEventListener('click', () => {
+      if (button.getAttribute('aria-disabled') === 'true') return;
+      const gap = parseFloat(getComputedStyle(carousel).columnGap);
+      carousel.scrollBy({
+        left: Number(button.dataset.carouselStep) * (carousel.clientWidth + gap),
+        behavior: reducedMotion.matches ? 'instant' : 'smooth',
+      });
+    });
+  }
+
+  carousel.addEventListener('scroll', updateControls, {passive: true});
+  new ResizeObserver(updateControls).observe(carousel);
+  updateControls();
+}
+
 function startPage() {
   const legacyRoute = location.hash.slice(1);
   const [legacyPage, legacyId] = legacyRoute.split('/');
@@ -1456,6 +1504,7 @@ function startPage() {
   }
 
   setupWatchSort();
+  setupEditionCarousel();
   const activePage = location.pathname.split('/')[1];
   const navPage = activePage === 'watch' ? 'collection' : activePage;
   for (const link of document.querySelectorAll('header nav a')) {

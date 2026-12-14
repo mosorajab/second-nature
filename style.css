@@ -277,10 +277,59 @@ h3 { font-weight: 450; line-height: 1.1; letter-spacing: -.055em; }
   gap: clamp(16px, 2vw, 28px);
 }
 .watch-study { display: block; min-width: 0; }
-.watch-study--mobile { display: none; }
 .watch-study .card-caption { display: grid; gap: 5px; padding-block: 11px 13px; }
 .watch-study h3 { font-size: clamp(18px, 1.8vw, 26px); line-height: 1.25; }
 .watch-study:hover h3 { text-decoration: underline; text-underline-offset: .2em; }
+.watch-gallery.edition-carousel,
+.edition-carousel-controls { display: none; }
+
+@media (min-width: 761px) {
+  .edition-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    gap: 20px;
+  }
+  .watch-gallery.edition-mobile-gallery { display: none; }
+  .watch-gallery.edition-carousel {
+    display: grid;
+    --carousel-gap: clamp(16px, 2vw, 28px);
+    grid-template-columns: none;
+    grid-auto-flow: column;
+    grid-auto-columns: calc((100% - 2 * var(--carousel-gap)) / 3);
+    gap: var(--carousel-gap);
+    overflow-x: auto;
+    overscroll-behavior-inline: contain;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: thin;
+    scrollbar-color: var(--control-line) transparent;
+    padding-bottom: 10px;
+  }
+  .edition-carousel .watch-study {
+    display: grid;
+    grid-template-rows: auto 1fr;
+    scroll-snap-align: start;
+  }
+  .edition-carousel .card-caption { align-content: start; }
+  .edition-carousel .watch-study:focus-visible { outline-offset: -2px; }
+  .edition-carousel-controls:not([hidden]) {
+    display: flex;
+    gap: 8px;
+  }
+  .edition-carousel-controls button {
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    border: 1px solid var(--control-line);
+    border-radius: 50%;
+  }
+  .edition-carousel-controls button:hover:not([aria-disabled="true"]) { border-color: var(--ink); }
+  .edition-carousel-controls button[aria-disabled="true"] {
+    opacity: .35;
+    cursor: default;
+  }
+}
 .journal-preview {
   border-top: 1px solid var(--line);
   padding-block: clamp(22px, 3vw, 40px);
