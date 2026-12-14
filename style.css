@@ -213,7 +213,6 @@ h3 { font-weight: 450; line-height: 1.1; letter-spacing: -.055em; }
   position: relative;
   min-width: 0;
   background: #000b;
-  border-block: 1px solid #ffffff20;
 }
 .brand-window {
   overflow: hidden;
@@ -917,7 +916,6 @@ header nav a[href="/horology-news/"] { white-space: nowrap; }
 .news-article-body pre { overflow: auto; white-space: pre-wrap; }
 
 .home-favourites {
-  border-top: 1px solid var(--line);
   padding-block: clamp(22px, 3vw, 38px);
 }
 #favourites-title { margin-bottom: clamp(14px, 2vw, 24px); }
@@ -967,7 +965,6 @@ header nav a[href="/horology-news/"] { white-space: nowrap; }
   grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   align-items: start;
   gap: clamp(24px, 6vw, 88px);
-  border-top: 1px solid var(--line);
   padding-block: clamp(26px, 4vw, 48px) clamp(36px, 5vw, 68px);
 }
 .home-story-heading .kicker { margin-bottom: 10px; }
@@ -991,6 +988,8 @@ header nav a[href="/horology-news/"] { white-space: nowrap; }
 }
 
 /* Homepage section spacing. */
+.home-page :is(main .card-caption, main .news-card, .footer-base) { border-width: 0; }
+.home-page .horology-news .news-card { padding-bottom: 0; }
 .home-page .edition {
   padding-bottom: clamp(18px, 2vw, 28px);
 }
@@ -1134,7 +1133,7 @@ header nav a[href="/horology-news/"] { white-space: nowrap; }
     linear-gradient(rgb(var(--light-page-rgb) / calc(.7 * var(--hero-progress, 0))), rgb(var(--light-page-rgb) / calc(.7 * var(--hero-progress, 0)))),
     linear-gradient(90deg, rgb(var(--light-page-rgb) / 90%), rgb(var(--light-page-rgb) / 10%));
 }
-:root[data-theme="light"] .brand-strip { background: rgb(var(--light-page-rgb) / 92%); border-color: var(--line); }
+:root[data-theme="light"] .brand-strip { background: rgb(var(--light-page-rgb) / 92%); }
 :root[data-theme="light"] .brand-logo { filter: brightness(0); }
 :root[data-theme="light"] :is(.brand-logo--swatch, .brand-logo--tag-heuer) { filter: grayscale(1); }
 
