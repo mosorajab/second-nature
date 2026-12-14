@@ -80,7 +80,7 @@ const watches = [
     name: 'Swatch Gent Wild Laugh',
     reference: 'GJ117',
     sold: false,
-    price: 2999,
+    price: 2699,
     condition: 'Original protective sticker still on the crystal',
     note: 'A collectible Swatch Gent Artist Special designed by Chinese contemporary artist Yue Minjun for the 1996 Artists collection. Four of his signature laughing faces fill the dial, framed by a translucent yellow case and a blue strap with red stars. This example still has its original protective sticker on the crystal and comes with its original box.',
     details: {
@@ -103,7 +103,7 @@ const watches = [
     name: 'Swatch Gent Oongawah!',
     reference: 'GK193',
     sold: false,
-    price: 2999,
+    price: 2699,
     condition: 9.5,
     note: 'A vintage collector’s Swatch from the Spring/Summer 1995 Gent collection, with a comic-style jungle dial, a clear case and a leopard-print leather strap. Includes the watch and box.',
     referenceGallery: 'https://www.etsy.com/listing/1338276946/s476-vintage-1995-swatch-oongawah-gk193',
