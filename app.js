@@ -560,7 +560,7 @@ function homeFavourites() {
 
 function home() {
   // Catalogue entries are inserted at the top when new watches are listed.
-  const recentWatches = watches.slice(0, 12);
+  const recentWatches = watches.filter(watch => !watch.sold).slice(0, 8);
   return `
     <div class="home-art" aria-hidden="true">
       <canvas class="liquid"></canvas>
@@ -569,14 +569,18 @@ function home() {
       <div class="hero-stage">
         <div class="hero-content">
           <div class="hero-copy">
-            <p class="kicker">Independent watch retailer</p>
             <h1 id="hero-title">intentionally sourced</h1>
             <p class="hero-description">vintage and modern watches</p>
             <div class="hero-shopping-links">
               <a href="/available/">Shop available watches</a>
-              <a href="/collection/">Explore the collection</a>
             </div>
           </div>
+          <a class="hero-watch" href="/watch/seiko-6300-8000/" aria-label="Explore Seiko 6300-8000">
+            <div class="card-image watch-photo" data-display="seiko-6300-8000">
+              <div class="watch-photo-image"><img src="/assets/seiko-6300-8000-studio-source.jpg" alt="Seiko 6300-8000 with olive strap and silver dial" fetchpriority="high"></div>
+            </div>
+            <span class="hero-watch-label">Seiko 6300-8000 <span aria-hidden="true">↗</span></span>
+          </a>
         </div>
       </div>
     </section>
@@ -584,9 +588,9 @@ function home() {
     <section class="wrap edition" aria-labelledby="edition-title">
       <div class="edition-heading" data-reveal>
         <div>
-          <p class="kicker">Edition 001</p>
+          <p class="kicker">The Collection</p>
           <div class="edition-title-row">
-            <h2 id="edition-title">The Collection</h2>
+            <h2 id="edition-title">New arrivals</h2>
             <span class="edition-swipe-hint" aria-hidden="true">swipe <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></span>
           </div>
         </div>
@@ -605,24 +609,33 @@ function home() {
       <div class="edition-carousel-progress" aria-hidden="true" hidden><span></span></div>
       <div class="collection-more"><a class="collection-link" href="/collection/"><span>View all watches</span> <span class="collection-arrow" aria-hidden="true">→</span></a></div>
     </section>
-    ${watchNews(true)}
-    ${homeFavourites()}
+    <section class="wrap home-object" aria-labelledby="object-title" data-reveal>
+      <a class="object-photo" href="/watch/oris-pointer-date-6651/" aria-label="Discover the Oris Pointer Date">
+        <div class="card-image watch-photo" data-display="oris-pointer-date-6651">
+          <div class="watch-photo-image"><img src="/assets/oris-6651-studio-source.jpg" alt="Front view of the Oris Pointer Date ref. 6651" loading="lazy" decoding="async"></div>
+        </div>
+      </a>
+      <div class="object-copy">
+        <p class="kicker">From the archive · 001</p>
+        <h2 id="object-title">The Pointer Date.</h2>
+        <p>A different way of reading time.</p>
+        <a class="text-link" href="/watch/oris-pointer-date-6651/">Discover the Oris 6651 <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
     <section class="wrap home-story" aria-labelledby="our-story-title">
       <div class="home-story-heading">
-        <p class="kicker">Our story</p>
-        <h2 id="our-story-title">We look for watches with character.</h2>
+        <p class="kicker">Second Nature · South Africa</p>
+        <h2 id="our-story-title">Timepieces chosen for their character, craftsmanship and enduring design.</h2>
       </div>
-      <div class="home-story-copy">
-        <p>Second Nature is an independent watch dealer based in KwaZulu-Natal, South Africa. We choose vintage and modern watches for their design, the details that make them distinct, and how they feel on the wrist.</p>
-        <p>Before we list a vintage or pre-owned watch, we inspect it and check that it works as it should. If it needs servicing, we take care of that first.</p>
-      </div>
-    </section>`;
+      <a class="text-link" href="/services/">Sourcing &amp; consignment <span aria-hidden="true">↗</span></a>
+    </section>
+    ${watchNews(true)}`;
 }
 
 function watchNews(preview = false) {
   return `<section class="wrap horology-news${preview ? '' : ' horology-news-index'}" aria-labelledby="news-title">
     <div class="section-heading">
-      ${preview ? '<h2 id="news-title">Watch News</h2><a class="text-link" href="/horology-news/">Horology News</a>'
+      ${preview ? '<h2 id="news-title">Horology news</h2><a class="text-link" href="/horology-news/">All stories ↗</a>'
         : '<h1 class="page" id="news-title">Horology News</h1>'}
     </div>
     <div class="news-grid" data-watch-news="${preview ? 'preview' : 'full'}" aria-busy="true">
@@ -1026,7 +1039,7 @@ async function loadWatchNews() {
       return;
     }
     if (!preview) document.title = 'Horology News | Second Nature';
-    const cards = stories.slice(0, preview ? 3 : 30).map(story => {
+    const cards = stories.slice(0, preview ? 1 : 30).map(story => {
       const card = document.createElement('article');
       card.className = 'news-card';
       const link = document.createElement('a');
