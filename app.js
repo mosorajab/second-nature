@@ -1023,37 +1023,62 @@ async function loadWatchNews() {
   }
 }
 
-function sortableGallery(items, nameDescending = false) {
-  if (!items.length) return '<p>No watches to show.</p>';
-  if (nameDescending) {
-    const names = new Intl.Collator('en-ZA', { sensitivity: 'base', numeric: true });
-    items = [...items].sort((a, b) => names.compare(b.name, a.name));
-  }
-  return `
-    <div class="watch-sorts" role="group" aria-label="Sort watches">
-      <button type="button" class="watch-sort" disabled data-sort="name" aria-pressed="${nameDescending}"><span>Name</span><span data-sort-direction>${nameDescending ? 'Z–A' : 'A–Z'}</span></button>
+const watchNameOrder = new Intl.Collator('en-ZA', { sensitivity: 'base', numeric: true });
+
+function watchSortControls({nameDescending = false, byBrand = false} = {}) {
+  return `<div class="watch-sorts" role="group" aria-label="${byBrand ? 'Sort watches within each brand' : 'Sort watches'}"${byBrand ? ' data-sort-within-brands' : ''}>
+      <button type="button" class="watch-sort" disabled data-sort="name" aria-pressed="${nameDescending || byBrand}"><span>Name</span><span data-sort-direction>${nameDescending ? 'Z–A' : 'A–Z'}</span></button>
       <button type="button" class="watch-sort" disabled data-sort="price" aria-pressed="false"><span>Price</span><span data-sort-direction>Low to high</span></button>
       <button type="button" class="watch-sort" disabled data-sort="type" aria-pressed="false"><span>Type</span><span data-sort-direction>Vintage first</span></button>
-    </div>
-    <div class="gallery collection-gallery" data-sort-gallery>${items.map(card).join('')}</div>`;
+    </div>`;
+}
+
+function watchGrid(items) {
+  return `<div class="gallery collection-gallery" data-sort-gallery>${items.map(card).join('')}</div>`;
+}
+
+function sortableGallery(items, nameDescending = false) {
+  if (!items.length) return '<p>No watches to show.</p>';
+  const ordered = nameDescending ? [...items].sort((a, b) => watchNameOrder.compare(b.name, a.name)) : items;
+  return `${watchSortControls({nameDescending})}
+    ${watchGrid(ordered)}`;
+}
+
+function brandGalleries(items) {
+  if (!items.length) return '<p>No watches to show.</p>';
+  const groups = new Map();
+  for (const watch of items) {
+    if (!groups.has(watch.brand)) groups.set(watch.brand, []);
+    groups.get(watch.brand).push(watch);
+  }
+  const brandNames = [...groups.keys()].sort(watchNameOrder.compare);
+
+  return `${watchSortControls({byBrand: true})}
+    <div class="catalog-brands">
+      ${brandNames.map((brand, index) => `<section class="catalog-brand" aria-labelledby="catalog-brand-${index}">
+          <h2 id="catalog-brand-${index}">${brand}</h2>
+          ${watchGrid(groups.get(brand).sort((a, b) => watchNameOrder.compare(a.name, b.name)))}
+        </section>`).join('\n      ')}
+    </div>`;
 }
 
 function setupWatchSort() {
   const controls = main.querySelector('.watch-sorts');
   if (!controls) return;
-  const gallery = main.querySelector('[data-sort-gallery]');
-  const entries = [...gallery.querySelectorAll('.card')].map(link => ({
-    link,
-    name: link.querySelector('h3').textContent,
-    price: Number(link.dataset.price),
-    era: link.dataset.era,
+  const galleries = [...main.querySelectorAll('[data-sort-gallery]')].map(gallery => ({
+    gallery,
+    entries: [...gallery.querySelectorAll('.card')].map(link => ({
+      link,
+      name: link.querySelector('h3').textContent,
+      price: Number(link.dataset.price),
+      era: link.dataset.era,
+    })),
   }));
-  const names = new Intl.Collator('en-ZA', { sensitivity: 'base', numeric: true });
   const buttons = [...controls.querySelectorAll('button[data-sort]')];
 
   const typeRank = watch => watch.era === 'Modern' ? 1 : 0;
   const sorts = {
-    name: { labels: ['A–Z', 'Z–A'], compare: (a, b) => names.compare(a.name, b.name) },
+    name: { labels: ['A–Z', 'Z–A'], compare: (a, b) => watchNameOrder.compare(a.name, b.name) },
     price: { labels: ['Low to high', 'High to low'], compare: (a, b) => a.price - b.price },
     type: { labels: ['Vintage first', 'Modern first'], compare: (a, b) => typeRank(a) - typeRank(b) },
   };
@@ -1061,13 +1086,15 @@ function setupWatchSort() {
   for (const button of buttons) {
     const field = button.dataset.sort;
     const { labels, compare } = sorts[field];
-    let nextOrder = 0;
+    let nextOrder = field === 'name' && controls.hasAttribute('data-sort-within-brands') ? 1 : 0;
     button.addEventListener('click', () => {
       const order = nextOrder;
       nextOrder = 1 - order;
       const direction = order === 0 ? 1 : -1;
-      const sorted = [...entries].sort((a, b) => direction * compare(a, b));
-      gallery.append(...sorted.map(entry => entry.link));
+      for (const { gallery, entries } of galleries) {
+        const sorted = [...entries].sort((a, b) => direction * compare(a, b));
+        gallery.append(...sorted.map(entry => entry.link));
+      }
       button.querySelector('[data-sort-direction]').textContent = labels[order];
       for (const option of buttons) option.setAttribute('aria-pressed', String(option === button));
     });
@@ -1077,11 +1104,14 @@ function setupWatchSort() {
 
 function collection(availableOnly = false) {
   const items = availableOnly ? watches.filter(watch => !watch.sold) : watches;
+  const gallery = availableOnly
+    ? (items.length ? sortableGallery(items, true) : '<p>No watches are currently in stock.</p>')
+    : brandGalleries(items);
   return `
     <section class="wrap catalog-page">
       <p class="kicker">Edition 001</p>
       <h1 class="page">${availableOnly ? 'Available watches' : 'The Collection'}</h1>
-       ${items.length ? sortableGallery(items, availableOnly) : '<p>No watches are currently in stock.</p>'}
+      ${gallery}
     </section>`;
 }
 

@@ -773,6 +773,29 @@ header nav a[href="/horology-news/"] { white-space: nowrap; }
   .watch-sort:hover { background: var(--active-surface); }
 }
 .watch-sorts + .gallery { margin-top: 16px; }
+.catalog-brands { margin-top: clamp(16px, 2vw, 28px); }
+.catalog-brand + .catalog-brand {
+  margin-top: clamp(24px, 4vw, 48px);
+  padding-top: clamp(14px, 2vw, 22px);
+  border-top: 1px solid var(--line);
+}
+.catalog-brand h2 {
+  font-size: clamp(22px, 2.5vw, 34px);
+  font-weight: 550;
+  line-height: 1.15;
+  letter-spacing: -.045em;
+}
+.catalog-brand .collection-gallery { margin-top: clamp(12px, 1.5vw, 18px); }
+@media (min-width: 761px) {
+  .catalog-brand .card,
+  .catalog-brand .card-caption { display: grid; }
+  .catalog-brand .card { grid-template-rows: auto 1fr; }
+  .catalog-brand .card-caption {
+    grid-template-rows: 1fr auto;
+    align-items: start;
+    gap: 5px;
+  }
+}
 :is(.catalog-page, .horology-news-index) h1.page {
   font-size: clamp(30px, 5.4vw, 72px);
   font-weight: 450;
