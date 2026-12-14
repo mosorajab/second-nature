@@ -523,7 +523,6 @@ function brandStrip() {
   </section>`;
 }
 
-const mobileHomepageWatchIds = ['seiko-6300-8000', 'swatch-london-1948', 'swatch-n-igma-white-gw717', 'casio-ltp-v007d-7b'];
 const homepageFavourites = [
   ['oris-pointer-date-6651', 'The date gets its own red-tipped hand.'],
   ['seiko-6300-8000', 'An olive strap brings out the warmth of the silver dial.'],
@@ -560,7 +559,6 @@ function homeFavourites() {
 }
 
 function home() {
-  const mobileWatches = mobileHomepageWatchIds.flatMap(id => watches.filter(watch => watch.id === id));
   // Catalogue entries are inserted at the top when new watches are listed.
   const recentWatches = watches.slice(0, 12);
   return `
@@ -598,12 +596,10 @@ function home() {
           </button>
         </div>
       </div>
-      <div class="watch-gallery edition-mobile-gallery">
-        ${mobileWatches.map(homeWatchCard).join('')}
-      </div>
-      <div class="watch-gallery edition-carousel" id="edition-carousel" tabindex="0" role="region" aria-label="Recently added watches">
+      <div class="edition-carousel" id="edition-carousel" tabindex="0" role="region" aria-label="Recently added watches">
         ${recentWatches.map(homeWatchCard).join('')}
       </div>
+      <div class="edition-carousel-progress" aria-hidden="true" hidden><span></span></div>
       <div class="collection-more"><a class="collection-link" href="/collection/"><span>View all watches</span> <span class="collection-arrow" aria-hidden="true">→</span></a></div>
     </section>
     ${watchNews(true)}
@@ -1523,14 +1519,24 @@ function setupEditionCarousel() {
   if (!carousel) return;
 
   const controls = main.querySelector('.edition-carousel-controls');
+  const progress = main.querySelector('.edition-carousel-progress');
   const [previous, next] = controls.querySelectorAll('button');
   const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
 
   function updateControls() {
-    const maxScroll = carousel.scrollWidth - carousel.clientWidth;
-    controls.hidden = maxScroll <= 1;
-    previous.setAttribute('aria-disabled', String(carousel.scrollLeft <= 1));
-    next.setAttribute('aria-disabled', String(carousel.scrollLeft >= maxScroll - 1));
+    const { scrollWidth, clientWidth, scrollLeft } = carousel;
+    const maxScroll = scrollWidth - clientWidth;
+    const hasOverflow = maxScroll > 1;
+    controls.hidden = !hasOverflow;
+    previous.setAttribute('aria-disabled', String(scrollLeft <= 1));
+    next.setAttribute('aria-disabled', String(scrollLeft >= maxScroll - 1));
+    if (!progress) return;
+    progress.hidden = !hasOverflow;
+    if (hasOverflow) {
+      const position = Math.max(0, Math.min(scrollLeft, maxScroll));
+      progress.style.setProperty('--thumb-size', (100 * clientWidth / scrollWidth) + '%');
+      progress.style.setProperty('--thumb-offset', (100 * position / scrollWidth) + '%');
+    }
   }
 
   for (const button of [previous, next]) {
