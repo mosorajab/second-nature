@@ -533,7 +533,7 @@ const homepageFavourites = [
 function homeWatchCard(watch) {
   return `<a class="watch-study" href="/watch/${watch.id}/" data-reveal>
     ${watchDisplay(watch, 'card-image', {drift: true})}
-    <div class="card-caption"><h3>${watch.name}</h3><span class="kicker">${status(watch)} · ${watchPrice(watch)}</span></div>
+    <div class="card-caption"><h3>${watch.name}</h3><span class="home-card-meta"><span>${watch.era || 'Vintage'}</span><span>${watchPrice(watch)}</span></span>${arrivalNotice(watch) ? `<span class="arrival-note">${arrivalNotice(watch)}</span>` : ''}</div>
   </a>`;
 }
 
@@ -560,7 +560,7 @@ function homeFavourites() {
 
 function home() {
   // Catalogue entries are inserted at the top when new watches are listed.
-  const recentWatches = watches.filter(watch => !watch.sold).slice(0, 8);
+  const recentWatches = watches.filter(watch => !watch.sold && watch.id !== 'seiko-6300-8000').slice(0, 8);
   return `
     <div class="home-art" aria-hidden="true">
       <canvas class="liquid"></canvas>
@@ -588,7 +588,6 @@ function home() {
     <section class="wrap edition" aria-labelledby="edition-title">
       <div class="edition-heading" data-reveal>
         <div>
-          <p class="kicker">The Collection</p>
           <div class="edition-title-row">
             <h2 id="edition-title">New arrivals</h2>
             <span class="edition-swipe-hint" aria-hidden="true">swipe <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></span>
@@ -611,12 +610,12 @@ function home() {
     </section>
     <section class="wrap home-object" aria-labelledby="object-title" data-reveal>
       <a class="object-photo" href="/watch/oris-pointer-date-6651/" aria-label="Discover the Oris Pointer Date">
-        <div class="card-image watch-photo" data-display="oris-pointer-date-6651">
+        <div class="card-image watch-photo" data-display="oris-pointer-date-6651" data-drift>
           <div class="watch-photo-image"><img src="/assets/oris-6651-studio-source.jpg" alt="Front view of the Oris Pointer Date ref. 6651" loading="lazy" decoding="async"></div>
         </div>
       </a>
       <div class="object-copy">
-        <p class="kicker">From the archive · 001</p>
+        <p class="kicker">From the archive</p>
         <h2 id="object-title">The Pointer Date.</h2>
         <p>A different way of reading time.</p>
         <a class="text-link" href="/watch/oris-pointer-date-6651/">Discover the Oris 6651</a>
@@ -626,8 +625,9 @@ function home() {
       <div class="home-story-heading">
         <p class="kicker">Second Nature · South Africa</p>
         <h2 id="our-story-title">Timepieces chosen for their character, craftsmanship and enduring design.</h2>
+        <a class="text-link" href="/services/">Sourcing &amp; consignment</a>
       </div>
-      <a class="text-link" href="/services/">Sourcing &amp; consignment</a>
+      <a class="home-detail-photo" href="/watch/seiko-6300-8000/" aria-label="See the Seiko 6300-8000 in detail"><img src="/assets/seiko-6300-8000-angle.jpg" alt="Angled detail of the silver Seiko 6300-8000 dial and case" loading="lazy" decoding="async"></a>
     </section>
     ${watchNews(true)}`;
 }
