@@ -293,7 +293,8 @@ h3 { font-weight: 450; line-height: 1.1; letter-spacing: -.055em; }
 .watch-study h3 { font-size: clamp(18px, 1.8vw, 26px); line-height: 1.25; }
 .watch-study:hover h3 { text-decoration: underline; text-underline-offset: .2em; }
 .edition-carousel-controls,
-.edition-carousel-progress { display: none; }
+.edition-carousel-progress,
+.edition-swipe-hint { display: none; }
 .edition-carousel .watch-study {
   display: grid;
   grid-template-rows: auto 1fr;
@@ -547,6 +548,19 @@ dialog button { padding: 7px 16px; }
   .hero h1 { max-width: 13ch; font-size: clamp(42px, 10.7vw, 74px); margin-block: 12px; }
 
   .detail { grid-template-columns: 1fr; }
+  .edition-title-row {
+    display: flex;
+    align-items: baseline;
+    gap: 12px;
+  }
+  .edition-swipe-hint {
+    display: inline-flex;
+    align-items: center;
+    gap: 3px;
+    color: var(--muted);
+    font-size: 12px;
+    white-space: nowrap;
+  }
   .edition-carousel {
     --carousel-gap: 12px;
     --carousel-peek: clamp(12px, 4vw, 24px);
