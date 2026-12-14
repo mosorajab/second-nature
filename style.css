@@ -25,6 +25,9 @@
 
 * { box-sizing: border-box; }
 body, h1, h2, h3, p { margin: 0; }
+:is(h1, h2, h3, h4, h5, h6):not(.card-caption h3, .detail-copy h1, .watch-request h1) {
+  text-transform: lowercase;
+}
 a { color: inherit; text-decoration: none; }
 button, input, textarea, select { font: inherit; color: inherit; }
 button, summary { cursor: pointer; }

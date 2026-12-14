@@ -573,7 +573,7 @@ function home() {
           <div class="hero-copy">
             <p class="kicker">Independent watch retailer</p>
             <h1 id="hero-title">intentionally sourced</h1>
-            <p class="hero-description">Vintage and modern watches</p>
+            <p class="hero-description">vintage and modern watches</p>
             <div class="hero-shopping-links">
               <a href="/available/">Shop available watches</a>
               <a href="/collection/">Explore the collection</a>
