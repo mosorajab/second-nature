@@ -306,14 +306,33 @@ h3 { font-weight: 450; line-height: 1.1; letter-spacing: -.055em; }
     scroll-snap-type: x mandatory;
     scrollbar-width: thin;
     scrollbar-color: var(--control-line) transparent;
-    padding-bottom: 10px;
+    padding-bottom: 2px;
   }
   .edition-carousel .watch-study {
     display: grid;
     grid-template-rows: auto 1fr;
     scroll-snap-align: start;
   }
-  .edition-carousel .card-caption { align-content: start; }
+  .edition-carousel .card-caption {
+    align-content: start;
+    padding-bottom: 4px;
+  }
+  @supports selector(::-webkit-scrollbar) {
+    .watch-gallery.edition-carousel {
+      scrollbar-width: auto;
+      scrollbar-color: auto;
+    }
+    .edition-carousel::-webkit-scrollbar { height: 10px; }
+    .edition-carousel::-webkit-scrollbar-track {
+      background: linear-gradient(var(--line), var(--line)) center / 100% 1px no-repeat;
+    }
+    .edition-carousel::-webkit-scrollbar-thumb {
+      border: 3px solid transparent;
+      border-radius: 999px;
+      background: var(--control-line) padding-box;
+    }
+    .edition-carousel::-webkit-scrollbar-thumb:hover { background-color: var(--ink); }
+  }
   .edition-carousel .watch-study:focus-visible { outline-offset: -2px; }
   .edition-carousel-controls:not([hidden]) {
     display: flex;
