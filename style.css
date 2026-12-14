@@ -816,6 +816,11 @@ header nav a[href="/horology-news/"] { white-space: nowrap; }
   .watch-sort:hover { background: var(--active-surface); }
 }
 .watch-sorts + .gallery { margin-top: 16px; }
+.catalog-page .collection-gallery { row-gap: clamp(12px, 1.4vw, 16px); }
+.catalog-page .collection-gallery .card-caption {
+  border-bottom: 0;
+  padding-block: clamp(8px, 1vw, 10px) 4px;
+}
 .catalog-brands { margin-top: clamp(16px, 2vw, 28px); }
 .catalog-brand + .catalog-brand {
   margin-top: clamp(24px, 4vw, 48px);
