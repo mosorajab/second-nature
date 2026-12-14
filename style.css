@@ -991,6 +991,7 @@ header nav a[href="/horology-news/"] { white-space: nowrap; }
 }
 
 /* Homepage section spacing. */
+.home-page main :is(.card-caption, .news-card) { border-bottom: 0; }
 .home-page .edition {
   padding-bottom: clamp(18px, 2vw, 28px);
 }
