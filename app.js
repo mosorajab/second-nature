@@ -559,7 +559,7 @@ function homeFavourites() {
 
 function home() {
   // Catalogue entries are inserted at the top when new watches are listed.
-  const recentWatches = watches.filter(watch => !watch.sold && watch.id !== 'seiko-6300-8000').slice(0, 8);
+  const recentWatches = watches.filter(watch => !watch.sold && watch.id !== 'seiko-6300-8000').slice(0, 6);
   return `
     <div class="home-art" aria-hidden="true">
       <canvas class="liquid"></canvas>
@@ -585,26 +585,13 @@ function home() {
     </section>
     ${brandStrip()}
     <section class="wrap edition" aria-labelledby="edition-title">
-      <div class="edition-heading" data-reveal>
-        <div>
-          <div class="edition-title-row">
-            <h2 id="edition-title">New arrivals</h2>
-          </div>
-        </div>
-        <div class="edition-carousel-controls" hidden>
-          <button type="button" data-carousel-step="-1" aria-label="Previous watches" aria-controls="edition-carousel" aria-disabled="true">
-            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5m6 6-6-6 6-6"/></svg>
-          </button>
-          <button type="button" data-carousel-step="1" aria-label="Next watches" aria-controls="edition-carousel">
-            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
-          </button>
-        </div>
+      <div class="edition-heading arrivals-heading" data-reveal>
+        <h2 id="edition-title">New arrivals</h2>
+        <a class="text-link arrivals-all" href="/collection/">View all watches</a>
       </div>
-      <div class="edition-carousel" id="edition-carousel" tabindex="0" role="region" aria-label="Recently added watches">
+      <div class="arrivals-grid">
         ${recentWatches.map(homeWatchCard).join('')}
       </div>
-      <div class="edition-carousel-progress" aria-hidden="true" hidden><span></span></div>
-      <div class="collection-more"><a class="collection-link" href="/collection/"><span>View all watches</span></a></div>
     </section>
     ${homeFavourites()}
     <section class="wrap home-story" aria-labelledby="our-story-title">
