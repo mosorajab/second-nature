@@ -579,7 +579,7 @@ function home() {
             <div class="card-image watch-photo" data-display="seiko-6300-8000">
               <div class="watch-photo-image"><img src="/assets/seiko-6300-8000-studio-source.jpg" alt="Seiko 6300-8000 with olive strap and silver dial" fetchpriority="high"></div>
             </div>
-            <span class="hero-watch-label">Seiko 6300-8000 <span aria-hidden="true">↗</span></span>
+            <span class="hero-watch-label">Seiko 6300-8000</span>
           </a>
         </div>
       </div>
@@ -607,7 +607,7 @@ function home() {
         ${recentWatches.map(homeWatchCard).join('')}
       </div>
       <div class="edition-carousel-progress" aria-hidden="true" hidden><span></span></div>
-      <div class="collection-more"><a class="collection-link" href="/collection/"><span>View all watches</span> <span class="collection-arrow" aria-hidden="true">→</span></a></div>
+      <div class="collection-more"><a class="collection-link" href="/collection/"><span>View all watches</span></a></div>
     </section>
     <section class="wrap home-object" aria-labelledby="object-title" data-reveal>
       <a class="object-photo" href="/watch/oris-pointer-date-6651/" aria-label="Discover the Oris Pointer Date">
@@ -619,7 +619,7 @@ function home() {
         <p class="kicker">From the archive · 001</p>
         <h2 id="object-title">The Pointer Date.</h2>
         <p>A different way of reading time.</p>
-        <a class="text-link" href="/watch/oris-pointer-date-6651/">Discover the Oris 6651 <span aria-hidden="true">↗</span></a>
+        <a class="text-link" href="/watch/oris-pointer-date-6651/">Discover the Oris 6651</a>
       </div>
     </section>
     <section class="wrap home-story" aria-labelledby="our-story-title">
@@ -627,7 +627,7 @@ function home() {
         <p class="kicker">Second Nature · South Africa</p>
         <h2 id="our-story-title">Timepieces chosen for their character, craftsmanship and enduring design.</h2>
       </div>
-      <a class="text-link" href="/services/">Sourcing &amp; consignment <span aria-hidden="true">↗</span></a>
+      <a class="text-link" href="/services/">Sourcing &amp; consignment</a>
     </section>
     ${watchNews(true)}`;
 }
@@ -635,7 +635,7 @@ function home() {
 function watchNews(preview = false) {
   return `<section class="wrap horology-news${preview ? '' : ' horology-news-index'}" aria-labelledby="news-title">
     <div class="section-heading">
-      ${preview ? '<h2 id="news-title">Horology news</h2><a class="text-link" href="/horology-news/">All stories ↗</a>'
+      ${preview ? '<h2 id="news-title">Horology news</h2><a class="text-link" href="/horology-news/">All stories</a>'
         : '<h1 class="page" id="news-title">Horology News</h1>'}
     </div>
     <div class="news-grid" data-watch-news="${preview ? 'preview' : 'full'}" aria-busy="true">
@@ -882,7 +882,7 @@ function showNewsArticle(grid, story) {
   back.className = 'text-link';
   back.dataset.newsNavigation = '';
   back.href = '/horology-news/';
-  back.textContent = '← All watch news';
+  back.textContent = 'All watch news';
   const section = grid.closest('.horology-news');
   section.querySelector('.section-heading').append(back);
   const title = document.createElement('h2');

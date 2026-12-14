@@ -1456,3 +1456,6 @@ header nav a[href="/horology-news/"] { white-space: nowrap; }
 @media (prefers-reduced-motion: reduce) {
   .home-page :is(.hero-watch, .object-photo) .watch-photo-image { transition: none; }
 }
+
+/* Keep older generated footer pages free of decorative arrow glyphs. */
+.footer-base a[href="#top"] > span[aria-hidden="true"] { display: none; }
