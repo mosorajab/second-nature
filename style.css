@@ -1585,3 +1585,22 @@ header nav a[href="/horology-news/"] { white-space: nowrap; }
 @media (prefers-reduced-motion: reduce) {
   .home-page .hero-watch .watch-photo { animation: none; }
 }
+
+/* Mobile hero: left-aligned copy beside the floating watch. */
+.home-page .edition-swipe-hint { display: none; }
+@media (max-width: 760px) {
+  .home-page .hero-stage { padding-block: 24px 20px; }
+  .home-page .hero-content {
+    grid-template-columns: minmax(0, 1.16fr) minmax(0, .84fr);
+    gap: 10px;
+    align-items: center;
+  }
+  .home-page .hero-copy { text-align: left; justify-self: start; min-width: 0; }
+  .home-page .hero h1 { font-size: clamp(24px, 7.6vw, 46px); line-height: .98; margin-block: 0 10px; }
+  .home-page .hero-description { font-size: clamp(12px, 3.5vw, 15px); margin-inline: 0; max-width: 22ch; }
+  .home-page .hero-shopping-links { justify-content: flex-start; margin-top: 3px; }
+  .home-page .hero-shopping-links a { font-size: clamp(12px, 3.3vw, 14px); }
+  .home-page .hero-watch { width: 100%; max-width: 255px; justify-self: end; }
+  .home-page .hero-watch .watch-photo { aspect-ratio: 3 / 4; max-height: 285px; --photo-height: 121%; }
+  .home-page .hero-watch-label { font-size: 10px; text-align: center; }
+}

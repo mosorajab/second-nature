@@ -590,7 +590,6 @@ function home() {
         <div>
           <div class="edition-title-row">
             <h2 id="edition-title">New arrivals</h2>
-            <span class="edition-swipe-hint" aria-hidden="true">swipe <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></span>
           </div>
         </div>
         <div class="edition-carousel-controls" hidden>
