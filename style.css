@@ -266,7 +266,8 @@ h3 { font-weight: 450; line-height: 1.1; letter-spacing: -.055em; }
 .edition-heading { margin-bottom: clamp(18px, 2.6vw, 36px); }
 .edition-heading .kicker { margin-bottom: 8px; }
 .home-page #edition-title,
-.home-page #news-title {
+.home-page #news-title,
+#favourites-title {
   font-size: clamp(36px, 4vw, 54px);
   font-weight: 300;
 }
@@ -912,6 +913,51 @@ header nav a[href="/horology-news/"] { white-space: nowrap; }
 .news-article-body blockquote { margin: 1.4em 0; padding-left: 16px; border-left: 2px solid var(--line); line-height: 1.7; }
 .news-article-body pre { overflow: auto; white-space: pre-wrap; }
 
+.home-favourites {
+  border-top: 1px solid var(--line);
+  padding-block: clamp(22px, 3vw, 38px);
+}
+#favourites-title { margin-bottom: clamp(14px, 2vw, 24px); }
+.favourites-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: clamp(14px, 2vw, 24px);
+}
+.favourite-card {
+  display: grid;
+  grid-template-rows: auto 1fr;
+  min-width: 0;
+}
+.favourite-card .favourite-caption {
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  align-items: start;
+  gap: 5px;
+  padding-block: 10px 12px;
+}
+.favourite-caption h3 {
+  font-size: clamp(16px, 1.6vw, 22px);
+  font-weight: 550;
+  line-height: 1.25;
+}
+.favourite-caption p {
+  color: var(--muted);
+  font-size: clamp(13px, 1.15vw, 15px);
+  line-height: 1.45;
+}
+.favourite-caption .kicker { margin-top: 3px; }
+.favourite-card:is(:hover, :focus-visible) h3 {
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .favourite-card:hover .watch-photo-image { scale: 1.055; }
+}
+@media (max-width: 760px) {
+  .favourites-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .favourite-caption .kicker { font-size: 11px; }
+}
+
 /* Homepage — Our story */
 .home-story {
   display: grid;
@@ -941,7 +987,7 @@ header nav a[href="/horology-news/"] { white-space: nowrap; }
   .home-story { grid-template-columns: minmax(0, 1fr); gap: 16px; }
 }
 
-/* Equal spacing between the three homepage sections. */
+/* Homepage section spacing. */
 .home-page .edition {
   padding-bottom: clamp(18px, 2vw, 28px);
 }

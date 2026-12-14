@@ -524,12 +524,39 @@ function brandStrip() {
 }
 
 const mobileHomepageWatchIds = ['seiko-6300-8000', 'swatch-london-1948', 'swatch-n-igma-white-gw717', 'casio-ltp-v007d-7b'];
+const homepageFavourites = [
+  ['oris-pointer-date-6651', 'The date gets its own red-tipped hand.'],
+  ['seiko-6300-8000', 'An olive strap brings out the warmth of the silver dial.'],
+  ['swatch-oongawah-gk193', 'Comic-book art and leopard print on one very ’90s Swatch.'],
+  ['seiko-lord-marvel-5740-8000', 'Raised numerals give this 1966 Seiko its character.'],
+];
 
 function homeWatchCard(watch) {
   return `<a class="watch-study" href="/watch/${watch.id}/" data-reveal>
     ${watchDisplay(watch, 'card-image', {drift: true})}
     <div class="card-caption"><h3>${watch.name}</h3><span class="kicker">${status(watch)} · ${watchPrice(watch)}</span></div>
   </a>`;
+}
+
+function homeFavourites() {
+  const cards = homepageFavourites.flatMap(([id, note]) => {
+    const watch = watches.find(item => item.id === id);
+    if (!watch) return [];
+    return [`<a class="favourite-card" href="/watch/${watch.id}/" data-reveal>
+      ${watchDisplay(watch, 'card-image')}
+      <div class="card-caption favourite-caption">
+        <h3>${watch.name}</h3>
+        <p>${note}</p>
+        <span class="kicker">${watch.sold ? '<strong class="sold-label">Sold</strong>' : 'Available'}</span>
+      </div>
+    </a>`];
+  });
+  if (!cards.length) return '';
+
+  return `<section class="wrap home-favourites" aria-labelledby="favourites-title">
+    <h2 id="favourites-title" data-reveal>Our favourites</h2>
+    <div class="favourites-grid">${cards.join('')}</div>
+  </section>`;
 }
 
 function home() {
@@ -580,6 +607,7 @@ function home() {
       <div class="collection-more"><a class="collection-link" href="/collection/"><span>View all watches</span> <span class="collection-arrow" aria-hidden="true">→</span></a></div>
     </section>
     ${watchNews(true)}
+    ${homeFavourites()}
     <section class="wrap home-story" aria-labelledby="our-story-title">
       <div class="home-story-heading">
         <p class="kicker">Our story</p>
