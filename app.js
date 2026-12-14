@@ -103,7 +103,7 @@ const watches = [
     name: 'Swatch Gent Oongawah!',
     reference: 'GK193',
     sold: false,
-    price: 3499,
+    price: 2999,
     condition: 9.5,
     note: 'A vintage collector’s Swatch from the Spring/Summer 1995 Gent collection, with a comic-style jungle dial, a clear case and a leopard-print leather strap. Includes the watch and box.',
     referenceGallery: 'https://www.etsy.com/listing/1338276946/s476-vintage-1995-swatch-oongawah-gk193',
