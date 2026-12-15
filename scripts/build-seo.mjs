@@ -52,6 +52,7 @@ const pages = [
     description: 'See Second Nature’s South African delivery rates, how to get an international shipping quote, and how to get help with an order or return.' },
   { path: '/horology-news/', title: 'Horology News | Second Nature',
     description: 'Browse recent watch releases, reviews and watchmaking stories from the sources in Mosaic News.' },
+  { path: '/cart/', title: 'Your Cart | Second Nature', noindex: true },
   { path: '/journal/', title: 'Journal | Second Nature', noindex: true },
   { path: '/services/consign/', title: 'Consign a Watch | Second Nature', noindex: true },
 ];

@@ -20,9 +20,9 @@
   <meta name="theme-color" content="#000000">
   <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg?v=1">
   <script src="/theme.js?v=3"></script>
-  <link rel="stylesheet" href="/style.css?v=bookmark-header-20261215">
+  <link rel="stylesheet" href="/style.css?v=session-cart-20261215">
   <script defer src="/motion.js?v=near-white-20261210"></script>
-  <script defer src="/app.js?v=bookmark-header-20261215"></script>
+  <script defer src="/app.js?v=session-cart-20261215"></script>
   <script defer src="/analytics.js?v=1"></script>
 </head>
 <body id="top">
@@ -59,8 +59,10 @@
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path class="bookmark-outline" d="M6.5 4h11a1.5 1.5 0 0 1 1.5 1.5V21l-7-4.5L5 21V5.5A1.5 1.5 0 0 1 6.5 4Z"/></svg>
           <span id="count" hidden>0</span>
         </button>
+        <a class="cart-nav" id="cart-link" href="/cart/" aria-label="Open cart" title="Cart"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 8h14l1 13H4L5 8Z"/><path d="M9 9V6a3 3 0 0 1 6 0v3"/></svg><span id="cart-count" hidden>0</span></a>
       </div>
     </div>
+    <p id="cart-notice" class="cart-notice" role="status" aria-live="polite" hidden></p>
   </header>
   <svg width="0" height="0" aria-hidden="true" class="photo-definitions">
     <defs>
