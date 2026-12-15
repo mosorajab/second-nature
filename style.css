@@ -2163,3 +2163,21 @@ header .cart-nav:focus-visible { outline-offset: -4px; }
   .home-page .inventory-legend { grid-template-columns: repeat(auto-fit, minmax(min(100%, 82px), 1fr)); gap: 10px 12px; }
   .home-page .inventory-brand-count strong { font-size: 23px; }
 }
+
+/* Citizen Eagle 7: trace the actual watch and let the shared studio surface show through. */
+.watch-photo img[src$="/citizen-eagle-7-front.webp"] {
+  --studio-photo-mask: url("./assets/citizen-eagle-7-front-mask.svg");
+  --photo-height: 89%;
+  --photo-x: -52.3%;
+}
+.watch-photo img[src$="/citizen-eagle-7-angle.webp"] {
+  --studio-photo-mask: url("./assets/citizen-eagle-7-angle-mask.svg");
+  --photo-height: 92%;
+  --photo-x: -50.5%;
+  --photo-y: -52.5%;
+}
+.watch-photo img[src$="/citizen-eagle-7-caseback.webp"] {
+  --studio-photo-mask: url("./assets/citizen-eagle-7-caseback-mask.svg");
+  --photo-height: 75%;
+  --photo-y: -45%;
+}

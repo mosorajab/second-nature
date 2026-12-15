@@ -369,7 +369,7 @@ const watches = [
     sold: true,
     price: 3750,
     condition: 8,
-    studioCover: false,
+    studioGallery: true,
     seoDescription: 'Vintage Citizen Eagle 7 automatic with a dark blue dial, silver-tone chapter ring and a 34 mm stainless steel case.',
     details: {
       year: '1980 (reported)',
