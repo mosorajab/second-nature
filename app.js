@@ -524,10 +524,10 @@ function brandStrip() {
 }
 
 const homepageFavourites = [
-  ['oris-pointer-date-6651', 'The date gets its own red-tipped hand.'],
-  ['seiko-6300-8000', 'An olive strap brings out the warmth of the silver dial.'],
-  ['swatch-oongawah-gk193', 'Comic-book art and leopard print on one very ’90s Swatch.'],
-  ['seiko-lord-marvel-5740-8000', 'Raised numerals give this 1966 Seiko its character.'],
+  ['oris-pointer-date-6651', 'A red-tipped hand traces the date around the dial, a charming alternative to the familiar date window.'],
+  ['seiko-6300-8000', 'Hand-wound simplicity from the late 1970s, pairing a silver dial with an understated olive-green strap.'],
+  ['swatch-oongawah-gk193', 'A 1995 Swatch with a jungle-comic dial and leopard-print leather strap. Playful, unapologetically ’90s design.'],
+  ['seiko-lord-marvel-5740-8000', 'From 1966, this hand-wound Seiko pairs raised numerals with a beautifully restrained silver dial.'],
 ];
 
 function homeArrivalCard(watch, featured = false) {
@@ -543,13 +543,14 @@ function homeArrivalCard(watch, featured = false) {
 }
 
 function homeFavourites() {
-  const cards = homepageFavourites.flatMap(([id]) => {
+  const cards = homepageFavourites.flatMap(([id, note]) => {
     const watch = watches.find(item => item.id === id);
     if (!watch) return [];
     return [`<a class="favourite-card" href="/watch/${watch.id}/" data-reveal>
       ${watchDisplay(watch, 'card-image')}
       <div class="card-caption favourite-caption">
         <h3>${watch.name}</h3>
+        <p>${note}</p>
         <span class="kicker">${watch.sold ? '<strong class="sold-label">Sold</strong>' : 'Available'}</span>
       </div>
     </a>`];
