@@ -547,7 +547,7 @@ function homeArrivalCard(watch, featured = false) {
   return `<a class="arrival-object${featured ? ' arrival-feature' : ' arrival-compact'}" href="/watch/${watch.id}/">
     ${watchDisplay(watch, 'card-image')}
     <div class="arrival-copy">
-      ${featured ? '<span class="arrival-eyebrow">Latest addition</span>' : ''}
+      <div class="arrival-eyebrow">${featured ? '<span>Latest addition</span>' : '<span>' + watch.brand + '</span>'}${watch.reference ? '<span class="arrival-reference">Ref. ' + cartEscape(watch.reference) + '</span>' : ''}</div>
       <h3>${watch.name}</h3>
       <div class="arrival-meta"><span>${watch.era || 'Vintage'}</span><span>${watchPrice(watch)}</span></div>
       ${arrivalNotice(watch) ? `<span class="arrival-note">${arrivalNotice(watch)}</span>` : ''}
@@ -591,24 +591,32 @@ function homeInventory(catalogue = watches) {
   const segments = groups.map(([brand, count], index) => {
     const start = offset;
     offset += count;
-    const x = start / total * 1000;
-    const width = offset / total * 1000 - x;
-    return `<rect class="inventory-tone-${index % 6}" x="${x.toFixed(6)}" y="0" width="${width.toFixed(6)}" height="20"/>`;
+    // At modest stock levels, each tile represents one watch. At larger
+    // counts, show proportionate brand segments instead of tiny slivers.
+    const unit = 1000 / total;
+    const groupGap = Math.min(12, unit * .22);
+    const unitGap = Math.min(5, unit * .10);
+    const blocks = total <= 30 ? Array.from({length: count}, (_, i) => [start + i, 1]) : [[start, count]];
+    return blocks.map(([position, units], i) => {
+      const left = position === 0 ? 0 : i === 0 ? groupGap / 2 : unitGap / 2;
+      const right = position + units === total ? 0 : i === blocks.length - 1 ? groupGap / 2 : unitGap / 2;
+      return `<rect class="inventory-tone-${index % 6}" x="${(position * unit + left).toFixed(6)}" y="0" width="${(units * unit - left - right).toFixed(6)}" height="20"/>`;
+    }).join('');
   }).join('');
   return `<section class="wrap home-inventory" aria-labelledby="inventory-title">
     <div class="inventory-heading">
-      <h2 id="inventory-title">The collection, today</h2>
+      <h2 id="inventory-title">Available inventory</h2>
       <a class="text-link" href="/available/">View available watches</a>
     </div>
     <div class="inventory-layout">
       <div class="inventory-total">
         <span class="inventory-count">${total}</span>
         <p>${total === 1 ? 'watch' : 'watches'} available</p>
-        <span class="inventory-brands">Across ${groups.length} ${groups.length === 1 ? 'brand' : 'brands'}</span>
+        <span class="inventory-brands">${groups.length} ${groups.length === 1 ? 'brand' : 'brands'} in stock</span>
       </div>
       <div class="inventory-breakdown">
         ${total ? `<svg class="inventory-bar" viewBox="0 0 1000 20" preserveAspectRatio="none" aria-hidden="true" focusable="false">${segments}</svg>
-        <ul class="inventory-legend" aria-label="Available watches by brand">${groups.map(([brand, count], index) => `<li><span class="inventory-key inventory-tone-${index % 6}" aria-hidden="true"></span><span class="inventory-brand">${safe(brand)}</span><span class="inventory-brand-count">${count} ${count === 1 ? 'watch' : 'watches'}</span></li>`).join('')}</ul>` : '<p class="inventory-empty">Our next selection is coming soon.</p>'}
+        <ul class="inventory-legend" aria-label="Available watches by brand">${groups.map(([brand, count], index) => `<li><span class="inventory-key inventory-tone-${index % 6}" aria-hidden="true"></span><span class="inventory-brand">${safe(brand)}</span><span class="inventory-brand-count"><strong>${count}</strong><span class="inventory-unit">${count === 1 ? 'watch' : 'watches'}</span></span></li>`).join('')}</ul>` : '<p class="inventory-empty">Our next selection is coming soon.</p>'}
       </div>
     </div>
   </section>`;
@@ -616,7 +624,7 @@ function homeInventory(catalogue = watches) {
 
 function home() {
   // Catalogue entries are inserted at the top when new watches are listed.
-  const recentWatches = watches.filter(watch => !watch.sold && watch.id !== 'seiko-6300-8000' && !homepageFavourites.some(([id]) => id === watch.id)).slice(0, 3);
+  const recentWatches = watches.filter(watch => !watch.sold && !watch.hidden && watch.id !== 'seiko-6300-8000' && !homepageFavourites.some(([id]) => id === watch.id)).slice(0, 3);
   return `
     <div class="home-art" aria-hidden="true">
       <canvas class="liquid"></canvas>
@@ -644,10 +652,10 @@ function home() {
     <section class="wrap edition" aria-labelledby="edition-title">
       <div class="edition-heading arrivals-heading" data-reveal>
         <h2 id="edition-title">New arrivals</h2>
-        <a class="text-link arrivals-all" href="/collection/">View all watches</a>
+        <a class="text-link arrivals-all" href="/available/">View available watches</a>
       </div>
-      <div class="arrivals-edit" data-reveal>
-        ${recentWatches.length ? homeArrivalCard(recentWatches[0], true) : ''}
+      <div class="arrivals-edit" data-arrival-count="${recentWatches.length}" data-reveal>
+        ${recentWatches.length ? homeArrivalCard(recentWatches[0], true) : '<p class="arrival-empty">More watches coming soon.</p>'}
         ${recentWatches.length > 1 ? `<div class="arrivals-index">${recentWatches.slice(1).map(watch => homeArrivalCard(watch)).join('')}</div>` : ''}
       </div>
     </section>
