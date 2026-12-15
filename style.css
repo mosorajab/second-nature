@@ -219,15 +219,13 @@ h3 { font-weight: 450; line-height: 1.1; letter-spacing: -.055em; }
   width: 86px;
   height: 24px;
   object-fit: contain;
-  opacity: .78;
-  filter: brightness(0) invert(1);
+  opacity: 1;
 }
 .brand-logo--hamilton { width: 81px; }
 .brand-logo--casio { width: 73px; }
 .brand-logo--oris { width: 76px; height: 32px; }
 .brand-logo--omega { width: 66px; height: 33px; }
-.brand-logo--swatch { filter: grayscale(1) invert(1); }
-.brand-logo--tag-heuer { width: 35px; height: 31px; filter: grayscale(1); }
+.brand-logo--tag-heuer { width: 35px; height: 31px; }
 @media (prefers-reduced-motion: no-preference) {
   .brand-window { mask-image: linear-gradient(to right, transparent, #000 7%, #000 90%, transparent); }
   .brand-track { animation: brand-scroll 30s linear infinite; }
@@ -1188,8 +1186,6 @@ header .bag:has(#count:not([hidden])) .bookmark-outline { fill: currentColor; }
     linear-gradient(90deg, rgb(var(--light-page-rgb) / 90%), rgb(var(--light-page-rgb) / 10%));
 }
 :root[data-theme="light"] .brand-strip { background: rgb(var(--light-page-rgb) / 92%); border-color: var(--line); }
-:root[data-theme="light"] .brand-logo { filter: brightness(0); }
-:root[data-theme="light"] :is(.brand-logo--swatch, .brand-logo--tag-heuer) { filter: grayscale(1); }
 
 :root[data-theme="light"] .watch-photo {
   background: radial-gradient(ellipse at 50% 38%, #a08b89, #6c565a 85%);
@@ -1854,24 +1850,17 @@ body.home-page {
   .home-page .arrival-compact .arrival-copy:has(.arrival-note) { grid-template-rows: 1fr auto auto; }
 }
 
-/* Desktop dark-mode wordmarks: native SVG colours avoid CSS filter
-   rasterisation during marquee movement. Original artwork, layout,
-   opacity, mask and scrolling timing remain unchanged. */
-@media (min-width: 761px) {
-  :root:not([data-theme="light"]) .brand-logo { filter: none; }
-  :root:not([data-theme="light"]) .brand-logo--casio { content: url("/assets/brands/casio-dark.svg"); }
-  :root:not([data-theme="light"]) .brand-logo--seiko { content: url("/assets/brands/seiko-dark.svg"); }
-  :root:not([data-theme="light"]) .brand-logo--swatch { content: url("/assets/brands/swatch-dark.svg"); }
-  :root:not([data-theme="light"]) .brand-logo--oris { content: url("/assets/brands/oris-dark.svg"); }
-  :root:not([data-theme="light"]) .brand-logo--omega { content: url("/assets/brands/omega-dark.svg"); }
-  :root:not([data-theme="light"]) .brand-logo--hamilton { content: url("/assets/brands/hamilton-dark.svg"); }
-  :root:not([data-theme="light"]) .brand-logo--tag-heuer { content: url("/assets/brands/tag-heuer-dark.svg"); }
-}
-
-/* Citizen wordmark: native monochrome vectors in both themes. */
-.home-page .brand-logo--citizen { width: 86px; filter: none; }
-:root[data-theme="light"] .home-page .brand-logo--citizen { filter: none; }
-:root:not([data-theme="light"]) .home-page .brand-logo--citizen { content: url("/assets/brands/citizen-dark.svg"); filter: none; }
+/* Native SVG artwork in both themes, without rasterising colour filters.
+   Keep black wordmarks legible on dark surfaces and restore brand accents. */
+:root:not([data-theme="light"]) .brand-logo--casio { content: url("/assets/brands/casio-dark.svg?v=colour-20261215"); }
+:root:not([data-theme="light"]) .brand-logo--seiko { content: url("/assets/brands/seiko-dark.svg"); }
+:root:not([data-theme="light"]) .brand-logo--swatch { content: url("/assets/brands/swatch-dark.svg?v=colour-20261215"); }
+:root:not([data-theme="light"]) .brand-logo--oris { content: url("/assets/brands/oris-dark.svg"); }
+:root:not([data-theme="light"]) .brand-logo--omega { content: url("/assets/brands/omega-dark.svg"); }
+:root:not([data-theme="light"]) .brand-logo--hamilton { content: url("/assets/brands/hamilton-dark.svg"); }
+:root:not([data-theme="light"]) .brand-logo--citizen { content: url("/assets/brands/citizen-dark.svg"); }
+:root[data-theme="light"] .brand-logo--omega { content: url("/assets/brands/omega-light.svg"); }
+.home-page .brand-logo--citizen { width: 86px; }
 
 /* A compact, live collection graphic. No panel background: the existing
    homepage canvas remains visible behind the typography and data strip. */
