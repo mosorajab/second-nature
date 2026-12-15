@@ -224,10 +224,10 @@ h3 { font-weight: 450; line-height: 1.1; letter-spacing: -.055em; }
 }
 .brand-row {
   display: grid;
-  grid-template-columns: repeat(7, minmax(124px, 1fr));
+  grid-template-columns: repeat(8, minmax(124px, 1fr));
   align-items: center;
   flex: 0 0 auto;
-  width: max(100vw, 868px);
+  width: max(100vw, 992px);
   list-style: none;
   margin: 0;
   padding: 0;
@@ -1876,3 +1876,8 @@ body.home-page {
   :root:not([data-theme="light"]) .brand-logo--hamilton { content: url("/assets/brands/hamilton-dark.svg"); }
   :root:not([data-theme="light"]) .brand-logo--tag-heuer { content: url("/assets/brands/tag-heuer-dark.svg"); }
 }
+
+/* Citizen wordmark: native monochrome vectors in both themes. */
+.home-page .brand-logo--citizen { width: 86px; filter: none; }
+:root[data-theme="light"] .home-page .brand-logo--citizen { filter: none; }
+:root:not([data-theme="light"]) .home-page .brand-logo--citizen { content: url("/assets/brands/citizen-dark.svg"); filter: none; }

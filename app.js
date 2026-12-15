@@ -504,6 +504,7 @@ const card = watch => `
 const brands = [
   ['swatch', 'Swatch'],
   ['seiko', 'Seiko'],
+  ['citizen', 'Citizen'],
   ['hamilton', 'Hamilton'],
   ['tag-heuer', 'TAG Heuer'],
   ['casio', 'Casio'],
