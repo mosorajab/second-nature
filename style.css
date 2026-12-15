@@ -1887,3 +1887,112 @@ body.home-page {
 .home-page .brand-logo--citizen { width: 86px; filter: none; }
 :root[data-theme="light"] .home-page .brand-logo--citizen { filter: none; }
 :root:not([data-theme="light"]) .home-page .brand-logo--citizen { content: url("/assets/brands/citizen-dark.svg"); filter: none; }
+
+/* A compact, live collection graphic. No panel background: the existing
+   homepage canvas remains visible behind the typography and data strip. */
+.home-page .home-inventory {
+  padding-block: clamp(18px, 3vw, 36px);
+  --inventory-0: #c17483;
+  --inventory-1: #a39ab4;
+  --inventory-2: #a3ad9b;
+  --inventory-3: #bca18a;
+  --inventory-4: #85a4ae;
+  --inventory-5: #b8b7bd;
+}
+:root[data-theme="light"] .home-page .home-inventory {
+  --inventory-0: #92515e;
+  --inventory-1: #82748d;
+  --inventory-2: #6b7b67;
+  --inventory-3: #946f57;
+  --inventory-4: #597d8b;
+  --inventory-5: #74747b;
+}
+.home-page .inventory-heading {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px 20px;
+  margin-bottom: clamp(12px, 1.8vw, 24px);
+  flex-wrap: wrap;
+}
+.home-page #inventory-title {
+  font-size: clamp(27px, 3.2vw, 43px);
+  font-weight: 350;
+  line-height: 1.12;
+}
+.home-page .inventory-heading .text-link { font-size: 13px; flex: none; }
+.home-page .inventory-layout {
+  display: grid;
+  grid-template-columns: minmax(0, .8fr) minmax(0, 1.8fr);
+  gap: clamp(24px, 4vw, 64px);
+  align-items: center;
+  border-block: 1px solid var(--line);
+  padding-block: clamp(18px, 2.5vw, 30px);
+}
+.home-page .inventory-total {
+  display: grid;
+  justify-items: start;
+  gap: 3px;
+}
+.home-page .inventory-count {
+  font-size: clamp(50px, 7vw, 88px);
+  font-weight: 350;
+  line-height: .95;
+  letter-spacing: -.075em;
+  font-variant-numeric: tabular-nums;
+}
+.home-page .inventory-total p { font-size: clamp(14px, 1.5vw, 18px); }
+.home-page .inventory-brands { font-size: 12px; color: var(--muted); }
+.home-page .inventory-breakdown { min-width: 0; }
+.home-page .inventory-bar {
+  display: block;
+  width: 100%;
+  height: 15px;
+  margin-bottom: 16px;
+  overflow: hidden;
+  border-radius: 2px;
+}
+.home-page .inventory-tone-0 { fill: var(--inventory-0); background-color: var(--inventory-0); }
+.home-page .inventory-tone-1 { fill: var(--inventory-1); background-color: var(--inventory-1); }
+.home-page .inventory-tone-2 { fill: var(--inventory-2); background-color: var(--inventory-2); }
+.home-page .inventory-tone-3 { fill: var(--inventory-3); background-color: var(--inventory-3); }
+.home-page .inventory-tone-4 { fill: var(--inventory-4); background-color: var(--inventory-4); }
+.home-page .inventory-tone-5 { fill: var(--inventory-5); background-color: var(--inventory-5); }
+.home-page .inventory-legend {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 150px), 1fr));
+  gap: 12px 20px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.home-page .inventory-legend li {
+  display: grid;
+  grid-template-columns: 8px minmax(0, 1fr);
+  align-items: center;
+  gap: 2px 9px;
+  min-width: 0;
+}
+.home-page .inventory-key { width: 8px; height: 8px; }
+.home-page .inventory-brand { font-size: 14px; overflow-wrap: anywhere; }
+.home-page .inventory-brand-count {
+  grid-column: 2;
+  font-size: 12px;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+.home-page .inventory-empty { color: var(--muted); font-size: 14px; }
+@media (max-width: 760px) {
+  .home-page .home-inventory { padding-block: 16px 12px; }
+  .home-page .inventory-heading { margin-bottom: 12px; }
+  .home-page .inventory-heading .text-link { font-size: 12px; }
+  .home-page .inventory-layout { grid-template-columns: minmax(0, 1fr); gap: 16px; padding-block: 16px; }
+  .home-page .inventory-total { grid-template-columns: auto minmax(0, 1fr); column-gap: 12px; align-items: end; }
+  .home-page .inventory-count { grid-row: span 2; font-size: 54px; }
+  .home-page .inventory-total p { align-self: end; }
+  .home-page .inventory-brands { align-self: start; }
+  .home-page .inventory-bar { height: 12px; margin-bottom: 12px; }
+  .home-page .inventory-legend { grid-template-columns: minmax(0, 1fr); gap: 8px; }
+  .home-page .inventory-legend li { grid-template-columns: 8px minmax(0, 1fr) auto; }
+  .home-page .inventory-brand-count { grid-column: 3; }
+}

@@ -563,6 +563,44 @@ function homeFavourites() {
   </section>`;
 }
 
+
+function homeInventory(catalogue = watches) {
+  const available = catalogue.filter(watch => !watch.sold && !watch.hidden);
+  const total = available.length;
+  const counts = new Map();
+  for (const watch of available) {
+    const brand = watch.brand || 'Other';
+    counts.set(brand, (counts.get(brand) || 0) + 1);
+  }
+  const groups = [...counts].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
+  const safe = value => String(value).replace(/[&<>"']/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
+  let offset = 0;
+  const segments = groups.map(([brand, count], index) => {
+    const start = offset;
+    offset += count;
+    const x = start / total * 1000;
+    const width = offset / total * 1000 - x;
+    return `<rect class="inventory-tone-${index % 6}" x="${x.toFixed(6)}" y="0" width="${width.toFixed(6)}" height="20"/>`;
+  }).join('');
+  return `<section class="wrap home-inventory" aria-labelledby="inventory-title">
+    <div class="inventory-heading">
+      <h2 id="inventory-title">The collection, today</h2>
+      <a class="text-link" href="/available/">View available watches</a>
+    </div>
+    <div class="inventory-layout">
+      <div class="inventory-total">
+        <span class="inventory-count">${total}</span>
+        <p>${total === 1 ? 'watch' : 'watches'} available</p>
+        <span class="inventory-brands">Across ${groups.length} ${groups.length === 1 ? 'brand' : 'brands'}</span>
+      </div>
+      <div class="inventory-breakdown">
+        ${total ? `<svg class="inventory-bar" viewBox="0 0 1000 20" preserveAspectRatio="none" aria-hidden="true" focusable="false">${segments}</svg>
+        <ul class="inventory-legend" aria-label="Available watches by brand">${groups.map(([brand, count], index) => `<li><span class="inventory-key inventory-tone-${index % 6}" aria-hidden="true"></span><span class="inventory-brand">${safe(brand)}</span><span class="inventory-brand-count">${count} ${count === 1 ? 'watch' : 'watches'}</span></li>`).join('')}</ul>` : '<p class="inventory-empty">Our next selection is coming soon.</p>'}
+      </div>
+    </div>
+  </section>`;
+}
+
 function home() {
   // Catalogue entries are inserted at the top when new watches are listed.
   const recentWatches = watches.filter(watch => !watch.sold && watch.id !== 'seiko-6300-8000' && !homepageFavourites.some(([id]) => id === watch.id)).slice(0, 3);
@@ -602,6 +640,7 @@ function home() {
     </section>
     ${watchNews(true)}
     ${homeFavourites()}
+    ${homeInventory()}
     <section class="wrap home-story" aria-labelledby="our-story-title">
       <div class="home-story-heading">
         <p class="kicker">Independent watch retailer · South Africa</p>
