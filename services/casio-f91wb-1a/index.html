@@ -10,9 +10,9 @@
   <meta name="theme-color" content="#000000">
   <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg?v=1">
   <script src="/theme.js?v=3"></script>
-  <link rel="stylesheet" href="/style.css?v=lowercase-headings-20261214">
+  <link rel="stylesheet" href="/style.css?v=bookmark-header-20261215">
   <script defer src="/motion.js?v=near-white-20261210"></script>
-  <script defer src="/app.js?v=price-adjustments-20261215"></script>
+  <script defer src="/app.js?v=bookmark-header-20261215"></script>
   <script defer src="/analytics.js?v=1"></script>
 </head>
 <body id="top">
@@ -45,7 +45,10 @@
             <path d="M20.9 13.35A8.9 8.9 0 0 1 10.65 3.1 9 9 0 1 0 20.9 13.35Z"/>
           </svg>
         </button>
-        <button class="bag" id="bag" aria-label="Open saved watches">saved <span id="count">0</span></button>
+        <button class="bag" id="bag" type="button" aria-label="Open saved watches" title="Saved watches">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path class="bookmark-outline" d="M6.5 4h11a1.5 1.5 0 0 1 1.5 1.5V21l-7-4.5L5 21V5.5A1.5 1.5 0 0 1 6.5 4Z"/></svg>
+          <span id="count" hidden>0</span>
+        </button>
       </div>
     </div>
   </header>

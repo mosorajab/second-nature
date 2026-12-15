@@ -1623,7 +1623,12 @@ function startPage() {
 }
 
 function refreshSaved() {
-  document.querySelector('#count').textContent = saved.length;
+  const savedCount = document.querySelector('#count');
+  savedCount.textContent = saved.length;
+  savedCount.hidden = saved.length === 0;
+  const savedButton = document.querySelector('#bag');
+  savedButton.setAttribute('aria-label', `Open saved watches (${saved.length} saved)`);
+  savedButton.title = 'Saved watches';
   for (const button of main.querySelectorAll('[data-save]')) {
     const active = saved.includes(button.dataset.save);
     button.setAttribute('aria-pressed', String(active));
