@@ -613,9 +613,29 @@ function homeInventory(catalogue = watches) {
   </section>`;
 }
 
-function home() {
+function selectHomeArrivals(catalogue = watches) {
   // Catalogue entries are inserted at the top when new watches are listed.
-  const recentWatches = watches.filter(watch => !watch.sold && !watch.hidden && watch.id !== 'seiko-6300-8000' && !homepageFavourites.some(([id]) => id === watch.id)).slice(0, 3);
+  const available = catalogue.filter(watch => !watch.sold && !watch.hidden);
+  const selected = [];
+  const brandsSeen = new Set();
+  for (const watch of available) {
+    const brand = String(watch.brand || 'Other').trim().toLowerCase();
+    if (brandsSeen.has(brand)) continue;
+    selected.push(watch);
+    brandsSeen.add(brand);
+    if (selected.length === 3) return selected;
+  }
+  // If fewer than three brands are stocked, fill remaining slots in
+  // catalogue order without repeating a watch.
+  for (const watch of available) {
+    if (selected.length === 3) break;
+    if (!selected.some(item => item.id === watch.id)) selected.push(watch);
+  }
+  return selected;
+}
+
+function home() {
+  const recentWatches = selectHomeArrivals();
   return `
     <div class="home-art" aria-hidden="true">
       <canvas class="liquid"></canvas>
