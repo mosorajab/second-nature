@@ -589,19 +589,10 @@ function homeInventory(catalogue = watches) {
   const safe = value => String(value).replace(/[&<>"']/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
   let offset = 0;
   const segments = groups.map(([brand, count], index) => {
-    const start = offset;
+    const x = offset / total * 1000;
     offset += count;
-    // At modest stock levels, each tile represents one watch. At larger
-    // counts, show proportionate brand segments instead of tiny slivers.
-    const unit = 1000 / total;
-    const groupGap = Math.min(12, unit * .22);
-    const unitGap = Math.min(5, unit * .10);
-    const blocks = total <= 30 ? Array.from({length: count}, (_, i) => [start + i, 1]) : [[start, count]];
-    return blocks.map(([position, units], i) => {
-      const left = position === 0 ? 0 : i === 0 ? groupGap / 2 : unitGap / 2;
-      const right = position + units === total ? 0 : i === blocks.length - 1 ? groupGap / 2 : unitGap / 2;
-      return `<rect class="inventory-tone-${index % 6}" x="${(position * unit + left).toFixed(6)}" y="0" width="${(units * unit - left - right).toFixed(6)}" height="20"/>`;
-    }).join('');
+    const width = offset / total * 1000 - x;
+    return `<rect class="inventory-tone-${index % 6}" x="${x.toFixed(9)}" y="0" width="${width.toFixed(9)}" height="20"/>`;
   }).join('');
   return `<section class="wrap home-inventory" aria-labelledby="inventory-title">
     <div class="inventory-heading">
