@@ -1796,3 +1796,69 @@ body.home-page {
   .home-page .hero h1 { font-size: clamp(22px, 7.2vw, 46px); }
   .home-page .hero-shopping-links a { white-space: normal; }
 }
+
+/* Desktop arrivals: one editorial lead and two equally weighted supporting
+   cards, sharing a single row at wide widths. Mobile retains its compact list. */
+@media (min-width: 761px) {
+  .home-page .arrivals-edit {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: clamp(20px, 2.5vw, 32px);
+    align-items: stretch;
+  }
+  .home-page .arrival-feature {
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr);
+    gap: clamp(14px, 1.8vw, 24px);
+  }
+  .home-page .arrival-feature .watch-photo.card-image {
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    max-height: none;
+  }
+  .home-page .arrival-feature .arrival-copy h3 {
+    font-size: clamp(21px, 2.25vw, 32px);
+    overflow-wrap: break-word;
+    text-wrap: balance;
+  }
+  .home-page .arrival-compact {
+    grid-template-columns: clamp(96px, 12vw, 140px) minmax(0, 1fr);
+    gap: clamp(12px, 1.5vw, 22px);
+    padding-block: 8px;
+  }
+  .home-page .arrival-compact .watch-photo.card-image { width: 100%; }
+  .home-page .arrival-meta { font-size: 13px; gap: 4px 12px; }
+}
+@media (min-width: 1024px) {
+  .home-page .arrivals-edit {
+    grid-template-columns: minmax(0, 1.08fr) minmax(0, 1fr);
+    gap: clamp(20px, 2.4vw, 32px);
+  }
+  .home-page .arrival-feature .watch-photo.card-image { aspect-ratio: 1 / 1; }
+  .home-page .arrivals-index {
+    grid-auto-columns: minmax(0, 1fr);
+    grid-auto-flow: column;
+    align-content: stretch;
+    align-items: stretch;
+    gap: clamp(14px, 1.7vw, 22px);
+  }
+  .home-page .arrival-compact {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto 1fr;
+    align-items: start;
+    gap: 9px;
+    padding: 0;
+  }
+  .home-page .arrival-compact + .arrival-compact { border-top: 0; }
+  .home-page .arrival-compact .watch-photo.card-image { aspect-ratio: 5 / 4; }
+  .home-page .arrival-compact .arrival-copy {
+    grid-template-rows: 1fr auto;
+    align-self: stretch;
+    gap: 5px;
+  }
+  .home-page .arrival-compact .arrival-copy h3 {
+    font-size: clamp(16px, 1.5vw, 21px);
+    line-height: 1.3;
+    overflow-wrap: break-word;
+  }
+  .home-page .arrival-compact .arrival-meta { align-self: end; }
+  .home-page .arrival-compact .arrival-copy:has(.arrival-note) { grid-template-rows: 1fr auto auto; }
+}
