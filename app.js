@@ -57,7 +57,7 @@ const watches = [
     name: 'Swatch MusiCall Wired',
     reference: 'SLV100',
     sold: false,
-    price: 2499,
+    price: 2199,
     condition: 9.5,
     note: 'From the Fall/Winter 1996 Swatch MusiCall collection. John Hershey designed the comic-style dial with a yellow speaker and ON/OFF alarm graphics. Swedish guitarist Paulo Mendonça composed the melody for the built-in alarm. A clear case frames the dial, and a purple and yellow strap carries red arrow graphics.',
     details: {
@@ -160,7 +160,7 @@ const watches = [
     "era": "Modern",
     "sold": false,
     "condition": "New",
-    "price": 799,
+    "price": 749,
     "seoDescription": "New boxed Casio F-91WB-1A digital watch with an uncluttered LCD, black resin case and lightweight bio-based resin strap.",
     "note": "A black version of Casio’s classic digital watch with an uncluttered LCD and a lightweight bio-based resin strap. The case is 35.2 mm wide and 8.5 mm thick. New with box. Images show the catalogue model.",
     "details": {
