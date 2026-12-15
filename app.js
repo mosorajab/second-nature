@@ -547,7 +547,7 @@ function homeArrivalCard(watch, featured = false) {
   return `<a class="arrival-object${featured ? ' arrival-feature' : ' arrival-compact'}" href="/watch/${watch.id}/">
     ${watchDisplay(watch, 'card-image')}
     <div class="arrival-copy">
-      <div class="arrival-eyebrow">${featured ? '<span>Latest addition</span>' : '<span>' + watch.brand + '</span>'}${watch.reference ? '<span class="arrival-reference">Ref. ' + cartEscape(watch.reference) + '</span>' : ''}</div>
+      <div class="arrival-eyebrow">${featured ? '<span>Featured arrival</span>' : '<span>' + watch.brand + '</span>'}${watch.reference ? '<span class="arrival-reference">Ref. ' + cartEscape(watch.reference) + '</span>' : ''}</div>
       <h3>${watch.name}</h3>
       <div class="arrival-meta"><span>${watch.era || 'Vintage'}</span><span>${watchPrice(watch)}</span></div>
       ${arrivalNotice(watch) ? `<span class="arrival-note">${arrivalNotice(watch)}</span>` : ''}
@@ -616,8 +616,13 @@ function homeInventory(catalogue = watches) {
 function selectHomeArrivals(catalogue = watches) {
   // Catalogue entries are inserted at the top when new watches are listed.
   const available = catalogue.filter(watch => !watch.sold && !watch.hidden);
-  const selected = [];
-  const brandsSeen = new Set();
+  // Feature Oongawah for the current homepage edit only. A newer
+  // available listing automatically restores the usual recency rule.
+  const featured = available[0]?.id === 'swatch-musicall-katarina-witt-slz105'
+    ? available.find(watch => watch.id === 'swatch-oongawah-gk193')
+    : null;
+  const selected = featured ? [featured] : [];
+  const brandsSeen = new Set(featured ? [String(featured.brand || 'Other').trim().toLowerCase()] : []);
   for (const watch of available) {
     const brand = String(watch.brand || 'Other').trim().toLowerCase();
     if (brandsSeen.has(brand)) continue;
