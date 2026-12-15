@@ -474,7 +474,6 @@ const stories=[
      ['9–10', 'Like new', 'Little to no visible wear. Subtle natural ageing may be present.'],
      ['8 to under 9', 'Very light wear', 'Small signs of wear you’ll usually only notice on close inspection.'],
      ['7 to under 8', 'Light wear', 'Minor marks and signs of ageing, such as faint scratches or light handling wear.'],
-     ['5.5 to under 7', 'Normal wear', 'Visible marks and ageing consistent with regular use.'],
    ],
  },
 ];
@@ -1242,7 +1241,7 @@ function journal(id) {
       ${story.grades ? `
         <section class="condition-scale" aria-labelledby="condition-scale-title">
           <h2 id="condition-scale-title">How we grade condition</h2>
-          <p>We score condition out of 10. The minimum grade for a watch we sell is 5.5/10.</p>
+          <p>We score condition out of 10. The minimum grade for a watch we sell is 7/10.</p>
           <dl class="watch-specifications">
             ${story.grades.map(([grade, label, description]) => `<div><dt>${grade}</dt><dd><strong>${label}.</strong> ${description}</dd></div>`).join('')}
           </dl>
