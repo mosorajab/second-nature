@@ -1043,9 +1043,9 @@ async function loadWatchNews() {
 
 const watchNameOrder = new Intl.Collator('en-ZA', { sensitivity: 'base', numeric: true });
 
-function watchSortControls({nameDescending = false, byBrand = false} = {}) {
+function watchSortControls({nameDescending = false, nameAscending = false, byBrand = false} = {}) {
   return `<div class="watch-sorts" role="group" aria-label="${byBrand ? 'Sort watches within each brand' : 'Sort watches'}"${byBrand ? ' data-sort-within-brands' : ''}>
-      <button type="button" class="watch-sort" disabled data-sort="name" aria-pressed="${nameDescending || byBrand}"><span>Name</span><span data-sort-direction>${nameDescending ? 'Z–A' : 'A–Z'}</span></button>
+      <button type="button" class="watch-sort" disabled data-sort="name" aria-pressed="${nameDescending || nameAscending || byBrand}"><span>Name</span><span data-sort-direction>${nameDescending ? 'Z–A' : 'A–Z'}</span></button>
       <button type="button" class="watch-sort" disabled data-sort="price" aria-pressed="false"><span>Price</span><span data-sort-direction>Low to high</span></button>
       <button type="button" class="watch-sort" disabled data-sort="type" aria-pressed="false"><span>Type</span><span data-sort-direction>Vintage first</span></button>
     </div>`;
@@ -1055,10 +1055,10 @@ function watchGrid(items) {
   return `<div class="gallery collection-gallery" data-sort-gallery>${items.map(card).join('')}</div>`;
 }
 
-function sortableGallery(items, nameDescending = false) {
+function sortableGallery(items, nameDescending = false, nameAscending = false) {
   if (!items.length) return '<p>No watches to show.</p>';
-  const ordered = nameDescending ? [...items].sort((a, b) => watchNameOrder.compare(b.name, a.name)) : items;
-  return `${watchSortControls({nameDescending})}
+  const ordered = nameDescending ? [...items].sort((a, b) => watchNameOrder.compare(b.name, a.name)) : nameAscending ? [...items].sort((a, b) => watchNameOrder.compare(a.name, b.name)) : items;
+  return `${watchSortControls({nameDescending, nameAscending})}
     ${watchGrid(ordered)}`;
 }
 
@@ -1104,7 +1104,7 @@ function setupWatchSort() {
   for (const button of buttons) {
     const field = button.dataset.sort;
     const { labels, compare } = sorts[field];
-    let nextOrder = field === 'name' && controls.hasAttribute('data-sort-within-brands') ? 1 : 0;
+    let nextOrder = field === 'name' && button.getAttribute('aria-pressed') === 'true' && button.querySelector('[data-sort-direction]').textContent === labels[0] ? 1 : 0;
     button.addEventListener('click', () => {
       const order = nextOrder;
       nextOrder = 1 - order;
@@ -1123,7 +1123,7 @@ function setupWatchSort() {
 function collection(availableOnly = false) {
   const items = availableOnly ? watches.filter(watch => !watch.sold) : watches;
   const gallery = availableOnly
-    ? (items.length ? sortableGallery(items, true) : '<p>No watches are currently in stock.</p>')
+    ? (items.length ? sortableGallery(items, false, true) : '<p>No watches are currently in stock.</p>')
     : brandGalleries(items);
   return `
     <section class="wrap catalog-page">
