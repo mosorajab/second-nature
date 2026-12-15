@@ -547,9 +547,9 @@ function homeArrivalCard(watch, featured = false) {
   return `<a class="arrival-object${featured ? ' arrival-feature' : ' arrival-compact'}" href="/watch/${watch.id}/">
     ${watchDisplay(watch, 'card-image')}
     <div class="arrival-copy">
-      <div class="arrival-eyebrow">${featured ? '<span>Featured arrival</span>' : '<span>' + watch.brand + '</span>'}${watch.reference ? '<span class="arrival-reference">Ref. ' + cartEscape(watch.reference) + '</span>' : ''}</div>
-      <h3>${watch.name}</h3>
-      <div class="arrival-meta"><span>${watch.era || 'Vintage'}</span><span>${watchPrice(watch)}</span></div>
+      ${featured ? '<span class="arrival-feature-label">Featured arrival</span>' : ''}
+      <h3>${cartEscape(watch.name)}</h3>
+      <div class="arrival-meta"><span class="arrival-spec">${cartEscape(watch.era || 'Vintage')}${watch.reference ? ' · Ref. ' + cartEscape(watch.reference) : ''}</span><span class="arrival-price">${watchPrice(watch)}</span></div>
       ${arrivalNotice(watch) ? `<span class="arrival-note">${arrivalNotice(watch)}</span>` : ''}
     </div>
   </a>`;
