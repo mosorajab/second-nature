@@ -33,6 +33,10 @@ async function runCartTests(source) {
   assert(api.saveCart([first.id,first.id,second.id,sold.id,'unknown']),'Session write failed');
   assert(api.readCart().join('|')===[first.id,second.id].join('|'),'Duplicate or unavailable watch survived');
   assert(api.cartMoney(api.cartItems())===first.price+second.price,'Incorrect subtotal');
+  for (const watch of items) {
+    const cover = api.renderPage('available').match(new RegExp('<div class="card-image watch-photo" data-display="'+watch.id+'"[^>]*>[\\s\\S]*?<\\/div>\\s*<\\/div>'));
+    assert(cover && api.cartSummary([watch]).includes(cover[0]), 'Cart cover differs from catalogue: '+watch.id);
+  }
   assert(items.every(w=>api.renderPage('watch',w.id).includes('data-cart-add="'+w.id+'"')),'Missing product cart button');
   assert(!api.renderPage('watch',sold.id).includes('data-cart-add'),'Sold watch can be added');
   assert((api.renderPage('available').match(/data-cart-add="/g)||[]).length===items.length,'Available catalogue missing buttons');
