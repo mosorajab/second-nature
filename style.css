@@ -1862,3 +1862,17 @@ body.home-page {
   .home-page .arrival-compact .arrival-meta { align-self: end; }
   .home-page .arrival-compact .arrival-copy:has(.arrival-note) { grid-template-rows: 1fr auto auto; }
 }
+
+/* Desktop dark-mode wordmarks: native SVG colours avoid CSS filter
+   rasterisation during marquee movement. Original artwork, layout,
+   opacity, mask and scrolling timing remain unchanged. */
+@media (min-width: 761px) {
+  :root:not([data-theme="light"]) .brand-logo { filter: none; }
+  :root:not([data-theme="light"]) .brand-logo--casio { content: url("/assets/brands/casio-dark.svg"); }
+  :root:not([data-theme="light"]) .brand-logo--seiko { content: url("/assets/brands/seiko-dark.svg"); }
+  :root:not([data-theme="light"]) .brand-logo--swatch { content: url("/assets/brands/swatch-dark.svg"); }
+  :root:not([data-theme="light"]) .brand-logo--oris { content: url("/assets/brands/oris-dark.svg"); }
+  :root:not([data-theme="light"]) .brand-logo--omega { content: url("/assets/brands/omega-dark.svg"); }
+  :root:not([data-theme="light"]) .brand-logo--hamilton { content: url("/assets/brands/hamilton-dark.svg"); }
+  :root:not([data-theme="light"]) .brand-logo--tag-heuer { content: url("/assets/brands/tag-heuer-dark.svg"); }
+}
