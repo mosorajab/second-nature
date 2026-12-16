@@ -56,7 +56,7 @@ const watches = [
     brand: 'Swatch',
     name: 'Swatch MusiCall Wired',
     reference: 'SLV100',
-    sold: false,
+    sold: true,
     price: 2199,
     condition: 9.5,
     note: 'From the Fall/Winter 1996 Swatch MusiCall collection. John Hershey designed the comic-style dial with a yellow speaker and ON/OFF alarm graphics. Swedish guitarist Paulo Mendonça composed the melody for the built-in alarm. A clear case frames the dial, and a purple and yellow strap carries red arrow graphics.',
