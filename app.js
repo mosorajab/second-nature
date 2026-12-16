@@ -5,11 +5,11 @@ const watches = [
     name: 'Swatch MusiCall Katarina Witt',
     studioGallery: true,
     reference: 'SLZ105',
-    sold: false,
+    sold: true,
     price: 2399,
     condition: 9,
     note: 'A 1996 Olympic Special celebrating German figure skater Katarina Witt, who won gold at Sarajevo in 1984 and Calgary in 1988. White skates, yellow hands and star-shaped alarm indicators sit against an ice-blue dial. The illustrated strap carries Witt’s silhouette and the Atlanta 1996 Olympic emblem. Gallery images show the catalogue model.',
-    seoDescription: 'Shop the vintage Swatch MusiCall Katarina Witt SLZ105, an Atlanta 1996 Olympic Special with a figure-skate dial and melodic quartz alarm.',
+    seoDescription: 'Vintage Swatch MusiCall Katarina Witt SLZ105, an Atlanta 1996 Olympic Special with a figure-skate dial and melodic quartz alarm.',
     details: {
       year: '1996 (Atlanta Centennial Olympic Games Special)',
       caseSize: 'Approx. 33 mm diameter (published specification)',
