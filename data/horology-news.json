@@ -1,5 +1,781 @@
 [
   {
+    "id": "4e89116e9431688730",
+    "title": "Introducing – Lorige BL-Evolution JOTA #109, Made From Actual Parts of a Porsche 963 Racer",
+    "source": "Monochrome Watches",
+    "date": "2026-12-16T11:00:00.000Z",
+    "url": "https://monochrome-watches.com/lorige-bl-evolution-jota-109-made-from-actual-parts-of-a-porsche-963-racer/",
+    "image": "https://monochrome-watches.com/app/uploads/2026/12/Lorige-BL-Evolution-JOTA-109-carbon-fibre-1-600x237.jpg",
+    "summary": "Watch brands can connect to motorsport in many ways, but Lorige stands out thanks to a tangible approach. Founded in 2018 by motorsport enthusiasts…",
+    "mosaicId": "monochrome:https://monochrome-watches.com/lorige-bl-evolution-jota-109-made-from-actual-parts-of-a-porsche-963-racer/",
+    "readable": true,
+    "alternateImage": "https://monochrome-watches.com/app/uploads/2026/12/Lorige-BL-Evolution-JOTA-109-carbon-fibre-1.jpg",
+    "reader": {
+      "byline": "Denis Peshkov",
+      "lead": "https://monochrome-watches.com/app/uploads/2026/12/Lorige-BL-Evolution-JOTA-109-carbon-fibre-1.jpg",
+      "images": [
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2026/12/Lorige-BL-Evolution-JOTA-109-carbon-fibre-2.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2026/12/Lorige-BL-Evolution-JOTA-109-carbon-fibre-5.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2026/12/Lorige-BL-Evolution-JOTA-109-carbon-fibre-6.jpg",
+          "alt": "Lorige-BL-Evolution-JOTA-109-carbon-fibre-6"
+        },
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2026/12/Lorige-BL-Evolution-JOTA-109-carbon-fibre-7.jpg",
+          "alt": "Lorige-BL-Evolution-JOTA-109-carbon-fibre-7"
+        },
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2026/12/Lorige-BL-Evolution-JOTA-109-carbon-fibre-4.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2026/12/Lorige-BL-Evolution-JOTA-109-carbon-fibre-3.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2026/12/Lorige-BL-Evolution-JOTA-109-carbon-fibre-8.jpg",
+          "alt": ""
+        }
+      ],
+      "excerpt": "Watch brands can connect to motorsport in many ways, but Lorige stands out thanks to a tangible approach. Founded in 2018 by motorsport enthusiasts…",
+      "details": [
+        {
+          "label": "Case thickness",
+          "value": "10.3 mm"
+        },
+        {
+          "label": "Power reserve",
+          "value": "168 hours"
+        }
+      ],
+      "checkedAt": "2026-12-16T11:44:53.665Z"
+    }
+  },
+  {
+    "id": "411f925e21b47929f5",
+    "title": "Hands-On With The New Hamilton American Classic Cushion Mechanical Collection",
+    "source": "Fratello",
+    "date": "2026-12-16T10:00:53.000Z",
+    "url": "https://www.fratellowatches.com/hands-on-with-the-new-hamilton-american-classic-cushion-mechanical-collection/",
+    "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Hamilton-American-Classic-Cushion-01.jpg",
+    "summary": "When I think of Hamilton, the company’s field watches spring to mind. However, the Intra-Matic Chrono in the American Classic collection is also a…",
+    "mosaicId": "fratello:https://www.fratellowatches.com/hands-on-with-the-new-hamilton-american-classic-cushion-mechanical-collection/",
+    "readable": true,
+    "alternateImage": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Hamilton-American-Classic-Cushion-03.jpg",
+    "reader": {
+      "byline": "Daan de Groot",
+      "lead": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Hamilton-American-Classic-Cushion-01.jpg",
+      "images": [
+        {
+          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Hamilton-American-Classic-Cushion-03.jpg",
+          "alt": "34mm black-dial and 30mm beige-dial Hamilton Cushion Mechanical models side by side, head-on flat-lay"
+        },
+        {
+          "src": "https://i0.wp.com/www.fratellowatches.com/cdn-cgi/image/anim%3Dfalse/wp-content/uploads/2026/12/Hamilton-American-Classic-Cushion-10.jpg?w=496&h=496&crop=1&ssl=1",
+          "alt": "30mm Hamilton Cushion Mechanical profile, crown side"
+        },
+        {
+          "src": "https://i0.wp.com/www.fratellowatches.com/cdn-cgi/image/anim%3Dfalse/wp-content/uploads/2026/12/Hamilton-American-Classic-Cushion-08.jpg?w=496&h=496&crop=1&ssl=1",
+          "alt": "34mm Hamilton Cushion Mechanical profile, crown side"
+        },
+        {
+          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Hamilton-American-Classic-Cushion-05.jpg",
+          "alt": "gold PVD Hamilton Cushion Mechanical models face down, showing case backs and movement, flat-lay"
+        },
+        {
+          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Hamilton-American-Classic-Cushion-02.jpg",
+          "alt": "gold PVD Hamilton Cushion Mechanical models side by side, head-on flat-lay"
+        },
+        {
+          "src": "https://i0.wp.com/www.fratellowatches.com/cdn-cgi/image/anim%3Dfalse/wp-content/uploads/2026/12/Hamilton-American-Classic-Cushion-29.jpg?w=496&h=496&crop=1&ssl=1",
+          "alt": "Hamilton Cushion Mechanical H36129730 black dial up close"
+        },
+        {
+          "src": "https://i0.wp.com/www.fratellowatches.com/cdn-cgi/image/anim%3Dfalse/wp-content/uploads/2026/12/Hamilton-American-Classic-Cushion-24.jpg?w=496&h=496&crop=1&ssl=1",
+          "alt": "Hamilton Cushion Mechanical H36149710 silver dial dial up close"
+        },
+        {
+          "src": "https://i0.wp.com/www.fratellowatches.com/cdn-cgi/image/anim%3Dfalse/wp-content/uploads/2026/12/Hamilton-American-Classic-Cushion-21.jpg?w=496&h=496&crop=1&ssl=1",
+          "alt": "Hamilton Cushion Mechanical H36109710 white dial up close"
+        },
+        {
+          "src": "https://i0.wp.com/www.fratellowatches.com/cdn-cgi/image/anim%3Dfalse/wp-content/uploads/2026/12/Hamilton-American-Classic-Cushion-30.jpg?w=496&h=496&crop=1&ssl=1",
+          "alt": "Hamilton Cushion Mechanical H36119520 beige dial up close"
+        },
+        {
+          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Hamilton-American-Classic-Cushion-35.jpg",
+          "alt": "34mm Hamilton Cushion Mechanical H36149710 on wrist, arms crossed"
+        },
+        {
+          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Hamilton-American-Classic-Cushion-41.jpg",
+          "alt": "30mm Hamilton Cushion Mechanical H36119520 on wrist, arms crossed"
+        },
+        {
+          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Hamilton-American-Classic-Cushion-34.jpg",
+          "alt": "34mm Hamilton Cushion Mechanical H36129730 pocket shot"
+        },
+        {
+          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Hamilton-American-Classic-Cushion-37.jpg",
+          "alt": "30mm Hamilton Cushion Mechanical H36109710 on wrist"
+        }
+      ],
+      "excerpt": "A 1920s-inspired lineup offering plenty of options",
+      "details": [
+        {
+          "label": "Case diameter",
+          "value": "30 mm · 34 mm"
+        },
+        {
+          "label": "Power reserve",
+          "value": "57 hours"
+        }
+      ],
+      "checkedAt": "2026-12-16T11:44:54.387Z"
+    }
+  },
+  {
+    "id": "304c4f3bbd4f375947",
+    "title": "The Circula Kontur Falcon’s Eye Dresses Up The Integrated-Bracelet Sports Watch",
+    "source": "Fratello",
+    "date": "2026-12-16T10:00:03.000Z",
+    "url": "https://www.fratellowatches.com/hands-on-circula-kontur-falcons-eye/",
+    "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Circula-Kontur-KR-TT-TA.jpg",
+    "summary": "Modern watch design increasingly plays with the boundaries between traditional categories. One of the biggest shifts has been the modernization of the classic dress…",
+    "mosaicId": "fratello:https://www.fratellowatches.com/hands-on-circula-kontur-falcons-eye/",
+    "readable": true,
+    "alternateImage": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Circula-Kontur-KR-TT-TA-2.jpg",
+    "reader": {
+      "byline": "Jorg Weppelink",
+      "lead": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Circula-Kontur-KR-TT-TA.jpg",
+      "images": [
+        {
+          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Circula-Kontur-KR-TT-TA-2.jpg",
+          "alt": "Circula Kontur Falcon's Eye flat-lay between two glass containers, portrait"
+        },
+        {
+          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Circula-Kontur-KR-TT-TA-3.jpg",
+          "alt": "Circula Kontur Falcon's Eye on its side, crown up, on top of glass container"
+        },
+        {
+          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Circula-Kontur-KR-TT-TA-5.jpg",
+          "alt": "Circula Kontur Falcon's Eye bracelet, clasp closed"
+        },
+        {
+          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Circula-Kontur-KR-TT-TA-10.jpg",
+          "alt": "Circula Kontur Falcon's Eye case profile, crown side"
+        },
+        {
+          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Circula-Kontur-KR-TT-TA-7.jpg",
+          "alt": "Circula Kontur Falcon's Eye up close, flat-lay, portrait"
+        },
+        {
+          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Circula-Kontur-KR-TT-TA-12.jpg",
+          "alt": "Circula Kontur Falcon's Eye case back and movement"
+        },
+        {
+          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Circula-Kontur-KR-TT-TA-14.jpg",
+          "alt": "Circula Kontur Falcon's Eye pocket shot, portrait"
+        },
+        {
+          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Circula-Kontur-KR-TT-TA-19.jpg",
+          "alt": "Circula Kontur Falcon's Eye wrist shot, portrait"
+        },
+        {
+          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Circula-Kontur-KR-TT-TA-15.jpg",
+          "alt": "Circula Kontur Falcon's Eye pocket shot, landscape"
+        },
+        {
+          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Circula-Kontur-KR-TT-TA-16.jpg",
+          "alt": "Circula Kontur Falcon's Eye on-wrist angled profile view"
+        }
+      ],
+      "excerpt": "A striking titanium case meets a bracelet that has other ideas...",
+      "details": [
+        {
+          "label": "Case diameter",
+          "value": "27 mm"
+        },
+        {
+          "label": "Case thickness",
+          "value": "8.4 mm"
+        },
+        {
+          "label": "Water resistance",
+          "value": "100 m"
+        },
+        {
+          "label": "Power reserve",
+          "value": "46 hours"
+        }
+      ],
+      "checkedAt": "2026-12-16T11:44:54.586Z"
+    }
+  },
+  {
+    "id": "931cf6822a4ffb8446",
+    "title": "Introducing – The JDM Seiko Star Time “The Moment” HHM001J, The Commercial Edition of Shohei Ohtani’s Concept",
+    "source": "Monochrome Watches",
+    "date": "2026-12-16T09:00:07.000Z",
+    "url": "https://monochrome-watches.com/seiko-star-time-the-moment-hhm001-shohei-ohtani-japanese-domestic-market-jdm-limited-edition-disc-display-introducing-price/",
+    "image": "https://monochrome-watches.com/app/uploads/2026/12/Seiko-Star-Time-The-Moment-HHM001J-Commercial-Version-Shohei-Ohtani-Watch-Three-Discs-Display-8-600x237.jpg",
+    "summary": "The new Seiko Star Time “The Moment” HHM001J is the commercial version of an early-2026 concept watch developed for baseball legend Shohei Ohtani A…",
+    "mosaicId": "monochrome:https://monochrome-watches.com/seiko-star-time-the-moment-hhm001-shohei-ohtani-japanese-domestic-market-jdm-limited-edition-disc-display-introducing-price/",
+    "readable": true,
+    "alternateImage": "https://monochrome-watches.com/app/uploads/2026/12/Seiko-Star-Time-The-Moment-HHM001J-Commercial-Version-Shohei-Ohtani-Watch-Three-Discs-Display-8.jpg",
+    "reader": {
+      "byline": "Robin Nooy",
+      "lead": "https://monochrome-watches.com/app/uploads/2026/12/Seiko-Star-Time-The-Moment-HHM001J-Commercial-Version-Shohei-Ohtani-Watch-Three-Discs-Display-8.jpg",
+      "images": [
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2026/12/Seiko-Star-Time-The-Moment-HHM001J-Commercial-Version-Shohei-Ohtani-Watch-Three-Discs-Display-5.jpg",
+          "alt": "Once a concept for baseball player Shohei Ohtani, the Seiko Star Time The Moment HHM001J mixes steel, blue-coated bezel, discs for the display of the time and an integrated blue ru"
+        },
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2015/02/seiko_discus_burger_black.jpg",
+          "alt": "The much sought-after Seiko 'Discus Burger' SCBS007.",
+          "caption": "The sought-after Seiko ‘Discus Burger’ SCBS007."
+        },
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2026/12/One-Off-Seiko-Star-Time-for-baseball-player-Seiko-ambassador-Shohei-Ohtani.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2026/12/One-Off-Seiko-Star-Time-for-Shohei-Ohtani.jpg",
+          "alt": "",
+          "caption": "Shohei Ohtani’s concept watch"
+        },
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2026/12/Seiko-Star-Time-The-Moment-HHM001J-Commercial-Version-Shohei-Ohtani-Watch-Three-Discs-Display-9.jpg",
+          "alt": "A ¾ view of the Japan-only Seiko Star Time The Moment HHM001J signed by baseball player Shohei Ohtani"
+        },
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2026/12/Seiko-Star-Time-The-Moment-HHM001J-Commercial-Version-Shohei-Ohtani-Watch-Three-Discs-Display-1.jpg",
+          "alt": "Once a concept for baseball player Shohei Ohtani, the Seiko Star Time The Moment HHM001J is a complex watch with time displayed by 3 discs"
+        },
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2026/12/Seiko-Star-Time-The-Moment-HHM001J-Commercial-Version-Shohei-Ohtani-Watch-Three-Discs-Display-3.jpg",
+          "alt": "The Seiko Star Time The Moment HHM001J displays the time with three concentric discs, for the hours, minutes, and seconds"
+        },
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2026/12/Seiko-Star-Time-The-Moment-HHM001J-Commercial-Version-Shohei-Ohtani-Watch-Three-Discs-Display-4.jpg",
+          "alt": "The Seiko Star Time The Moment HHM001J is an autmatic watch displaying the time with three concentric discs coloured in blue"
+        },
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2026/12/Seiko-Star-Time-The-Moment-HHM001J-Commercial-Version-Shohei-Ohtani-Watch-Three-Discs-Display-7.jpg",
+          "alt": "The steel case of the Seiko Star Time The Moment HHM001J measures 13.2mm in thickness and has a curved, grooved profile"
+        },
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2026/12/Seiko-Star-Time-The-Moment-HHM001J-Commercial-Version-Shohei-Ohtani-Watch-Three-Discs-Display-6.jpg",
+          "alt": "The caseback of the Seiko Star Time The Moment HHM001J is signed by baseball player Shohei Ohtani over a blue translucent crystal"
+        }
+      ],
+      "excerpt": "From time to time, Seiko pulls off a surprise move that no one saw coming. Earlier this year, the Japanese powerhouse honoured the incredible…",
+      "details": [
+        {
+          "label": "Power reserve",
+          "value": "50 hours"
+        }
+      ],
+      "checkedAt": "2026-12-16T11:44:53.666Z"
+    }
+  },
+  {
+    "id": "622b288252c680004d",
+    "title": "Putting Together A Watch & Taking It Home At Hampden’s First Hand Watchmaking Workshop In Chicago",
+    "source": "aBlogtoWatch",
+    "date": "2026-12-16T08:01:43.000Z",
+    "url": "https://www.ablogtowatch.com/putting-together-a-watch-taking-it-home-at-hampdens-first-hand-watchmaking-workshop-in-chicago/",
+    "image": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Hampden-Chicago-First-Hand-Watchmaking-Workshop-6498-28-768x346.jpg",
+    "summary": "In November, I traveled to visit Hampden Watches in Chicago and assembled a timepiece that I built and took home on my wrist that…",
+    "mosaicId": "ablogtowatch:https://www.ablogtowatch.com/putting-together-a-watch-taking-it-home-at-hampdens-first-hand-watchmaking-workshop-in-chicago/",
+    "readable": true,
+    "alternateImage": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Hampden-Chicago-First-Hand-Watchmaking-Workshop-6498-28.jpg",
+    "reader": {
+      "byline": "Ariel Adams",
+      "lead": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Hampden-Chicago-First-Hand-Watchmaking-Workshop-6498-28.jpg",
+      "images": [
+        {
+          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Hampden-Chicago-First-Hand-Watchmaking-Workshop-6498-36-1536x1229.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Hampden-Chicago-First-Hand-Watchmaking-Workshop-6498-15-1536x2048.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Hampden-Chicago-First-Hand-Watchmaking-Workshop-6498-16-1536x2048.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Hampden-Chicago-First-Hand-Watchmaking-Workshop-6498-14-1536x2048.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Hampden-Chicago-First-Hand-Watchmaking-Workshop-6498-17-1536x2048.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Hampden-Chicago-First-Hand-Watchmaking-Workshop-6498-31-1536x1152.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Hampden-Chicago-First-Hand-Watchmaking-Workshop-6498-13-1229x1536.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Hampden-Chicago-First-Hand-Watchmaking-Workshop-6498-24-1536x2048.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Hampden-Chicago-First-Hand-Watchmaking-Workshop-6498-6-1536x1152.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Hampden-Chicago-First-Hand-Watchmaking-Workshop-6498-3-1229x1536.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Hampden-Chicago-First-Hand-Watchmaking-Workshop-6498-21-1536x1536.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Hampden-Chicago-First-Hand-Watchmaking-Workshop-6498-30-1536x2048.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Hampden-Chicago-First-Hand-Watchmaking-Workshop-6498-35-1536x2048.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Hampden-Chicago-First-Hand-Watchmaking-Workshop-6498-34-1536x1025.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Hampden-Chicago-First-Hand-Watchmaking-Workshop-6498-33-1536x2048.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Hampden-Chicago-First-Hand-Watchmaking-Workshop-6498-32-1229x1536.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Hampden-Chicago-First-Hand-Watchmaking-Workshop-6498-29-1536x1229.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Hampden-Chicago-First-Hand-Watchmaking-Workshop-6498-27-1536x1152.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Hampden-Chicago-First-Hand-Watchmaking-Workshop-6498-26-1536x1536.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Hampden-Chicago-First-Hand-Watchmaking-Workshop-6498-25-1536x1536.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Hampden-Chicago-First-Hand-Watchmaking-Workshop-6498-23-1536x1152.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Hampden-Chicago-First-Hand-Watchmaking-Workshop-6498-22-1536x1025.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Hampden-Chicago-First-Hand-Watchmaking-Workshop-6498-20-1536x2048.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Hampden-Chicago-First-Hand-Watchmaking-Workshop-6498-19-1229x1536.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Hampden-Chicago-First-Hand-Watchmaking-Workshop-6498-18-1536x2048.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Hampden-Chicago-First-Hand-Watchmaking-Workshop-6498-12-1536x2048.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Hampden-Chicago-First-Hand-Watchmaking-Workshop-6498-11-1229x1536.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Hampden-Chicago-First-Hand-Watchmaking-Workshop-6498-10-1536x2048.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Hampden-Chicago-First-Hand-Watchmaking-Workshop-6498-9-1229x1536.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Hampden-Chicago-First-Hand-Watchmaking-Workshop-6498-8-1229x1536.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Hampden-Chicago-First-Hand-Watchmaking-Workshop-6498-7-1536x2048.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Hampden-Chicago-First-Hand-Watchmaking-Workshop-6498-5-1536x1152.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Hampden-Chicago-First-Hand-Watchmaking-Workshop-6498-4-1229x1536.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Hampden-Chicago-First-Hand-Watchmaking-Workshop-6498-2-1536x2048.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Hampden-Chicago-First-Hand-Watchmaking-Workshop-6498-1-1536x2048.jpg",
+          "alt": ""
+        }
+      ],
+      "excerpt": "In November, I traveled to visit Hampden Watches in Chicago and assembled a timepiece that I built and took home on my wrist that…",
+      "details": [],
+      "checkedAt": "2026-12-16T11:44:55.584Z"
+    }
+  },
+  {
+    "id": "119f9ff892824e3499",
+    "title": "Introducing – The Moritz Grossmann Corner Stone now with a Jade Stone Dial",
+    "source": "Monochrome Watches",
+    "date": "2026-12-16T08:00:51.000Z",
+    "url": "https://monochrome-watches.com/moritz-grossmann-corner-stone-jade-dial-green-stainless-steel-introducing-price/",
+    "image": "https://monochrome-watches.com/app/uploads/2026/12/moritz-grossmann-corner-stone-jade-dial-green-stainless-steel-1-600x237.jpg",
+    "summary": "With barely a fortnight before the end of 2026, Moritz Grossmann releases another special edition to celebrate its founder’s 200th anniversary with the Corner…",
+    "mosaicId": "monochrome:https://monochrome-watches.com/moritz-grossmann-corner-stone-jade-dial-green-stainless-steel-introducing-price/",
+    "readable": true,
+    "alternateImage": "https://monochrome-watches.com/app/uploads/2026/12/moritz-grossmann-corner-stone-jade-dial-green-stainless-steel-1.jpg",
+    "reader": {
+      "byline": "Rebecca Doulton",
+      "lead": "https://monochrome-watches.com/app/uploads/2026/12/moritz-grossmann-corner-stone-jade-dial-green-stainless-steel-1.jpg",
+      "images": [
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2026/12/moritz-grossmann-corner-stone-jade-dial-green-stainless-steel-2.jpg",
+          "alt": "The Moritz Grossmann Corner Stone, the brand's rectangular dress watch, now fitted with a green jade stone dial"
+        },
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2026/12/moritz-grossmann-corner-stone-jade-dial-green-stainless-steel-9.jpg",
+          "alt": "The Moritz Grossmann Corner Stone Jade on the wrist, worn on a grey Kudu leather strap"
+        },
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2026/12/moritz-grossmann-corner-stone-jade-dial-green-stainless-steel-8.jpg",
+          "alt": "The subtle texture and striking green colour of the Burmese jadeite stone are paired with discreet hands and applied markers on the Moritz Grossmann Corner Stone Jade"
+        },
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2026/12/moritz-grossmann-corner-stone-jade-dial-green-stainless-steel-4.jpg",
+          "alt": "The green jade stone dial of the new Moritz Grossmann Corner Stone features applied indexes and polished steel hands finished by hand"
+        },
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2026/12/moritz-grossmann-corner-stone-jade-dial-green-stainless-steel-5.jpg",
+          "alt": "The subtle texture and striking green colour of the Burmese jadeite stone are paired with discreet hands and applied markers on the Moritz Grossmann Corner Stone Jade"
+        },
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2026/12/moritz-grossmann-corner-stone-jade-dial-green-stainless-steel-7.jpg",
+          "alt": "The Moritz Grossmann Corner Stone Jade pairs a Burmese jadeite dial with a steel rectangular case"
+        },
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2026/12/moritz-grossmann-corner-stone-jade-dial-green-stainless-steel-3.jpg",
+          "alt": "The Moritz Grossmann Corner Stone Jade edition is powered by the hand-wound, hand-finished and rectangular Calibre 102.3"
+        },
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2026/12/moritz-grossmann-corner-stone-jade-dial-green-stainless-steel-6.jpg",
+          "alt": "Hand-engraved cock and bridges on the hand-wound in-house movement of the new Moritz Grossmann Corner Stone"
+        }
+      ],
+      "excerpt": "With barely a fortnight before the end of 2026, Moritz Grossmann releases another special edition to celebrate its founder’s 200th anniversary with the Corner…",
+      "details": [
+        {
+          "label": "Power reserve",
+          "value": "60 hours"
+        }
+      ],
+      "checkedAt": "2026-12-16T11:44:55.835Z"
+    }
+  },
+  {
+    "id": "a11e9da99c5e0a47d2",
+    "title": "Meet The Nivada Super Antarctic And Chronomaster 100 Years With Stone Dials",
+    "source": "Fratello",
+    "date": "2026-12-16T08:00:51.000Z",
+    "url": "https://www.fratellowatches.com/meet-the-nivada-super-antarctic-and-chronomaster-100-years-with-stone-dials/",
+    "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/100-Years-Super-Antarctic-Chronomaster-3.jpg",
+    "summary": "What a year it has been for Nivada Grenchen. The brand is celebrating its centennial in 2026 and has delivered a series of epic…",
+    "mosaicId": "fratello:https://www.fratellowatches.com/meet-the-nivada-super-antarctic-and-chronomaster-100-years-with-stone-dials/",
+    "readable": true,
+    "alternateImage": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/100-Years-Super-Antarctic-Chronomaster-2.jpg",
+    "reader": {
+      "byline": "Balazs Ferenczi",
+      "lead": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/100-Years-Super-Antarctic-Chronomaster-3.jpg",
+      "images": [
+        {
+          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/100-Years-Super-Antarctic-Chronomaster-2.jpg",
+          "alt": "Nivada Super Antarctic Blue Aventurine 100 Years on its side, crown up, on top of snow"
+        },
+        {
+          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/100-Years-Super-Antarctic-Chronomaster-8.jpg",
+          "alt": "four Nivada Super Antarctic 100 Years models on top of ice"
+        },
+        {
+          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/100-Years-Super-Antarctic-Chronomaster-4.jpg",
+          "alt": "Nivada Super Tiger Eye 100 Years on its side, crown up, on top of ice"
+        },
+        {
+          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/100-Years-Super-Antarctic-Chronomaster-5.jpg",
+          "alt": "Nivada Chronomaster Meteorite 100 Years"
+        },
+        {
+          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/100-Years-Super-Antarctic-Chronomaster-7.jpg",
+          "alt": "three Nivada Chronomaster 100 Years models upright, lined up"
+        },
+        {
+          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/100-Years-Super-Antarctic-Chronomaster.jpg",
+          "alt": "Nivada Chronomaster Green Aventurine 100 Years on its side, crown up, on top of racing glove"
+        }
+      ],
+      "excerpt": "Four stone choices, two Swiss calibers, one grand finale",
+      "details": [
+        {
+          "label": "Case thickness",
+          "value": "95 mm · 14.9 mm"
+        },
+        {
+          "label": "Power reserve",
+          "value": "68 hours · 48 hours"
+        }
+      ],
+      "checkedAt": "2026-12-16T11:44:56.934Z"
+    }
+  },
+  {
+    "id": "69a6a442b034e7545b",
+    "title": "Think women don’t know watches? Meet the female leaders running the industry’s best brands",
+    "source": "Time+Tide",
+    "date": "2026-12-16T07:00:00.000Z",
+    "url": "https://timeandtidewatches.com/best-female-led-watch-brands/",
+    "image": "https://timeandtidewatches.com/wp-content/uploads/2026/12/female-led-watch-brands.webp",
+    "summary": "There is a rising tide of women entering powerful positions in the industry, and these are the ones breaking the glass ceiling today.",
+    "mosaicId": "timeandtide:https://timeandtidewatches.com/best-female-led-watch-brands/",
+    "readable": true,
+    "alternateImage": "https://timeandtidewatches.com/wp-content/uploads/2025/03/Caroline-Murat-1000x667.jpg.webp",
+    "reader": {
+      "byline": "Nina Scally",
+      "lead": "https://timeandtidewatches.com/wp-content/uploads/2026/12/female-led-watch-brands.webp",
+      "images": [
+        {
+          "src": "https://timeandtidewatches.com/wp-content/uploads/2025/03/Caroline-Murat-1000x667.jpg.webp",
+          "alt": "Caroline Murat"
+        },
+        {
+          "src": "https://timeandtidewatches.com/wp-content/uploads/2025/03/Dr-Rebecca-Struthers-of-Struthers-1000x667.jpg.webp",
+          "alt": "Dr Rebecca Struthers of Struthers"
+        },
+        {
+          "src": "https://timeandtidewatches.com/wp-content/uploads/2025/03/eva-leube-workshop-1000x667.jpg.webp",
+          "alt": "eva leube workshop"
+        },
+        {
+          "src": "https://timeandtidewatches.com/wp-content/uploads/2026/12/Caroline-Scheufele-chopard-gphg-1000x667.jpg.webp",
+          "alt": "Caroline Scheufele chopard gphg"
+        },
+        {
+          "src": "https://timeandtidewatches.com/wp-content/uploads/2025/03/susan-galvin-1000x667.jpg.webp",
+          "alt": "susan galvin"
+        },
+        {
+          "src": "https://timeandtidewatches.com/wp-content/uploads/2026/12/Marie-Laure-Cerede-chanel-1000x667.jpg.webp",
+          "alt": "Marie Laure Cérède chanel"
+        },
+        {
+          "src": "https://timeandtidewatches.com/wp-content/uploads/2026/12/Anissa-Bader-1000x667.jpg.webp",
+          "alt": "Anissa Bader"
+        },
+        {
+          "src": "https://timeandtidewatches.com/wp-content/uploads/2025/03/paulin-sisters-1000x667.jpg.webp",
+          "alt": "paulin sisters"
+        },
+        {
+          "src": "https://timeandtidewatches.com/wp-content/uploads/2025/03/Christine-Hutter-of-Moritz-Grossmann-1000x667.jpg.webp",
+          "alt": "Christine Hutter of Moritz Grossmann"
+        },
+        {
+          "src": "https://timeandtidewatches.com/wp-content/uploads/2025/03/Fiona-Kruger-1000x667.jpg.webp",
+          "alt": "Fiona Krüger"
+        },
+        {
+          "src": "https://timeandtidewatches.com/wp-content/uploads/2025/03/Christelle-Rosnoblet-1000x667.jpg.webp",
+          "alt": "Christelle Rosnoblet"
+        },
+        {
+          "src": "https://timeandtidewatches.com/wp-content/uploads/2024/07/maria-richard-habring-1000x667.jpg.webp",
+          "alt": "maria richard habring"
+        },
+        {
+          "src": "https://timeandtidewatches.com/wp-content/uploads/2026/02/moels-and-co-Betina-Menescal.webp",
+          "alt": "moels and co Betina Menescal",
+          "caption": "Images courtesy of Möels & Co"
+        },
+        {
+          "src": "https://timeandtidewatches.com/wp-content/uploads/2025/03/Ilaria-Resta-1000x667.jpg.webp",
+          "alt": "Ilaria Resta"
+        },
+        {
+          "src": "https://timeandtidewatches.com/wp-content/uploads/2026/12/Laura-Burdese-bulgari-1000x667.jpg.webp",
+          "alt": "Laura Burdese bulgari"
+        },
+        {
+          "src": "https://timeandtidewatches.com/wp-content/uploads/2026/12/Beatrice-Goasglas-tag-heuer-1000x667.jpg.webp",
+          "alt": "Béatrice Goasglas tag heuer"
+        }
+      ],
+      "excerpt": "16.12.26",
+      "details": [],
+      "checkedAt": "2026-12-16T11:44:57.178Z"
+    }
+  },
+  {
+    "id": "ba3de3ad1bf48a9862",
+    "title": "Hands-On: The Temple-Roof-Inspired Kiwame Tokyo Yane Kuro And Enji",
+    "source": "Fratello",
+    "date": "2026-12-16T06:00:09.000Z",
+    "url": "https://www.fratellowatches.com/hands-on-kiwame-tokyo-yane-kuro-and-enji/",
+    "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Kiwame-Kuro-KT401-YANE-KT402-01.jpg",
+    "summary": "The few times I’ve visited a temple in Japan, I never thought of the 1975 Parliament funk classic “Give Up the Funk (Tear the…",
+    "mosaicId": "fratello:https://www.fratellowatches.com/hands-on-kiwame-tokyo-yane-kuro-and-enji/",
+    "readable": true,
+    "alternateImage": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Kiwame-Kuro-KT401-YANE-KT402-13.jpg",
+    "reader": {
+      "byline": "Lex Stolk",
+      "lead": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Kiwame-Kuro-KT401-YANE-KT402-01.jpg",
+      "images": [
+        {
+          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Kiwame-Kuro-KT401-YANE-KT402-13.jpg",
+          "alt": "Kiwame Tokyo Yane Kuro on its side, crown up"
+        },
+        {
+          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Kiwame-Kuro-KT401-YANE-KT402-12.jpg",
+          "alt": "head-on view of the Kiwame Tokyo Yane Enji"
+        },
+        {
+          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Kiwame-Kuro-KT401-YANE-KT402-19.jpg",
+          "alt": "Dial of the Kiwame Tokyo Yane Enji"
+        },
+        {
+          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Kiwame-Kuro-KT401-YANE-KT402-22.jpg",
+          "alt": "Dial close-up of the Kiwame Tokyo Yane Kuro"
+        },
+        {
+          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Kiwame-Kuro-KT401-YANE-KT402-25.jpg",
+          "alt": "Pocket shot of the Kiwame Tokyo Yane Kuro And Enji"
+        },
+        {
+          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Kiwame-Kuro-KT401-YANE-KT402-27.jpg",
+          "alt": "Pocket shot of the Kiwame Tokyo Yane Enji"
+        },
+        {
+          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Kiwame-Kuro-KT401-YANE-KT402-24.jpg",
+          "alt": "Kiwame Tokyo Yane Kuro on the wrist"
+        },
+        {
+          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Kiwame-Kuro-KT401-YANE-KT402-29.jpg",
+          "alt": "Kiwame Tokyo Yane Kuro on the wrist, angled profile shot"
+        },
+        {
+          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Kiwame-Kuro-KT401-YANE-KT402-14.jpg",
+          "alt": "Case back of the Kiwame Tokyo Yane Kuro"
+        }
+      ],
+      "excerpt": "These funky lacquer-dial dress watches tear the roof off the sucker",
+      "details": [
+        {
+          "label": "Case diameter",
+          "value": "44 mm"
+        },
+        {
+          "label": "Case thickness",
+          "value": "9.7 mm"
+        },
+        {
+          "label": "Power reserve",
+          "value": "40 hours"
+        }
+      ],
+      "checkedAt": "2026-12-16T11:44:57.160Z"
+    }
+  },
+  {
+    "id": "865f961c7dd053a525",
+    "title": "The World in Your Pocket",
+    "source": "Revolution",
+    "date": "2026-12-16T05:00:52.000Z",
+    "url": "https://revolutionwatch.com/the-world-in-your-pocket/",
+    "image": "https://revolutionwatch.com/wp-content/uploads/2026/12/15-LV-Pocket-Watch.jpg",
+    "summary": "",
+    "mosaicId": "revolution:https://revolutionwatch.com/the-world-in-your-pocket/",
+    "readable": true,
+    "alternateImage": "https://revolutionwatch.com/wp-content/uploads/2026/12/17-LV-Pocket-Watch.jpg",
+    "reader": {
+      "byline": "Felix Scholz",
+      "lead": "https://revolutionwatch.com/wp-content/uploads/2026/12/15-LV-Pocket-Watch.jpg",
+      "images": [
+        {
+          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/17-LV-Pocket-Watch.jpg",
+          "alt": "Louis Vuitton Escale En Alaska"
+        },
+        {
+          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/16-LV-Pocket-Watch.jpg",
+          "alt": "Louis Vuitton Escale Au Mont Fuji"
+        },
+        {
+          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/04-LV-Pocket-Watch.jpg",
+          "alt": "The Escale en Alaska in all its glory"
+        },
+        {
+          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/13-LV-Pocket-Watch.jpg",
+          "alt": "With a canvas measuring just 50mm across, the completed watch is packed with drama"
+        }
+      ],
+      "excerpt": "It should come as no surprise that arguably the greatest, and certainly the most famous, purveyor of luggage and travel goods has themed its…",
+      "details": [
+        {
+          "label": "Water resistance",
+          "value": "30 m"
+        }
+      ],
+      "checkedAt": "2026-12-16T11:44:56.364Z"
+    }
+  },
+  {
+    "id": "5f7c5ed189fa916686",
+    "title": "SJX Podcast: New York, New Records",
+    "source": "SJX Watches",
+    "date": "2026-12-16T01:00:27.000Z",
+    "url": "https://watchesbysjx.com/2026/12/sjx-podcast-episode-58-hsny.html",
+    "image": "https://watchesbysjx.com/wp-content/uploads/2026/12/SJX-Podcast-EP58-3x2_HEADER-300x200.jpg",
+    "summary": "On episode 58 of the SJX Podcast, Brandon Moore and SJX discuss Seiko’s pursuit of precision, following SJX’s lecture at the Horological Society of…",
+    "mosaicId": "sjx:https://watchesbysjx.com/2026/12/sjx-podcast-episode-58-hsny.html",
+    "readable": true,
+    "reader": {
+      "byline": "Brandon Moore",
+      "lead": "",
+      "images": [],
+      "excerpt": "",
+      "details": [],
+      "checkedAt": "2026-12-16T11:44:59.990Z"
+    }
+  },
+  {
     "id": "21d54306f8720539cd",
     "title": "Inside The Manufacture: Exploring Modern Établissage With Jacob & Co.",
     "source": "Hodinkee",
@@ -9,352 +785,13 @@
     "summary": "A look at the tradition, innovation, and tremendous amount of craft that go into making some of the most audacious watches on Earth.",
     "mosaicId": "hodinkee:https://www.hodinkee.com/articles/a-trip-to-switzerland-with-jacob-and-co",
     "readable": true,
-    "alternateImage": "https://hodinkee.imgix.net/uploads/articles/28546cc1-2691-49ac-82b9-00bba0cb4693/Jacob-Header.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1200&h=630&fit=crop",
     "reader": {
       "byline": "Griffin Bartsch",
-      "lead": "https://hodinkee.imgix.net/uploads/articles/28546cc1-2691-49ac-82b9-00bba0cb4693/Jacob-Header.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1200&h=630&fit=crop",
-      "images": [
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/d86dbdf6-c2da-4d34-b6ea-4d4db7741fcf/P1023288.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "Jacob & Co. Watch",
-          "caption": "Jacob & Co. Casino Tourbillon"
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/1da650d4-9afb-442c-a2c4-c7c77650fff6/P1023213.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "Jacob & Co. Watch",
-          "caption": "Jacob & Co. Bugatti Tourbillon"
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/4b411840-cf4d-4acc-914a-f573738bc642/P1023580.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "Jacob & Co. Parts",
-          "caption": "Parts waiting for assemble at Concepto."
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/a54a4aff-7bba-4761-9483-dc00a792196a/P1023083.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "Examining a watch.",
-          "caption": "Inside the Jacob & Co. HQ watchmaker's room."
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/f790862b-b4c2-4254-953a-f92b88d88d64/G1075640.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "Watch Parts"
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/0f10097a-93e7-460a-8169-0a370e654b35/G1075635.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "Watch Parts"
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/8ba017b0-5572-4627-84fa-aa1d5fc16245/G1075633.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "Parts Room",
-          "caption": "Views of the parts room at Jacob & Co. HQ."
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/39bb01e7-3543-4630-949f-d88e5c944f51/G1075638.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "Watch Parts"
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/c07d9db8-9bde-4830-ba7f-992a2052d822/G1075647.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "Watch Parts"
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/9d34c5af-3ecc-4298-9198-d9caa71af70d/G1075644.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "Watch Dials"
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/75a43732-b8df-46a3-bdb6-fe6766330775/P1022992.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "Watch Cases",
-          "caption": "Epic X dials and cases ready for assembly at Jacob & Co. HQ"
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/e365d7c2-b270-49ba-8868-f9fbab69c4ce/G1075653.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "Watchmaker's bench"
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/d79399a2-353a-4069-bb16-8c202f3247d4/P1023124.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "Watch Tools"
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/f66ec927-424c-4a6a-893e-e02957888d6a/P1022989.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "Watchmaking Tools"
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/237444ac-c2e4-4772-bd20-13dc90731cf8/P1023069.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "Watchmaker"
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/a72a2bde-abf0-482b-bc43-2b6035780900/P1023106.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "watchmaker"
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/7d6bf29a-5c0b-4b95-b46d-9e0af9a9e89b/P1023026.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "watchmaker"
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/b6b73fa2-f73d-4d7d-b741-29031336e64b/P1023016.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "Watchmaker"
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/7778323b-70ca-4540-b9d0-64060852881f/P1023092.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "watchmaker"
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/3d556be4-d5bc-435f-9f91-8246daf9c79f/P1023011.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "movement holder"
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/afa201b7-b349-4b5b-84ed-d7f801b44376/P1023002.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "watchmaker"
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/6e07498a-39b3-487a-afbb-da88710a41fb/P1022950.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "Sapphire Case"
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/c2c7c629-a0da-4694-ab41-a88129cefc4c/P1022936.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "Sapphire Case"
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/26b69c08-44b8-4239-9abf-7eab969b6b09/P1023121.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "Bugatti Tourbillon",
-          "caption": "A completed Bugatti Tourbillon in a sapphire case. Above, views of an empty case."
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/c3b4763e-738d-4323-af32-f98a91bdfe5a/P1023265.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "God of Time",
-          "caption": "The Jacob & Co. God of Time, with its four-second tourbillon."
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/e47d7d53-360b-4f6e-bcbe-0136b4536c4b/P1023261.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&ar=16%3A9&fit=crop",
-          "alt": "God of Time"
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/5cd04e10-852c-4d70-b937-74341b3021b7/P1022959.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&ar=16%3A9&fit=crop",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/16512106-3e94-4418-98c2-71c3ff3b6ca8/P1023171.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&ar=16%3A9&fit=crop",
-          "alt": "movement"
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/a8f68f28-7ade-46db-a7b6-10fff2aff931/P1022971.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&ar=16%3A9&fit=crop",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/242f7cdf-f0ab-49a7-ad5f-2e0eb8982a85/P1022962.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&ar=16%3A9&fit=crop",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/179b6f6a-be6d-43bf-80a7-e3e76f774dc7/P1023255.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&ar=16%3A9&fit=crop",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/a5147884-a72a-4e11-8124-ed641c4668f9/G1075655.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "God of Time dial."
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/2dde99c6-4249-4950-bc77-2218f8ed2525/G1075604.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "watch sketches",
-          "caption": "Above and below, inside the design studio at Jacob & Co. HQ."
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/c31935ec-7fc0-434d-a004-d4fc02a2c6f6/G1075607.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "watch sketches"
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/a83f5da3-d01c-4e52-b1fc-4f6083423e05/G1075609.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "watch sketches"
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/fb9a5112-ec75-4158-b58f-13354bcf7ad3/P1023234.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "watch parts"
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/720175d6-9aeb-4e83-975d-029f29205f2a/P1023225.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "watch parts"
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/ecd082bc-1624-4557-8fc9-ca673f229884/G1075630.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "Models",
-          "caption": "Physical mock-ups of potential case shapes."
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/c69f920c-3a51-45ae-89cb-4025cb6dfebd/G1075622.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "packaging mocks"
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/9174151e-3965-451a-97c7-452fe30f4244/G1075621.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "packaging mocks"
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/0fb96784-f550-4a6c-af6f-2ffee87a795e/G1075623.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "packaging",
-          "caption": "Final packaging for the God of Time, beneath a 3D printed mockup."
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/297a3b35-8270-4fba-8677-a5cc9f61dbdc/G1075679.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "concepto"
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/85ddfc28-45b9-42bf-a20b-2d78d460b4d2/G1075852.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "concepto"
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/527afc52-7266-414b-b171-04ffbb7765b1/G1075965.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "worker"
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/ff85a295-bbce-4eec-a471-54472e5d8ca6/P1023641.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "watchmaker at work"
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/9d4cbe3e-1333-47b5-9490-bc2793f46b7e/P1023644.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "watchmaker at work"
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/62d2afcf-b527-437e-907f-f794ffd639c6/P1023646.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "watchmaker at work"
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/c246766b-7da0-411b-84a5-a600f46bda29/P1023478.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/e179bc95-dffb-4602-8798-857ab46ad93e/P1023325.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "parts"
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/9cc294eb-27d2-4ee2-9d2e-b602402febbc/G1075968.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "parts"
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/fc7ec9fe-9b0b-42b4-bfe0-b305dac1b516/G1075967.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "",
-          "caption": "An Epic X dial in the making."
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/c1821b77-d95a-4e5e-a9f2-74b1d7de76e1/G1075970.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "parts"
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/0dbe0190-f33c-4b4c-a185-1a7c7f456f0c/G1075853.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "parts"
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/7e5c56aa-7b63-4fc4-b3fd-38015c8701b2/G1075733.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "hands"
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/be89b1df-5724-4ab0-8744-9c6fbe198101/G1075843.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "mini bench"
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/6b290f3b-ba75-43a3-86ee-191bf4332eef/G1075786.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "parts"
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/e12c346a-e119-42d0-95a6-fac9b3eb862e/G1075742.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "parts"
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/aa702c64-a79b-4caa-9409-3d7b7ed32677/G1075950.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/a83f94fe-5055-4043-954e-85c349fd6ad9/G1075959.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/ab548584-f60d-4409-b121-361768edf133/G1075946.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/433a654d-6ab0-483e-b1f0-f6c32c95bdcb/P1023390.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/9a8c4d07-ae0c-46e4-9b55-3916c41e55c7/P1023375.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/15823cb3-01e8-4460-b209-2343d0ba68ae/G1075943.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/41d2310a-28d8-4b5a-9beb-13b4f771f25a/G1075985.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/55a32b32-b152-4b33-ab97-6b655ffd0e74/G1075992.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/794ff742-ecb7-437d-863a-a16c7d817a06/G1075979.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/3d78d434-50ea-4bb9-b172-b4c98f05cc62/G1075963.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/3e3e201b-611f-4f23-a26b-382101b52f08/G1075856.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/73c984da-dce2-46c4-a9e1-2bd84e5a9ee1/P1023443.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/232abca3-a26c-4ec4-a793-39520cd109d5/G1075909.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/ed679e34-fb1e-4dad-bdf3-b153e248c90a/G1075907.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/27d49309-841f-4463-8067-555625739a9b/G1075918.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/ae148c07-0c88-4e61-813e-11e6f724d3eb/G1075931.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/a2995c1b-1eaf-4f09-9549-113e07579541/P1023354.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/62f0e821-ffdf-416f-916d-8e7abe6fbc95/G1075883.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/648de909-eaa2-49fb-8239-1300a0e88b3e/G1075861.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/4f845887-6872-4f7f-8391-75153e9cf879/G1075864.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/d01d8294-333b-428e-bf84-2606cb97b492/P1023320.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/b1c494b5-fc1d-411c-ab85-51e8068d06e0/P1023625.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/36899a8a-0bc2-40e5-a6ab-da861278e32e/P1023619.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/0b322e54-6101-4295-917e-e6b90974fe0d/P1023153.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "bugatti watch",
-          "caption": "A diamond and sapphire set Jacob & Co. Bugatti Chiron."
-        }
-      ],
-      "excerpt": "I had no idea what to expect when I boarded my flight to Switzerland to visit the minds (and hands) who transform Jacob the…",
+      "lead": "",
+      "images": [],
+      "excerpt": "",
       "details": [],
-      "checkedAt": "2026-12-15T23:52:15.316Z"
+      "checkedAt": "2026-12-16T11:44:58.134Z"
     }
   },
   {
@@ -404,7 +841,7 @@
           "value": "50 hours"
         }
       ],
-      "checkedAt": "2026-12-15T23:52:15.952Z"
+      "checkedAt": "2026-12-16T11:44:59.348Z"
     }
   },
   {
@@ -474,7 +911,7 @@
           "value": "70 hours"
         }
       ],
-      "checkedAt": "2026-12-15T23:52:14.598Z"
+      "checkedAt": "2026-12-16T11:44:57.874Z"
     }
   },
   {
@@ -591,7 +1028,7 @@
           "value": "41 mm · 39 mm"
         }
       ],
-      "checkedAt": "2026-12-15T23:52:14.259Z"
+      "checkedAt": "2026-12-16T11:44:57.503Z"
     }
   },
   {
@@ -649,7 +1086,7 @@
           "value": "100 m"
         }
       ],
-      "checkedAt": "2026-12-15T23:52:16.010Z"
+      "checkedAt": "2026-12-16T11:45:00.987Z"
     }
   },
   {
@@ -662,80 +1099,13 @@
     "summary": "It’s GPHG-nominated and potentially Christopher Ward’s best watch yet — is that enough?",
     "mosaicId": "hodinkee:https://www.hodinkee.com/articles/the-christopher-ward-c1-loco-classic",
     "readable": true,
-    "alternateImage": "https://hodinkee.imgix.net/uploads/articles/041c7d87-8d43-4eda-a770-4a2a20d7554c/P1022905.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1200&h=630&fit=crop",
     "reader": {
       "byline": "Griffin Bartsch",
-      "lead": "https://hodinkee.imgix.net/uploads/articles/041c7d87-8d43-4eda-a770-4a2a20d7554c/P1022905.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1200&h=630&fit=crop",
-      "images": [
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/678b9c94-0e4c-46ae-820c-76e22aa2b739/P1022897.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "CW C1 Loco Classic"
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/688a4879-eb5e-44aa-a8bf-75416fb3d305/G1075571.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "CW C1 Loco Classic"
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/cc21e205-bb73-4b0d-950a-e068a95487e6/G1075563.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "CW C1 Loco Classic"
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/59f96447-0d47-4de3-9a77-3ae89bbab7b7/P1022813.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "CW C1 Loco Classic"
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/63741796-bcf9-49cd-80c3-77c9eac4b78c/P1022895.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "CW C1 Loco Classic"
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/b922d879-70f2-4987-98a2-079ae12fb04e/P1022839.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "CW C1 Loco Classic"
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/f42f0cfc-f3c2-45f7-80fa-0aece65ef624/P1022800.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "CW C1 Loco Classic"
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/c042646d-e15b-46b4-9a17-dfa354cdbe88/P1022834.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "CW C1 Loco Classic"
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/8e34e09f-ed6e-44e9-906b-fa4b386230c0/P1022829.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "CW C1 Loco Classic"
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/4e1389e7-0ae1-44fe-b614-21f32184b386/P1022825.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "CW C1 Loco Classic"
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/916de893-cc15-4347-93b7-b58a92dbb81e/P1022901.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "CW Loco Classic"
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/22677c19-4aca-400e-9033-355fc0f014c2/P1022820.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "CW C1 Loco Classic"
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/21835c05-75e3-455f-8b43-94a9d0e50acd/P1022850.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "CW C1 Loco Classic"
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/b384dd03-ffde-46d5-a2b0-e2c6584e0cdc/P1022842.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "CW C1 Loco Classic"
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/c14c0fe4-edbf-4c6e-97ac-a2d26bdb1d30/P1022856.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "CW C1 Loco Classic"
-        }
-      ],
-      "excerpt": "It’s hard to remember exactly when I originally came across the name Christopher Ward. My guess is I first encountered the British watch brand…",
-      "details": [
-        {
-          "label": "Case thickness",
-          "value": "16.5 mm"
-        }
-      ],
-      "checkedAt": "2026-12-15T23:52:16.665Z"
+      "lead": "",
+      "images": [],
+      "excerpt": "",
+      "details": [],
+      "checkedAt": "2026-12-16T11:45:00.819Z"
     }
   },
   {
@@ -773,7 +1143,7 @@
           "value": "41 mm"
         }
       ],
-      "checkedAt": "2026-12-15T23:52:16.596Z"
+      "checkedAt": "2026-12-16T11:45:00.988Z"
     }
   },
   {
@@ -819,7 +1189,7 @@
           "value": "41 hours"
         }
       ],
-      "checkedAt": "2026-12-15T23:52:17.226Z"
+      "checkedAt": "2026-12-16T11:45:00.359Z"
     }
   },
   {
@@ -865,7 +1235,7 @@
           "value": "50 hours"
         }
       ],
-      "checkedAt": "2026-12-15T23:52:16.676Z"
+      "checkedAt": "2026-12-16T11:45:00.837Z"
     }
   },
   {
@@ -975,7 +1345,7 @@
           "value": "65 hours"
         }
       ],
-      "checkedAt": "2026-12-15T23:52:17.738Z"
+      "checkedAt": "2026-12-16T11:45:02.946Z"
     }
   },
   {
@@ -988,69 +1358,13 @@
     "summary": "A darling of the independent watchmaking space turns its original design up to 11 with a big visual twist and a heavy bracelet.",
     "mosaicId": "hodinkee:https://www.hodinkee.com/articles/berneron-mirage-miroir",
     "readable": true,
-    "alternateImage": "https://hodinkee.imgix.net/uploads/articles/5fd68756-9253-43db-b772-524ada5de3e1/tan2h-berneron-mirage-miroir-09616-header.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1200&h=630&fit=crop",
     "reader": {
       "byline": "TanTan Wang",
-      "lead": "https://hodinkee.imgix.net/uploads/articles/5fd68756-9253-43db-b772-524ada5de3e1/tan2h-berneron-mirage-miroir-09616-header.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1200&h=630&fit=crop",
-      "images": [
-        {
-          "src": "https://hodinkee.imgix.net/uploads/images/0da541ed-96f3-467a-9140-197d6566e3ad/TanTan2.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&h=36&w=36&dpr=2",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/eda2838a-a61e-4615-bf48-402610658381/tan2h-berneron-mirage-miroir-09637-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/ebaea62b-9d2f-4fdc-894c-22fa18cb7b5a/tan2h-berneron-mirage-miroir-09651-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/a28a8aa4-8014-4bfd-bb58-be45f82273cc/tan2h-berneron-mirage-miroir-09705-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/8f7efbbb-a1ec-447e-955d-f8685d0f8fb0/tan2h-berneron-mirage-miroir-09686-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/eb1ab4f2-5329-43d1-83f6-5b21d8eeb842/tan2h-berneron-mirage-miroir-09626-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/84a8ece0-b864-48f4-9c5a-8834c69e1d7b/tan2h-berneron-mirage-miroir-09656-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "",
-          "caption": "Comparing the dial side of the Miroir to the caseback of the original Mirage shows off the subtle aesthetic changes in this new caliber."
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/ccb73ba1-d2b0-42d3-8eba-7ed962e0c381/tan2h-berneron-mirage-miroir-09680-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/69060604-1f10-498b-8622-faef283c0a22/tan2h-berneron-mirage-miroir-09653-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/1577c2bd-4f78-43ac-929b-5f892c855328/tan2h-berneron-mirage-miroir-09652-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/5469a0ec-df51-41da-b09f-a8ee0a3b6c47/tan2h-berneron-mirage-miroir-09732-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/4797187e-897c-47b3-b577-1379ef3ed3cf/tan2h-berneron-mirage-miroir-09661-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "",
-          "caption": "The new Miroir (left) next to the original Mirage Sienna (right)."
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/81be3429-0800-4a74-801e-c880693c10b4/tan2h-berneron-mirage-miroir-09650-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": ""
-        }
-      ],
-      "excerpt": "In just a few short years, the name Berneron has seemingly taken the horological world by storm. The eponymous brand, led by Sylvain Berneron…",
+      "lead": "",
+      "images": [],
+      "excerpt": "",
       "details": [],
-      "checkedAt": "2026-12-15T23:52:18.212Z"
+      "checkedAt": "2026-12-16T11:45:01.720Z"
     }
   },
   {
@@ -1091,7 +1405,7 @@
       ],
       "excerpt": "You always seem to be enjoying yourself, even on difficult weekends. Is that just your personality, or do you make a conscious effort to…",
       "details": [],
-      "checkedAt": "2026-12-15T23:52:18.306Z"
+      "checkedAt": "2026-12-16T11:45:01.138Z"
     }
   },
   {
@@ -1224,7 +1538,7 @@
       ],
       "excerpt": "In less than five years, California-based Apple was able to do something that should be the envy of the entire wristwatch industry — and…",
       "details": [],
-      "checkedAt": "2026-12-15T23:52:19.761Z"
+      "checkedAt": "2026-12-16T11:45:03.088Z"
     }
   },
   {
@@ -1234,34 +1548,16 @@
     "date": "2026-12-15T13:00:36.000Z",
     "url": "https://monochrome-watches.com/chrono24-launches-premium-membership-collectors-can-now-see-what-watches-actually-sold-for-industry-news/",
     "image": "https://monochrome-watches.com/app/uploads/2026/12/News-Chrono24-Premium-membership-private-Collectors-can-now-see-what-watches-actually-sold-for-1-600x237.jpg",
-    "summary": "Chrono24 Premium is the first paid membership program on Chrono24 for private buyers and sellers, launching in December 2026. Members of Chrono24 Premium can…",
+    "summary": "Chrono24 Premium is the first paid membership programme on Chrono24 for private buyers and sellers, launching in December 2026. Members of Chrono24 Premium can…",
     "mosaicId": "monochrome:https://monochrome-watches.com/chrono24-launches-premium-membership-collectors-can-now-see-what-watches-actually-sold-for-industry-news/",
     "readable": true,
-    "alternateImage": "https://monochrome-watches.com/app/uploads/2026/12/News-Chrono24-Premium-membership-private-Collectors-can-now-see-what-watches-actually-sold-for-1.jpg",
     "reader": {
       "byline": "Brice Goulard",
-      "lead": "https://monochrome-watches.com/app/uploads/2026/12/News-Chrono24-Premium-membership-private-Collectors-can-now-see-what-watches-actually-sold-for-1.jpg",
-      "images": [
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/12/News-Chrono24-Premium-membership-private-Collectors-can-now-see-what-watches-actually-sold-for-3.jpg",
-          "alt": "Members of Chrono24 Premium can see completed sales prices for the watch references they follow and receive early notifications for new listings and price reductions"
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/12/News-Chrono24-Premium-membership-private-Collectors-can-now-see-what-watches-actually-sold-for-4.jpg",
-          "alt": "Chrono24 Premium is a new membership program for private collectors, to track real sales price for luxury watches"
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/12/News-Chrono24-Premium-membership-private-Collectors-can-now-see-what-watches-actually-sold-for-2.jpg",
-          "alt": "Chrono24 Premium is the first paid membership program on Chrono24 for private buyers and sellers, launching in December 2026"
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/12/News-Chrono24-Premium-membership-private-Collectors-can-now-see-what-watches-actually-sold-for-5.jpg",
-          "alt": "Chrono24, the world's leading online marketplace for luxury watches, today announced Chrono24 Premium, its first paid membership program."
-        }
-      ],
-      "excerpt": "It is widely known in the car market, but also in the luxury watch second-hand market, that there can be a significant difference in…",
+      "lead": "",
+      "images": [],
+      "excerpt": "",
       "details": [],
-      "checkedAt": "2026-12-15T23:52:17.890Z"
+      "checkedAt": "2026-12-16T11:45:06.166Z"
     }
   },
   {
@@ -1319,7 +1615,7 @@
           "value": "24 hours"
         }
       ],
-      "checkedAt": "2026-12-15T23:52:18.917Z"
+      "checkedAt": "2026-12-16T11:45:07.947Z"
     }
   },
   {
@@ -1369,7 +1665,7 @@
           "value": "12.9 mm"
         }
       ],
-      "checkedAt": "2026-12-15T23:52:20.037Z"
+      "checkedAt": "2026-12-16T11:45:06.538Z"
     }
   },
   {
@@ -1495,7 +1791,7 @@
           "value": "41 hours"
         }
       ],
-      "checkedAt": "2026-12-15T23:52:21.730Z"
+      "checkedAt": "2026-12-16T11:45:07.094Z"
     }
   },
   {
@@ -1528,7 +1824,7 @@
       ],
       "excerpt": "It's the perfect time of year to consider treating yourself!",
       "details": [],
-      "checkedAt": "2026-12-15T23:52:20.191Z"
+      "checkedAt": "2026-12-16T11:45:06.996Z"
     }
   },
   {
@@ -1578,962 +1874,7 @@
           "value": "54 hours"
         }
       ],
-      "checkedAt": "2026-12-15T23:52:20.018Z"
-    }
-  },
-  {
-    "id": "be354296466da52522",
-    "title": "The 5 best releases from Omega in 2026",
-    "source": "Time+Tide",
-    "date": "2026-12-15T07:00:55.000Z",
-    "url": "https://timeandtidewatches.com/the-5-best-releases-from-omega-in-2026-list/",
-    "image": "https://timeandtidewatches.com/wp-content/uploads/2026/12/best-omega-watches-2026.webp",
-    "summary": "It's been a bumper year for Omega and these are the five releases from the Swiss brand that moved me the most.",
-    "mosaicId": "timeandtide:https://timeandtidewatches.com/the-5-best-releases-from-omega-in-2026-list/",
-    "readable": true,
-    "alternateImage": "https://timeandtidewatches.com/wp-content/uploads/2026/01/omega-speedmaster-moonwatch-professional-black-and-white-2026-12-1000x668.jpg.webp",
-    "reader": {
-      "byline": "Russell Sheldrake",
-      "lead": "https://timeandtidewatches.com/wp-content/uploads/2026/12/best-omega-watches-2026.webp",
-      "images": [
-        {
-          "src": "https://timeandtidewatches.com/wp-content/uploads/2026/01/omega-speedmaster-moonwatch-professional-black-and-white-2026-12-1000x668.jpg.webp",
-          "alt": "omega speedmaster moonwatch professional black and white 2026 12"
-        },
-        {
-          "src": "https://timeandtidewatches.com/wp-content/uploads/2026/01/omega-speedmaster-moonwatch-professional-black-and-white-2026-7-1000x667.jpg.webp",
-          "alt": "omega speedmaster moonwatch professional black and white 2026 7"
-        },
-        {
-          "src": "https://timeandtidewatches.com/wp-content/uploads/2026/03/omega-constellation-8-1000x667.jpg.webp",
-          "alt": "omega constellation 8"
-        },
-        {
-          "src": "https://timeandtidewatches.com/wp-content/uploads/2026/03/omega-constellation-14-1000x667.jpg.webp",
-          "alt": "omega constellation 14"
-        },
-        {
-          "src": "https://timeandtidewatches.com/wp-content/uploads/2026/05/omega-seamaster-diver-300m-chronograph-007-first-light-13-1000x667.jpg.webp",
-          "alt": "omega seamaster diver 300m chronograph 007 first light 13"
-        },
-        {
-          "src": "https://timeandtidewatches.com/wp-content/uploads/2026/05/omega-seamaster-diver-300m-chronograph-007-first-light-5-1000x562.jpg.webp",
-          "alt": "omega seamaster diver 300m chronograph 007 first light 5"
-        },
-        {
-          "src": "https://timeandtidewatches.com/wp-content/uploads/2026/08/Omega-Speedmaster-38-August-25-2026-Collection-41-1000x668.jpg.webp",
-          "alt": "Omega Speedmaster 38 August 25 2026 Collection 41"
-        },
-        {
-          "src": "https://timeandtidewatches.com/wp-content/uploads/2026/08/Omega-Speedmaster-38-August-25-2026-Collection-47-1000x668.jpg.webp",
-          "alt": "Omega Speedmaster 38 August 25 2026 Collection 47"
-        },
-        {
-          "src": "https://timeandtidewatches.com/wp-content/uploads/2026/10/Omega-Seamaster-Diver-300m-James-Bond-Spectre-Editions-25-1000x668.jpg.webp",
-          "alt": "Omega Seamaster Diver 300m James Bond Spectre Editions 25"
-        },
-        {
-          "src": "https://timeandtidewatches.com/wp-content/uploads/2026/10/Omega-Seamaster-Diver-300m-James-Bond-Spectre-Editions-19-1000x668.jpg.webp",
-          "alt": "Omega Seamaster Diver 300m James Bond Spectre Editions 19"
-        }
-      ],
-      "excerpt": "15.12.26",
-      "details": [],
-      "checkedAt": "2026-12-15T23:52:21.057Z"
-    }
-  },
-  {
-    "id": "3045da99cab42af9ff",
-    "title": "Henry’s Best Watches Of 2026: Featuring IWC, Doxa, Caravelle, And More",
-    "source": "Fratello",
-    "date": "2026-12-15T06:00:37.000Z",
-    "url": "https://www.fratellowatches.com/henrys-best-watches-of-2026-featuring-iwc-doxa-caravelle-and-more/",
-    "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/03/Longines-Hydroconquest-14.jpg",
-    "summary": "Nacho kicked off our best-of-2026 series in November, and now it’s my turn. My list is shorter than his, with seven watches, but each…",
-    "mosaicId": "fratello:https://www.fratellowatches.com/henrys-best-watches-of-2026-featuring-iwc-doxa-caravelle-and-more/",
-    "readable": true,
-    "alternateImage": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/06/Henry-Caravelle-Bulova-Sea-Hunter-29.jpg",
-    "reader": {
-      "byline": "Henry Black",
-      "lead": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/03/Longines-Hydroconquest-14.jpg",
-      "images": [
-        {
-          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/06/Henry-Caravelle-Bulova-Sea-Hunter-29.jpg",
-          "alt": "Caravelle Sea Hunter Automatic flat-lay"
-        },
-        {
-          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/06/Henry-Caravelle-Bulova-Sea-Hunter-14.jpg",
-          "alt": "Caravelle Sea Hunter watch"
-        },
-        {
-          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/06/Henry-Caravelle-Bulova-Sea-Hunter-4.jpg",
-          "alt": "Caravelle Sea Hunter on wrist, emerging from water"
-        },
-        {
-          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/06/Henry-Caravelle-Bulova-Sea-Hunter-18.jpg",
-          "alt": "Caravelle Sea Hunter case profile, crown side"
-        },
-        {
-          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/04/Sinn-308-554-554RS-and-936S_16.jpg",
-          "alt": "Sinn 544 and 544RS"
-        },
-        {
-          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/04/Sinn-308-554-554RS-and-936S_27-scaled.jpg",
-          "alt": "Sinn 554 case back"
-        },
-        {
-          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/04/Sinn-308-554-554RS-and-936S_18-scaled-e1775619275956.jpg",
-          "alt": "Sinn 544 soldier shot"
-        },
-        {
-          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/07/Henry-Ollech-Wajs-Early-Bird-8.jpg",
-          "alt": "Ollech & Wajs Early Bird EB-24 flat-lay on box"
-        },
-        {
-          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/07/Ollech-Wajs-Early-Bird-Analog-Shift.jpeg",
-          "alt": "vintage Ollech & Wajs Early Bird"
-        },
-        {
-          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/07/Henry-Ollech-Wajs-Early-Bird-4.jpg",
-          "alt": "Ollech & Wajs Early Bird EB-24 wrist shot"
-        },
-        {
-          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/07/Henry-Ollech-Wajs-Early-Bird-10.jpg",
-          "alt": "Ollech & Wajs Early Bird EB-24 face down on bracelet, clasp closed"
-        },
-        {
-          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/03/Longines-Hydroconquest-16.jpg",
-          "alt": "Longines Hydroconquest laying flat on a table"
-        },
-        {
-          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/03/Longines-Hydroconquest-12.jpg",
-          "alt": "Longines Hydroconquest clasp closed"
-        },
-        {
-          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/03/Longines-Hydroconquest-group-shot.jpeg",
-          "alt": "Longines Hydroconquest group shot"
-        },
-        {
-          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/08/Doxa-SUB-300-Ti5-press-images-19.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/08/Doxa-SUB-300-Ti5-press-images-20.jpg",
-          "alt": "Doxa Sub 300 Ti5 WhitePearl pocket shot"
-        },
-        {
-          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/05/Jaeger-LeCoultre-Master-Control-Chronometre-3.jpg",
-          "alt": "Jaeger-LeCoultre Master Control Chronometre Date dial up close"
-        },
-        {
-          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/05/Jaeger-LeCoultre-Master-Control-Chronometre.jpg",
-          "alt": "Jaeger-LeCoultre Master Control Chronometre collection"
-        },
-        {
-          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/05/Jaeger-LeCoultre-Master-Control-Chronometre-26.jpg",
-          "alt": "Jaeger-LeCoultre Master Control Chronometre Date on wrist, arms crossed"
-        },
-        {
-          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/05/Jaeger-LeCoultre-Master-Control-Chronometre-11.jpg",
-          "alt": "Jaeger-LeCoultre Master Control Chronometre Date case profile, crown side"
-        },
-        {
-          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/04/IWC-Venturer-Vertical-Drive-7.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/04/IWC-Venturer-Vertical-Drive-17.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/04/IWC-Venturer-Vertical-Drive-5.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/04/IWC-Venturer-Vertical-Drive-13-1.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/11/Breitling-Navitimer-B09-Chronograph-41-1.jpg",
-          "alt": "black-dial Breitling Navitimer B09 Chronograph 41 with bracelet, wrist shot"
-        },
-        {
-          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/05/Doxa-SUB-200-T-Graph-II.jpg",
-          "alt": "Doxa Sub 200 T.Graph II Professional, Caribbean, Sharkhunter, and Searambler side by side, flat-lay"
-        },
-        {
-          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/05/Henry-Doxa-Sub-200-T-II-8-1.jpg",
-          "alt": "Doxa Sub 200 T. Graph"
-        }
-      ],
-      "excerpt": "Nacho kicked off our best-of-2026 series in November, and now it’s my turn. My list is shorter than his, with seven watches, but each…",
-      "details": [
-        {
-          "label": "Case diameter",
-          "value": "39 mm · 45 mm · 41 mm"
-        },
-        {
-          "label": "Case thickness",
-          "value": "14 mm · 10 mm · 12.5 mm · 16.7 mm"
-        },
-        {
-          "label": "Power reserve",
-          "value": "60 hours · 42 hours · 72 hours · 70 hours · 120 hours"
-        }
-      ],
-      "checkedAt": "2026-12-15T23:52:22.940Z"
-    }
-  },
-  {
-    "id": "a762163233d78279e9",
-    "title": "Jacob & Co. Unveils Astronomia “Doom” for Robert Downey Jr.",
-    "source": "SJX Watches",
-    "date": "2026-12-15T03:48:16.000Z",
-    "url": "https://watchesbysjx.com/2026/12/jacob-co-astronomia-doom.html",
-    "image": "https://watchesbysjx.com/wp-content/uploads/2026/12/Jacob-Co-Astronomia-Doom-3x2-centred-header-300x200.jpg",
-    "summary": "Jacob & Co. has unveiled the Astronomia “Doom” for Robert Downey Jr., who returns to the Marvel Cinematic Universe (MCU) as Doctor Doom in…",
-    "mosaicId": "sjx:https://watchesbysjx.com/2026/12/jacob-co-astronomia-doom.html",
-    "readable": true,
-    "alternateImage": "https://watchesbysjx.com/wp-content/uploads/2026/12/Jacob-Co-Astronomia-Doom-3x2-centred-header.jpg",
-    "reader": {
-      "byline": "Brandon Moore",
-      "lead": "https://watchesbysjx.com/wp-content/uploads/2026/12/Jacob-Co-Astronomia-Doom-3x2-centred-header.jpg",
-      "images": [
-        {
-          "src": "https://watchesbysjx.com/wp-content/uploads/2026/12/Jacob-Co-Astronomia-Doom-Dial-detail-2.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://watchesbysjx.com/wp-content/uploads/2026/12/Jacob-Co-Astronomia-Doom.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://watchesbysjx.com/wp-content/uploads/2026/12/Jacob-Co-Astronomia-Doom-dial-detail.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://watchesbysjx.com/wp-content/uploads/2026/12/Jacob-Co-Astronomia-Doom-lifestyle.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://watchesbysjx.com/wp-content/uploads/2026/12/Jacob-Co-Astronomia-Doom-lume.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://watchesbysjx.com/wp-content/uploads/2026/12/Jacob-Co-Astronomia-Doom-lifestyle-case-profile.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://watchesbysjx.com/wp-content/uploads/2026/12/Jacob-Co-Astronomia-Doom-assembly.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://watchesbysjx.com/wp-content/uploads/2026/12/Jacob-Co-Astronomia-Doom-case-back.jpg",
-          "alt": ""
-        }
-      ],
-      "excerpt": "Jacob & Co. has unveiled the Astronomia “Doom” for Robert Downey Jr., who returns to the Marvel Cinematic Universe (MCU) as Doctor Doom in…",
-      "details": [
-        {
-          "label": "Case thickness",
-          "value": "21 mm"
-        },
-        {
-          "label": "Water resistance",
-          "value": "30 m"
-        },
-        {
-          "label": "Power reserve",
-          "value": "48 hours"
-        }
-      ],
-      "checkedAt": "2026-12-15T23:52:23.971Z"
-    }
-  },
-  {
-    "id": "e93fc3dbfa94fcaf8c",
-    "title": "In Partnership - Gatherings: GPHG Winners Make Their London Debut at Watches of Switzerland Knightsbridge",
-    "source": "Hodinkee",
-    "date": "2026-12-14T20:00:00.000Z",
-    "url": "https://www.hodinkee.com/articles/gphg-wos-knightsbridge-london",
-    "image": "https://hodinkee.imgix.net/uploads/articles/8a54c980-8390-421c-84ac-14ff3efbbbdf/hero_cms-cropped_hero-image_wos-x-gphg.png?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=2000",
-    "summary": "Barely ten days after winners were announced, Watches of Switzerland gave London a week with the year's most celebrated watches.",
-    "mosaicId": "hodinkee:https://www.hodinkee.com/articles/gphg-wos-knightsbridge-london",
-    "readable": true,
-    "alternateImage": "https://hodinkee.imgix.net/uploads/articles/8a54c980-8390-421c-84ac-14ff3efbbbdf/hero_cms-cropped_hero-image_wos-x-gphg.png?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1200&h=630&fit=crop",
-    "reader": {
-      "byline": "Hodinkee",
-      "lead": "https://hodinkee.imgix.net/uploads/articles/8a54c980-8390-421c-84ac-14ff3efbbbdf/hero_cms-cropped_hero-image_wos-x-gphg.png?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1200&h=630&fit=crop",
-      "images": [
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/ea08f548-3c7c-4f9c-8e32-55c5881f46df/used_h_display_wos-x-gphg.jpeg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/7eda53bd-a0d7-4c9b-a0f7-b67cd75114d7/v_display_wos-x-gphg.jpeg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&ar=9%3A16&fit=crop&crop=focalpoint&fp-x=0.33&fp-y=0.6",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/4646af0b-1129-4052-9898-abbc96d49a75/v_wrist-shot-photo_wos-x-gphg.jpeg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&ar=9%3A16&fit=crop",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/0d1aac0d-0fa3-46e1-8942-41a909e441ad/181126_WoS_GPHG_Selects_-33.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/c77b9ba9-6950-464d-a636-1eb83cb32c69/v_crowd-phone-shot_.wos-x-GPHGpng.jpeg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/4265a2c2-a244-406e-bdb2-663f0aef5248/181126_WoS_GPHG_Selects_-109.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/2f93a7df-0bc1-4bd9-acd1-5f19c3dcb487/181126_WoS_GPHG_Selects_-106.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/1e1bff78-e760-4649-a8e9-bfed19a8dc4a/181126_WoS_GPHG_Selects_-42.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/eddf42b3-3760-465d-bcef-097fde8f3023/181126_WoS_GPHG_Selects_-43.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/2e94dd47-0e84-4a38-9e59-b730ff4db4b5/181126_WoS_GPHG_Selects_-84.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/044d0950-98af-414e-bc77-451ad67cf96d/181126_WoS_GPHG_Selects_-104.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/c7dc2a7f-250c-4f6e-8138-05bff8d42a4e/181126_WoS_GPHG_Selects_-105.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/747bb6c9-f710-4cf1-90c8-2d217cade147/181126_WoS_GPHG_Selects_-107.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/7f39785e-b68f-4348-a52d-c783aa4d9890/181126_WoS_GPHG_Selects_-108.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/c0afb034-1556-4abb-be28-a829792c5e4e/181126_WoS_GPHG_Selects_-111.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/0a048416-0a79-439e-9ba2-10fda81bc37d/181126_WoS_GPHG_Selects_-112.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/edc63b1a-146d-4bc5-bac8-65c2807cdfc1/181126_WoS_GPHG_Selects_-113.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/7c70006f-0c1a-4c21-a83b-458e8621390f/181126_WoS_GPHG_Selects_-114.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/72ef60da-63bb-49cb-94de-292dc61e16a5/h_article_181126_WoS_GPHG_Selects_-80.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/e504ba25-f593-468b-b0da-bb036947f247/h_article_181126_WoS_GPHG_Selects_-26.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/cdc9730d-09e6-4f97-873a-0a2bbbe154e3/181126_WoS_GPHG_Selects_-50.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/0cc0decc-2c60-4db4-b192-8ed99c2e872e/v_wrist-shot-2_wos-x-gphg.jpeg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/f12eea75-532b-4e30-81e1-eeef80cbfa78/v_watches_wos-x-gphg.jpeg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/4ee45b55-02a0-4832-906a-ccdcc0a895ca/181126_WoS_GPHG_Selects_-64.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/1a16d874-852d-4dc9-aa5a-dce76befff69/181126_WoS_GPHG_Selects_-70.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/65c14dab-dd94-40a7-9797-a975d5148071/181126_WoS_GPHG_Selects_-81.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/9417b92e-9769-4bd0-bc94-2591ceee9ea3/181126_WoS_GPHG_Selects_-91.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/5f956dc5-0674-46c4-986e-a86a1c372e53/181126_WoS_GPHG_Selects_-126.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/2dc17743-e95c-4a9b-8089-fdfba3697d3e/181126_WoS_GPHG_Selects_-128.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/bf590b1e-4d84-42fd-8ec8-362f79b1af0e/h_watch-sketches_wos-x-GPHG.jpeg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/24033b56-9687-4982-9e34-69aff9d6d685/181126_WoS_GPHG_Selects_-6.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&ar=16%3A9&fit=crop",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/fc183ddc-0af7-413b-b84b-42dc9dc9b77e/181126_WoS_GPHG_Selects_-18.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&ar=16%3A9&fit=crop",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/972d5227-5097-4804-9628-4062c99d1b51/181126_WoS_GPHG_Selects_-22.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&ar=16%3A9&fit=crop",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/047b1891-634b-45cc-b879-3542c746dd71/181126_WoS_GPHG_Selects_-94.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&ar=16%3A9&fit=crop",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/535c24b1-25a8-4189-8e52-5dd095a39afb/181126_WoS_GPHG_Selects_-24.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&ar=16%3A9&fit=crop",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/0896521f-5ea1-44ff-b9c4-b7518f0ee48f/181126_WoS_GPHG_Selects_-32.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&ar=16%3A9&fit=crop",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/4f73545a-8f3d-4ed5-9c0a-d589799f4513/181126_WoS_GPHG_Selects_-51.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&ar=16%3A9&fit=crop&crop=focalpoint&fp-x=0.47&fp-y=0.3",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/36e9cd42-69c1-43a7-8ee9-0e72bb35b6b1/181126_WoS_GPHG_Selects_-57.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&ar=16%3A9&fit=crop&crop=focalpoint&fp-x=0.47&fp-y=0.23",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/bd66cd65-6d33-4549-b359-989bc8e76cc4/181126_WoS_GPHG_Selects_-58.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&ar=16%3A9&fit=crop&crop=focalpoint&fp-x=0.47&fp-y=0.32",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/5ec9ce76-be82-4916-9428-4a8dc3556510/181126_WoS_GPHG_Selects_-63.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&ar=16%3A9&fit=crop&crop=focalpoint&fp-x=0.51&fp-y=0.37",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/ed348971-e093-44d9-9f2c-ddce6cacffbb/181126_WoS_GPHG_Selects_-65.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&ar=16%3A9&fit=crop&crop=focalpoint&fp-x=0.47&fp-y=0.73",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/8817d4f6-d855-4090-9f8a-fb6f70424455/181126_WoS_GPHG_Selects_-68.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&ar=16%3A9&fit=crop&crop=focalpoint&fp-x=0.57&fp-y=0.69",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/1a07644b-1c00-4017-ac6b-17d69f1b614e/181126_WoS_GPHG_Selects_-73.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&ar=16%3A9&fit=crop&crop=focalpoint&fp-x=0.45&fp-y=0.66",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/6dfd6bbc-26c6-4a09-80c9-ba0a32bbc062/181126_WoS_GPHG_Selects_-77.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&ar=16%3A9&fit=crop&crop=focalpoint&fp-x=0.51&fp-y=0.4",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/6f301bed-1190-44ee-a1cb-642763e2ce7e/181126_WoS_GPHG_Selects_-99.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&ar=16%3A9&fit=crop",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/2375e5ef-209f-4916-8586-a15b2872043a/181126_WoS_GPHG_Selects_-132.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&ar=16%3A9&fit=crop",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/aeca0c25-3e47-4bd8-8c10-ce974f6b3202/181126_WoS_GPHG_Selects_-86.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&ar=16%3A9&fit=crop",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/fc938dfd-45e5-4e0d-a7e9-e58079ac22e8/181126_WoS_GPHG_Selects_-85.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&ar=16%3A9&fit=crop",
-          "alt": ""
-        }
-      ],
-      "excerpt": "Watch lovers know that a photo of a watch that won the GPHG is never the same as standing in front of it. A…",
-      "details": [],
-      "checkedAt": "2026-12-15T23:52:22.682Z"
-    }
-  },
-  {
-    "id": "745dcf0b4b86df7f67",
-    "title": "Formex Introduces a New Version of the Essence Space Rock",
-    "source": "Worn & Wound",
-    "date": "2026-12-14T19:00:01.000Z",
-    "url": "https://wornandwound.com/formex-introduces-a-new-version-of-the-essence-space-rock/",
-    "image": "https://wornandwound.com/library/uploads/2026/12/Formex-Space-Rock-2026-48.jpg",
-    "summary": "When the history of our current era of stone dial mania is written, I have a feeling Formex might appear in an early chapter.…",
-    "mosaicId": "wornandwound:https://wornandwound.com/formex-introduces-a-new-version-of-the-essence-space-rock/",
-    "readable": true,
-    "alternateImage": "https://wornandwound.com/library/uploads/2026/12/Formex-Space-Rock-2026-47.jpg",
-    "reader": {
-      "byline": "Zach Kazan",
-      "lead": "https://wornandwound.com/library/uploads/2026/12/Formex-Space-Rock-2026-48.jpg",
-      "images": [
-        {
-          "src": "https://wornandwound.com/library/uploads/2026/12/Formex-Space-Rock-2026-47.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://wornandwound.com/library/uploads/2026/12/Formex-Space-Rock-2026-55.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://wornandwound.com/library/uploads/2026/12/Formex-Space-Rock-2026-50.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://wornandwound.com/library/uploads/2026/12/Formex-Space-Rock-2026-52.jpg",
-          "alt": ""
-        }
-      ],
-      "excerpt": "When the history of our current era of stone dial mania is written, I have a feeling Formex might appear in an early chapter.…",
-      "details": [
-        {
-          "label": "Power reserve",
-          "value": "65 hours"
-        }
-      ],
-      "checkedAt": "2026-12-15T23:52:22.213Z"
-    }
-  },
-  {
-    "id": "b99ee8ea834ae95a11",
-    "title": "First Look – The Tissot PRX Automatic Chronograph Gets a Gradient Blue Waffle Dial",
-    "source": "Monochrome Watches",
-    "date": "2026-12-14T17:00:46.000Z",
-    "url": "https://monochrome-watches.com/tissot-prx-automatic-chronograph-gradient-blue-waffle-dial-t1374271104101-integrated-bracelet-accessible-review-price/",
-    "image": "https://monochrome-watches.com/app/uploads/2026/12/Tissot-PRX-Automatic-Chronograph-Gradient-Blue-Dial-T1374271104101-review-1-600x237.jpg",
-    "summary": "When we looked at the gradient green PRX Automatic Chronograph (2024), we suggested that many buyers would hold out for the day Tissot released…",
-    "mosaicId": "monochrome:https://monochrome-watches.com/tissot-prx-automatic-chronograph-gradient-blue-waffle-dial-t1374271104101-integrated-bracelet-accessible-review-price/",
-    "readable": true,
-    "alternateImage": "https://monochrome-watches.com/app/uploads/2026/12/Tissot-PRX-Automatic-Chronograph-Gradient-Blue-Dial-T1374271104101-review-1.jpg",
-    "reader": {
-      "byline": "Denis Peshkov",
-      "lead": "https://monochrome-watches.com/app/uploads/2026/12/Tissot-PRX-Automatic-Chronograph-Gradient-Blue-Dial-T1374271104101-review-1.jpg",
-      "images": [
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/12/Tissot-PRX-Automatic-Chronograph-Gradient-Blue-Dial-T1374271104101-review-7.jpg",
-          "alt": "The Tissot PRX Automatic Chronograph Gradient Blue in a 42mm steel case with integrated steel bracelet and waffle-texture dial with smoked effect"
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/12/Tissot-PRX-Automatic-Chronograph-Gradient-Blue-Dial-T1374271104101-review-3.jpg",
-          "alt": "The 42mm steel case and integrated bracelet of the new Tissot PRX Automatic Chronograph Gradient Blue, on a 18cm wrist"
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/12/Tissot-PRX-Automatic-Chronograph-Gradient-Blue-Dial-T1374271104101-review-5.jpg",
-          "alt": "The Tissot PRX Automatic Chronograph Gradient Blue has a 14.54mm thick case in steel, with an integrated steel bracelet and rectangular chronograph pushers"
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/12/Tissot-PRX-Automatic-Chronograph-Gradient-Blue-Dial-T1374271104101-review-8.jpg",
-          "alt": "The Tissot PRX Automatic Chronograph Gradient Blue in a 42mm steel case with integrated steel bracelet and waffle-texture dial with smoked effect"
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/12/Tissot-PRX-Automatic-Chronograph-Gradient-Blue-Dial-T1374271104101-review-10.jpg",
-          "alt": "The Tissot PRX Automatic Chronograph Gradient Blue in a 42mm steel case with integrated steel bracelet and waffle-texture dial with smoked effect"
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/12/Tissot-PRX-Automatic-Chronograph-Gradient-Blue-Dial-T1374271104101-review-4.jpg",
-          "alt": "The Tissot PRX Automatic Chronograph Gradient Blue features a new waffle-like tapisserie dial with a dégradé effect"
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/12/Tissot-PRX-Automatic-Chronograph-Gradient-Blue-Dial-T1374271104101-review-6.jpg",
-          "alt": "The Tissot PRX Automatic Chronograph is a 42mm integrated sports watch powered by an evolution of the Valjoux 7750 movement, here visible under a see-through caseback"
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/12/Tissot-PRX-Automatic-Chronograph-Gradient-Blue-Dial-T1374271104101-review-2.jpg",
-          "alt": "The Tissot PRX Automatic Chronograph is a 42mm integrated sports watch powered by an evolution of the Valjoux 7750 movement"
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/12/Tissot-PRX-Automatic-Chronograph-Gradient-Blue-Dial-T1374271104101-review-9.jpg",
-          "alt": "The Tissot PRX Automatic Chronograph Gradient Blue in a 42mm steel case with integrated steel bracelet and waffle-texture dial with smoked effect"
-        }
-      ],
-      "excerpt": "When we looked at the gradient green PRX Automatic Chronograph (2024), we suggested that many buyers would hold out for the day Tissot released…",
-      "details": [
-        {
-          "label": "Case thickness",
-          "value": "54 mm"
-        },
-        {
-          "label": "Power reserve",
-          "value": "60 hours"
-        }
-      ],
-      "checkedAt": "2026-12-15T23:52:21.837Z"
-    }
-  },
-  {
-    "id": "5e01a77493b0385d2a",
-    "title": "Last Week in Watches: Greubel Forsey Goes Titanium, Lange’s Odysseus Turns Platinum",
-    "source": "Revolution",
-    "date": "2026-12-14T15:04:29.000Z",
-    "url": "https://revolutionwatch.com/last-week-in-watches-greubel-forsey-goes-titanium-langes-odysseus-turns-platinum/",
-    "image": "https://revolutionwatch.com/wp-content/uploads/2026/12/Revolution-Banner-2-1.png",
-    "summary": "",
-    "mosaicId": "revolution:https://revolutionwatch.com/last-week-in-watches-greubel-forsey-goes-titanium-langes-odysseus-turns-platinum/",
-    "readable": true,
-    "alternateImage": "https://revolutionwatch.com/wp-content/uploads/2026/12/Nano-Foudroyante_5781_HD-format-72dpi.jpg",
-    "reader": {
-      "byline": "Matthew De Jesus",
-      "lead": "https://revolutionwatch.com/wp-content/uploads/2026/12/Revolution-Banner-2-1.png",
-      "images": [
-        {
-          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/Nano-Foudroyante_5781_HD-format-72dpi.jpg",
-          "alt": "Greubel Forsey Nano Foudroyante Titanium"
-        },
-        {
-          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/03-ALS-Odysseus.jpg",
-          "alt": "A. Lange & Söhne Odysseus Platinum Limited Edition (©Revolution)"
-        },
-        {
-          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/Overseas_4300V-220R-H190_StillLife_16x9.jpg",
-          "alt": "Vacheron Constantin Overseas Perpetual Calendar Ultra-Thin Skeleton"
-        },
-        {
-          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/RM-Dizzy-Hours-1.png",
-          "alt": "Richard Mille RM 63-01 Automatic Winding Dizzy Hands"
-        },
-        {
-          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/Czapek-Aurum.png",
-          "alt": "Czapek Antarctique Mount Erebus Aurum"
-        },
-        {
-          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/37.JA-Series_1-scaled.jpg",
-          "alt": "MING × Jason Anderson 37.JA"
-        },
-        {
-          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/Formex-Essence-and-Leggera-41-mm-Automatic-COSC-Space-Rock-Duo-shot-scaled.jpg",
-          "alt": "Formex Essence 41 Space Rock and Essence Leggera 41 Space Rock"
-        },
-        {
-          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/p39-012-br03-astro-moon-focus-2-_x4000-scaled.jpg",
-          "alt": "Bell & Ross BR-03 Astro Moon"
-        },
-        {
-          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/panerai-pam01464-luna-rossa-carbon-deck-hero.jpeg",
-          "alt": "Panerai Luminor Luna Rossa GMT Experience Edition PAM01464"
-        },
-        {
-          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/G0A51545_16-9-scaled.jpg",
-          "alt": "Piaget Altiplano Métiers d’Art – Zodiac Collection – Goat Edition"
-        },
-        {
-          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/Longines-Goat.png",
-          "alt": "Longines Master Collection Year of the Goat Edition"
-        },
-        {
-          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/01_Breitling_Avenger_Wings_Automatic_42_Stell_bracelet_A173285B1L1A1-A173285B1B1A1-A173285B1C1A1_RGB-scaled.jpg",
-          "alt": "Breitling Avenger Automatic 42 Wings Capsule Collection"
-        },
-        {
-          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/Gallet-Ford.png",
-          "alt": "Gallet Multichron Pilot Ford Bronco"
-        },
-        {
-          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/bedaa-qatar.jpg",
-          "alt": "Beda’a Angles Guichets – Qatar Limited Edition"
-        }
-      ],
-      "excerpt": "Greubel Forsey Nano Foudroyante Titanium",
-      "details": [
-        {
-          "label": "Case diameter",
-          "value": "37.9 mm · 41.5 mm · 41 mm"
-        },
-        {
-          "label": "Case thickness",
-          "value": "8.1 mm · 50 mm · 7 mm · 6.3 mm"
-        },
-        {
-          "label": "Power reserve",
-          "value": "50 hours · 40 hours · 60 hours · 65 hours · 54 hours"
-        }
-      ],
-      "checkedAt": "2026-12-15T23:52:24.519Z"
-    }
-  },
-  {
-    "id": "a1859ebfaf7624c279",
-    "title": "The 3 watches Zach wore the most in 2026 are…",
-    "source": "Time+Tide",
-    "date": "2026-12-14T14:31:49.000Z",
-    "url": "https://timeandtidewatches.com/the-3-watches-zach-wore-the-most-in-2026-lists/",
-    "image": "https://timeandtidewatches.com/wp-content/uploads/2026/12/Zach-Blass-3-most-worn-watches-2026-feature.jpg",
-    "summary": "Zach is known to avoid wearing the same watch two days in a row, but these are the three he wore the most in…",
-    "mosaicId": "timeandtide:https://timeandtidewatches.com/the-3-watches-zach-wore-the-most-in-2026-lists/",
-    "readable": true,
-    "alternateImage": "https://timeandtidewatches.com/wp-content/uploads/2023/08/parmigiani-fleurier-tonda-pf-gmt-rattrapante-1000x667.jpg.webp",
-    "reader": {
-      "byline": "Zach Blass",
-      "lead": "https://timeandtidewatches.com/wp-content/uploads/2026/12/Zach-Blass-3-most-worn-watches-2026-feature.jpg",
-      "images": [
-        {
-          "src": "https://timeandtidewatches.com/wp-content/uploads/2023/08/parmigiani-fleurier-tonda-pf-gmt-rattrapante-1000x667.jpg.webp",
-          "alt": "parmigiani fleurier tonda pf gmt rattrapante"
-        },
-        {
-          "src": "https://timeandtidewatches.com/wp-content/uploads/2025/06/Parmigiani-Fleurier-Tonda-PF-GMT-Rattrapante-Verzasca-6-1000x667.jpg.webp",
-          "alt": "Parmigiani Fleurier Tonda PF GMT Rattrapante Verzasca 6"
-        },
-        {
-          "src": "https://timeandtidewatches.com/wp-content/uploads/2026/07/Rolex-Land-Dweller-36-Zach-Wedding-1000x667.jpg.webp",
-          "alt": "Rolex Land Dweller 36 Zach Wedding"
-        },
-        {
-          "src": "https://timeandtidewatches.com/wp-content/uploads/2026/03/Rolex-Land-Dweller-36-ref-127234-5-1000x667.jpg.webp",
-          "alt": "Rolex Land Dweller 36 ref 127234 5"
-        },
-        {
-          "src": "https://timeandtidewatches.com/wp-content/uploads/2026/08/universal-geneve-nina-rindt-compax-chronograph-zach-blass-1000x750.jpg.webp",
-          "alt": "universal geneve nina rindt compax chronograph zach blass"
-        },
-        {
-          "src": "https://timeandtidewatches.com/wp-content/uploads/2026/12/Universal-Geneve-Compax-Chronograph-88510302-Nina-Rindt-3-1000x667.jpeg.webp",
-          "alt": "Universal Genève Compax Chronograph 88510302 Nina Rindt 3"
-        },
-        {
-          "src": "https://timeandtidewatches.com/wp-content/uploads/2026/12/Universal-Geneve-Compax-Chronograph-88510302-Nina-Rindt-2-1000x667.jpg.webp",
-          "alt": "Universal Genève Compax Chronograph 88510302 Nina Rindt 2"
-        }
-      ],
-      "excerpt": "15.12.26",
-      "details": [
-        {
-          "label": "Case diameter",
-          "value": "36 mm"
-        },
-        {
-          "label": "Case thickness",
-          "value": "9.6 mm"
-        }
-      ],
-      "checkedAt": "2026-12-15T23:52:25.315Z"
-    }
-  },
-  {
-    "id": "247c763f97908e74b5",
-    "title": "The Hodinkee App: Better Than Ever",
-    "source": "Hodinkee",
-    "date": "2026-12-14T14:20:32.000Z",
-    "url": "https://www.hodinkee.com/articles/the-hodinkee-app-better-than-ever",
-    "image": "https://hodinkee.imgix.net/uploads/articles/6a352853-8224-498b-8a5b-e65c8d0933d1/App-Article-Hero-copy.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=2000",
-    "summary": "Offering an easy in-app insurance tool, full collection management, wear tracking and sharing, and a curated shop with Watches of Switzerland, we’ve been working…",
-    "mosaicId": "hodinkee:https://www.hodinkee.com/articles/the-hodinkee-app-better-than-ever",
-    "readable": true,
-    "alternateImage": "https://hodinkee.imgix.net/uploads/articles/6a352853-8224-498b-8a5b-e65c8d0933d1/App-Article-Hero-copy.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1200&h=630&fit=crop",
-    "reader": {
-      "byline": "Hodinkee",
-      "lead": "https://hodinkee.imgix.net/uploads/articles/6a352853-8224-498b-8a5b-e65c8d0933d1/App-Article-Hero-copy.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1200&h=630&fit=crop",
-      "images": [
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/17382bfa-0dec-43eb-9ed8-dfaed26c4813/App-Article-Collection.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/7e5de829-ed63-4fe5-a6ae-49fd4828a830/App-Article-WOTW-2.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/9455d902-5071-43d3-941e-34931e700454/App-Article-Modern.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/b71956d6-67d4-4325-a829-c9468e8cf371/App-Article-Vintage.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/ca64977f-f157-42a7-b3bd-7618c3c10bf7/App-Article-Reading-Discover.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/b338a9c7-15c2-4c55-8a40-6b6dee0e4ccf/App-Article-Clock.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": ""
-        }
-      ],
-      "excerpt": "The Hodinkee App has always been the most direct line to what we publish and to your ability to interact with our stories, comments…",
-      "details": [],
-      "checkedAt": "2026-12-15T23:52:24.398Z"
-    }
-  },
-  {
-    "id": "1cbd2d1a9b70b501b5",
-    "title": "Hands-On With The H. Moser & Cie. Pioneer Skeleton Retrograde Seconds: Two Weeks Weren’t Enough",
-    "source": "Fratello",
-    "date": "2026-12-14T14:00:05.000Z",
-    "url": "https://www.fratellowatches.com/hands-on-h-moser-cie-pioneer-skeleton-retrograde-seconds/",
-    "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Moser-Pioneer-Skeleton-Retrograde-18.jpg",
-    "summary": "I have had a soft spot for H. Moser & Cie. for a while. In fact, the brand was one of my first appointments…",
-    "mosaicId": "fratello:https://www.fratellowatches.com/hands-on-h-moser-cie-pioneer-skeleton-retrograde-seconds/",
-    "readable": true,
-    "alternateImage": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Moser-Pioneer-Skeleton-Retrograde-15.jpg",
-    "reader": {
-      "byline": "Dave Sergeant",
-      "lead": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Moser-Pioneer-Skeleton-Retrograde-18.jpg",
-      "images": [
-        {
-          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Moser-Pioneer-Skeleton-Retrograde-15.jpg",
-          "alt": "H. Moser & Cie. Pioneer Skeleton Retrograde Seconds head on"
-        },
-        {
-          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Moser-Pioneer-Skeleton-Retrograde-19.jpg",
-          "alt": "H. Moser & Cie. Pioneer Skeleton Retrograde Seconds wrist shot 2"
-        },
-        {
-          "src": "https://i0.wp.com/www.fratellowatches.com/cdn-cgi/image/anim%3Dfalse/wp-content/uploads/2026/12/Moser-Pioneer-Skeleton-Retrograde-7.jpg?w=663&h=442&ssl=1",
-          "alt": "H. Moser & Cie. Pioneer Skeleton Retrograde Seconds showing the side of the case and bracelet"
-        },
-        {
-          "src": "https://i0.wp.com/www.fratellowatches.com/cdn-cgi/image/anim%3Dfalse/wp-content/uploads/2026/12/Moser-Pioneer-Skeleton-Retrograde-9.jpg?w=329&h=219&ssl=1",
-          "alt": "H. Moser & Cie. Pioneer Skeleton Retrograde Seconds side profile and crown"
-        },
-        {
-          "src": "https://i0.wp.com/www.fratellowatches.com/cdn-cgi/image/anim%3Dfalse/wp-content/uploads/2026/12/Moser-Pioneer-Skeleton-Retrograde-20.jpg?w=329&h=219&ssl=1",
-          "alt": "H. Moser & Cie. Pioneer Skeleton Retrograde Seconds side profile on the wrist"
-        },
-        {
-          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Moser-Pioneer-Skeleton-Retrograde-6.jpg",
-          "alt": "H. Moser & Cie. Pioneer Skeleton Retrograde Seconds flat-lay, head on"
-        },
-        {
-          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Moser-Pioneer-Skeleton-Retrograde-8.jpg",
-          "alt": "H. Moser & Cie. Pioneer Skeleton Retrograde Seconds case back and movement"
-        },
-        {
-          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Moser-Pioneer-Skeleton-Retrograde-2.jpg",
-          "alt": "H. Moser & Cie. Pioneer Skeleton Retrograde Seconds up close, flat-lay"
-        },
-        {
-          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Moser-Pioneer-Skeleton-Retrograde-3.jpg",
-          "alt": "H. Moser & Cie. Pioneer Skeleton Retrograde Seconds sub-dial up close"
-        },
-        {
-          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Moser-Pioneer-Skeleton-Retrograde-16.jpg",
-          "alt": "H. Moser & Cie. Pioneer Skeleton Retrograde Seconds watch head up close"
-        },
-        {
-          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Moser-Pioneer-Skeleton-Retrograde-10-scaled.jpg",
-          "alt": "H. Moser & Cie. Pioneer Skeleton Retrograde Seconds bracelet"
-        },
-        {
-          "src": "https://i0.wp.com/www.fratellowatches.com/cdn-cgi/image/anim%3Dfalse/wp-content/uploads/2026/12/Moser-Pioneer-Skeleton-Retrograde-12.jpg?w=496&h=331&ssl=1",
-          "alt": "H. Moser & Cie. Pioneer Skeleton Retrograde Seconds clasp profile"
-        },
-        {
-          "src": "https://i0.wp.com/www.fratellowatches.com/cdn-cgi/image/anim%3Dfalse/wp-content/uploads/2026/12/Moser-Pioneer-Skeleton-Retrograde-11.jpg?w=496&h=331&ssl=1",
-          "alt": "H. Moser & Cie. Pioneer Skeleton Retrograde Seconds clasp flat-lay"
-        },
-        {
-          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Moser-Pioneer-Skeleton-Retrograde-17.jpg",
-          "alt": "H. Moser & Cie. Pioneer Skeleton Retrograde Seconds pocket shot"
-        },
-        {
-          "src": "https://i0.wp.com/www.fratellowatches.com/cdn-cgi/image/anim%3Dfalse/wp-content/uploads/2026/12/Moser-Pioneer-Skeleton-Retrograde-14.jpg?w=663&h=442&ssl=1",
-          "alt": "H. Moser & Cie. Pioneer Skeleton Retrograde Seconds in hand"
-        },
-        {
-          "src": "https://i0.wp.com/www.fratellowatches.com/cdn-cgi/image/anim%3Dfalse/wp-content/uploads/2026/12/Moser-Pioneer-Skeleton-Retrograde-13.jpg?w=329&h=219&ssl=1",
-          "alt": "H. Moser & Cie. Pioneer Skeleton Retrograde Seconds dial close-up"
-        },
-        {
-          "src": "https://i0.wp.com/www.fratellowatches.com/cdn-cgi/image/anim%3Dfalse/wp-content/uploads/2026/12/Moser-Pioneer-Skeleton-Retrograde-4.jpg?w=329&h=219&ssl=1",
-          "alt": "H. Moser & Cie. Pioneer Skeleton Retrograde Seconds dial close-up 2"
-        },
-        {
-          "src": "https://i0.wp.com/www.fratellowatches.com/cdn-cgi/image/anim%3Dfalse/wp-content/uploads/2026/12/Moser-Pioneer-Skeleton-Retrograde-1.jpg?w=996&h=664&ssl=1",
-          "alt": "H. Moser & Cie. Pioneer Skeleton Retrograde Seconds wrist shot 3"
-        }
-      ],
-      "excerpt": "The 40mm Pioneer might just be my favorite expression of Moser's skeletonized watchmaking",
-      "details": [
-        {
-          "label": "Case thickness",
-          "value": "10.4 mm"
-        },
-        {
-          "label": "Water resistance",
-          "value": "120 m"
-        },
-        {
-          "label": "Power reserve",
-          "value": "72 hours"
-        }
-      ],
-      "checkedAt": "2026-12-15T23:52:24.988Z"
-    }
-  },
-  {
-    "id": "e0e07988ed2ab704fc",
-    "title": "Introducing – New and Noble, the C by Romain Gauthier Red Gold Edition",
-    "source": "Monochrome Watches",
-    "date": "2026-12-14T12:00:27.000Z",
-    "url": "https://monochrome-watches.com/c-by-romain-gauthier-red-gold-edition-luxury-sports-watch-independent-watchmaking-introducing-price/",
-    "image": "https://monochrome-watches.com/app/uploads/2026/12/C-by-Romain-Gauthier-Red-Gold-Edition-11-600x237.jpg",
-    "summary": "The C by Romain Gauthier started its life as a 41mm luxury sports watch, got a smaller 39.5mm titanium version, and has since popped…",
-    "mosaicId": "monochrome:https://monochrome-watches.com/c-by-romain-gauthier-red-gold-edition-luxury-sports-watch-independent-watchmaking-introducing-price/",
-    "readable": true,
-    "alternateImage": "https://monochrome-watches.com/app/uploads/2026/12/C-by-Romain-Gauthier-Red-Gold-Edition-11.jpg",
-    "reader": {
-      "byline": "Mohak Gupta",
-      "lead": "https://monochrome-watches.com/app/uploads/2026/12/C-by-Romain-Gauthier-Red-Gold-Edition-11.jpg",
-      "images": [
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/12/C-by-Romain-Gauthier-Red-Gold-Edition-13.jpg",
-          "alt": "The C by Romain Gauthier Red Gold Edition in an elegant setting, worn on a white rubber strap"
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/12/C-by-Romain-Gauthier-Red-Gold-Edition-15.jpg",
-          "alt": "The C by Romain Gauthier Red Gold Edition on the wrist, with a black rubber strap"
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/12/C-by-Romain-Gauthier-Red-Gold-Edition-12.jpg",
-          "alt": "The dial of the sporty C by Romain Gauthier Red Gold Edition features a texture obtained by the bouchardé technique"
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/12/C-by-Romain-Gauthier-Red-Gold-Edition-18.jpg",
-          "alt": "The dial of the C by Romain Gauthier Red Gold Edition has a hand-made bouchardé texture, and a smoked sapphire layer over an 18k red gold base"
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/12/C-by-Romain-Gauthier-Red-Gold-Edition-16.jpg",
-          "alt": "The bouchardé technique for the C by Romain Gauthier Red Gold Edition creates a fine, dimpled texture"
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/12/C-by-Romain-Gauthier-Red-Gold-Edition-17.jpg",
-          "alt": "Details of the hand-made gold dial of the C by Romain Gauthier Red Gold Edition"
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/12/C-by-Romain-Gauthier-Red-Gold-Edition-19.jpg",
-          "alt": "The hand-finished and hand-engraved in-house, hand-wound movement of the C by Romain Gauthier Red Gold Edition is now made of solid gold"
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/12/C-by-Romain-Gauthier-Red-Gold-Edition-14.jpg",
-          "alt": "The C by Romain Gauthier Red Gold Edition is a high-end luxury sports watch worn on a black rubber strap"
-        }
-      ],
-      "excerpt": "The C by Romain Gauthier started its life as a 41mm luxury sports watch, got a smaller 39.5mm titanium version, and has since popped…",
-      "details": [
-        {
-          "label": "Case diameter",
-          "value": "39.5 mm"
-        },
-        {
-          "label": "Case thickness",
-          "value": "45 mm"
-        },
-        {
-          "label": "Power reserve",
-          "value": "60 hours"
-        }
-      ],
-      "checkedAt": "2026-12-15T23:52:24.134Z"
+      "checkedAt": "2026-12-16T11:45:06.444Z"
     }
   }
 ]
