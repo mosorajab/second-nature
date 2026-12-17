@@ -1,5 +1,923 @@
 [
   {
+    "id": "2e7fc606d1ff876f48",
+    "title": "Farer has officially launched at the Time+Tide New York Studio, these are Meighan’s top 3…",
+    "source": "Time+Tide",
+    "date": "2026-12-17T14:31:07.000Z",
+    "url": "https://timeandtidewatches.com/farer-is-in-the-time-tide-nyc-discovery-studio-in-the-shop/",
+    "image": "https://timeandtidewatches.com/wp-content/uploads/2026/12/meighan-favourite-farer-watches-feature.jpg",
+    "summary": "Farer is now available at Time+Tide NYC! Meighan shares three of her favourite Farer watches to get you started.",
+    "mosaicId": "timeandtide:https://timeandtidewatches.com/farer-is-in-the-time-tide-nyc-discovery-studio-in-the-shop/",
+    "readable": true,
+    "alternateImage": "https://timeandtidewatches.com/wp-content/uploads/2026/11/farer-field-watch-series-iii-6-1000x667.jpg.webp",
+    "reader": {
+      "byline": "Meighan Johnson",
+      "lead": "https://timeandtidewatches.com/wp-content/uploads/2026/12/meighan-favourite-farer-watches-feature.jpg",
+      "images": [
+        {
+          "src": "https://timeandtidewatches.com/wp-content/uploads/2026/11/farer-field-watch-series-iii-6-1000x667.jpg.webp",
+          "alt": "farer field watch series iii 6"
+        },
+        {
+          "src": "https://timeandtidewatches.com/wp-content/uploads/2026/12/meighan-three-favourite-farer-watches-1-1000x667.jpg.webp",
+          "alt": "meighan three favourite farer watches 1"
+        },
+        {
+          "src": "https://timeandtidewatches.com/wp-content/uploads/2026/12/meighan-three-favourite-farer-watches-5-1000x667.jpg.webp",
+          "alt": "meighan three favourite farer watches 5"
+        },
+        {
+          "src": "https://timeandtidewatches.com/wp-content/uploads/2026/12/meighan-three-favourite-farer-watches-3-1000x667.jpg.webp",
+          "alt": "meighan three favourite farer watches 3"
+        }
+      ],
+      "excerpt": "18.12.26",
+      "details": [
+        {
+          "label": "Case diameter",
+          "value": "36 mm"
+        }
+      ],
+      "checkedAt": "2026-12-17T14:39:53.658Z"
+    }
+  },
+  {
+    "id": "cad1d42e7e769bc91e",
+    "title": "Introducing – The Vanguart Orb now in a Bright White Ceramic and Titanium Edition",
+    "source": "Monochrome Watches",
+    "date": "2026-12-17T14:00:47.000Z",
+    "url": "https://monochrome-watches.com/vanguart-orb-white-ceramic-titanium-edition-flying-tourbillon-introducing-price/",
+    "image": "https://monochrome-watches.com/app/uploads/2026/12/Vanguart-Orb-White-Ceramic-Titanium-Flying-Tourbillon-9-600x237.jpg",
+    "summary": "After the pink and blue ceramic editions revealed earlier this year, the independent Swiss watchmaking brand Vanguart gives its Orb flying tourbillon a more…",
+    "mosaicId": "monochrome:https://monochrome-watches.com/vanguart-orb-white-ceramic-titanium-edition-flying-tourbillon-introducing-price/",
+    "readable": true,
+    "alternateImage": "https://monochrome-watches.com/app/uploads/2026/12/Vanguart-Orb-White-Ceramic-Titanium-Flying-Tourbillon-9.jpg",
+    "reader": {
+      "byline": "Denis Peshkov",
+      "lead": "https://monochrome-watches.com/app/uploads/2026/12/Vanguart-Orb-White-Ceramic-Titanium-Flying-Tourbillon-9.jpg",
+      "images": [
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2026/12/Vanguart-Orb-White-Ceramic-Titanium-Flying-Tourbillon-3.jpg",
+          "alt": "Side image of the Vanguart Orb White Ceramic Titanium with white rubber strap"
+        },
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2026/12/Vanguart-Orb-White-Ceramic-Titanium-Flying-Tourbillon-8.jpg",
+          "alt": "Side image of the Vanguart Orb White Ceramic Titanium showing the case profile"
+        },
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2026/12/Vanguart-Orb-White-Ceramic-Titanium-Flying-Tourbillon-6.jpg",
+          "alt": "Front view of the Vanguart Orb White Ceramic Titanium"
+        },
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2026/12/Vanguart-Orb-White-Ceramic-Titanium-Flying-Tourbillon-4.jpg",
+          "alt": "Close up on the movement and flying tourbillon of the Vanguart Orb White Ceramic Titanium"
+        },
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2026/12/Vanguart-Orb-White-Ceramic-Titanium-Flying-Tourbillon-5.jpg",
+          "alt": "Side photo of the Vanguart Orb White Ceramic Titanium on white rubber strap"
+        },
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2026/12/Vanguart-Orb-White-Ceramic-Titanium-Flying-Tourbillon-1.jpg",
+          "alt": "The in-house movement of the Vanguart Orb White Ceramic Titanium"
+        },
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2026/12/Vanguart-Orb-White-Ceramic-Titanium-Flying-Tourbillon-2.jpg",
+          "alt": "Details of the movement and finishing of the Vanguart Orb White Ceramic Titanium"
+        },
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2026/12/Vanguart-Orb-White-Ceramic-Titanium-Flying-Tourbillon-7.jpg",
+          "alt": "Close up on the movement and flying tourbillon of the Vanguart Orb White Ceramic Titanium"
+        }
+      ],
+      "excerpt": "After the pink and blue ceramic editions revealed earlier this year, the independent Swiss watchmaking brand Vanguart gives its Orb flying tourbillon a more…",
+      "details": [
+        {
+          "label": "Case diameter",
+          "value": "41 mm · 31.2 mm"
+        },
+        {
+          "label": "Case thickness",
+          "value": "10.5 mm"
+        },
+        {
+          "label": "Power reserve",
+          "value": "60 hours"
+        }
+      ],
+      "checkedAt": "2026-12-17T14:39:52.875Z"
+    }
+  },
+  {
+    "id": "0e39a4abcb63b05e92",
+    "title": "Patek Philippe Brings Geneva to Milan",
+    "source": "Revolution",
+    "date": "2026-12-17T14:00:43.000Z",
+    "url": "https://revolutionwatch.com/patek-philippe-brings-geneva-to-milan/",
+    "image": "https://revolutionwatch.com/wp-content/uploads/2026/12/23-Patek-Milan-Musuem.jpg",
+    "summary": "",
+    "mosaicId": "revolution:https://revolutionwatch.com/patek-philippe-brings-geneva-to-milan/",
+    "readable": true,
+    "alternateImage": "https://revolutionwatch.com/wp-content/uploads/2026/12/07-Patek-Milan-Musuem.jpg",
+    "reader": {
+      "byline": "Tracey Llewellyn",
+      "lead": "https://revolutionwatch.com/wp-content/uploads/2026/12/23-Patek-Milan-Musuem.jpg",
+      "images": [
+        {
+          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/07-Patek-Milan-Musuem.jpg",
+          "alt": "Thierry Stern opens the exhibition"
+        },
+        {
+          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/12-Patek-Milan-Musuem.jpg",
+          "alt": "Patek Philippe Golden Ellipse White Egrets wristwatch ref. 5738/50G-026. Anita Porchet has used the cloisonné technique not to separate the different colours but to accentuate the "
+        },
+        {
+          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/09-Patek-Milan-Musuem.jpg",
+          "alt": "The Historical Owners Room: (from top) portraits of Pope Leo XIII and Pope Pius IX; two pocket watches, one bearing the papal arms of Pius IX in enamel (left), and the other featur"
+        },
+        {
+          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/03-Patek-Milan-Musuem.jpg",
+          "alt": "The new Historical Archives Room at the “Watch Art” Grand Exhibition proved to be one of the most popular additions to the event"
+        },
+        {
+          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/14-Patek-Milan-Musuem.jpg",
+          "alt": "Gobbi (Image: Sotheby's)"
+        },
+        {
+          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/15-Patek-Milan-Musuem.jpg",
+          "alt": "Patek Philippe Reference 2499 'Second Series'. Retailed by Gobbi Milano: An important pink gold perpetual calendar chronograph wristwatch with moon phases, Made in 1957 (Image: Sot"
+        },
+        {
+          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/16-Patek-Milan-Musuem.jpg",
+          "alt": "A unique Patek Philippe 18k pink gold two-crown world time wristwatch with 24-hour indication and double-signed blue enamel dial, retailed by Gobbi, Milan, ‘Heures Universelles’, R"
+        },
+        {
+          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/10-Patek-Milan-Musuem.jpg",
+          "alt": "Queen Victoria’s blue enamel and diamond pendant watch, dating to 1851, on display at the exhibition"
+        },
+        {
+          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/17-Patek-Milan-Musuem.jpg",
+          "alt": "Patek Philippe Ref. 3940 (Image: Phillips)"
+        },
+        {
+          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/06-Patek-Milan-Musuem.jpg",
+          "alt": "The Ref. 7147G-010 Perpetual Calendar made in a 100-piece limited edition and inscribed “Patek Philippe Milano 2026” on the caseback"
+        },
+        {
+          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/21-Patek-Milan-Musuem.jpg",
+          "alt": "The Ref. 7007G-010 Calatrava Date"
+        },
+        {
+          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/22-Patek-Milan-Musuem.jpg",
+          "alt": "Patek Philippe Aquanaut Ref. 5167A-014 with blue sunburst dial fading to black"
+        },
+        {
+          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/04-Patek-Milan-Musuem.jpg",
+          "alt": "Patek Philippe Ref. 20184M-001 “Rome by Night” Dome Clock featuring grisaille enamel, gold painting, hand engraving and guilloché"
+        },
+        {
+          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/13-Patek-Milan-Musuem.jpg",
+          "alt": "Venus binding the wings of love (Image: Patek Philippe)"
+        }
+      ],
+      "excerpt": "When Thierry Stern spoke about Patek Philippe’s “Watch Art” Grand Exhibition in Milan, shortly after it opened on October 2, he was cautiously optimistic…",
+      "details": [],
+      "checkedAt": "2026-12-17T14:39:53.162Z"
+    }
+  },
+  {
+    "id": "7b590915304663b095",
+    "title": "Found: A Dive Watch From The Bibby Topaz – A Watch, A Ship, And A Dramatic Accident",
+    "source": "Hodinkee",
+    "date": "2026-12-17T14:00:00.000Z",
+    "url": "https://www.hodinkee.com/articles/bibby-topaz-a-watch-a-ship-and-a-dramatic-accident",
+    "image": "https://hodinkee.imgix.net/uploads/articles/2ef3f6de-560b-49e6-9cea-e44807e116b4/Bibby-Topaz.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=2000",
+    "summary": "The story behind a dive watch made for the crew of the ship from \"Last Breath\".",
+    "mosaicId": "hodinkee:https://www.hodinkee.com/articles/bibby-topaz-a-watch-a-ship-and-a-dramatic-accident",
+    "readable": true,
+    "alternateImage": "https://hodinkee.imgix.net/uploads/articles/2ef3f6de-560b-49e6-9cea-e44807e116b4/Bibby-Topaz.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1200&h=630&fit=crop",
+    "reader": {
+      "byline": "Jarl Rehn-Erichsen",
+      "lead": "https://hodinkee.imgix.net/uploads/articles/2ef3f6de-560b-49e6-9cea-e44807e116b4/Bibby-Topaz.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1200&h=630&fit=crop",
+      "images": [
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/7547d023-4019-4b88-8beb-8b739552256e/Bibby-2.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "watch"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/591086d9-1953-4354-b4b5-699c40ab8c49/Bibby-3.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "watch"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/b526869f-7701-410c-81cd-b5d7c2a6f560/Bibby-4.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "watch"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/af2ef52a-aba1-47d2-9587-9ba95935e0b9/Bibby-5.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "chris lemmons",
+          "caption": "Photo courtesy of Chris Lemons."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/4eb0fa49-8dc4-4dec-9de7-b835218e632d/Bibby_Topaz_-17340174064.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "ship",
+          "caption": "The Bibby Topaz. Image credit Alan Jamieson, used under Creative Commons license."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/e8b05747-e8f0-46ab-ab04-185a98351372/Bibby-6.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "underwater image",
+          "caption": "Photo courtesy of Chris Lemons."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/bd3b615d-5b92-4c73-9289-601c305fab46/movies-poster.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "movie posters",
+          "caption": "Left, \"Last Breath\" (2019), right, \"Last Breath\" (2025)."
+        }
+      ],
+      "excerpt": "This story was originally published in Norwegian on klokkeriet.no and has been kindly translated by the original author for Hodinkee. Thanks so much, Jarl!",
+      "details": [
+        {
+          "label": "Case thickness",
+          "value": "15 mm"
+        }
+      ],
+      "checkedAt": "2026-12-17T14:39:53.557Z"
+    }
+  },
+  {
+    "id": "582094386f9ae1ff8d",
+    "title": "A Closer Look At The Extensive Range Of Watch Straps For The Victorinox Maverick Collection",
+    "source": "aBlogtoWatch",
+    "date": "2026-12-17T13:00:55.000Z",
+    "url": "https://www.ablogtowatch.com/a-closer-look-at-the-extensive-range-of-watch-straps-for-the-victorinox-maverick-collection/",
+    "image": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Victorinox-Maverick-Watch-Straps-7-768x346.jpg",
+    "summary": "One of the most important releases from Victorinox in 2026 has been the revival of the brand’s Maverick collection, which now exists as a…",
+    "mosaicId": "ablogtowatch:https://www.ablogtowatch.com/a-closer-look-at-the-extensive-range-of-watch-straps-for-the-victorinox-maverick-collection/",
+    "readable": true,
+    "alternateImage": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Victorinox-Maverick-Watch-Straps-7.jpg",
+    "reader": {
+      "byline": "Ripley Sellers",
+      "lead": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Victorinox-Maverick-Watch-Straps-7.jpg",
+      "images": [
+        {
+          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Victorinox-Maverick-Watch-Straps-1536x1229.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Victorinox-Maverick-Watch-Straps-6-1536x1229.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Victorinox-Maverick-Watch-Straps-13-1536x1229.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Victorinox-Maverick-Watch-Straps-2-1536x1229.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Victorinox-Maverick-Watch-Straps-10-1536x1229.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Victorinox-Maverick-Watch-Straps-11-1536x1229.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Victorinox-Maverick-Watch-Straps-12-1536x1229.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Victorinox-Maverick-Watch-Straps-9-1536x1229.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Victorinox-Maverick-Watch-Straps-5-1536x1229.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Victorinox-Maverick-Watch-Straps-8-1536x1229.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Victorinox-Maverick-Watch-Straps-4-1536x1229.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Victorinox-Maverick-Watch-Straps-3-1536x1229.jpg",
+          "alt": ""
+        }
+      ],
+      "excerpt": "One of the most important releases from Victorinox in 2026 has been the revival of the brand’s Maverick collection, which now exists as a…",
+      "details": [],
+      "checkedAt": "2026-12-17T14:39:54.548Z"
+    }
+  },
+  {
+    "id": "b9505a3a5db8922eac",
+    "title": "Movado’s Efraim and Margot Grinberg on 145 years of heritage, an Einstein letter and the Museum watch’s next chapter",
+    "source": "Time+Tide",
+    "date": "2026-12-17T12:01:15.000Z",
+    "url": "https://timeandtidewatches.com/movado-ceo-interview-video/",
+    "image": "https://timeandtidewatches.com/wp-content/uploads/2026/12/maxresdefault-15.jpg",
+    "summary": "Movado CEO Efraim Grinberg and Brand President Margot Grinberg Ulman talk the past, present, and future of the watch brand.",
+    "mosaicId": "timeandtide:https://timeandtidewatches.com/movado-ceo-interview-video/",
+    "readable": true,
+    "alternateImage": "https://timeandtidewatches.com/wp-content/uploads/2026/11/vintage-movado-watches-in-depth-93-1000x667.jpg.webp",
+    "reader": {
+      "byline": "Time+Tide",
+      "lead": "https://timeandtidewatches.com/wp-content/uploads/2026/12/maxresdefault-15.jpg",
+      "images": [
+        {
+          "src": "https://timeandtidewatches.com/wp-content/uploads/2026/11/vintage-movado-watches-in-depth-93-1000x667.jpg.webp",
+          "alt": "vintage movado watches in depth 93"
+        },
+        {
+          "src": "https://timeandtidewatches.com/wp-content/uploads/2026/12/Movado-Museum-Classic-1000x667.jpg.webp",
+          "alt": "Movado Museum Classic"
+        },
+        {
+          "src": "https://timeandtidewatches.com/wp-content/uploads/2026/11/vintage-movado-watches-in-depth-24-1000x667.jpg.webp",
+          "alt": "vintage movado watches in depth 24"
+        },
+        {
+          "src": "https://timeandtidewatches.com/wp-content/uploads/2026/11/vintage-movado-watches-in-depth-20-1000x667.jpg.webp",
+          "alt": "vintage movado watches in depth 20"
+        },
+        {
+          "src": "https://timeandtidewatches.com/wp-content/uploads/2026/12/Movado-Kingmatic-1000x667.jpg.webp",
+          "alt": "Movado Kingmatic"
+        },
+        {
+          "src": "https://timeandtidewatches.com/wp-content/uploads/2026/11/vintage-movado-watches-in-depth-59-1000x667.jpg.webp",
+          "alt": "vintage movado watches in depth 59"
+        },
+        {
+          "src": "https://timeandtidewatches.com/wp-content/uploads/2026/11/vintage-movado-watches-in-depth-73-1000x667.jpg.webp",
+          "alt": "vintage movado watches in depth 73"
+        },
+        {
+          "src": "https://timeandtidewatches.com/wp-content/uploads/2026/11/vintage-movado-watches-in-depth-46-1000x667.jpg.webp",
+          "alt": "vintage movado watches in depth 46"
+        }
+      ],
+      "excerpt": "17.12.26",
+      "details": [],
+      "checkedAt": "2026-12-17T14:39:55.856Z"
+    }
+  },
+  {
+    "id": "5e496793604de2bf14",
+    "title": "An Astronaut Calls",
+    "source": "Revolution",
+    "date": "2026-12-17T11:48:10.000Z",
+    "url": "https://revolutionwatch.com/an-astronaut-calls/",
+    "image": "https://revolutionwatch.com/wp-content/uploads/2026/12/49-Breitling-Artemis.jpg",
+    "summary": "",
+    "mosaicId": "revolution:https://revolutionwatch.com/an-astronaut-calls/",
+    "readable": true,
+    "alternateImage": "https://revolutionwatch.com/wp-content/uploads/2026/12/36-Breitling-Artemis.jpg",
+    "reader": {
+      "byline": "Jeff Stein",
+      "lead": "https://revolutionwatch.com/wp-content/uploads/2026/12/49-Breitling-Artemis.jpg",
+      "images": [
+        {
+          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/36-Breitling-Artemis.jpg",
+          "alt": "Thierry Prissert, Chairman of the House of Brands USA Board"
+        },
+        {
+          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/07-Breitling-Artemis.jpg",
+          "alt": "Astronaut Scott Carpenter looks into his Mercury-Atlas 7 spacecraft, the Aurora 7 on May 24, 1962, before being inserted to begin the launch (Image: NASA)"
+        },
+        {
+          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/08-Breitling-Artemis.jpg",
+          "alt": "Navitimer B02 Chronograph 41 Scott Carpenter Centenary"
+        },
+        {
+          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/09-Breitling-Artemis.jpg",
+          "alt": "Willy Breitling (Image: Breitling)"
+        },
+        {
+          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/03-Breitling-Artemis.jpg",
+          "alt": "Scott Carpenter inside the Aurora 7 capsule before the Mercury-Atlas 7 launch on May 24, 1962. The wristwatch visible on his left wrist is widely noted in space-history coverage as"
+        },
+        {
+          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/04-Breitling-Artemis.jpg",
+          "alt": "A two-page German Breitling catalogue spread dated around 1964 highlighting the Navitimer and the Cosmonaute Navitimer alongside a photo of NASA astronaut Scott Carpenter (Image: B"
+        },
+        {
+          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/10-Breitling-Artemis.jpg",
+          "alt": "The space-flown Breitling Navitimer Cosmonaute chronograph worn by NASA Mercury astronaut Scott Carpenter on May 24, 1962. The watch is heavily corroded after seawater immersion du"
+        },
+        {
+          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/18-Breitling-Artemis.jpg",
+          "alt": "Navitimer B02 Chronograph 41 Cosmonaute Artemis II"
+        },
+        {
+          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/15-Breitling-Artemis.jpg",
+          "alt": "Navitimer B02 Chronograph 41 Cosmonaute Artemis II"
+        },
+        {
+          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/35-Breitling-Artemis.jpg",
+          "alt": "Reid Wiseman signs his name on the Artemis II mission insignia inside the Astronaut Crew Quarters in the Neil A. Armstrong Operations and Checkout Building at NASA’s Kennedy Space "
+        },
+        {
+          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/51-Breitling-Artemis.jpg",
+          "alt": "Reid Wiseman smiles aboard the Orion spacecraft with a crescent Earth visible through the window behind him on the eighth day of the Artemis II mission (Image: NASA)"
+        },
+        {
+          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/06-Breitling-Artemis.jpg",
+          "alt": "NASA’s SLS (Space Launch System) rocket launched the Orion spacecraft carrying NASA astronauts Reid Wisemen, Victor Glover, Chrisitna Koch along with CSA (Canadian Space Agency) as"
+        },
+        {
+          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/11-Breitling-Artemis.jpg",
+          "alt": "NASA’s Artemis II crew, NASA astronauts Reid Wiseman, commander; Victor Glover, pilot; Christina Koch, mission specialist; and CSA (Canadian Space Agency) astronaut Jeremy Hansen, "
+        },
+        {
+          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/22-Breitling-Artemis.jpg",
+          "alt": "Navitimer B02 Chronograph 41 Cosmonaute Artemis II"
+        },
+        {
+          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/17-Breitling-Artemis.jpg",
+          "alt": "Navitimer B02 Chronograph 41 Cosmonaute Artemis II"
+        },
+        {
+          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/19-Breitling-Artemis.jpg",
+          "alt": "Navitimer B02 Chronograph 41 Cosmonaute Artemis II"
+        },
+        {
+          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/20-Breitling-Artemis.jpg",
+          "alt": "Navitimer B02 Chronograph 41 Cosmonaute Artemis II"
+        },
+        {
+          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/21-Breitling-Artemis.jpg",
+          "alt": "Navitimer B02 Chronograph 41 Cosmonaute"
+        }
+      ],
+      "excerpt": "An executive in charge of a country or region for a leading Swiss watch brand works with a fairly steady and predictable rhythm. On…",
+      "details": [
+        {
+          "label": "Case thickness",
+          "value": "13 mm"
+        },
+        {
+          "label": "Water resistance",
+          "value": "30 m"
+        },
+        {
+          "label": "Power reserve",
+          "value": "70 hours"
+        }
+      ],
+      "checkedAt": "2026-12-17T14:39:55.616Z"
+    }
+  },
+  {
+    "id": "55cc233a5c5616cf39",
+    "title": "Introducing – March LA.B Shrinks Its Dress Watch with the Dandy Mansart Small Second",
+    "source": "Monochrome Watches",
+    "date": "2026-12-17T11:00:15.000Z",
+    "url": "https://monochrome-watches.com/march-la-b-dandy-mansart-small-second-30mm-hand-wound-golden-hour-rosebud-grall-shelter-introducing-price/",
+    "image": "https://monochrome-watches.com/app/uploads/2026/12/March-LA.B-Mansart-Dandy-Small-Second-30mm-Hand-Wound-D100-1-600x237.jpg",
+    "summary": "March LA.B is a French brand founded in 2008 by three friends who are passionate about surfing and 1970s retro design. Rooted in Los…",
+    "mosaicId": "monochrome:https://monochrome-watches.com/march-la-b-dandy-mansart-small-second-30mm-hand-wound-golden-hour-rosebud-grall-shelter-introducing-price/",
+    "readable": true,
+    "alternateImage": "https://monochrome-watches.com/app/uploads/2026/12/March-LA.B-Mansart-Dandy-Small-Second-30mm-Hand-Wound-D100-1.jpg",
+    "reader": {
+      "byline": "Rebecca Doulton",
+      "lead": "https://monochrome-watches.com/app/uploads/2026/12/March-LA.B-Mansart-Dandy-Small-Second-30mm-Hand-Wound-D100-1.jpg",
+      "images": [
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2026/12/March-LA.B-Mansart-Dandy-Small-Second-30mm-Hand-Wound-D100-8.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2026/12/March-LA.B-Mansart-Dandy-Small-Second-30mm-Hand-Wound-D100-2.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2026/12/March-LA.B-Mansart-Dandy-Small-Second-30mm-Hand-Wound-D100-10.jpg",
+          "alt": "The stripped green dial of the March LA.B Mansart Dandy Small Second Rosebud, with rose gold-toned hands and markers"
+        },
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2026/12/March-LA.B-Mansart-Dandy-Small-Second-30mm-Hand-Wound-D100-7.jpg",
+          "alt": "Details of the green dial of the March LA.B Mansart Dandy Small Second 30mm Rosebud edition"
+        },
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2026/12/March-LA.B-Mansart-Dandy-Small-Second-30mm-Hand-Wound-D100-5.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2026/12/March-LA.B-Mansart-Dandy-Small-Second-30mm-Hand-Wound-D100-6.jpg",
+          "alt": "The classic, discreet March LA.B Mansart Dandy Small Second 30mm Shelter with steel case, silver-toned dial, and black lizzard strap"
+        },
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2026/12/March-LA.B-Mansart-Dandy-Small-Second-30mm-Hand-Wound-D100-3.jpg",
+          "alt": "The March LA.B Mansart Dandy Small Second 30mm Rosebud, pairing green and rose gold-plating"
+        },
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2026/12/March-LA.B-Mansart-Dandy-Small-Second-30mm-Hand-Wound-D100-4.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2026/12/March-LA.B-Mansart-Dandy-Small-Second-30mm-Hand-Wound-D100-9.jpg",
+          "alt": ""
+        }
+      ],
+      "excerpt": "March LA.B is a French brand founded in 2008 by three friends who are passionate about surfing and 1970s retro design. Rooted in Los…",
+      "details": [
+        {
+          "label": "Case diameter",
+          "value": "39 mm"
+        },
+        {
+          "label": "Case thickness",
+          "value": "65 mm"
+        },
+        {
+          "label": "Power reserve",
+          "value": "50 hours"
+        }
+      ],
+      "checkedAt": "2026-12-17T14:39:54.932Z"
+    }
+  },
+  {
+    "id": "82142aae781306e77a",
+    "title": "Hands-On With Korean Mythology: Exploring The Venezianico Redentore Baekma",
+    "source": "Fratello",
+    "date": "2026-12-17T10:00:44.000Z",
+    "url": "https://www.fratellowatches.com/exploring-the-venezianico-redentore-baekma/",
+    "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Venezianico-Redentore-Baekma-%EB%B0%B1%EB%A7%88-2.jpg",
+    "summary": "A long, long time ago, there was a kingdom named Silla, one of the three ancient kingdoms that shaped Korea’s history and cultural identity.…",
+    "mosaicId": "fratello:https://www.fratellowatches.com/exploring-the-venezianico-redentore-baekma/",
+    "readable": true,
+    "alternateImage": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Venezianico-Redentore-Baekma-%EB%B0%B1%EB%A7%88-3.jpg",
+    "reader": {
+      "byline": "Lex Stolk",
+      "lead": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Venezianico-Redentore-Baekma-%EB%B0%B1%EB%A7%88-2.jpg",
+      "images": [
+        {
+          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Venezianico-Redentore-Baekma-%EB%B0%B1%EB%A7%88-3.jpg",
+          "alt": "Venezianico Redentore Baekma on its side, crown up, portrait"
+        },
+        {
+          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Venezianico-Redentore-Baekma-%EB%B0%B1%EB%A7%88-5.jpg",
+          "alt": "Dial of the Venezianico Redentore Baekma showing two white horses"
+        },
+        {
+          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Venezianico-Redentore-Baekma-%EB%B0%B1%EB%A7%88-9.jpg",
+          "alt": "Dial close-up of the Venezianico Redentore Baekma"
+        },
+        {
+          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Venezianico-Redentore-Baekma-%EB%B0%B1%EB%A7%88-7.jpg",
+          "alt": "Close-up of the two white horses on the dial of the Venezianico Redentore Baekma"
+        },
+        {
+          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Venezianico-Redentore-Baekma-%EB%B0%B1%EB%A7%88-15.jpg",
+          "alt": "Venezianico Redentore Baekma wrist shot"
+        },
+        {
+          "src": "https://i0.wp.com/www.fratellowatches.com/cdn-cgi/image/anim%3Dfalse/wp-content/uploads/2026/12/Venezianico-Redentore-Baekma-%EB%B0%B1%EB%A7%88-10.jpg?w=496&h=331&ssl=1",
+          "alt": "Venezianico Redentore Baekma case profile, crown side"
+        },
+        {
+          "src": "https://i0.wp.com/www.fratellowatches.com/cdn-cgi/image/anim%3Dfalse/wp-content/uploads/2026/12/Venezianico-Redentore-Baekma-%EB%B0%B1%EB%A7%88-11.jpg?w=496&h=331&ssl=1",
+          "alt": "Venezianico Redentore Baekma case back"
+        },
+        {
+          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Venezianico-Redentore-Baekma-%EB%B0%B1%EB%A7%88-13.jpg",
+          "alt": "Venezianico Redentore Baekma pocket shot"
+        }
+      ],
+      "excerpt": "A dressed-up 38mm watch inspired by a legend and traditional arts",
+      "details": [
+        {
+          "label": "Power reserve",
+          "value": "42 hours"
+        }
+      ],
+      "checkedAt": "2026-12-17T14:39:55.713Z"
+    }
+  },
+  {
+    "id": "48c66613baaa89e3f3",
+    "title": "The Watch And The Wearer: Dale Hildebrand’s Rolex 3525",
+    "source": "Fratello",
+    "date": "2026-12-17T10:00:18.000Z",
+    "url": "https://www.fratellowatches.com/the-watch-and-the-wearer-dale-hildebrands-rolex-3525/",
+    "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/11/Screenshot-2026-11-22-at-3.02.10-pm.jpg",
+    "summary": "Most wartime Rolex stories begin with a soldier and end with a battle. This one begins with a voice on the radio and a…",
+    "mosaicId": "fratello:https://www.fratellowatches.com/the-watch-and-the-wearer-dale-hildebrands-rolex-3525/",
+    "readable": true,
+    "alternateImage": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/11/Rolex-Reference-3525-Monoblocco-Source-Sothebys1.jpg",
+    "reader": {
+      "byline": "Henry Black",
+      "lead": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/11/Screenshot-2026-11-22-at-3.02.10-pm.jpg",
+      "images": [
+        {
+          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/11/Rolex-Reference-3525-Monoblocco-Source-Sothebys1.jpg",
+          "alt": "Rolex Oyster Chronograph ref. 3525 \"Monoblocco\""
+        },
+        {
+          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/11/Rolex-Reference-3525-Monoblocco-Source-Sothebys3.jpg",
+          "alt": "Rolex Oyster Chronograph ref. 3525 \"Monoblocco\" profile, crown side"
+        },
+        {
+          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/11/Rolex-Reference-3525-Monoblocco-Source-Sothebys6.jpg",
+          "alt": "Rolex Oyster Chronograph ref. 3525 \"Monoblocco\" with newspaper clippings and The Horological Journal"
+        },
+        {
+          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/11/Screenshot-2026-11-22-at-3.02.17-pm.jpg",
+          "alt": "Dale Hildebrand pictured during World War II. Source: Sotheby's"
+        },
+        {
+          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/11/Rolex-Reference-3525-Monoblocco-Source-Sothebys2.jpg",
+          "alt": "Rolex Oyster Chronograph ref. 3525 \"Monoblocco\" head on"
+        }
+      ],
+      "excerpt": "The Rolex a radio operator bought for her pilot",
+      "details": [],
+      "checkedAt": "2026-12-17T14:39:55.782Z"
+    }
+  },
+  {
+    "id": "3ee11b79942b287182",
+    "title": "First Look – The Rudis Sylva RS27, a More Compact Take on the Harmonious Oscillator",
+    "source": "Monochrome Watches",
+    "date": "2026-12-17T09:01:06.000Z",
+    "url": "https://monochrome-watches.com/rudis-sylva-rs27-39mm-redesigned-case-harmonious-oscillator-twin-toothed-balance-wheels-independent-watchmaking-review-price/",
+    "image": "https://monochrome-watches.com/app/uploads/2026/12/rudis-sylva-rs27-39mm-redesigned-case-Harmonious-Oscillator-twin-toothed-balance-wheels-independent-watchmaking-review-16-600x237.jpg",
+    "summary": "Indie watchmaking brand Rudis Sylva deeply reworks its signature Harmonious Oscillator concept, regulated by twin-toothed balance wheels After multiple 44mm editions, the Rudis Sylva…",
+    "mosaicId": "monochrome:https://monochrome-watches.com/rudis-sylva-rs27-39mm-redesigned-case-harmonious-oscillator-twin-toothed-balance-wheels-independent-watchmaking-review-price/",
+    "readable": true,
+    "alternateImage": "https://monochrome-watches.com/app/uploads/2026/12/rudis-sylva-rs27-39mm-redesigned-case-Harmonious-Oscillator-twin-toothed-balance-wheels-independent-watchmaking-review-16.jpg",
+    "reader": {
+      "byline": "Xavier Markl",
+      "lead": "https://monochrome-watches.com/app/uploads/2026/12/rudis-sylva-rs27-39mm-redesigned-case-Harmonious-Oscillator-twin-toothed-balance-wheels-independent-watchmaking-review-16.jpg",
+      "images": [
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2026/12/rudis-sylva-rs27-39mm-redesigned-case-Harmonious-Oscillator-twin-toothed-balance-wheels-independent-watchmaking-review-14.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2022/03/Rudis-Sylva-RS16-Harmonious-Oscillator-hands-on-review-6.jpg",
+          "alt": "Rudis Sylva RS16 Harmonious Oscillator"
+        },
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2023/06/Rudis-Sylva-Harmonious-Oscillator-RS-23-hands-on-review-1.jpg",
+          "alt": "Rudis Sylva Harmonious Oscillator RS 23 - hands-on review - 1"
+        },
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2026/12/rudis-sylva-rs27-39mm-redesigned-case-Harmonious-Oscillator-twin-toothed-balance-wheels-independent-watchmaking-review-13.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2026/12/Rudis-Sylva-RS27-Harmonious-Oscillator.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2026/12/rudis-sylva-rs27-39mm-redesigned-case-Harmonious-Oscillator-twin-toothed-balance-wheels-independent-watchmaking-review-6.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2026/12/rudis-sylva-rs27-39mm-redesigned-case-Harmonious-Oscillator-twin-toothed-balance-wheels-independent-watchmaking-review-7.jpg",
+          "alt": "The Harmonious Oscillator of the Rudis Sylva RS27 features two toothed balance wheels interwoven, with opposite twin hairspring"
+        },
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2026/12/rudis-sylva-rs27-39mm-redesigned-case-Harmonious-Oscillator-twin-toothed-balance-wheels-independent-watchmaking-review-5.jpg",
+          "alt": "The Harmonious Oscillator of the Rudis Sylva RS27 features two toothed balance wheels"
+        },
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2026/12/rudis-sylva-rs27-39mm-redesigned-case-Harmonious-Oscillator-twin-toothed-balance-wheels-independent-watchmaking-review-8.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2026/12/rudis-sylva-rs27-39mm-redesigned-case-Harmonious-Oscillator-twin-toothed-balance-wheels-independent-watchmaking-review-15.jpg",
+          "alt": "The new Rudis Sylva RS27 in a 39.4mm polished titanium case, a silver-toned inner flange and a gold-coloured hand-finished movement, on a blue leather strap"
+        },
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2026/12/rudis-sylva-rs27-39mm-redesigned-case-Harmonious-Oscillator-twin-toothed-balance-wheels-independent-watchmaking-review-2.jpg",
+          "alt": "The new Rudis Sylva RS27 and its more compact 39.4mm case on the wrist, with a blue leather strap"
+        },
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2026/12/rudis-sylva-rs27-39mm-redesigned-case-Harmonious-Oscillator-twin-toothed-balance-wheels-independent-watchmaking-review-9.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2026/12/rudis-sylva-rs27-39mm-redesigned-case-Harmonious-Oscillator-twin-toothed-balance-wheels-independent-watchmaking-review-11.jpg",
+          "alt": "The movement of the Rudis Sylva RS27 is developed with Dubois-Depraz, entirely hand-finished and features two large barrels"
+        },
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2026/12/rudis-sylva-rs27-39mm-redesigned-case-Harmonious-Oscillator-twin-toothed-balance-wheels-independent-watchmaking-review-10.jpg",
+          "alt": "The hand-finished movement of the Rudis Sylva RS27 with gold-coloured bridges and hand-made decoration"
+        },
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2026/12/rudis-sylva-rs27-39mm-redesigned-case-Harmonious-Oscillator-twin-toothed-balance-wheels-independent-watchmaking-review-4.jpg",
+          "alt": "The movement side of the Rudis Sylva RS27 in titanium"
+        },
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2026/12/rudis-sylva-rs27-39mm-redesigned-case-Harmonious-Oscillator-twin-toothed-balance-wheels-independent-watchmaking-review-12.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2026/12/rudis-sylva-rs27-39mm-redesigned-case-Harmonious-Oscillator-twin-toothed-balance-wheels-independent-watchmaking-review-3.jpg",
+          "alt": ""
+        }
+      ],
+      "excerpt": "Twenty years after embarking on an original horological adventure in the Jura, independent watchmaking brand Rudis Sylva presents a re-engineered version of its signature…",
+      "details": [
+        {
+          "label": "Case diameter",
+          "value": "39.4 mm"
+        },
+        {
+          "label": "Power reserve",
+          "value": "66 hours"
+        }
+      ],
+      "checkedAt": "2026-12-17T14:39:56.158Z"
+    }
+  },
+  {
+    "id": "df0944ad338396176b",
+    "title": "MB&F M.A.D.3 Watch Hands-On: Bringing The Vincent Calabrese Baladin Back To Life In M.A.D. Edition Form",
+    "source": "aBlogtoWatch",
+    "date": "2026-12-17T08:01:28.000Z",
+    "url": "https://www.ablogtowatch.com/mbf-m-a-d-3-watch-hands-on-bringing-the-vincent-calabrese-baladin-back-to-life-in-m-a-d-edition-form/",
+    "image": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/MB-F-MAD-3-Editions-Vincent-Calabrese-watch-1-768x346.jpg",
+    "summary": "The most recent “MAD Editions” watch from high-end Swiss watchmaker MB&F is entirely unlike anything else in the M.A.D.Editions (how the brand spells it)…",
+    "mosaicId": "ablogtowatch:https://www.ablogtowatch.com/mbf-m-a-d-3-watch-hands-on-bringing-the-vincent-calabrese-baladin-back-to-life-in-m-a-d-edition-form/",
+    "readable": true,
+    "alternateImage": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/MB-F-MAD-3-Editions-Vincent-Calabrese-watch-1.jpg",
+    "reader": {
+      "byline": "Ariel Adams",
+      "lead": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/MB-F-MAD-3-Editions-Vincent-Calabrese-watch-1.jpg",
+      "images": [
+        {
+          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/MB-F-MAD-3-Editions-Vincent-Calabrese-watch-16-1536x2048.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/MB-F-MAD-3-Editions-Vincent-Calabrese-watch-14-1536x1536.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/MB-F-MAD-3-Editions-Vincent-Calabrese-watch-13-1536x1152.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/MB-F-MAD-3-Editions-Vincent-Calabrese-watch-7-1229x1536.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/MB-F-MAD-3-Editions-Vincent-Calabrese-watch-10-1536x2048.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/MB-F-MAD-3-Editions-Vincent-Calabrese-watch-5-1536x1536.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/MB-F-MAD-3-Editions-Vincent-Calabrese-watch-8-1536x2048.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/MB-F-MAD-3-Editions-Vincent-Calabrese-watch-15-1536x2048.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/MB-F-MAD-3-Editions-Vincent-Calabrese-watch-12-1536x1025.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/MB-F-MAD-3-Editions-Vincent-Calabrese-watch-11-scaled.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/MB-F-MAD-3-Editions-Vincent-Calabrese-watch-9-1536x1025.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/MB-F-MAD-3-Editions-Vincent-Calabrese-watch-6-1536x2048.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/MB-F-MAD-3-Editions-Vincent-Calabrese-watch-4-1229x1536.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/MB-F-MAD-3-Editions-Vincent-Calabrese-watch-3-1536x1025.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/MB-F-MAD-3-Editions-Vincent-Calabrese-watch-2-1536x2048.jpg",
+          "alt": ""
+        }
+      ],
+      "excerpt": "The most recent “MAD Editions” watch from high-end Swiss watchmaker MB&F is entirely unlike anything else in the M.A.D.Editions (how the brand spells it)…",
+      "details": [
+        {
+          "label": "Case thickness",
+          "value": "12.7 mm"
+        },
+        {
+          "label": "Power reserve",
+          "value": "55 hours"
+        }
+      ],
+      "checkedAt": "2026-12-17T14:39:57.858Z"
+    }
+  },
+  {
+    "id": "f4e85b760ef246c26f",
+    "title": "The New G-Shock 2500 Series Steps Into The Future By Going Back To The Start",
+    "source": "Fratello",
+    "date": "2026-12-17T08:00:09.000Z",
+    "url": "https://www.fratellowatches.com/new-g-shock-2500-series/",
+    "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Casio-GMC-2500-GAC-2500-01.jpg",
+    "summary": "When G-Shock introduces a new series, it is reason enough to sit up and listen. But when the brand announces a collection inspired by…",
+    "mosaicId": "fratello:https://www.fratellowatches.com/new-g-shock-2500-series/",
+    "readable": true,
+    "alternateImage": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Casio-GMC-2500-GAC-2500-21.jpg",
+    "reader": {
+      "byline": "Jorg Weppelink",
+      "lead": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Casio-GMC-2500-GAC-2500-01.jpg",
+      "images": [
+        {
+          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Casio-GMC-2500-GAC-2500-21.jpg",
+          "alt": "G-Shock GMC-2500D-1A2 dial up close"
+        },
+        {
+          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Casio-GMC-2500-GAC-2500-09.jpg",
+          "alt": "G-Shock GMC-2500-1A case profile"
+        },
+        {
+          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Casio-GMC-2500-GAC-2500-05.jpg",
+          "alt": "G-Shock GMC-2500D-1A and GMC-2500D-1A2 side by side, flat-lay"
+        },
+        {
+          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Casio-GMC-2500-GAC-2500-26.jpg",
+          "alt": "G-Shock GMC-2500G-9A dial up close"
+        },
+        {
+          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Casio-GMC-2500-GAC-2500-11.jpg",
+          "alt": "G-Shock GAC-2500-9A standing on strap, overhead shot"
+        },
+        {
+          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Casio-GMC-2500-GAC-2500-32.jpg",
+          "alt": "G-Shock GAC-2500-3A standing up on strap, diagonal view"
+        },
+        {
+          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Casio-GMC-2500-GAC-2500-02.jpg",
+          "alt": "four G-Shock GAC-2500 models lined up"
+        },
+        {
+          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Casio-GMC-2500-GAC-2500-03.jpg",
+          "alt": "three G-Shock GMC-2500 models lined up"
+        },
+        {
+          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Casio-GMC-2500-GAC-2500-04.jpg",
+          "alt": "G-Shock GMC-2500D-1A and GMC-2500D-1A2 side by side, flat-lay, landscape"
+        },
+        {
+          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Casio-GMC-2500-GAC-2500-39.jpg",
+          "alt": "G-Shock GMC-2500-1A pocket shot"
+        },
+        {
+          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Casio-GMC-2500-GAC-2500-37.jpg",
+          "alt": "G-Shock GAC-2500-9A wrist shot"
+        },
+        {
+          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Casio-GMC-2500-GAC-2500-36.jpg",
+          "alt": "G-Shock GMC-2500D-1A on wrist, over-shoulder shot"
+        },
+        {
+          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Casio-GMC-2500-GAC-2500-40.jpg",
+          "alt": "G-Shock GAC-2500-3A on wrist"
+        },
+        {
+          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Casio-GMC-2500-GAC-2500-42.jpg",
+          "alt": "G-Shock GAC-2500-1A wrist shot"
+        },
+        {
+          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Casio-GMC-2500-GAC-2500-41.jpg",
+          "alt": "G-Shock GMC-2500-1A8 on wrist, arms crossed"
+        }
+      ],
+      "excerpt": "When G-Shock introduces a new series, it is reason enough to sit up and listen. But when the brand announces a collection inspired by…",
+      "details": [
+        {
+          "label": "Case diameter",
+          "value": "13.1 mm"
+        },
+        {
+          "label": "Case thickness",
+          "value": "12.9 mm"
+        }
+      ],
+      "checkedAt": "2026-12-17T14:39:56.332Z"
+    }
+  },
+  {
     "id": "62a9c17b93aecd1410",
     "title": "Ben’s Best Watches Of 2026: Featuring Fears, Orient Star, Patek Philippe, And More",
     "source": "Fratello",
@@ -154,7 +1072,7 @@
           "value": "10 mm"
         }
       ],
-      "checkedAt": "2026-12-17T07:46:39.418Z"
+      "checkedAt": "2026-12-17T14:39:57.234Z"
     }
   },
   {
@@ -195,7 +1113,7 @@
       ],
       "excerpt": "Is the industry finally ready to move beyond the mid-century sports watch?",
       "details": [],
-      "checkedAt": "2026-12-17T07:46:39.346Z"
+      "checkedAt": "2026-12-17T14:39:57.149Z"
     }
   },
   {
@@ -277,7 +1195,7 @@
           "value": "11.7 mm"
         }
       ],
-      "checkedAt": "2026-12-17T07:46:40.594Z"
+      "checkedAt": "2026-12-17T14:40:00.561Z"
     }
   },
   {
@@ -351,7 +1269,7 @@
           "value": "50 hours"
         }
       ],
-      "checkedAt": "2026-12-17T07:46:40.417Z"
+      "checkedAt": "2026-12-17T14:39:59.965Z"
     }
   },
   {
@@ -421,7 +1339,7 @@
           "value": "90 hours"
         }
       ],
-      "checkedAt": "2026-12-17T07:46:39.889Z"
+      "checkedAt": "2026-12-17T14:39:58.670Z"
     }
   },
   {
@@ -466,7 +1384,7 @@
       ],
       "excerpt": "Sports watches in many ways are the bread and butter of watch enthusiasm. The category covers a huge range of watches. Divers, chronographs of…",
       "details": [],
-      "checkedAt": "2026-12-17T07:46:41.108Z"
+      "checkedAt": "2026-12-17T14:39:58.569Z"
     }
   },
   {
@@ -485,7 +1403,7 @@
       "images": [],
       "excerpt": "",
       "details": [],
-      "checkedAt": "2026-12-17T07:46:41.178Z"
+      "checkedAt": "2026-12-17T14:39:59.256Z"
     }
   },
   {
@@ -543,7 +1461,7 @@
           "value": "40 hours · 41 hours"
         }
       ],
-      "checkedAt": "2026-12-17T07:46:41.760Z"
+      "checkedAt": "2026-12-17T14:40:01.023Z"
     }
   },
   {
@@ -580,7 +1498,7 @@
       ],
       "excerpt": "Several years after collaborating on a very cool limited edition with anOrdain, our friends Felix Scholz and Andy Green at OT: The Podcast have…",
       "details": [],
-      "checkedAt": "2026-12-17T07:46:41.150Z"
+      "checkedAt": "2026-12-17T14:40:01.102Z"
     }
   },
   {
@@ -646,7 +1564,7 @@
           "value": "72 hours · 45 hours"
         }
       ],
-      "checkedAt": "2026-12-17T07:46:40.883Z"
+      "checkedAt": "2026-12-17T14:40:00.873Z"
     }
   },
   {
@@ -665,7 +1583,7 @@
       "images": [],
       "excerpt": "",
       "details": [],
-      "checkedAt": "2026-12-17T07:46:42.192Z"
+      "checkedAt": "2026-12-17T14:40:01.731Z"
     }
   },
   {
@@ -723,7 +1641,7 @@
           "value": "48 hours"
         }
       ],
-      "checkedAt": "2026-12-17T07:46:42.354Z"
+      "checkedAt": "2026-12-17T14:40:01.203Z"
     }
   },
   {
@@ -785,7 +1703,7 @@
           "value": "60 hours"
         }
       ],
-      "checkedAt": "2026-12-17T07:46:43.503Z"
+      "checkedAt": "2026-12-17T14:40:02.595Z"
     }
   },
   {
@@ -804,7 +1722,7 @@
       "images": [],
       "excerpt": "",
       "details": [],
-      "checkedAt": "2026-12-17T07:46:42.117Z"
+      "checkedAt": "2026-12-17T14:40:02.924Z"
     }
   },
   {
@@ -854,7 +1772,7 @@
           "value": "72 hours"
         }
       ],
-      "checkedAt": "2026-12-17T07:46:42.089Z"
+      "checkedAt": "2026-12-17T14:40:01.912Z"
     }
   },
   {
@@ -912,7 +1830,7 @@
           "value": "168 hours"
         }
       ],
-      "checkedAt": "2026-12-17T07:46:43.668Z"
+      "checkedAt": "2026-12-17T14:40:01.928Z"
     }
   },
   {
@@ -994,899 +1912,7 @@
           "value": "57 hours"
         }
       ],
-      "checkedAt": "2026-12-17T07:46:44.310Z"
-    }
-  },
-  {
-    "id": "304c4f3bbd4f375947",
-    "title": "The Circula Kontur Falcon’s Eye Dresses Up The Integrated-Bracelet Sports Watch",
-    "source": "Fratello",
-    "date": "2026-12-16T10:00:03.000Z",
-    "url": "https://www.fratellowatches.com/hands-on-circula-kontur-falcons-eye/",
-    "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Circula-Kontur-KR-TT-TA.jpg",
-    "summary": "Modern watch design increasingly plays with the boundaries between traditional categories. One of the biggest shifts has been the modernization of the classic dress…",
-    "mosaicId": "fratello:https://www.fratellowatches.com/hands-on-circula-kontur-falcons-eye/",
-    "readable": true,
-    "alternateImage": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Circula-Kontur-KR-TT-TA-2.jpg",
-    "reader": {
-      "byline": "Jorg Weppelink",
-      "lead": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Circula-Kontur-KR-TT-TA.jpg",
-      "images": [
-        {
-          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Circula-Kontur-KR-TT-TA-2.jpg",
-          "alt": "Circula Kontur Falcon's Eye flat-lay between two glass containers, portrait"
-        },
-        {
-          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Circula-Kontur-KR-TT-TA-3.jpg",
-          "alt": "Circula Kontur Falcon's Eye on its side, crown up, on top of glass container"
-        },
-        {
-          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Circula-Kontur-KR-TT-TA-5.jpg",
-          "alt": "Circula Kontur Falcon's Eye bracelet, clasp closed"
-        },
-        {
-          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Circula-Kontur-KR-TT-TA-10.jpg",
-          "alt": "Circula Kontur Falcon's Eye case profile, crown side"
-        },
-        {
-          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Circula-Kontur-KR-TT-TA-7.jpg",
-          "alt": "Circula Kontur Falcon's Eye up close, flat-lay, portrait"
-        },
-        {
-          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Circula-Kontur-KR-TT-TA-12.jpg",
-          "alt": "Circula Kontur Falcon's Eye case back and movement"
-        },
-        {
-          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Circula-Kontur-KR-TT-TA-14.jpg",
-          "alt": "Circula Kontur Falcon's Eye pocket shot, portrait"
-        },
-        {
-          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Circula-Kontur-KR-TT-TA-19.jpg",
-          "alt": "Circula Kontur Falcon's Eye wrist shot, portrait"
-        },
-        {
-          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Circula-Kontur-KR-TT-TA-15.jpg",
-          "alt": "Circula Kontur Falcon's Eye pocket shot, landscape"
-        },
-        {
-          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Circula-Kontur-KR-TT-TA-16.jpg",
-          "alt": "Circula Kontur Falcon's Eye on-wrist angled profile view"
-        }
-      ],
-      "excerpt": "A striking titanium case meets a bracelet that has other ideas...",
-      "details": [
-        {
-          "label": "Case diameter",
-          "value": "27 mm"
-        },
-        {
-          "label": "Case thickness",
-          "value": "8.4 mm"
-        },
-        {
-          "label": "Water resistance",
-          "value": "100 m"
-        },
-        {
-          "label": "Power reserve",
-          "value": "46 hours"
-        }
-      ],
-      "checkedAt": "2026-12-17T07:46:44.276Z"
-    }
-  },
-  {
-    "id": "931cf6822a4ffb8446",
-    "title": "Introducing – The JDM Seiko Star Time “The Moment” HHM001J, The Commercial Edition of Shohei Ohtani’s Concept",
-    "source": "Monochrome Watches",
-    "date": "2026-12-16T09:00:07.000Z",
-    "url": "https://monochrome-watches.com/seiko-star-time-the-moment-hhm001-shohei-ohtani-japanese-domestic-market-jdm-limited-edition-disc-display-introducing-price/",
-    "image": "https://monochrome-watches.com/app/uploads/2026/12/Seiko-Star-Time-The-Moment-HHM001J-Commercial-Version-Shohei-Ohtani-Watch-Three-Discs-Display-8-600x237.jpg",
-    "summary": "The new Seiko Star Time “The Moment” HHM001J is the commercial version of an early-2026 concept watch developed for baseball legend Shohei Ohtani A…",
-    "mosaicId": "monochrome:https://monochrome-watches.com/seiko-star-time-the-moment-hhm001-shohei-ohtani-japanese-domestic-market-jdm-limited-edition-disc-display-introducing-price/",
-    "readable": true,
-    "alternateImage": "https://monochrome-watches.com/app/uploads/2026/12/Seiko-Star-Time-The-Moment-HHM001J-Commercial-Version-Shohei-Ohtani-Watch-Three-Discs-Display-8.jpg",
-    "reader": {
-      "byline": "Robin Nooy",
-      "lead": "https://monochrome-watches.com/app/uploads/2026/12/Seiko-Star-Time-The-Moment-HHM001J-Commercial-Version-Shohei-Ohtani-Watch-Three-Discs-Display-8.jpg",
-      "images": [
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/12/Seiko-Star-Time-The-Moment-HHM001J-Commercial-Version-Shohei-Ohtani-Watch-Three-Discs-Display-5.jpg",
-          "alt": "Once a concept for baseball player Shohei Ohtani, the Seiko Star Time The Moment HHM001J mixes steel, blue-coated bezel, discs for the display of the time and an integrated blue ru"
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2015/02/seiko_discus_burger_black.jpg",
-          "alt": "The much sought-after Seiko 'Discus Burger' SCBS007.",
-          "caption": "The sought-after Seiko ‘Discus Burger’ SCBS007."
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/12/One-Off-Seiko-Star-Time-for-baseball-player-Seiko-ambassador-Shohei-Ohtani.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/12/One-Off-Seiko-Star-Time-for-Shohei-Ohtani.jpg",
-          "alt": "",
-          "caption": "Shohei Ohtani’s concept watch"
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/12/Seiko-Star-Time-The-Moment-HHM001J-Commercial-Version-Shohei-Ohtani-Watch-Three-Discs-Display-9.jpg",
-          "alt": "A ¾ view of the Japan-only Seiko Star Time The Moment HHM001J signed by baseball player Shohei Ohtani"
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/12/Seiko-Star-Time-The-Moment-HHM001J-Commercial-Version-Shohei-Ohtani-Watch-Three-Discs-Display-1.jpg",
-          "alt": "Once a concept for baseball player Shohei Ohtani, the Seiko Star Time The Moment HHM001J is a complex watch with time displayed by 3 discs"
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/12/Seiko-Star-Time-The-Moment-HHM001J-Commercial-Version-Shohei-Ohtani-Watch-Three-Discs-Display-3.jpg",
-          "alt": "The Seiko Star Time The Moment HHM001J displays the time with three concentric discs, for the hours, minutes, and seconds"
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/12/Seiko-Star-Time-The-Moment-HHM001J-Commercial-Version-Shohei-Ohtani-Watch-Three-Discs-Display-4.jpg",
-          "alt": "The Seiko Star Time The Moment HHM001J is an autmatic watch displaying the time with three concentric discs coloured in blue"
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/12/Seiko-Star-Time-The-Moment-HHM001J-Commercial-Version-Shohei-Ohtani-Watch-Three-Discs-Display-7.jpg",
-          "alt": "The steel case of the Seiko Star Time The Moment HHM001J measures 13.2mm in thickness and has a curved, grooved profile"
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/12/Seiko-Star-Time-The-Moment-HHM001J-Commercial-Version-Shohei-Ohtani-Watch-Three-Discs-Display-6.jpg",
-          "alt": "The caseback of the Seiko Star Time The Moment HHM001J is signed by baseball player Shohei Ohtani over a blue translucent crystal"
-        }
-      ],
-      "excerpt": "From time to time, Seiko pulls off a surprise move that no one saw coming. Earlier this year, the Japanese powerhouse honoured the incredible…",
-      "details": [
-        {
-          "label": "Power reserve",
-          "value": "50 hours"
-        }
-      ],
-      "checkedAt": "2026-12-17T07:46:43.707Z"
-    }
-  },
-  {
-    "id": "622b288252c680004d",
-    "title": "Putting Together A Watch & Taking It Home At Hampden’s First Hand Watchmaking Workshop In Chicago",
-    "source": "aBlogtoWatch",
-    "date": "2026-12-16T08:01:43.000Z",
-    "url": "https://www.ablogtowatch.com/putting-together-a-watch-taking-it-home-at-hampdens-first-hand-watchmaking-workshop-in-chicago/",
-    "image": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Hampden-Chicago-First-Hand-Watchmaking-Workshop-6498-28-768x346.jpg",
-    "summary": "In November, I traveled to visit Hampden Watches in Chicago and assembled a timepiece that I built and took home on my wrist that…",
-    "mosaicId": "ablogtowatch:https://www.ablogtowatch.com/putting-together-a-watch-taking-it-home-at-hampdens-first-hand-watchmaking-workshop-in-chicago/",
-    "readable": true,
-    "alternateImage": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Hampden-Chicago-First-Hand-Watchmaking-Workshop-6498-28.jpg",
-    "reader": {
-      "byline": "Ariel Adams",
-      "lead": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Hampden-Chicago-First-Hand-Watchmaking-Workshop-6498-28.jpg",
-      "images": [
-        {
-          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Hampden-Chicago-First-Hand-Watchmaking-Workshop-6498-36-1536x1229.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Hampden-Chicago-First-Hand-Watchmaking-Workshop-6498-15-1536x2048.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Hampden-Chicago-First-Hand-Watchmaking-Workshop-6498-16-1536x2048.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Hampden-Chicago-First-Hand-Watchmaking-Workshop-6498-14-1536x2048.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Hampden-Chicago-First-Hand-Watchmaking-Workshop-6498-17-1536x2048.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Hampden-Chicago-First-Hand-Watchmaking-Workshop-6498-31-1536x1152.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Hampden-Chicago-First-Hand-Watchmaking-Workshop-6498-13-1229x1536.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Hampden-Chicago-First-Hand-Watchmaking-Workshop-6498-24-1536x2048.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Hampden-Chicago-First-Hand-Watchmaking-Workshop-6498-6-1536x1152.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Hampden-Chicago-First-Hand-Watchmaking-Workshop-6498-3-1229x1536.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Hampden-Chicago-First-Hand-Watchmaking-Workshop-6498-21-1536x1536.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Hampden-Chicago-First-Hand-Watchmaking-Workshop-6498-30-1536x2048.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Hampden-Chicago-First-Hand-Watchmaking-Workshop-6498-35-1536x2048.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Hampden-Chicago-First-Hand-Watchmaking-Workshop-6498-34-1536x1025.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Hampden-Chicago-First-Hand-Watchmaking-Workshop-6498-33-1536x2048.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Hampden-Chicago-First-Hand-Watchmaking-Workshop-6498-32-1229x1536.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Hampden-Chicago-First-Hand-Watchmaking-Workshop-6498-29-1536x1229.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Hampden-Chicago-First-Hand-Watchmaking-Workshop-6498-27-1536x1152.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Hampden-Chicago-First-Hand-Watchmaking-Workshop-6498-26-1536x1536.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Hampden-Chicago-First-Hand-Watchmaking-Workshop-6498-25-1536x1536.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Hampden-Chicago-First-Hand-Watchmaking-Workshop-6498-23-1536x1152.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Hampden-Chicago-First-Hand-Watchmaking-Workshop-6498-22-1536x1025.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Hampden-Chicago-First-Hand-Watchmaking-Workshop-6498-20-1536x2048.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Hampden-Chicago-First-Hand-Watchmaking-Workshop-6498-19-1229x1536.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Hampden-Chicago-First-Hand-Watchmaking-Workshop-6498-18-1536x2048.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Hampden-Chicago-First-Hand-Watchmaking-Workshop-6498-12-1536x2048.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Hampden-Chicago-First-Hand-Watchmaking-Workshop-6498-11-1229x1536.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Hampden-Chicago-First-Hand-Watchmaking-Workshop-6498-10-1536x2048.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Hampden-Chicago-First-Hand-Watchmaking-Workshop-6498-9-1229x1536.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Hampden-Chicago-First-Hand-Watchmaking-Workshop-6498-8-1229x1536.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Hampden-Chicago-First-Hand-Watchmaking-Workshop-6498-7-1536x2048.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Hampden-Chicago-First-Hand-Watchmaking-Workshop-6498-5-1536x1152.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Hampden-Chicago-First-Hand-Watchmaking-Workshop-6498-4-1229x1536.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Hampden-Chicago-First-Hand-Watchmaking-Workshop-6498-2-1536x2048.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Hampden-Chicago-First-Hand-Watchmaking-Workshop-6498-1-1536x2048.jpg",
-          "alt": ""
-        }
-      ],
-      "excerpt": "In November, I traveled to visit Hampden Watches in Chicago and assembled a timepiece that I built and took home on my wrist that…",
-      "details": [],
-      "checkedAt": "2026-12-17T07:46:45.316Z"
-    }
-  },
-  {
-    "id": "119f9ff892824e3499",
-    "title": "Introducing – The Moritz Grossmann Corner Stone now with a Jade Stone Dial",
-    "source": "Monochrome Watches",
-    "date": "2026-12-16T08:00:51.000Z",
-    "url": "https://monochrome-watches.com/moritz-grossmann-corner-stone-jade-dial-green-stainless-steel-introducing-price/",
-    "image": "https://monochrome-watches.com/app/uploads/2026/12/moritz-grossmann-corner-stone-jade-dial-green-stainless-steel-1-600x237.jpg",
-    "summary": "With barely a fortnight before the end of 2026, Moritz Grossmann releases another special edition to celebrate its founder’s 200th anniversary with the Corner…",
-    "mosaicId": "monochrome:https://monochrome-watches.com/moritz-grossmann-corner-stone-jade-dial-green-stainless-steel-introducing-price/",
-    "readable": true,
-    "alternateImage": "https://monochrome-watches.com/app/uploads/2026/12/moritz-grossmann-corner-stone-jade-dial-green-stainless-steel-1.jpg",
-    "reader": {
-      "byline": "Rebecca Doulton",
-      "lead": "https://monochrome-watches.com/app/uploads/2026/12/moritz-grossmann-corner-stone-jade-dial-green-stainless-steel-1.jpg",
-      "images": [
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/12/moritz-grossmann-corner-stone-jade-dial-green-stainless-steel-2.jpg",
-          "alt": "The Moritz Grossmann Corner Stone, the brand's rectangular dress watch, now fitted with a green jade stone dial"
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/12/moritz-grossmann-corner-stone-jade-dial-green-stainless-steel-9.jpg",
-          "alt": "The Moritz Grossmann Corner Stone Jade on the wrist, worn on a grey Kudu leather strap"
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/12/moritz-grossmann-corner-stone-jade-dial-green-stainless-steel-8.jpg",
-          "alt": "The subtle texture and striking green colour of the Burmese jadeite stone are paired with discreet hands and applied markers on the Moritz Grossmann Corner Stone Jade"
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/12/moritz-grossmann-corner-stone-jade-dial-green-stainless-steel-4.jpg",
-          "alt": "The green jade stone dial of the new Moritz Grossmann Corner Stone features applied indexes and polished steel hands finished by hand"
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/12/moritz-grossmann-corner-stone-jade-dial-green-stainless-steel-5.jpg",
-          "alt": "The subtle texture and striking green colour of the Burmese jadeite stone are paired with discreet hands and applied markers on the Moritz Grossmann Corner Stone Jade"
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/12/moritz-grossmann-corner-stone-jade-dial-green-stainless-steel-7.jpg",
-          "alt": "The Moritz Grossmann Corner Stone Jade pairs a Burmese jadeite dial with a steel rectangular case"
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/12/moritz-grossmann-corner-stone-jade-dial-green-stainless-steel-3.jpg",
-          "alt": "The Moritz Grossmann Corner Stone Jade edition is powered by the hand-wound, hand-finished and rectangular Calibre 102.3"
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/12/moritz-grossmann-corner-stone-jade-dial-green-stainless-steel-6.jpg",
-          "alt": "Hand-engraved cock and bridges on the hand-wound in-house movement of the new Moritz Grossmann Corner Stone"
-        }
-      ],
-      "excerpt": "With barely a fortnight before the end of 2026, Moritz Grossmann releases another special edition to celebrate its founder’s 200th anniversary with the Corner…",
-      "details": [
-        {
-          "label": "Power reserve",
-          "value": "60 hours"
-        }
-      ],
-      "checkedAt": "2026-12-17T07:46:45.578Z"
-    }
-  },
-  {
-    "id": "a11e9da99c5e0a47d2",
-    "title": "Meet The Nivada Super Antarctic And Chronomaster 100 Years With Stone Dials",
-    "source": "Fratello",
-    "date": "2026-12-16T08:00:51.000Z",
-    "url": "https://www.fratellowatches.com/meet-the-nivada-super-antarctic-and-chronomaster-100-years-with-stone-dials/",
-    "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/100-Years-Super-Antarctic-Chronomaster-3.jpg",
-    "summary": "What a year it has been for Nivada Grenchen. The brand is celebrating its centennial in 2026 and has delivered a series of epic…",
-    "mosaicId": "fratello:https://www.fratellowatches.com/meet-the-nivada-super-antarctic-and-chronomaster-100-years-with-stone-dials/",
-    "readable": true,
-    "alternateImage": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/100-Years-Super-Antarctic-Chronomaster-2.jpg",
-    "reader": {
-      "byline": "Balazs Ferenczi",
-      "lead": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/100-Years-Super-Antarctic-Chronomaster-3.jpg",
-      "images": [
-        {
-          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/100-Years-Super-Antarctic-Chronomaster-2.jpg",
-          "alt": "Nivada Super Antarctic Blue Aventurine 100 Years on its side, crown up, on top of snow"
-        },
-        {
-          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/100-Years-Super-Antarctic-Chronomaster-8.jpg",
-          "alt": "four Nivada Super Antarctic 100 Years models on top of ice"
-        },
-        {
-          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/100-Years-Super-Antarctic-Chronomaster-4.jpg",
-          "alt": "Nivada Super Tiger Eye 100 Years on its side, crown up, on top of ice"
-        },
-        {
-          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/100-Years-Super-Antarctic-Chronomaster-5.jpg",
-          "alt": "Nivada Chronomaster Meteorite 100 Years"
-        },
-        {
-          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/100-Years-Super-Antarctic-Chronomaster-7.jpg",
-          "alt": "three Nivada Chronomaster 100 Years models upright, lined up"
-        },
-        {
-          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/100-Years-Super-Antarctic-Chronomaster.jpg",
-          "alt": "Nivada Chronomaster Green Aventurine 100 Years on its side, crown up, on top of racing glove"
-        }
-      ],
-      "excerpt": "Four stone choices, two Swiss calibers, one grand finale",
-      "details": [
-        {
-          "label": "Case thickness",
-          "value": "95 mm · 14.9 mm"
-        },
-        {
-          "label": "Power reserve",
-          "value": "68 hours · 48 hours"
-        }
-      ],
-      "checkedAt": "2026-12-17T07:46:46.563Z"
-    }
-  },
-  {
-    "id": "69a6a442b034e7545b",
-    "title": "Think women don’t know watches? Meet the female leaders running the industry’s best brands",
-    "source": "Time+Tide",
-    "date": "2026-12-16T07:00:00.000Z",
-    "url": "https://timeandtidewatches.com/best-female-led-watch-brands/",
-    "image": "https://timeandtidewatches.com/wp-content/uploads/2026/12/female-led-watch-brands.webp",
-    "summary": "There is a rising tide of women entering powerful positions in the industry, and these are the ones breaking the glass ceiling today.",
-    "mosaicId": "timeandtide:https://timeandtidewatches.com/best-female-led-watch-brands/",
-    "readable": true,
-    "alternateImage": "https://timeandtidewatches.com/wp-content/uploads/2025/03/Caroline-Murat-1000x667.jpg.webp",
-    "reader": {
-      "byline": "Nina Scally",
-      "lead": "https://timeandtidewatches.com/wp-content/uploads/2026/12/female-led-watch-brands.webp",
-      "images": [
-        {
-          "src": "https://timeandtidewatches.com/wp-content/uploads/2025/03/Caroline-Murat-1000x667.jpg.webp",
-          "alt": "Caroline Murat"
-        },
-        {
-          "src": "https://timeandtidewatches.com/wp-content/uploads/2025/03/Dr-Rebecca-Struthers-of-Struthers-1000x667.jpg.webp",
-          "alt": "Dr Rebecca Struthers of Struthers"
-        },
-        {
-          "src": "https://timeandtidewatches.com/wp-content/uploads/2025/03/eva-leube-workshop-1000x667.jpg.webp",
-          "alt": "eva leube workshop"
-        },
-        {
-          "src": "https://timeandtidewatches.com/wp-content/uploads/2026/12/Caroline-Scheufele-chopard-gphg-1000x667.jpg.webp",
-          "alt": "Caroline Scheufele chopard gphg"
-        },
-        {
-          "src": "https://timeandtidewatches.com/wp-content/uploads/2025/03/susan-galvin-1000x667.jpg.webp",
-          "alt": "susan galvin"
-        },
-        {
-          "src": "https://timeandtidewatches.com/wp-content/uploads/2026/12/Marie-Laure-Cerede-chanel-1000x667.jpg.webp",
-          "alt": "Marie Laure Cérède chanel"
-        },
-        {
-          "src": "https://timeandtidewatches.com/wp-content/uploads/2026/12/Anissa-Bader-1000x667.jpg.webp",
-          "alt": "Anissa Bader"
-        },
-        {
-          "src": "https://timeandtidewatches.com/wp-content/uploads/2025/03/paulin-sisters-1000x667.jpg.webp",
-          "alt": "paulin sisters"
-        },
-        {
-          "src": "https://timeandtidewatches.com/wp-content/uploads/2025/03/Christine-Hutter-of-Moritz-Grossmann-1000x667.jpg.webp",
-          "alt": "Christine Hutter of Moritz Grossmann"
-        },
-        {
-          "src": "https://timeandtidewatches.com/wp-content/uploads/2025/03/Fiona-Kruger-1000x667.jpg.webp",
-          "alt": "Fiona Krüger"
-        },
-        {
-          "src": "https://timeandtidewatches.com/wp-content/uploads/2025/03/Christelle-Rosnoblet-1000x667.jpg.webp",
-          "alt": "Christelle Rosnoblet"
-        },
-        {
-          "src": "https://timeandtidewatches.com/wp-content/uploads/2024/07/maria-richard-habring-1000x667.jpg.webp",
-          "alt": "maria richard habring"
-        },
-        {
-          "src": "https://timeandtidewatches.com/wp-content/uploads/2026/02/moels-and-co-Betina-Menescal.webp",
-          "alt": "moels and co Betina Menescal",
-          "caption": "Images courtesy of Möels & Co"
-        },
-        {
-          "src": "https://timeandtidewatches.com/wp-content/uploads/2025/03/Ilaria-Resta-1000x667.jpg.webp",
-          "alt": "Ilaria Resta"
-        },
-        {
-          "src": "https://timeandtidewatches.com/wp-content/uploads/2026/12/Laura-Burdese-bulgari-1000x667.jpg.webp",
-          "alt": "Laura Burdese bulgari"
-        },
-        {
-          "src": "https://timeandtidewatches.com/wp-content/uploads/2026/12/Beatrice-Goasglas-tag-heuer-1000x667.jpg.webp",
-          "alt": "Béatrice Goasglas tag heuer"
-        }
-      ],
-      "excerpt": "16.12.26",
-      "details": [],
-      "checkedAt": "2026-12-17T07:46:46.483Z"
-    }
-  },
-  {
-    "id": "ba3de3ad1bf48a9862",
-    "title": "Hands-On: The Temple-Roof-Inspired Kiwame Tokyo Yane Kuro And Enji",
-    "source": "Fratello",
-    "date": "2026-12-16T06:00:09.000Z",
-    "url": "https://www.fratellowatches.com/hands-on-kiwame-tokyo-yane-kuro-and-enji/",
-    "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Kiwame-Kuro-KT401-YANE-KT402-01.jpg",
-    "summary": "The few times I’ve visited a temple in Japan, I never thought of the 1975 Parliament funk classic “Give Up the Funk (Tear the…",
-    "mosaicId": "fratello:https://www.fratellowatches.com/hands-on-kiwame-tokyo-yane-kuro-and-enji/",
-    "readable": true,
-    "alternateImage": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Kiwame-Kuro-KT401-YANE-KT402-13.jpg",
-    "reader": {
-      "byline": "Lex Stolk",
-      "lead": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Kiwame-Kuro-KT401-YANE-KT402-01.jpg",
-      "images": [
-        {
-          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Kiwame-Kuro-KT401-YANE-KT402-13.jpg",
-          "alt": "Kiwame Tokyo Yane Kuro on its side, crown up"
-        },
-        {
-          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Kiwame-Kuro-KT401-YANE-KT402-12.jpg",
-          "alt": "head-on view of the Kiwame Tokyo Yane Enji"
-        },
-        {
-          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Kiwame-Kuro-KT401-YANE-KT402-19.jpg",
-          "alt": "Dial of the Kiwame Tokyo Yane Enji"
-        },
-        {
-          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Kiwame-Kuro-KT401-YANE-KT402-22.jpg",
-          "alt": "Dial close-up of the Kiwame Tokyo Yane Kuro"
-        },
-        {
-          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Kiwame-Kuro-KT401-YANE-KT402-25.jpg",
-          "alt": "Pocket shot of the Kiwame Tokyo Yane Kuro And Enji"
-        },
-        {
-          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Kiwame-Kuro-KT401-YANE-KT402-27.jpg",
-          "alt": "Pocket shot of the Kiwame Tokyo Yane Enji"
-        },
-        {
-          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Kiwame-Kuro-KT401-YANE-KT402-24.jpg",
-          "alt": "Kiwame Tokyo Yane Kuro on the wrist"
-        },
-        {
-          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Kiwame-Kuro-KT401-YANE-KT402-29.jpg",
-          "alt": "Kiwame Tokyo Yane Kuro on the wrist, angled profile shot"
-        },
-        {
-          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Kiwame-Kuro-KT401-YANE-KT402-14.jpg",
-          "alt": "Case back of the Kiwame Tokyo Yane Kuro"
-        }
-      ],
-      "excerpt": "These funky lacquer-dial dress watches tear the roof off the sucker",
-      "details": [
-        {
-          "label": "Case diameter",
-          "value": "44 mm"
-        },
-        {
-          "label": "Case thickness",
-          "value": "9.7 mm"
-        },
-        {
-          "label": "Power reserve",
-          "value": "40 hours"
-        }
-      ],
-      "checkedAt": "2026-12-17T07:46:46.520Z"
-    }
-  },
-  {
-    "id": "865f961c7dd053a525",
-    "title": "The World in Your Pocket",
-    "source": "Revolution",
-    "date": "2026-12-16T05:00:52.000Z",
-    "url": "https://revolutionwatch.com/the-world-in-your-pocket/",
-    "image": "https://revolutionwatch.com/wp-content/uploads/2026/12/15-LV-Pocket-Watch.jpg",
-    "summary": "",
-    "mosaicId": "revolution:https://revolutionwatch.com/the-world-in-your-pocket/",
-    "readable": true,
-    "alternateImage": "https://revolutionwatch.com/wp-content/uploads/2026/12/17-LV-Pocket-Watch.jpg",
-    "reader": {
-      "byline": "Felix Scholz",
-      "lead": "https://revolutionwatch.com/wp-content/uploads/2026/12/15-LV-Pocket-Watch.jpg",
-      "images": [
-        {
-          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/17-LV-Pocket-Watch.jpg",
-          "alt": "Louis Vuitton Escale En Alaska"
-        },
-        {
-          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/16-LV-Pocket-Watch.jpg",
-          "alt": "Louis Vuitton Escale Au Mont Fuji"
-        },
-        {
-          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/04-LV-Pocket-Watch.jpg",
-          "alt": "The Escale en Alaska in all its glory"
-        },
-        {
-          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/13-LV-Pocket-Watch.jpg",
-          "alt": "With a canvas measuring just 50mm across, the completed watch is packed with drama"
-        }
-      ],
-      "excerpt": "It should come as no surprise that arguably the greatest, and certainly the most famous, purveyor of luggage and travel goods has themed its…",
-      "details": [
-        {
-          "label": "Water resistance",
-          "value": "30 m"
-        }
-      ],
-      "checkedAt": "2026-12-17T07:46:45.842Z"
-    }
-  },
-  {
-    "id": "5f7c5ed189fa916686",
-    "title": "SJX Podcast: New York, New Records",
-    "source": "SJX Watches",
-    "date": "2026-12-16T01:00:27.000Z",
-    "url": "https://watchesbysjx.com/2026/12/sjx-podcast-episode-58-hsny.html",
-    "image": "https://watchesbysjx.com/wp-content/uploads/2026/12/SJX-Podcast-EP58-3x2_HEADER-300x200.jpg",
-    "summary": "On episode 58 of the SJX Podcast, Brandon Moore and SJX discuss Seiko’s pursuit of precision, following SJX’s lecture at the Horological Society of…",
-    "mosaicId": "sjx:https://watchesbysjx.com/2026/12/sjx-podcast-episode-58-hsny.html",
-    "readable": true,
-    "reader": {
-      "byline": "Brandon Moore",
-      "lead": "",
-      "images": [],
-      "excerpt": "",
-      "details": [],
-      "checkedAt": "2026-12-16T11:44:59.990Z"
-    }
-  },
-  {
-    "id": "21d54306f8720539cd",
-    "title": "Inside The Manufacture: Exploring Modern Établissage With Jacob & Co.",
-    "source": "Hodinkee",
-    "date": "2026-12-15T22:00:00.000Z",
-    "url": "https://www.hodinkee.com/articles/a-trip-to-switzerland-with-jacob-and-co",
-    "image": "https://hodinkee.imgix.net/uploads/articles/28546cc1-2691-49ac-82b9-00bba0cb4693/Jacob-Header.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=2000",
-    "summary": "A look at the tradition, innovation, and tremendous amount of craft that go into making some of the most audacious watches on Earth.",
-    "mosaicId": "hodinkee:https://www.hodinkee.com/articles/a-trip-to-switzerland-with-jacob-and-co",
-    "readable": true,
-    "reader": {
-      "byline": "Griffin Bartsch",
-      "lead": "",
-      "images": [],
-      "excerpt": "",
-      "details": [],
-      "checkedAt": "2026-12-17T07:46:47.179Z"
-    }
-  },
-  {
-    "id": "f16936e44320160d58",
-    "title": "Seiko’s Shohei Ohtani Watch Arrives in Stores",
-    "source": "SJX Watches",
-    "date": "2026-12-15T21:48:44.000Z",
-    "url": "https://watchesbysjx.com/2026/12/seiko-star-time-the-moment-hhm001j.html",
-    "image": "https://watchesbysjx.com/wp-content/uploads/2026/12/Seiko-Star-Time-Moment-HHM001J-shohei-ohtani-2-300x200.jpg",
-    "summary": "Unveiled earlier this year, the original Star Time is a quirky, one-off watch made for Shohei Ohtani. Now it’s the basis for a limited…",
-    "mosaicId": "sjx:https://watchesbysjx.com/2026/12/seiko-star-time-the-moment-hhm001j.html",
-    "readable": true,
-    "alternateImage": "https://watchesbysjx.com/wp-content/uploads/2026/12/Seiko-Star-Time-Moment-HHM001J-shohei-ohtani-2.jpg",
-    "reader": {
-      "byline": "JX Su",
-      "lead": "https://watchesbysjx.com/wp-content/uploads/2026/12/Seiko-Star-Time-Moment-HHM001J-shohei-ohtani-2.jpg",
-      "images": [
-        {
-          "src": "https://watchesbysjx.com/wp-content/uploads/2026/12/Seiko-Star-Time-Moment-HHM001J-shohei-ohtani-1.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://watchesbysjx.com/wp-content/uploads/2026/12/Seiko-Star-Time-Moment-HHM001J-shohei-ohtani.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://watchesbysjx.com/wp-content/uploads/2026/12/Seiko-Star-Time-Moment-HHM001J-shohei-ohtani-dial.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://watchesbysjx.com/wp-content/uploads/2026/12/Seiko-Star-Time-Moment-HHM001J-shohei-ohtani-case-profile.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://watchesbysjx.com/wp-content/uploads/2026/12/Seiko-Star-Time-Moment-HHM001J-shohei-ohtani-back.jpg",
-          "alt": ""
-        }
-      ],
-      "excerpt": "Unveiled earlier this year, the original Star Time is a quirky, one-off watch made for Shohei Ohtani. Now it’s the basis for a limited…",
-      "details": [
-        {
-          "label": "Water resistance",
-          "value": "100 m"
-        },
-        {
-          "label": "Power reserve",
-          "value": "50 hours"
-        }
-      ],
-      "checkedAt": "2026-12-17T07:46:48.853Z"
-    }
-  },
-  {
-    "id": "616de44066d1d3473e",
-    "title": "Hands On: the New Manually Wound Breitling Navitimer B09 Chronograph",
-    "source": "Worn & Wound",
-    "date": "2026-12-15T19:00:34.000Z",
-    "url": "https://wornandwound.com/review/hands-on-the-new-manually-wound-breitling-navitimer-b09-chronograph/",
-    "image": "https://wornandwound.com/library/uploads/2026/12/2026_Breitling_Navitimer_H-O_001_WR.jpg",
-    "summary": "I can freely admit that I’ve become a bit of a cynic about certain things in the watch world. I’m suspicious of large corporate…",
-    "mosaicId": "wornandwound:https://wornandwound.com/review/hands-on-the-new-manually-wound-breitling-navitimer-b09-chronograph/",
-    "readable": true,
-    "alternateImage": "https://wornandwound.com/library/uploads/2026/12/2026_Breitling_Navitimer_H-O_021_WR.jpg",
-    "reader": {
-      "byline": "Words By Zach Kazan",
-      "lead": "https://wornandwound.com/library/uploads/2026/12/2026_Breitling_Navitimer_H-O_001_WR.jpg",
-      "images": [
-        {
-          "src": "https://wornandwound.com/library/uploads/2026/12/2026_Breitling_Navitimer_H-O_021_WR.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://wornandwound.com/library/uploads/2026/12/2026_Breitling_Navitimer_H-O_012_WR.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://wornandwound.com/library/uploads/2026/12/2026_Breitling_Navitimer_H-O_010_WR.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://wornandwound.com/library/uploads/2026/12/2026_Breitling_Navitimer_H-O_018_WR.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://wornandwound.com/library/uploads/2026/12/2026_Breitling_Navitimer_H-O_014_WR.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://wornandwound.com/library/uploads/2026/12/2026_Breitling_Navitimer_H-O_005_WR.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://wornandwound.com/library/uploads/2026/12/2026_Breitling_Navitimer_H-O_002_WR.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://wornandwound.com/library/uploads/2026/12/2026_Breitling_Navitimer_H-O_019_WR.jpg",
-          "alt": ""
-        }
-      ],
-      "excerpt": "I can freely admit that I’ve become a bit of a cynic about certain things in the watch world. I’m suspicious of large corporate…",
-      "details": [
-        {
-          "label": "Case diameter",
-          "value": "43 mm"
-        },
-        {
-          "label": "Case thickness",
-          "value": "13 mm"
-        },
-        {
-          "label": "Water resistance",
-          "value": "30 m"
-        },
-        {
-          "label": "Power reserve",
-          "value": "70 hours"
-        }
-      ],
-      "checkedAt": "2026-12-17T07:46:47.029Z"
-    }
-  },
-  {
-    "id": "12d225fe70aec05f31",
-    "title": "Hands-on – The A. Lange & Söhne Datograph Perpetual with Black Diamond Dial, and the Return of the Platinum Bracelet",
-    "source": "Monochrome Watches",
-    "date": "2026-12-15T17:05:58.000Z",
-    "url": "https://monochrome-watches.com/a-lange-sohne-datograph-perpetual-black-diamond-dial-platinum-bracelet-review/",
-    "image": "https://monochrome-watches.com/app/uploads/2026/12/a-lange-sohne-datograph-perpetual-black-diamond-dial-platinum-bracelet-review-1-600x237.jpg",
-    "summary": "A. Lange & Söhne’s complex Datograph Perpetual celebrates its 20th anniversary with a high-end edition in platinum and a diamond-set black dial This limited…",
-    "mosaicId": "monochrome:https://monochrome-watches.com/a-lange-sohne-datograph-perpetual-black-diamond-dial-platinum-bracelet-review/",
-    "readable": true,
-    "alternateImage": "https://monochrome-watches.com/app/uploads/2026/12/a-lange-sohne-datograph-perpetual-black-diamond-dial-platinum-bracelet-review-1.jpg",
-    "reader": {
-      "byline": "Denis Peshkov",
-      "lead": "https://monochrome-watches.com/app/uploads/2026/12/a-lange-sohne-datograph-perpetual-black-diamond-dial-platinum-bracelet-review-1.jpg",
-      "images": [
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/12/a-lange-sohne-datograph-perpetual-black-diamond-dial-platinum-bracelet-review-2.jpg",
-          "alt": "The A. Lange & Söhne Datograph Perpetual Platinum on platinum bracelet in the hand"
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/12/a-lange-sohne-datograph-perpetual-black-diamond-dial-platinum-bracelet-review-5.jpg",
-          "alt": "A ¾ image of the A. Lange & Söhne Datograph Perpetual Platinum on bracelet"
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/12/a-lange-sohne-datograph-perpetual-black-diamond-dial-platinum-bracelet-review-18.jpg",
-          "alt": "Worn on a platinum bracelet, this limited edition Datograph Perpetual features a black dial with diamonds, made of solid silver"
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/12/a-lange-sohne-datograph-perpetual-black-diamond-dial-platinum-bracelet-review-17.jpg",
-          "alt": "A closer look at the diamond-set black dial of the platinum A. Lange & Söhne Datograph Perpetual"
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/12/a-lange-sohne-datograph-perpetual-black-diamond-dial-platinum-bracelet-review-16.jpg",
-          "alt": "The platinum A. Lange & Söhne Datograph Perpetual features baguette diamonds as hour markers"
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/12/a-lange-sohne-datograph-perpetual-black-diamond-dial-platinum-bracelet-review-15.jpg",
-          "alt": "The baguette-cut diamonds on the dial of the platinum A. Lange & Söhne Datograph Perpetual with metal bracelet"
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/12/a-lange-sohne-datograph-perpetual-black-diamond-dial-platinum-bracelet-review-6.jpg",
-          "alt": "macro photo of one of the sub-counters of the A. Lange & Söhne Datograph Perpetual Platinum"
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/12/a-lange-sohne-datograph-perpetual-black-diamond-dial-platinum-bracelet-review-12.jpg",
-          "alt": "Macro photo of the outsize date on the A. Lange & Söhne Datograph Perpetual Platinum"
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/12/a-lange-sohne-datograph-perpetual-black-diamond-dial-platinum-bracelet-review-13.jpg",
-          "alt": "Close-up image of the black dial with diamonds on the platinum A. Lange & Söhne Datograph Perpetual"
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/12/a-lange-sohne-datograph-perpetual-black-diamond-dial-platinum-bracelet-review-11.jpg",
-          "alt": "Macro photo of the sub-counters for the chronograph on the A. Lange & Söhne Datograph Perpetual Platinum"
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/10/Lange-Datograph-Platinum-bracelet-Wellendorff-1.jpeg",
-          "alt": "",
-          "caption": "Image by European Watch Company"
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/10/Lange-Datograph-Platinum-bracelet-Wellendorff-3.jpg",
-          "alt": "Image by Loupe This"
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/10/Lange-Datograph-Platinum-bracelet-Wellendorff-2.jpeg",
-          "alt": "Image by European Watch Company"
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/12/A-LANGE-SOHNE-DATOGRAPH-UPDOWN-Hampton-Court-Edition-White-Gold-bracelet.jpg",
-          "alt": "",
-          "caption": "The 2024 Datograph Up/Down Hampton Court Edition with its white gold bracelet"
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2020/06/A-Lange-Sohne-Odysseus-Steel-363.179-Review-3.jpg",
-          "alt": "",
-          "caption": "The other Lange on bracelet, the Odysseus in steel"
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/12/a-lange-sohne-datograph-perpetual-black-diamond-dial-platinum-bracelet-review-4.jpg",
-          "alt": "The A. Lange & Söhne Datograph Perpetual Platinum marks the comeback of a platinum bracelet for the German brand"
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/12/a-lange-sohne-datograph-perpetual-black-diamond-dial-platinum-bracelet-review-19.jpg",
-          "alt": "The A. Lange & Söhne Datograph Perpetual now comes with a platinum bracelet, a tribute to the coveted Wellendorff bracelets"
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/12/a-lange-sohne-datograph-perpetual-black-diamond-dial-platinum-bracelet-review-10.jpg",
-          "alt": "The A. Lange & Söhne Datograph Perpetual Platinum with solid platinum bracelet in the hand"
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/12/a-lange-sohne-datograph-perpetual-black-diamond-dial-platinum-bracelet-review-3.jpg",
-          "alt": "A view of the back of the A. Lange & Söhne Datograph Perpetual Platinum"
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/12/a-lange-sohne-datograph-perpetual-black-diamond-dial-platinum-bracelet-review-9.jpg",
-          "alt": "The in-house, hand-wound flyback movement of the A. Lange & Söhne Datograph Perpetual Platinum"
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/12/a-lange-sohne-datograph-perpetual-black-diamond-dial-platinum-bracelet-review-8.jpg",
-          "alt": "A closer look at the in-house flyback and perpetual calendar movement of the A. Lange & Söhne Datograph Perpetual Platinum"
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/12/a-lange-sohne-datograph-perpetual-black-diamond-dial-platinum-bracelet-review-7.jpg",
-          "alt": "The black dial with diamonds of the A. Lange & Söhne Datograph Perpetual Platinum"
-        }
-      ],
-      "excerpt": "This may come as a surprise, but some of the most coveted objects in the A. Lange & Söhne universe are not watches at…",
-      "details": [
-        {
-          "label": "Case diameter",
-          "value": "41 mm · 39 mm"
-        }
-      ],
-      "checkedAt": "2026-12-17T07:46:46.694Z"
+      "checkedAt": "2026-12-17T14:40:02.207Z"
     }
   }
 ]
