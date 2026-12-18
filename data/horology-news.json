@@ -1,5 +1,178 @@
 [
   {
+    "id": "c190e3ab190822fe10",
+    "title": "Year In Review: The #26 Story of '26: A Behind the Scenes Look At the Swatch x AP Royal Pop",
+    "source": "Hodinkee",
+    "date": "2026-12-18T22:00:00.000Z",
+    "url": "https://www.hodinkee.com/articles/the-26-story-of-26-a-behind-the-scenes-look-at-the-swatch-x-ap-royal-pop",
+    "image": "https://hodinkee.imgix.net/uploads/articles/f9cb93a4-3052-495f-a6a1-8a43d818d2ad/AP-royal-swatch-HERO.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=2000",
+    "summary": "The making of Swatch's iconic collaborations, and revisiting the Sistem51 factory in a new light.",
+    "mosaicId": "hodinkee:https://www.hodinkee.com/articles/the-26-story-of-26-a-behind-the-scenes-look-at-the-swatch-x-ap-royal-pop",
+    "readable": true,
+    "reader": {
+      "byline": "TanTan Wang",
+      "lead": "",
+      "images": [],
+      "excerpt": "",
+      "details": [],
+      "checkedAt": "2026-12-18T23:42:41.182Z"
+    }
+  },
+  {
+    "id": "85333d8155515481be",
+    "title": "eBay Finds: An Affordable Vintage Hamilton, a Great Longines, and Three(!) Great Seikos",
+    "source": "Worn & Wound",
+    "date": "2026-12-18T20:00:17.000Z",
+    "url": "https://wornandwound.com/ebay-finds-an-affordable-vintage-hamilton-a-great-longines-and-three-great-seikos/",
+    "image": "https://wornandwound.com/library/uploads/2026/12/eBay-Finds-12.18.26-43.jpg",
+    "summary": "eBay Finds is back! This bi-weekly installment will feature a selection of watches currently listed on eBay that have caught the eye of editor…",
+    "mosaicId": "wornandwound:https://wornandwound.com/ebay-finds-an-affordable-vintage-hamilton-a-great-longines-and-three-great-seikos/",
+    "readable": true,
+    "alternateImage": "https://wornandwound.com/library/uploads/2026/12/eBay-Finds-12.18.26-41.jpg",
+    "reader": {
+      "byline": "Christoph McNeill",
+      "lead": "https://wornandwound.com/library/uploads/2026/12/eBay-Finds-12.18.26-43.jpg",
+      "images": [
+        {
+          "src": "https://wornandwound.com/library/uploads/2026/12/eBay-Finds-12.18.26-41.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://wornandwound.com/library/uploads/2026/12/eBay-Finds-12.18.26-40.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://wornandwound.com/library/uploads/2026/12/Seiko-blue-stripe-1.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://wornandwound.com/library/uploads/2026/12/eBay-Finds-12.18.26-42.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://wornandwound.com/library/uploads/2026/12/eBay-Finds-12.18.26-44.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://wornandwound.com/library/uploads/2026/12/eBay-Finds-12.18.26-45.jpg",
+          "alt": ""
+        }
+      ],
+      "excerpt": "eBay Finds is back! This bi-weekly installment will feature a selection of watches currently listed on eBay that have caught the eye of editor…",
+      "details": [],
+      "checkedAt": "2026-12-18T23:42:40.736Z"
+    }
+  },
+  {
+    "id": "64352a5c5cfaf31c97",
+    "title": "In Partnership - Dialed In: Breitling Launches New Navitimers with Watches of Switzerland Exclusive",
+    "source": "Hodinkee",
+    "date": "2026-12-18T18:00:00.000Z",
+    "url": "https://www.hodinkee.com/articles/breitling-launches-new-navitimers-with-watches-of-switzerland-exclusive",
+    "image": "https://hodinkee.imgix.net/uploads/articles/a26f2425-3ce4-4cab-8754-9d345e50d7a5/BREITLING_Thumbnail-1.png?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=2000",
+    "summary": "Alongside the all new Navitimer B09 and B02 Cosmonaute, Breitling has partnered with Watches of Switzerland to deliver two new, exclusive Navitimers in stunning…",
+    "mosaicId": "hodinkee:https://www.hodinkee.com/articles/breitling-launches-new-navitimers-with-watches-of-switzerland-exclusive",
+    "readable": true,
+    "reader": {
+      "byline": "Hodinkee",
+      "lead": "",
+      "images": [],
+      "excerpt": "",
+      "details": [],
+      "checkedAt": "2026-12-18T23:42:41.453Z"
+    }
+  },
+  {
+    "id": "30b28405d6585cf72e",
+    "title": "Hands-on – The Franck Muller Vanguard Revolution 3 Skeleton, The Descendant of a Watch That Once Was Revolutionary",
+    "source": "Monochrome Watches",
+    "date": "2026-12-18T17:00:49.000Z",
+    "url": "https://monochrome-watches.com/review-franck-muller-vanguard-revolution-3-skeleton-the-descendant-of-a-watch-that-once-was-revolutionary/",
+    "image": "https://monochrome-watches.com/app/uploads/2026/12/Franck-Muller-Vanguard-Revolution-3-Skeleton-Triple-Axis-Tourbillon-Review-6-600x237.jpg",
+    "summary": "The Vanguard Revolution 3 Skeleton hosts one of Franck Muller‘s most ambitious creations. The original Revolution 3 marked a milestone in multi-axis tourbillons, and…",
+    "mosaicId": "monochrome:https://monochrome-watches.com/review-franck-muller-vanguard-revolution-3-skeleton-the-descendant-of-a-watch-that-once-was-revolutionary/",
+    "readable": true,
+    "alternateImage": "https://monochrome-watches.com/app/uploads/2026/12/Franck-Muller-Vanguard-Revolution-3-Skeleton-Triple-Axis-Tourbillon-Review-6.jpg",
+    "reader": {
+      "byline": "Denis Peshkov",
+      "lead": "https://monochrome-watches.com/app/uploads/2026/12/Franck-Muller-Vanguard-Revolution-3-Skeleton-Triple-Axis-Tourbillon-Review-6.jpg",
+      "images": [
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2026/12/franck-muller-revolution-3-triple-axis-tourbillon-2003-first-triple-axis-tourbillon-wristwatch.jpg",
+          "alt": "",
+          "caption": "The Revolution 3 by Franck Muller, which introduced the triple-axis tourbillon concept to a wristwatch – Image by Auktionen Dr Crott"
+        },
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2026/12/Franck-Muller-Multi-Axis-Tourbillon-history-revolution-2-revolution-3-triple-axis-evolution-3-1-Triple-Axis-perpetual.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2026/12/Franck-Muller-Vanguard-Revolution-3-Skeleton-Triple-Axis-Tourbillon-Review-5.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2026/12/Franck-Muller-Vanguard-Revolution-3-Skeleton-Triple-Axis-Tourbillon-Review-1.jpg",
+          "alt": "Franck Muller Vanguard Revolution 3 Skeleton Triple-Axis Tourbillon Review - 1"
+        },
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2026/12/Franck-Muller-Vanguard-Revolution-3-Skeleton-Triple-Axis-Tourbillon-Review-7.jpg",
+          "alt": "Franck Muller Vanguard Revolution 3 Skeleton Triple-Axis Tourbillon Review - 7"
+        },
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2026/12/Franck-Muller-Vanguard-Revolution-3-Skeleton-Triple-Axis-Tourbillon-Review-9.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2026/12/Franck-Muller-Vanguard-Revolution-3-Skeleton-Triple-Axis-Tourbillon-Review-4.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2026/12/Franck-Muller-Vanguard-Revolution-3-Skeleton-Triple-Axis-Tourbillon-Review-11.jpg",
+          "alt": "Franck Muller Vanguard Revolution 3 Skeleton Triple-Axis Tourbillon Review - 11"
+        },
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2026/12/Franck-Muller-Vanguard-Revolution-3-Skeleton-Triple-Axis-Tourbillon-Review-3.jpg",
+          "alt": "Franck Muller Vanguard Revolution 3 Skeleton Triple-Axis Tourbillon Review - 3"
+        },
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2026/12/Franck-Muller-Vanguard-Revolution-3-Skeleton-Triple-Axis-Tourbillon-Review-10.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2026/12/Franck-Muller-Vanguard-Revolution-3-Skeleton-Triple-Axis-Tourbillon-Review-2.jpg",
+          "alt": ""
+        }
+      ],
+      "excerpt": "The Vanguard Revolution 3 Skeleton hosts one of Franck Muller‘s most ambitious creations. The original Revolution 3 marked a milestone in multi-axis tourbillons, and…",
+      "details": [
+        {
+          "label": "Case thickness",
+          "value": "16 mm"
+        }
+      ],
+      "checkedAt": "2026-12-18T23:42:40.863Z"
+    }
+  },
+  {
+    "id": "8d15fb63f141877848",
+    "title": "Bring a Loupe: A Breitling Superocean, A Vetta Escafandra, A Mido Multifort Extra-Flat, And A Zenith Surf",
+    "source": "Hodinkee",
+    "date": "2026-12-18T16:00:00.000Z",
+    "url": "https://www.hodinkee.com/articles/a-breitling-superocean-a-vetta-escafandra-a-mido-multifort-extra-flat-and-a-zenith-surf",
+    "image": "https://hodinkee.imgix.net/uploads/articles/ffc0dba8-b84b-43ab-b91f-952ec9cf41ec/A-Breitling-Superocean-A-Vetta-Escafandra-A-Mido-Multifort-Extra-Flat-And-A-Zenith-Surf.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=2000",
+    "summary": "All that and more in this week's edition of Hodinkee's What's Selling Where column.",
+    "mosaicId": "hodinkee:https://www.hodinkee.com/articles/a-breitling-superocean-a-vetta-escafandra-a-mido-multifort-extra-flat-and-a-zenith-surf",
+    "readable": true,
+    "reader": {
+      "byline": "Weston Cutter",
+      "lead": "",
+      "images": [],
+      "excerpt": "",
+      "details": [],
+      "checkedAt": "2026-12-18T23:42:41.300Z"
+    }
+  },
+  {
     "id": "ed878819294dcd337d",
     "title": "Could the Squale 2001 Burgundy Edition Be Your Next Dive Watch?",
     "source": "Quill & Pad",
@@ -58,7 +231,7 @@
           "value": "38 hours"
         }
       ],
-      "checkedAt": "2026-12-18T15:45:49.065Z"
+      "checkedAt": "2026-12-18T23:42:41.921Z"
     }
   },
   {
@@ -128,7 +301,7 @@
           "value": "72 hours"
         }
       ],
-      "checkedAt": "2026-12-18T15:45:50.726Z"
+      "checkedAt": "2026-12-18T23:42:43.420Z"
     }
   },
   {
@@ -173,7 +346,7 @@
       ],
       "excerpt": "The conventional wisdom is that dress watches are having a moment, and this year we saw no shortage of interesting watches that could conceivably…",
       "details": [],
-      "checkedAt": "2026-12-18T15:45:49.551Z"
+      "checkedAt": "2026-12-18T23:42:42.091Z"
     }
   },
   {
@@ -243,7 +416,7 @@
           "value": "50 m"
         }
       ],
-      "checkedAt": "2026-12-18T15:45:51.176Z"
+      "checkedAt": "2026-12-18T23:42:42.702Z"
     }
   },
   {
@@ -400,7 +573,7 @@
       ],
       "excerpt": "I remember, in 2024, when Seiko relaunched its Power Design Project, I was over the moon. At that time, it was part of the…",
       "details": [],
-      "checkedAt": "2026-12-18T15:45:50.791Z"
+      "checkedAt": "2026-12-18T23:42:43.525Z"
     }
   },
   {
@@ -441,7 +614,7 @@
       ],
       "excerpt": "Since this year, 2026, Minerva is no longer under Montblanc’s umbrella. The brand now stands on its own again as a watch brand. But…",
       "details": [],
-      "checkedAt": "2026-12-18T15:45:51.567Z"
+      "checkedAt": "2026-12-18T23:42:43.780Z"
     }
   },
   {
@@ -515,7 +688,7 @@
           "value": "41 mm"
         }
       ],
-      "checkedAt": "2026-12-18T15:45:52.598Z"
+      "checkedAt": "2026-12-18T23:42:44.879Z"
     }
   },
   {
@@ -580,7 +753,7 @@
       ],
       "excerpt": "Congratulations on your stunning new launch — HM12 The Guardian. We hear that was meant to mark your 20th anniversary but it didn’t quite…",
       "details": [],
-      "checkedAt": "2026-12-18T15:45:51.873Z"
+      "checkedAt": "2026-12-18T23:42:44.172Z"
     }
   },
   {
@@ -686,7 +859,7 @@
           "value": "56 hours · 42 hours · 60 hours"
         }
       ],
-      "checkedAt": "2026-12-18T15:45:52.550Z"
+      "checkedAt": "2026-12-18T23:42:44.904Z"
     }
   },
   {
@@ -912,7 +1085,7 @@
           "value": "11.4 mm · 7.9 mm"
         }
       ],
-      "checkedAt": "2026-12-18T15:45:52.095Z"
+      "checkedAt": "2026-12-18T23:42:45.469Z"
     }
   },
   {
@@ -978,7 +1151,7 @@
           "value": "47 hours"
         }
       ],
-      "checkedAt": "2026-12-18T15:45:52.914Z"
+      "checkedAt": "2026-12-18T23:42:45.751Z"
     }
   },
   {
@@ -1039,7 +1212,7 @@
       ],
       "excerpt": "18.12.26",
       "details": [],
-      "checkedAt": "2026-12-18T15:45:55.234Z"
+      "checkedAt": "2026-12-18T23:42:47.215Z"
     }
   },
   {
@@ -1125,7 +1298,7 @@
           "value": "68 hours"
         }
       ],
-      "checkedAt": "2026-12-18T15:45:53.946Z"
+      "checkedAt": "2026-12-18T23:42:46.138Z"
     }
   },
   {
@@ -1207,7 +1380,7 @@
           "value": "10 mm"
         }
       ],
-      "checkedAt": "2026-12-18T15:45:55.174Z"
+      "checkedAt": "2026-12-18T23:42:47.802Z"
     }
   },
   {
@@ -1249,7 +1422,7 @@
           "value": "63 hours"
         }
       ],
-      "checkedAt": "2026-12-18T15:45:53.175Z"
+      "checkedAt": "2026-12-18T23:42:46.020Z"
     }
   },
   {
@@ -1313,7 +1486,7 @@
       ],
       "excerpt": "Dials have long been the focal point in watchmaking from both a design and technical perspective – from the finishings to the layout. The…",
       "details": [],
-      "checkedAt": "2026-12-18T15:45:56.103Z"
+      "checkedAt": "2026-12-18T23:42:48.258Z"
     }
   },
   {
@@ -1375,7 +1548,7 @@
           "value": "56 hours"
         }
       ],
-      "checkedAt": "2026-12-18T15:45:55.562Z"
+      "checkedAt": "2026-12-18T23:42:48.138Z"
     }
   },
   {
@@ -1416,7 +1589,7 @@
       ],
       "excerpt": "In partnership with Dennison",
       "details": [],
-      "checkedAt": "2026-12-18T15:45:55.616Z"
+      "checkedAt": "2026-12-18T23:42:48.268Z"
     }
   },
   {
@@ -1429,68 +1602,13 @@
     "summary": "The new visual direction of Ferdinand Berthoud is exactly what classical watchmaking lovers would want out of a modern brand, with the technical to…",
     "mosaicId": "hodinkee:https://www.hodinkee.com/articles/ferdinand-berthoud-mesure-du-temps-1787-chronometre",
     "readable": true,
-    "alternateImage": "https://hodinkee.imgix.net/uploads/articles/7b3e6ee0-93af-4855-802b-becdfc9aeb59/20261104_FerdinandBerthoudTour_208.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1200&h=630&fit=crop",
     "reader": {
       "byline": "Mark Kauzlarich",
-      "lead": "https://hodinkee.imgix.net/uploads/articles/7b3e6ee0-93af-4855-802b-becdfc9aeb59/20261104_FerdinandBerthoudTour_208.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1200&h=630&fit=crop",
-      "images": [
-        {
-          "src": "https://hodinkee.imgix.net/uploads/images/2958decf-a157-46fb-9937-c4bf1e4ca919/markkauzlarich-v2-hires.png?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&h=36&w=36&dpr=2",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/75f94665-f5a2-4755-8fef-1221305e9110/20261104_FerdinandBerthoudTour_207.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "Ferdinand Berthoud Mesure du Temps 1787 Chronomètre FB 2TV.1"
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/232b2ac5-d592-42ce-99bc-467b47d9045b/download.jpeg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "The Naissance d'une Montre 3.",
-          "caption": "The Naissance d'une Montre 3."
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/c5fd0378-2903-4140-9d6b-7e23f54b7af7/20261104_FerdinandBerthoudTour_212.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "Ferdinand Berthoud Mesure du Temps 1787 Chronomètre FB 2TV.1"
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/1519a5ab-2d8c-4243-89e1-f6d7899d76a7/20261104_FerdinandBerthoudTour_231.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "Ferdinand Berthoud Mesure du Temps 1787 Chronomètre FB 2TV.1"
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/b59c2393-182d-4129-8035-96cff1222fb3/20261104_FerdinandBerthoudTour_215.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "Ferdinand Berthoud Mesure du Temps 1787 Chronomètre FB 2TV.1"
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/125d9245-a818-45c9-89e8-58d7a6fa56b6/20261104_FerdinandBerthoudTour_218.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "Ferdinand Berthoud Mesure du Temps 1787 Chronomètre FB 2TV.1"
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/2372cbcc-15ee-440e-8ec8-eb33157c4823/20261104_FerdinandBerthoudTour_222.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "Ferdinand Berthoud Mesure du Temps 1787 Chronomètre FB 2TV.1"
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/f1f3826a-fcf8-413a-a317-65463dfc515f/20261104_FerdinandBerthoudTour_223.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "Ferdinand Berthoud Mesure du Temps 1787 Chronomètre FB 2TV.1"
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/eb8a7c6d-7057-43a7-8584-f5c55febe7f8/20261104_FerdinandBerthoudTour_227.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "Ferdinand Berthoud Mesure du Temps 1787 Chronomètre FB 2TV.1"
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/0897864b-42c1-4c28-b388-458d038c15dc/20261104_FerdinandBerthoudTour_219.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "Ferdinand Berthoud Mesure du Temps 1787 Chronomètre FB 2TV.1"
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/ef02595b-1992-40c0-9ba6-04ef4af6a8cb/20261104_FerdinandBerthoudTour_240.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "Ferdinand Berthoud Mesure du Temps 1787 Chronomètre FB 2TV.1"
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/d00fbda7-f093-44ba-9bfc-c4d71f0b4443/20261104_FerdinandBerthoudTour_234.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "Ferdinand Berthoud Mesure du Temps 1787 Chronomètre FB 2TV.1"
-        }
-      ],
-      "excerpt": "Ferdinand Berthoud has been a poorly kept secret among watchmaking enthusiasts for a while. The brand has always taken a history-inspired approach to modern…",
+      "lead": "",
+      "images": [],
+      "excerpt": "",
       "details": [],
-      "checkedAt": "2026-12-18T15:45:56.082Z"
+      "checkedAt": "2026-12-18T23:42:48.407Z"
     }
   },
   {
@@ -1523,7 +1641,7 @@
       ],
       "excerpt": "Editor’s Note: In this installment of “My Year in Watches,” Brad Homes reflects on the rise of the unconventional, and a market that seems…",
       "details": [],
-      "checkedAt": "2026-12-18T15:45:57.672Z"
+      "checkedAt": "2026-12-18T23:42:50.044Z"
     }
   },
   {
@@ -1593,7 +1711,7 @@
           "value": "12 mm"
         }
       ],
-      "checkedAt": "2026-12-18T15:45:58.048Z"
+      "checkedAt": "2026-12-18T23:42:50.541Z"
     }
   },
   {
@@ -1635,7 +1753,7 @@
           "value": "36 mm"
         }
       ],
-      "checkedAt": "2026-12-18T15:45:57.402Z"
+      "checkedAt": "2026-12-18T23:42:50.795Z"
     }
   },
   {
@@ -1701,7 +1819,7 @@
           "value": "60 hours"
         }
       ],
-      "checkedAt": "2026-12-18T15:45:57.396Z"
+      "checkedAt": "2026-12-18T23:42:50.012Z"
     }
   },
   {
@@ -1778,363 +1896,7 @@
       ],
       "excerpt": "When Thierry Stern spoke about Patek Philippe’s “Watch Art” Grand Exhibition in Milan, shortly after it opened on October 2, he was cautiously optimistic…",
       "details": [],
-      "checkedAt": "2026-12-18T15:45:57.743Z"
-    }
-  },
-  {
-    "id": "7b590915304663b095",
-    "title": "Found: A Dive Watch From The Bibby Topaz – A Watch, A Ship, And A Dramatic Accident",
-    "source": "Hodinkee",
-    "date": "2026-12-17T14:00:00.000Z",
-    "url": "https://www.hodinkee.com/articles/bibby-topaz-a-watch-a-ship-and-a-dramatic-accident",
-    "image": "https://hodinkee.imgix.net/uploads/articles/2ef3f6de-560b-49e6-9cea-e44807e116b4/Bibby-Topaz.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=2000",
-    "summary": "The story behind a dive watch made for the crew of the ship from \"Last Breath\".",
-    "mosaicId": "hodinkee:https://www.hodinkee.com/articles/bibby-topaz-a-watch-a-ship-and-a-dramatic-accident",
-    "readable": true,
-    "alternateImage": "https://hodinkee.imgix.net/uploads/articles/2ef3f6de-560b-49e6-9cea-e44807e116b4/Bibby-Topaz.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1200&h=630&fit=crop",
-    "reader": {
-      "byline": "Jarl Rehn-Erichsen",
-      "lead": "https://hodinkee.imgix.net/uploads/articles/2ef3f6de-560b-49e6-9cea-e44807e116b4/Bibby-Topaz.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1200&h=630&fit=crop",
-      "images": [
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/7547d023-4019-4b88-8beb-8b739552256e/Bibby-2.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "watch"
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/591086d9-1953-4354-b4b5-699c40ab8c49/Bibby-3.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "watch"
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/b526869f-7701-410c-81cd-b5d7c2a6f560/Bibby-4.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "watch"
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/af2ef52a-aba1-47d2-9587-9ba95935e0b9/Bibby-5.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "chris lemmons",
-          "caption": "Photo courtesy of Chris Lemons."
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/4eb0fa49-8dc4-4dec-9de7-b835218e632d/Bibby_Topaz_-17340174064.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "ship",
-          "caption": "The Bibby Topaz. Image credit Alan Jamieson, used under Creative Commons license."
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/e8b05747-e8f0-46ab-ab04-185a98351372/Bibby-6.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "underwater image",
-          "caption": "Photo courtesy of Chris Lemons."
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/bd3b615d-5b92-4c73-9289-601c305fab46/movies-poster.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "movie posters",
-          "caption": "Left, \"Last Breath\" (2019), right, \"Last Breath\" (2025)."
-        }
-      ],
-      "excerpt": "This story was originally published in Norwegian on klokkeriet.no and has been kindly translated by the original author for Hodinkee. Thanks so much, Jarl!",
-      "details": [
-        {
-          "label": "Case thickness",
-          "value": "15 mm"
-        }
-      ],
-      "checkedAt": "2026-12-18T15:45:58.775Z"
-    }
-  },
-  {
-    "id": "582094386f9ae1ff8d",
-    "title": "A Closer Look At The Extensive Range Of Watch Straps For The Victorinox Maverick Collection",
-    "source": "aBlogtoWatch",
-    "date": "2026-12-17T13:00:55.000Z",
-    "url": "https://www.ablogtowatch.com/a-closer-look-at-the-extensive-range-of-watch-straps-for-the-victorinox-maverick-collection/",
-    "image": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Victorinox-Maverick-Watch-Straps-7-768x346.jpg",
-    "summary": "One of the most important releases from Victorinox in 2026 has been the revival of the brand’s Maverick collection, which now exists as a…",
-    "mosaicId": "ablogtowatch:https://www.ablogtowatch.com/a-closer-look-at-the-extensive-range-of-watch-straps-for-the-victorinox-maverick-collection/",
-    "readable": true,
-    "alternateImage": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Victorinox-Maverick-Watch-Straps-7.jpg",
-    "reader": {
-      "byline": "Ripley Sellers",
-      "lead": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Victorinox-Maverick-Watch-Straps-7.jpg",
-      "images": [
-        {
-          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Victorinox-Maverick-Watch-Straps-1536x1229.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Victorinox-Maverick-Watch-Straps-6-1536x1229.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Victorinox-Maverick-Watch-Straps-13-1536x1229.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Victorinox-Maverick-Watch-Straps-2-1536x1229.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Victorinox-Maverick-Watch-Straps-10-1536x1229.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Victorinox-Maverick-Watch-Straps-11-1536x1229.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Victorinox-Maverick-Watch-Straps-12-1536x1229.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Victorinox-Maverick-Watch-Straps-9-1536x1229.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Victorinox-Maverick-Watch-Straps-5-1536x1229.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Victorinox-Maverick-Watch-Straps-8-1536x1229.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Victorinox-Maverick-Watch-Straps-4-1536x1229.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Victorinox-Maverick-Watch-Straps-3-1536x1229.jpg",
-          "alt": ""
-        }
-      ],
-      "excerpt": "One of the most important releases from Victorinox in 2026 has been the revival of the brand’s Maverick collection, which now exists as a…",
-      "details": [],
-      "checkedAt": "2026-12-18T15:45:58.873Z"
-    }
-  },
-  {
-    "id": "b9505a3a5db8922eac",
-    "title": "Movado’s Efraim and Margot Grinberg on 145 years of heritage, an Einstein letter and the Museum watch’s next chapter",
-    "source": "Time+Tide",
-    "date": "2026-12-17T12:01:15.000Z",
-    "url": "https://timeandtidewatches.com/movado-ceo-interview-video/",
-    "image": "https://timeandtidewatches.com/wp-content/uploads/2026/12/maxresdefault-15.jpg",
-    "summary": "Movado CEO Efraim Grinberg and Brand President Margot Grinberg Ulman talk the past, present, and future of the watch brand.",
-    "mosaicId": "timeandtide:https://timeandtidewatches.com/movado-ceo-interview-video/",
-    "readable": true,
-    "alternateImage": "https://timeandtidewatches.com/wp-content/uploads/2026/11/vintage-movado-watches-in-depth-93-1000x667.jpg.webp",
-    "reader": {
-      "byline": "Time+Tide",
-      "lead": "https://timeandtidewatches.com/wp-content/uploads/2026/12/maxresdefault-15.jpg",
-      "images": [
-        {
-          "src": "https://timeandtidewatches.com/wp-content/uploads/2026/11/vintage-movado-watches-in-depth-93-1000x667.jpg.webp",
-          "alt": "vintage movado watches in depth 93"
-        },
-        {
-          "src": "https://timeandtidewatches.com/wp-content/uploads/2026/12/Movado-Museum-Classic-1000x667.jpg.webp",
-          "alt": "Movado Museum Classic"
-        },
-        {
-          "src": "https://timeandtidewatches.com/wp-content/uploads/2026/11/vintage-movado-watches-in-depth-24-1000x667.jpg.webp",
-          "alt": "vintage movado watches in depth 24"
-        },
-        {
-          "src": "https://timeandtidewatches.com/wp-content/uploads/2026/11/vintage-movado-watches-in-depth-20-1000x667.jpg.webp",
-          "alt": "vintage movado watches in depth 20"
-        },
-        {
-          "src": "https://timeandtidewatches.com/wp-content/uploads/2026/12/Movado-Kingmatic-1000x667.jpg.webp",
-          "alt": "Movado Kingmatic"
-        },
-        {
-          "src": "https://timeandtidewatches.com/wp-content/uploads/2026/11/vintage-movado-watches-in-depth-59-1000x667.jpg.webp",
-          "alt": "vintage movado watches in depth 59"
-        },
-        {
-          "src": "https://timeandtidewatches.com/wp-content/uploads/2026/11/vintage-movado-watches-in-depth-73-1000x667.jpg.webp",
-          "alt": "vintage movado watches in depth 73"
-        },
-        {
-          "src": "https://timeandtidewatches.com/wp-content/uploads/2026/11/vintage-movado-watches-in-depth-46-1000x667.jpg.webp",
-          "alt": "vintage movado watches in depth 46"
-        }
-      ],
-      "excerpt": "17.12.26",
-      "details": [],
-      "checkedAt": "2026-12-18T15:45:58.378Z"
-    }
-  },
-  {
-    "id": "5e496793604de2bf14",
-    "title": "An Astronaut Calls",
-    "source": "Revolution",
-    "date": "2026-12-17T11:48:10.000Z",
-    "url": "https://revolutionwatch.com/an-astronaut-calls/",
-    "image": "https://revolutionwatch.com/wp-content/uploads/2026/12/49-Breitling-Artemis.jpg",
-    "summary": "",
-    "mosaicId": "revolution:https://revolutionwatch.com/an-astronaut-calls/",
-    "readable": true,
-    "alternateImage": "https://revolutionwatch.com/wp-content/uploads/2026/12/36-Breitling-Artemis.jpg",
-    "reader": {
-      "byline": "Jeff Stein",
-      "lead": "https://revolutionwatch.com/wp-content/uploads/2026/12/49-Breitling-Artemis.jpg",
-      "images": [
-        {
-          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/36-Breitling-Artemis.jpg",
-          "alt": "Thierry Prissert, Chairman of the House of Brands USA Board"
-        },
-        {
-          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/07-Breitling-Artemis.jpg",
-          "alt": "Astronaut Scott Carpenter looks into his Mercury-Atlas 7 spacecraft, the Aurora 7 on May 24, 1962, before being inserted to begin the launch (Image: NASA)"
-        },
-        {
-          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/08-Breitling-Artemis.jpg",
-          "alt": "Navitimer B02 Chronograph 41 Scott Carpenter Centenary"
-        },
-        {
-          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/09-Breitling-Artemis.jpg",
-          "alt": "Willy Breitling (Image: Breitling)"
-        },
-        {
-          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/03-Breitling-Artemis.jpg",
-          "alt": "Scott Carpenter inside the Aurora 7 capsule before the Mercury-Atlas 7 launch on May 24, 1962. The wristwatch visible on his left wrist is widely noted in space-history coverage as"
-        },
-        {
-          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/04-Breitling-Artemis.jpg",
-          "alt": "A two-page German Breitling catalogue spread dated around 1964 highlighting the Navitimer and the Cosmonaute Navitimer alongside a photo of NASA astronaut Scott Carpenter (Image: B"
-        },
-        {
-          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/10-Breitling-Artemis.jpg",
-          "alt": "The space-flown Breitling Navitimer Cosmonaute chronograph worn by NASA Mercury astronaut Scott Carpenter on May 24, 1962. The watch is heavily corroded after seawater immersion du"
-        },
-        {
-          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/18-Breitling-Artemis.jpg",
-          "alt": "Navitimer B02 Chronograph 41 Cosmonaute Artemis II"
-        },
-        {
-          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/15-Breitling-Artemis.jpg",
-          "alt": "Navitimer B02 Chronograph 41 Cosmonaute Artemis II"
-        },
-        {
-          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/35-Breitling-Artemis.jpg",
-          "alt": "Reid Wiseman signs his name on the Artemis II mission insignia inside the Astronaut Crew Quarters in the Neil A. Armstrong Operations and Checkout Building at NASA’s Kennedy Space "
-        },
-        {
-          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/51-Breitling-Artemis.jpg",
-          "alt": "Reid Wiseman smiles aboard the Orion spacecraft with a crescent Earth visible through the window behind him on the eighth day of the Artemis II mission (Image: NASA)"
-        },
-        {
-          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/06-Breitling-Artemis.jpg",
-          "alt": "NASA’s SLS (Space Launch System) rocket launched the Orion spacecraft carrying NASA astronauts Reid Wisemen, Victor Glover, Chrisitna Koch along with CSA (Canadian Space Agency) as"
-        },
-        {
-          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/11-Breitling-Artemis.jpg",
-          "alt": "NASA’s Artemis II crew, NASA astronauts Reid Wiseman, commander; Victor Glover, pilot; Christina Koch, mission specialist; and CSA (Canadian Space Agency) astronaut Jeremy Hansen, "
-        },
-        {
-          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/22-Breitling-Artemis.jpg",
-          "alt": "Navitimer B02 Chronograph 41 Cosmonaute Artemis II"
-        },
-        {
-          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/17-Breitling-Artemis.jpg",
-          "alt": "Navitimer B02 Chronograph 41 Cosmonaute Artemis II"
-        },
-        {
-          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/19-Breitling-Artemis.jpg",
-          "alt": "Navitimer B02 Chronograph 41 Cosmonaute Artemis II"
-        },
-        {
-          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/20-Breitling-Artemis.jpg",
-          "alt": "Navitimer B02 Chronograph 41 Cosmonaute Artemis II"
-        },
-        {
-          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/21-Breitling-Artemis.jpg",
-          "alt": "Navitimer B02 Chronograph 41 Cosmonaute"
-        }
-      ],
-      "excerpt": "An executive in charge of a country or region for a leading Swiss watch brand works with a fairly steady and predictable rhythm. On…",
-      "details": [
-        {
-          "label": "Case thickness",
-          "value": "13 mm"
-        },
-        {
-          "label": "Water resistance",
-          "value": "30 m"
-        },
-        {
-          "label": "Power reserve",
-          "value": "70 hours"
-        }
-      ],
-      "checkedAt": "2026-12-18T15:45:58.261Z"
-    }
-  },
-  {
-    "id": "55cc233a5c5616cf39",
-    "title": "Introducing – March LA.B Shrinks Its Dress Watch with the Dandy Mansart Small Second",
-    "source": "Monochrome Watches",
-    "date": "2026-12-17T11:00:15.000Z",
-    "url": "https://monochrome-watches.com/march-la-b-dandy-mansart-small-second-30mm-hand-wound-golden-hour-rosebud-grall-shelter-introducing-price/",
-    "image": "https://monochrome-watches.com/app/uploads/2026/12/March-LA.B-Mansart-Dandy-Small-Second-30mm-Hand-Wound-D100-1-600x237.jpg",
-    "summary": "March LA.B is a French brand founded in 2008 by three friends who are passionate about surfing and 1970s retro design. Rooted in Los…",
-    "mosaicId": "monochrome:https://monochrome-watches.com/march-la-b-dandy-mansart-small-second-30mm-hand-wound-golden-hour-rosebud-grall-shelter-introducing-price/",
-    "readable": true,
-    "alternateImage": "https://monochrome-watches.com/app/uploads/2026/12/March-LA.B-Mansart-Dandy-Small-Second-30mm-Hand-Wound-D100-1.jpg",
-    "reader": {
-      "byline": "Rebecca Doulton",
-      "lead": "https://monochrome-watches.com/app/uploads/2026/12/March-LA.B-Mansart-Dandy-Small-Second-30mm-Hand-Wound-D100-1.jpg",
-      "images": [
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/12/March-LA.B-Mansart-Dandy-Small-Second-30mm-Hand-Wound-D100-8.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/12/March-LA.B-Mansart-Dandy-Small-Second-30mm-Hand-Wound-D100-2.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/12/March-LA.B-Mansart-Dandy-Small-Second-30mm-Hand-Wound-D100-10.jpg",
-          "alt": "The stripped green dial of the March LA.B Mansart Dandy Small Second Rosebud, with rose gold-toned hands and markers"
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/12/March-LA.B-Mansart-Dandy-Small-Second-30mm-Hand-Wound-D100-7.jpg",
-          "alt": "Details of the green dial of the March LA.B Mansart Dandy Small Second 30mm Rosebud edition"
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/12/March-LA.B-Mansart-Dandy-Small-Second-30mm-Hand-Wound-D100-5.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/12/March-LA.B-Mansart-Dandy-Small-Second-30mm-Hand-Wound-D100-6.jpg",
-          "alt": "The classic, discreet March LA.B Mansart Dandy Small Second 30mm Shelter with steel case, silver-toned dial, and black lizzard strap"
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/12/March-LA.B-Mansart-Dandy-Small-Second-30mm-Hand-Wound-D100-3.jpg",
-          "alt": "The March LA.B Mansart Dandy Small Second 30mm Rosebud, pairing green and rose gold-plating"
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/12/March-LA.B-Mansart-Dandy-Small-Second-30mm-Hand-Wound-D100-4.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/12/March-LA.B-Mansart-Dandy-Small-Second-30mm-Hand-Wound-D100-9.jpg",
-          "alt": ""
-        }
-      ],
-      "excerpt": "March LA.B is a French brand founded in 2008 by three friends who are passionate about surfing and 1970s retro design. Rooted in Los…",
-      "details": [
-        {
-          "label": "Case diameter",
-          "value": "39 mm"
-        },
-        {
-          "label": "Case thickness",
-          "value": "65 mm"
-        },
-        {
-          "label": "Power reserve",
-          "value": "50 hours"
-        }
-      ],
-      "checkedAt": "2026-12-18T15:45:58.317Z"
+      "checkedAt": "2026-12-18T23:42:49.961Z"
     }
   }
 ]
