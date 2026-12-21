@@ -1,5 +1,652 @@
 [
   {
+    "id": "7baa5768a69f275cb8",
+    "title": "My Year In Watches: How I Learned to Stop Worrying about the Future And Embrace Present Creativity",
+    "source": "Worn & Wound",
+    "date": "2026-12-21T19:00:09.000Z",
+    "url": "https://wornandwound.com/my-year-in-watches-how-i-learned-to-stop-worrying-about-the-future-and-embrace-present-creativity/",
+    "image": "https://wornandwound.com/library/uploads/2026/07/2026_06_Beaucroft_Arc_Hands-On_017_WR.jpg",
+    "summary": "In a previous career, one so long ago it feels like a past life, I was an automotive reviewer. Frankly, it’s the best job…",
+    "mosaicId": "wornandwound:https://wornandwound.com/my-year-in-watches-how-i-learned-to-stop-worrying-about-the-future-and-embrace-present-creativity/",
+    "readable": true,
+    "alternateImage": "https://wornandwound.com/library/uploads/2026/07/2026_06_Beaucroft_Arc_Hands-On_009_WR.jpg",
+    "reader": {
+      "byline": "Blake Z. Rong",
+      "lead": "https://wornandwound.com/library/uploads/2026/07/2026_06_Beaucroft_Arc_Hands-On_017_WR.jpg",
+      "images": [
+        {
+          "src": "https://wornandwound.com/library/uploads/2026/07/2026_06_Beaucroft_Arc_Hands-On_009_WR.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://wornandwound.com/library/uploads/2026/09/Oris-Gonzo-5.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://wornandwound.com/library/uploads/2026/05/SpaceOne-x-Baltic-4.jpg",
+          "alt": ""
+        }
+      ],
+      "excerpt": "In a previous career, one so long ago it feels like a past life, I was an automotive reviewer. Frankly, it’s the best job…",
+      "details": [],
+      "checkedAt": "2026-12-21T21:51:41.927Z"
+    }
+  },
+  {
+    "id": "d261a8ed5aff2b3cdd",
+    "title": "Year In Review: The #20 Story of '26: The 2026 GPHG: Rexhep Rexhepi Wins The Aiguille d'Or For The RRCHF",
+    "source": "Hodinkee",
+    "date": "2026-12-21T18:00:00.000Z",
+    "url": "https://www.hodinkee.com/articles/the-21-story-of-26-the-2026-gphg-rexhep-rexhepi-wins-the-aiguille-dor-for-the-rrchf",
+    "image": "https://hodinkee.imgix.net/uploads/articles/13fb6d67-d0da-43ec-b769-a0e3502fbed4/GPHG-Winnerd-hero.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=2000",
+    "summary": "We're on the ground in Geneva with all the category winners and evening highlights from the biggest and most important awards show in watchmaking.",
+    "mosaicId": "hodinkee:https://www.hodinkee.com/articles/the-21-story-of-26-the-2026-gphg-rexhep-rexhepi-wins-the-aiguille-dor-for-the-rrchf",
+    "readable": true,
+    "alternateImage": "https://hodinkee.imgix.net/uploads/articles/90a0b87b-f7cd-4cf3-af4d-f8fb1083c6f4/L1030292.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1200&h=630&fit=crop",
+    "reader": {
+      "byline": "Andy Hoffman",
+      "lead": "https://hodinkee.imgix.net/uploads/articles/90a0b87b-f7cd-4cf3-af4d-f8fb1083c6f4/L1030292.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1200&h=630&fit=crop",
+      "images": [
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/955cadc6-7b9a-4ace-ae94-699b49d089dc/L1030306.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "",
+          "caption": "Most of the winners with Rexhep Rexhepi front and center."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/38ea485d-6e3f-4968-898c-2cc04426f635/GPHG-Aiguille-d-Or-1.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/b85c1b7c-9816-4c0b-879b-c32964782a05/GPHG-Time-Only.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "GPHG Time Only"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/24942bc0-73cb-4a86-80cf-bd45279aa6ae/GPHG-Essential.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/9b5cbb36-8060-428f-92c0-92ce64804e51/GPHG-Complication.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/88f0be4a-0178-468a-8b6f-748be09243e3/GPHG-Mechanical-Exception.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/d202ebf8-ea16-468e-a56e-b5341ff99d10/GPHG-Gemset.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/2de47075-1c3b-426c-82d3-0b4509aeecba/GPHG-Tourbillon.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/133ef44a-a313-4fd8-8861-13c03986893b/GPHG-Chronograph.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/4753eeed-ce31-4849-a3e5-db5f5541262e/GPHG-Calendar-and-Astronomy.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/9d9cdf72-9ca2-45fc-b703-2bb63a1694b7/GPHG-Sports.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/790cb4ee-510c-4c5a-81b8-98217642539c/GPHG-Jewellery.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/eb2c01b5-d7b7-4c9d-8283-c32d9d02646c/GPHG-Artistic-Crafts.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/f7b9857a-b49b-4004-a224-953e709da9ff/GPHG-Petite-Aiguille.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/078e1376-9057-4b93-87de-a38f60fc8662/GPHG-Challenge.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/a6a48a93-700c-4e0a-a4c8-fbf6f409eeeb/GPHG-Mechanical-Clock.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/982e309e-0d45-46f1-b6fa-5e0f34ae2e1a/GPHG-Horological-Revelation.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/b7f26f63-1367-4983-afef-9e3c4c561652/GPHG-Iconic.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/e2477e6d-9124-4bdc-9049-417d83dbef2c/GPHG-Audacity.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/0bc2d2bc-d697-4e9e-a41a-e7e5da79c06e/GPHG-Chronometry-1.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/75765b22-5122-4872-865b-b6e0339585f9/20260930_PatekWatchArtGrandExhibition_022.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": ""
+        }
+      ],
+      "excerpt": "The 2026 Grand Prix d'Horlogerie de Genève (GPHG), the watch industry's top awards show, where the best and brightest watchmakers from around the globe…",
+      "details": [],
+      "checkedAt": "2026-12-21T21:51:42.273Z"
+    }
+  },
+  {
+    "id": "a456c0db47124ba69d",
+    "title": "First Look – The Quantum Horizon, a Truly Affordable Automatic Daily Beater with Style (Incl. Video)",
+    "source": "Monochrome Watches",
+    "date": "2026-12-21T17:00:22.000Z",
+    "url": "https://monochrome-watches.com/quantum-horizon-qmg1251b-versatile-automatic-sports-watch-textured-dials-value-proposition-video-review/",
+    "image": "https://monochrome-watches.com/app/uploads/2026/12/Quantum-Horizon-QMG1251B-affordable-automatic-daily-beater-spec-monster-watch-video-review-1-600x237.jpg",
+    "summary": "Turkish brand is back with yet another spec monster, the versatile yet characterful Horizon QMG1251B collection Powered by an automatic Miyota, the collection brings…",
+    "mosaicId": "monochrome:https://monochrome-watches.com/quantum-horizon-qmg1251b-versatile-automatic-sports-watch-textured-dials-value-proposition-video-review/",
+    "readable": true,
+    "alternateImage": "https://monochrome-watches.com/app/uploads/2026/12/Quantum-Horizon-QMG1251B-affordable-automatic-daily-beater-spec-monster-watch-video-review-1.jpg",
+    "reader": {
+      "byline": "Robin Nooy",
+      "lead": "https://monochrome-watches.com/app/uploads/2026/12/Quantum-Horizon-QMG1251B-affordable-automatic-daily-beater-spec-monster-watch-video-review-1.jpg",
+      "images": [
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2026/12/Quantum-Horizon-QMG1251B-affordable-automatic-daily-beater-spec-monster-watch-video-review-8.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2026/12/Quantum-Horizon-QMG1251B-affordable-automatic-daily-beater-spec-monster-watch-video-review-10.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2026/12/Quantum-Horizon-QMG1251B-affordable-automatic-daily-beater-spec-monster-watch-video-review-6.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2026/12/Quantum-Horizon-QMG1251B-affordable-automatic-daily-beater-spec-monster-watch-video-review-7.jpg",
+          "alt": "The Quantum Horizon QMG1251B has a steel case measuring 41mm in diameter, 11.9mm in thickness and 47.6mm lug-to-lug"
+        },
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2026/12/Quantum-Horizon-QMG1251B-affordable-automatic-daily-beater-spec-monster-watch-video-review-2.jpg",
+          "alt": "The case of the Quantum Horizon QMG1251B is 41mm in diameter and 11.9mm in thickness"
+        },
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2026/12/Quantum-Horizon-QMG1251B-affordable-automatic-daily-beater-spec-monster-watch-video-review-12.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2026/12/Quantum-Horizon-QMG1251B-affordable-automatic-daily-beater-spec-monster-watch-video-review-15.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2026/12/Quantum-Horizon-QMG1251B-affordable-automatic-daily-beater-spec-monster-watch-video-review-14.jpg",
+          "alt": "Details of the dial of the afforable automatic Quantum Horizon QMG1251B, here in ice blue"
+        },
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2026/12/Quantum-Horizon-QMG1251B-affordable-automatic-daily-beater-spec-monster-watch-video-review-13.jpg",
+          "alt": "A daily beater with style, the Quantum Horizon QMG1251B features a textured ice blue dial and applied markers"
+        },
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2026/12/Quantum-Horizon-QMG1251B-affordable-automatic-daily-beater-spec-monster-watch-video-review-3.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2026/12/Quantum-Horizon-QMG1251B-affordable-automatic-daily-beater-spec-monster-watch-video-review-9.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2026/12/Quantum-Horizon-QMG1251B-affordable-automatic-daily-beater-spec-monster-watch-video-review-11.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2026/12/Quantum-Horizon-QMG1251B-affordable-automatic-daily-beater-spec-monster-watch-video-review-4.jpg",
+          "alt": "Side view of the steel case of the Quantum Horizon QMG1251B"
+        },
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2026/12/Quantum-Horizon-QMG1251B-affordable-automatic-daily-beater-spec-monster-watch-video-review-5.jpg",
+          "alt": "The jubilee bracelet and folding clasp of the Quantum Horizon QMG1251B"
+        }
+      ],
+      "excerpt": "Not too long ago, we introduced you to Quantum, a relatively unknown brand – to us, at least – from Turkey, but one with…",
+      "details": [
+        {
+          "label": "Case diameter",
+          "value": "41 mm"
+        }
+      ],
+      "checkedAt": "2026-12-21T21:51:41.813Z"
+    }
+  },
+  {
+    "id": "1b17ebd87275773e94",
+    "title": "Hands-On With The CVSTOS Challenge Purity Khachanov Edition Carbon",
+    "source": "Fratello",
+    "date": "2026-12-21T15:15:03.000Z",
+    "url": "https://www.fratellowatches.com/hands-on-with-the-cvstos-challenge-purity-khachanov-edition-carbon/",
+    "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/CVSTOS-Challenge-Purity-Kachanov-3.jpg",
+    "summary": "Given the types of watches I usually like, CVSTOS is perhaps a brand I should talk about more often. The brand has been on…",
+    "mosaicId": "fratello:https://www.fratellowatches.com/hands-on-with-the-cvstos-challenge-purity-khachanov-edition-carbon/",
+    "readable": true,
+    "alternateImage": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/CVSTOS-Challenge-Purity-Kachanov.jpg",
+    "reader": {
+      "byline": "Dave Sergeant",
+      "lead": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/CVSTOS-Challenge-Purity-Kachanov-3.jpg",
+      "images": [
+        {
+          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/CVSTOS-Challenge-Purity-Kachanov.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/CVSTOS-Challenge-Purity-Kachanov-18.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/CVSTOS-Challenge-Purity-Kachanov-17.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/CVSTOS-Challenge-Purity-Kachanov-5.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://i0.wp.com/www.fratellowatches.com/cdn-cgi/image/anim%3Dfalse/wp-content/uploads/2026/12/CVSTOS-Challenge-Purity-Kachanov-9.jpg?w=469&h=702&ssl=1",
+          "alt": "CVSTOS Challenge Purity Kachanov-9"
+        },
+        {
+          "src": "https://i0.wp.com/www.fratellowatches.com/cdn-cgi/image/anim%3Dfalse/wp-content/uploads/2026/12/CVSTOS-Challenge-Purity-Kachanov-12.jpg?w=523&h=349&ssl=1",
+          "alt": "CVSTOS Challenge Purity Kachanov-12"
+        },
+        {
+          "src": "https://i0.wp.com/www.fratellowatches.com/cdn-cgi/image/anim%3Dfalse/wp-content/uploads/2026/12/CVSTOS-Challenge-Purity-Kachanov-7.jpg?w=523&h=349&ssl=1",
+          "alt": "CVSTOS Challenge Purity Kachanov-7"
+        },
+        {
+          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/CVSTOS-Challenge-Purity-Kachanov-10.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/CVSTOS-Challenge-Purity-Kachanov-13.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/CVSTOS-Challenge-Purity-Kachanov-4.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/CVSTOS-Challenge-Purity-Kachanov-11.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/CVSTOS-Challenge-Purity-Kachanov-16.jpg",
+          "alt": ""
+        }
+      ],
+      "excerpt": "Given the types of watches I usually like, CVSTOS is perhaps a brand I should talk about more often. The brand has been on…",
+      "details": [
+        {
+          "label": "Case diameter",
+          "value": "53.7 mm"
+        },
+        {
+          "label": "Case thickness",
+          "value": "13.7 mm"
+        },
+        {
+          "label": "Power reserve",
+          "value": "60 hours"
+        }
+      ],
+      "checkedAt": "2026-12-21T21:51:42.805Z"
+    }
+  },
+  {
+    "id": "10b1a9318607aae89c",
+    "title": "Worn & Wound’s Best of 2026 Readers’ Poll: Best Independent or Microbrand Watch",
+    "source": "Worn & Wound",
+    "date": "2026-12-21T15:00:51.000Z",
+    "url": "https://wornandwound.com/worn-wounds-best-of-2026-readers-poll-best-independent-or-microbrand-watch/",
+    "image": "https://wornandwound.com/library/uploads/2026/07/OTSUKA_LOTEC_NO8_16.jpg",
+    "summary": "We can’t lie: the indies and microbrands are our favorites around here. For our end of the year poll, we wanted to have one…",
+    "mosaicId": "wornandwound:https://wornandwound.com/worn-wounds-best-of-2026-readers-poll-best-independent-or-microbrand-watch/",
+    "readable": true,
+    "alternateImage": "https://wornandwound.com/library/uploads/2026/12/bestof26.jpg",
+    "reader": {
+      "byline": "wornandwound",
+      "lead": "https://wornandwound.com/library/uploads/2026/07/OTSUKA_LOTEC_NO8_16.jpg",
+      "images": [
+        {
+          "src": "https://wornandwound.com/library/uploads/2026/12/bestof26.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://wornandwound.com/library/uploads/2026/05/Space-One-Baltic-2.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://wornandwound.com/library/uploads/2026/06/Ming-x-Shapiro-Lightning-69.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://wornandwound.com/library/uploads/2026/06/MBF-Guardian-56.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://wornandwound.com/library/uploads/2026/07/OTSUKA_LOTEC_NO8_20.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://wornandwound.com/library/uploads/2026/11/2026_09_OHoraPictora_Submarine-Canyon_O_WR.jpg",
+          "alt": ""
+        }
+      ],
+      "excerpt": "We can’t lie: the indies and microbrands are our favorites around here. For our end of the year poll, we wanted to have one…",
+      "details": [],
+      "checkedAt": "2026-12-21T21:51:42.087Z"
+    }
+  },
+  {
+    "id": "039304e6f9d477b642",
+    "title": "Nezumi sharpens the Aviera Traveler GMT for its fourth generation",
+    "source": "Time+Tide",
+    "date": "2026-12-21T14:30:55.000Z",
+    "url": "https://timeandtidewatches.com/nezumi-aviera-gmt-introducing/",
+    "image": "https://timeandtidewatches.com/wp-content/uploads/2026/12/nezumi-aviera-gmt.jpg",
+    "summary": "Upgrading for its fourth generation, the Swedish micro brand brings us its latest vision of what an affordable true GMT looks like.",
+    "mosaicId": "timeandtide:https://timeandtidewatches.com/nezumi-aviera-gmt-introducing/",
+    "readable": true,
+    "alternateImage": "https://timeandtidewatches.com/wp-content/uploads/2026/12/Nezumi-Aviera-Traveler-GMT-Image-1-1000x667.jpg.webp",
+    "reader": {
+      "byline": "Nina Scally",
+      "lead": "https://timeandtidewatches.com/wp-content/uploads/2026/12/nezumi-aviera-gmt.jpg",
+      "images": [
+        {
+          "src": "https://timeandtidewatches.com/wp-content/uploads/2026/12/Nezumi-Aviera-Traveler-GMT-Image-1-1000x667.jpg.webp",
+          "alt": "Nezumi Aviera Traveler GMT Image 1"
+        },
+        {
+          "src": "https://timeandtidewatches.com/wp-content/uploads/2026/12/Nezumi-Aviera-Traveler-GMT-Image-2-1000x667.jpg.webp",
+          "alt": "Nezumi Aviera Traveler GMT Image 2"
+        },
+        {
+          "src": "https://timeandtidewatches.com/wp-content/uploads/2026/12/Nezumi-Aviera-Traveler-GMT-Image-3-1000x667.jpg.webp",
+          "alt": "Nezumi Aviera Traveler GMT Image 3"
+        },
+        {
+          "src": "https://timeandtidewatches.com/wp-content/uploads/2026/12/Nezumi-Aviera-Traveler-GMT-Image-6-1000x667.jpg.webp",
+          "alt": "Nezumi Aviera Traveler GMT Image 6"
+        },
+        {
+          "src": "https://timeandtidewatches.com/wp-content/uploads/2026/12/Nezumi-Aviera-Traveler-GMT-Image-4-1000x667.jpg.webp",
+          "alt": "Nezumi Aviera Traveler GMT Image 4"
+        },
+        {
+          "src": "https://timeandtidewatches.com/wp-content/uploads/2026/12/Nezumi-Aviera-Traveler-GMT-Image-7-1000x667.jpg.webp",
+          "alt": "Nezumi Aviera Traveler GMT Image 7"
+        }
+      ],
+      "excerpt": "22.12.26",
+      "details": [
+        {
+          "label": "Water resistance",
+          "value": "200 m"
+        },
+        {
+          "label": "Power reserve",
+          "value": "42 hours"
+        }
+      ],
+      "checkedAt": "2026-12-21T21:51:44.305Z"
+    }
+  },
+  {
+    "id": "cad9e2a198250073a5",
+    "title": "Last Week in Watches: Blancpain Welcomes the Fire Goat, Seiko Counts Every Second",
+    "source": "Revolution",
+    "date": "2026-12-21T14:10:56.000Z",
+    "url": "https://revolutionwatch.com/last-week-in-watches-blancpain-welcomes-the-fire-goat-seiko-counts-every-second/",
+    "image": "https://revolutionwatch.com/wp-content/uploads/2026/12/Revolution-Banner-4.png",
+    "summary": "",
+    "mosaicId": "revolution:https://revolutionwatch.com/last-week-in-watches-blancpain-welcomes-the-fire-goat-seiko-counts-every-second/",
+    "readable": true,
+    "alternateImage": "https://revolutionwatch.com/wp-content/uploads/2026/12/blancpain-villeret-calendrier-chinois-traditionnel-2027-firegoat.png",
+    "reader": {
+      "byline": "Matthew De Jesus",
+      "lead": "https://revolutionwatch.com/wp-content/uploads/2026/12/Revolution-Banner-4.png",
+      "images": [
+        {
+          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/blancpain-villeret-calendrier-chinois-traditionnel-2027-firegoat.png",
+          "alt": "Blancpain Villeret Calendrier Chinois Traditionnel – Year of the Fire Goat 2027"
+        },
+        {
+          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/blancpain-villeret-calendrier-chinois-traditionnel-2027-firegoat-caseback.png",
+          "alt": "Blancpain Villeret Calendrier Chinois Traditionnel – Year of the Fire Goat 2027"
+        },
+        {
+          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/073A9628-1-scaled.jpg",
+          "alt": "Jacob & Co. Astronomia “Doom”"
+        },
+        {
+          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/073A9747-scaled.jpg",
+          "alt": "Jacob & Co. Astronomia “Doom”"
+        },
+        {
+          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/Seiko_Star_Time_The_Moment_1920_1080px_1203.png",
+          "alt": "Seiko Star Time “The Moment”"
+        },
+        {
+          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/Seiko-Star-Time-The-Moment-HHM001J-Commercial-Version-Shohei-Ohtani-Watch-Three-Discs-Display-6.jpg",
+          "alt": "Seiko Star Time “The Moment”"
+        },
+        {
+          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/Hublot_Big-Bang-Original-Big-Bang-Winter-Ceramic-Sapphire-1-scaled.jpeg",
+          "alt": "Hublot Big Bang Winter Collection"
+        },
+        {
+          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/Hublot_Big-Bang-Original-Winter-Ceramic-Sapphire-9-scaled.jpeg",
+          "alt": "Hublot Big Bang Winter Collection"
+        },
+        {
+          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/Sartory-Billard-SB04-E-Aspen-Snow.png",
+          "alt": "Sartory-Billard SB04-E Aspen Snow"
+        },
+        {
+          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/Sartory-Billard-SB04-E-Aspen-Snow-Glow.png",
+          "alt": "Sartory-Billard SB04-E Aspen Snow"
+        },
+        {
+          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/AS-PM-41.5-RG-Year-of-the-Goat_3-4-copy.png",
+          "alt": "Arnold & Son Perpetual Moon 41.5 Red Gold “Year of the Goat”"
+        },
+        {
+          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/AS-PM-41.5-RG-Year-of-the-Goat_night-copy.png",
+          "alt": "Arnold & Son Perpetual Moon 41.5 Red Gold “Year of the Goat”"
+        }
+      ],
+      "excerpt": "Blancpain Villeret Calendrier Chinois Traditionnel – Year of the Fire Goat 2027",
+      "details": [
+        {
+          "label": "Case thickness",
+          "value": "21 mm"
+        },
+        {
+          "label": "Water resistance",
+          "value": "30 m · 100 m"
+        },
+        {
+          "label": "Power reserve",
+          "value": "168 hours · 48 hours · 50 hours · 72 hours · 68 hours"
+        }
+      ],
+      "checkedAt": "2026-12-21T21:51:43.988Z"
+    }
+  },
+  {
+    "id": "750442645e40f3ee0c",
+    "title": "Talking Watches: With Gary Shteyngart, Part 2",
+    "source": "Hodinkee",
+    "date": "2026-12-21T14:00:00.000Z",
+    "url": "https://www.hodinkee.com/articles/with-gary-shteyngart",
+    "image": "https://hodinkee.imgix.net/uploads/articles/31c5d15a-b290-4d9b-9e10-50c97c8e4dba/EY6A5429.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=2000",
+    "summary": "The author of The Sensualist returns with his take on the pleasures of wearing a watch. He’s brought some Japanese independents, microbrand favorites, and…",
+    "mosaicId": "hodinkee:https://www.hodinkee.com/articles/with-gary-shteyngart",
+    "readable": true,
+    "alternateImage": "https://hodinkee.imgix.net/uploads/articles/31c5d15a-b290-4d9b-9e10-50c97c8e4dba/EY6A5429.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1200&h=630&fit=crop",
+    "reader": {
+      "byline": "Hodinkee",
+      "lead": "https://hodinkee.imgix.net/uploads/articles/31c5d15a-b290-4d9b-9e10-50c97c8e4dba/EY6A5429.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1200&h=630&fit=crop",
+      "images": [
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/a4f09d33-6993-4826-895d-7e47e6077342/EY6A5522-copy.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "",
+          "caption": "The novelist pictured here, wearing his Naoya Hida & Co. NH Type 1D."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/5ed29cb9-fe5f-4d63-a8b2-2c171c7c811e/EY6A5133.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/6f8f75b7-e213-4849-852d-851ce3ecf3fe/EY6A5537.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/2960f79d-4ffe-4c65-a7d4-26d315611d83/EY6A4843.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/1541b892-9452-48df-a29f-16153698f476/shtyengart1.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/a8dccb2c-1851-40ce-b181-1f66f8f5a9fc/EY6A4270.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/60511107-60cf-4092-bdd7-aa8aaf50146d/EY6A4407.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/9fee3705-e9b6-4fd8-a85e-92be8bb07426/EY6A5550_Edit.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/8a540d19-7a2c-410a-af7c-108bad30458d/EY6A4333.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/594a4cf6-50bc-4266-9dfe-02782da08886/EY6A4439-Edit.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/1923d0a5-eecc-4cec-80a1-9bbe7d5eda4f/EY6A4402-1.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/8353518d-c71e-4514-9732-6572ec176ca2/EY6A4314-Edit.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/221c04d8-a9df-426e-84ba-d0920c4f50e1/EY6A4516.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/b4856870-4f96-46ff-b645-f153c9944592/EY6A4354.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/878d8a9d-2534-40ae-8a24-d0ba479cefe6/Ming-02.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/0ecd7d9f-cf7b-44df-8e1b-02fe2ba78c18/EY6A5584.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/25722592-cb44-4270-952a-9e37d77b56db/EY6A4553.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/ac383b0d-5084-436e-b555-3072036f8823/EY6A4559.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/0ab72dd8-8340-4219-8c17-bb01baaffb08/EY6A4533.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/b92122aa-b3a6-4d16-bdbb-7956be9932f2/EY6A4476.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/b47d0993-33f5-48ec-88f8-5b32ced002bd/EY6A5568-1.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/ba3c29ee-cb55-4322-b21d-96909df0c779/EY6A5556.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/98a2a1e8-08e6-423d-b92b-7cb327e251c2/EY6A4497.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/c177cd1e-ec97-418b-838d-5b2540ed46d2/EY6A4580.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/8d436860-a3b9-440d-afec-063f80853037/EY6A4665.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/abdb4513-b2df-4488-8db3-e9a684a07ab1/EY6A4301.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/e3c2afdb-0e02-4436-b28d-1f494f640d6b/EY6A4669.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/d612f252-36bd-483c-8f94-614eac4af509/EY6A4795.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/24650f90-4938-40c5-85a5-19c86218157b/EY6A4604.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/b556de5f-1680-46ed-91ce-6e24e8efa9cd/EY6A4383.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/93719ecd-65c8-484f-9b38-6deadb665f0f/EY6A4915-1.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/1026d252-e984-4162-bf51-7b93a79ccb5f/EY6A4857-1.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/bb7d6efb-93db-4c65-a8ac-f1697448a79a/EY6A4935.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/62abc883-a1cc-4a25-9b5a-5e880b53a44e/EY6A4260-Edit-1.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": ""
+        }
+      ],
+      "excerpt": "Gary Shteyngart has watches for swimming, watches for traveling, and watches for drinking martinis. Some even fulfill more than one of these responsibilities. Every…",
+      "details": [
+        {
+          "label": "Case thickness",
+          "value": "7.5 mm"
+        }
+      ],
+      "checkedAt": "2026-12-21T21:51:43.541Z"
+    }
+  },
+  {
     "id": "2360d06734084f4684",
     "title": "Introducing – The Farer Aqua Compressor Series IV, Adding Character to the Brand’s Dive Watch",
     "source": "Monochrome Watches",
@@ -62,7 +709,7 @@
           "value": "68 hours"
         }
       ],
-      "checkedAt": "2026-12-21T13:34:10.759Z"
+      "checkedAt": "2026-12-21T21:51:43.186Z"
     }
   },
   {
@@ -75,13 +722,48 @@
     "summary": "That is a lot of money for four watches, and it's all going to charity.",
     "mosaicId": "hodinkee:https://www.hodinkee.com/articles/the-21-story-of-26-the-rolex-four-seasons-daytona-collection-sells-for-a-combined-49-4m",
     "readable": true,
+    "alternateImage": "https://hodinkee.imgix.net/uploads/images/09ed2c12-ea07-4664-89aa-255f714fdce9/rh2.png?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1200&h=630&fit=crop",
     "reader": {
       "byline": "Tim Jeffreys",
-      "lead": "",
-      "images": [],
-      "excerpt": "",
+      "lead": "https://hodinkee.imgix.net/uploads/images/09ed2c12-ea07-4664-89aa-255f714fdce9/rh2.png?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1200&h=630&fit=crop",
+      "images": [
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/09ed2c12-ea07-4664-89aa-255f714fdce9/rh2.png?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&fit=crop&ch=Width%2CDPR%2CSave-Data&alt=",
+          "alt": "Rolex Four Seasons"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/ea7a23fc-d944-4721-a0c2-d76bb2018281/_G9A95762.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&h=36&w=36&dpr=2",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/8bd58e08-060e-425b-b1b0-938c4046b9cb/r1.png?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "daytona",
+          "caption": "Left: \"Spring\" Daytona, in white gold with a chrysoprase dial and lepidolite counters Right: \"Summer\" Daytona, in Everose gold with a turquoise dial and…"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/2d5b593c-7dc7-4775-9794-4edc7a53454f/pn-r.png?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "daytona",
+          "caption": "Paul Newman's Paul Newman Daytona changed the entire market for Daytonas, and watches as a whole., way back in 2017."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/50c5934b-68eb-4109-b158-c42b3ca3de53/wristshot-crossedarms.jpg.avif?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "patek",
+          "caption": "This Tiffany-blue 5711 changed things again in 2021."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/e6711c8d-2d2b-4877-b2d3-ac65df37bc0a/r3.png?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "daytona",
+          "caption": "\"Winter\" Daytona, platinum with a blue opal dial and lapis lazuli counters"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/108d0b7b-c12c-443b-abfd-05288979d72c/r2.png?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "daytona",
+          "caption": "\"Autumn\" Daytona, in yellow gold with a mookaite dial and chrysoprase counters"
+        }
+      ],
+      "excerpt": "Tonight in London, four one-of-a-kind Rolex Oyster Perpetual Cosmograph Daytonas were auctioned off for a combined total of $49.4M (£37.3M GBP). Rumored at Watches…",
       "details": [],
-      "checkedAt": "2026-12-21T13:34:11.034Z"
+      "checkedAt": "2026-12-21T21:51:43.790Z"
     }
   },
   {
@@ -163,7 +845,7 @@
           "value": "41 hours · 80 hours · 42 hours · 72 hours"
         }
       ],
-      "checkedAt": "2026-12-21T13:34:11.934Z"
+      "checkedAt": "2026-12-21T21:51:45.499Z"
     }
   },
   {
@@ -225,7 +907,7 @@
           "value": "65 hours"
         }
       ],
-      "checkedAt": "2026-12-21T13:34:11.703Z"
+      "checkedAt": "2026-12-21T21:51:45.619Z"
     }
   },
   {
@@ -295,7 +977,7 @@
           "value": "60 hours"
         }
       ],
-      "checkedAt": "2026-12-21T13:34:11.764Z"
+      "checkedAt": "2026-12-21T21:51:44.954Z"
     }
   },
   {
@@ -373,7 +1055,7 @@
           "value": "13.5 mm"
         }
       ],
-      "checkedAt": "2026-12-21T13:34:13.644Z"
+      "checkedAt": "2026-12-21T21:51:46.267Z"
     }
   },
   {
@@ -427,7 +1109,7 @@
           "value": "60 hours"
         }
       ],
-      "checkedAt": "2026-12-21T13:34:12.151Z"
+      "checkedAt": "2026-12-21T21:51:44.568Z"
     }
   },
   {
@@ -553,7 +1235,7 @@
           "value": "37 hours"
         }
       ],
-      "checkedAt": "2026-12-21T13:34:13.337Z"
+      "checkedAt": "2026-12-21T21:51:48.358Z"
     }
   },
   {
@@ -619,7 +1301,7 @@
           "value": "38 mm"
         }
       ],
-      "checkedAt": "2026-12-21T13:34:14.080Z"
+      "checkedAt": "2026-12-21T21:51:48.403Z"
     }
   },
   {
@@ -673,7 +1355,7 @@
           "value": "70 hours"
         }
       ],
-      "checkedAt": "2026-12-21T13:34:12.353Z"
+      "checkedAt": "2026-12-21T21:51:46.669Z"
     }
   },
   {
@@ -686,13 +1368,281 @@
     "summary": "A treasure trove of living machines from the king of mechanical artistry.",
     "mosaicId": "hodinkee:https://www.hodinkee.com/articles/the-22-story-of-26-inside-the-whimsical-workshop-of-francois-junod-master-of-automata",
     "readable": true,
+    "alternateImage": "https://hodinkee.imgix.net/uploads/images/682e99fb-4c16-4556-a0fb-5d3102df1dd5/tan2h-atelier-francois-junod-00144-header.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1200&h=630&fit=crop",
     "reader": {
       "byline": "TanTan Wang",
-      "lead": "",
-      "images": [],
-      "excerpt": "",
+      "lead": "https://hodinkee.imgix.net/uploads/images/682e99fb-4c16-4556-a0fb-5d3102df1dd5/tan2h-atelier-francois-junod-00144-header.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1200&h=630&fit=crop",
+      "images": [
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/0da541ed-96f3-467a-9140-197d6566e3ad/TanTan2.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&h=36&w=36&dpr=2",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/682e99fb-4c16-4556-a0fb-5d3102df1dd5/tan2h-atelier-francois-junod-00144-header.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&fit=crop&ch=Width%2CDPR%2CSave-Data&alt=",
+          "alt": "Workshop Of François Junod"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/19a3a817-f855-4b96-b83a-13d48530f1f3/tan2h-atelier-francois-junod-09439-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Sainte-Croix village",
+          "caption": "The ever-peaceful Sainte-Croix, Switzerland."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/ea33c5e1-50e6-4c0b-9df7-05e40c1b6c90/tan2h-atelier-francois-junod-09424-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Junod Atelier Sign on door"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/021c3ea1-0b92-417f-8d7a-9daa052fe6b4/tan2h-atelier-francois-junod-09434-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Automate metal sign on exterior"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/68aa9cb5-b97c-451c-b976-a3e4834cd6c4/tan2h-atelier-francois-junod-09438-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Another exterior shot of Sainte-Croix"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/94b99c77-ad16-4d35-87e2-7e3bf34972d2/tan2h-atelier-francois-junod-09446-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Junod Human Sculpture in grass"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/f60c8a9d-51ca-4981-bfae-aadcfbd68b59/tan2h-atelier-francois-junod-09398-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "The entry door into the Atelier",
+          "caption": "The official entrance into the workshop lies in an unassuming hallway near the front of the house."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/efe85805-d0ef-4d60-bbac-49a598f4a1d7/tan2h-atelier-francois-junod-09390-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Automaton at entrance"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/39afa64b-1f99-4637-984a-b8e8f09650de/tan2h-atelier-francois-junod-09383-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Clock near entrance, L'Ange"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/198a1c27-1d81-43ae-b5c7-0d330130f83e/tan2h-atelier-francois-junod-09403-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Clockwork near entrance"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/1994c8db-cb87-451f-82ce-1a4d42f82a66/tan2h-atelier-francois-junod-09467-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Workshop machinery room"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/e6d8399d-6bba-4af9-958b-27dac04934dd/tan2h-atelier-francois-junod-09686-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Another machinery room"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/90652534-97d4-4b3c-b4d7-f708d8dd6793/tan2h-atelier-francois-junod-09704-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Skeleton Crooner"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/2a54686e-6e24-47e3-9d26-417df82a679c/tan2h-atelier-francois-junod-00095-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Wall of wonders"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/e6f7e31e-2cb7-4a75-88e9-03664ad36e4a/tan2h-atelier-francois-junod-09499-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Moving unicycle automaton",
+          "caption": "The arm on the left rises and lowers to keep the unicycle moving back and forth across the wire of this creation."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/523d3e53-2f52-40d5-83a5-42c53790db7e/tan2h-atelier-francois-junod-09516-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Junod handling magician automaton"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/0dcd3e79-402f-4b42-8057-6fdeca7f430a/tan2h-atelier-francois-junod-09520-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Junod laughing"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/74187687-eb62-416a-9a3f-03b269614f6d/tan2h-atelier-francois-junod-09504-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Bird Magician Automaton",
+          "caption": "This creation by Junod reveals a chirping bird under one cage, only for it to seemingly teleport into the other cage after it disappears…"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/d1f4d0c9-5b47-4143-92b1-28dc0e20b776/tan2h-atelier-francois-junod-09573-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Chaos Wall at Junod Atelier"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/b4381961-5c35-4ec7-bc2d-f01a11c187b1/tan2h-atelier-francois-junod-09477-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Prepping a Pantograph",
+          "caption": "Junod gets a piece of paper ready for one of his drawing automata."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/ed7938d2-f0c7-477b-bcb7-74a14ae4f171/tan2h-atelier-francois-junod-09544-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Patograph drawing"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/191141f3-1662-4937-bd81-29a35fb0304e/tan2h-atelier-francois-junod-09706-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Workshop Apprentices"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/b3267e84-d703-4274-bcd9-1963f00c862a/tan2h-atelier-francois-junod-09597-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Writing automaton"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/a838ba99-73ad-4fb9-853b-e271725c225e/tan2h-atelier-francois-junod-09534-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Back of writing automaton closeup"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/411738b3-a6f4-44cd-99b4-fb9d1f68e636/tan2h-atelier-francois-junod-09556-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Another clown writing automaton"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/ccd42125-3dcd-405c-9631-92bda63dbdf0/tan2h-atelier-francois-junod-09570-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Junod showing off bird automaton miniature",
+          "caption": "Some of Junod's work for Van Cleef & Arpels. Seeing the scale of the bird really makes you appreciate how insanely precise this work…"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/a9c8f533-798e-4a63-99b9-81fd63f2cdb4/tan2h-atelier-francois-junod-09648-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Junod wireframe face creation"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/8579cbb1-f265-45d9-a7bd-c47fb86ffde9/tan2h-atelier-francois-junod-09688-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "More mechanical creations"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/9adae0bc-1778-43e4-8fad-cb79145a4f0c/tan2h-atelier-francois-junod-09636-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Flywheel governor demonstration",
+          "caption": "Demonstrating how a flywheel governor works."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/72e131a0-06a5-4498-bcd7-631b734cc2ab/tan2h-atelier-francois-junod-09677-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Wall of Heads",
+          "caption": "Junod is truly ahead (or many) of the competition."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/0dcfd24f-cc3f-48c7-9ce8-bfd4899dfafd/tan2h-atelier-francois-junod-00084-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Junod's apprentice working in machinery room"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/02ce9d0c-49ae-4ee6-8099-58cf154d1784/tan2h-atelier-francois-junod-09807-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "La Quete Du Temps Sculpted Figure",
+          "caption": "An early sculpt of The Astronomer figure for Vacheron's La Quête du Temps."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/5c4ad6ab-44fa-45fc-91d8-bfd0280b6706/tan2h-atelier-francois-junod-09811-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "La Quete Du Temps Render page"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/73862813-4474-4326-9dc9-86bf0f572865/tan2h-atelier-francois-junod-09895-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "La Quete Du Temps Schematics"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/2fc54399-704d-4564-bfb5-5f9bd9073231/tan2h-atelier-francois-junod-09966-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Revolver System Schematics",
+          "caption": "Junod points out some of the workings behind his innovative new revolver system for the creation."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/60dbf11e-fc1c-43b1-ba21-68c69f303444/tan2h-atelier-francois-junod-09931-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Figure mechanism closeup"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/41187201-462e-4edb-9acd-5a5e01eeb34d/tan2h-atelier-francois-junod-09903-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "LQdT Figurine Closeup"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/8eca4301-4c0e-4e4f-b61a-fe1a525099b0/tan2h-atelier-francois-junod-09808-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Prototype of chiming mechanism for La Quete Du Temps",
+          "caption": "A rough prototype of the chime system for La Quête du Temps."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/3cf41f5b-5b8c-421b-8647-54496b25569b/tan2h-atelier-francois-junod-09828-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Bird sculptures on balcony"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/6cdb34d3-4cc1-4c28-a014-63330928808a/tan2h-atelier-francois-junod-09858-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Bellows contraption"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/e784295c-99b7-479b-8b42-129ec3ca256e/tan2h-atelier-francois-junod-00002-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Japanese Automaton Closeup",
+          "caption": "Junod loves traditional Japanese automata, or karakuri ningyō, and this historical example is made entirely of wood."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/d3f71c16-2652-44c3-bf7f-77a432c5f5ac/tan2h-atelier-francois-junod-09974-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Japanese wooden automaton"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/dfb88c14-8182-4a3f-9783-f16a7998cd93/tan2h-atelier-francois-junod-09983-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Underside of Japanese automaton"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/2afd30fc-2094-466a-b49f-e1a59c0c5ee7/tan2h-atelier-francois-junod-00074-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Japanese Automaton closeup of figurine"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/5ed73964-c09a-4040-8e24-7261e0fed8f3/tan2h-atelier-francois-junod-09992-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Weird mechanical creation"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/397c1433-5572-4b56-b07f-3d8ec4a61e6d/tan2h-atelier-francois-junod-00056-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Back of automaton figurine"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/78b9d28b-8a02-4468-9b0b-acc6dfe94709/tan2h-atelier-francois-junod-00063-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Cams and pulley on figurine"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/10988d27-5049-4625-a8fc-e9cf9f6ddb1c/tan2h-atelier-francois-junod-00064-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Music box on figurine"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/ed25586e-3c17-4098-95c3-7e7a66b9ee2f/tan2h-atelier-francois-junod-00053-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Junod showing galloping horse automaton",
+          "caption": "Showing off his miniature mechanical creation of a galloping horse."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/96e74853-c1b7-4ee2-be62-3e2543db15fe/tan2h-atelier-francois-junod-00076-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "little cymbal monkey"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/59f99700-781e-4d72-b048-0e54e9fb363d/tan2h-atelier-francois-junod-00099-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Hand in frame automaton"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/c0c5db10-ed0d-4ee1-afc9-12e19f6361db/tan2h-atelier-francois-junod-00124-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Staircase downwards from attic"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/738aed3c-9078-4a5e-955c-e9f025ea4e27/tan2h-atelier-francois-junod-00106-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Attic Shot"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/41183d60-81d0-475f-bbf1-b99529501dfd/tan2h-atelier-francois-junod-00118-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Another attic shot wide"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/411db312-4102-4bde-a4b4-5754939e01f2/tan2h-atelier-francois-junod-00166-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Large horse automaton"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/f88dfe64-4a23-46f7-9523-8ffc5160f549/tan2h-atelier-francois-junod-00171-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Horse automaton back workings"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/1d99105d-ea6c-46be-888c-11445f59bf2e/tan2h-atelier-francois-junod-00110-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Floating Clouds automaton"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/f26fb20b-567b-4b19-9bdf-31db909a4ac6/tan2h-atelier-francois-junod-00176-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Bird Flower Head"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/f6ef42ea-76c9-4396-8731-bade3487b7be/tan2h-atelier-francois-junod-00117-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Wireframe Sculpture Head"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/54803cbe-ed77-4e2e-8736-7180326d9c51/tan2h-atelier-francois-junod-00177-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Bird Head closeup"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/1e1229d6-7bf5-4767-922c-42c546d3cdb5/tan2h-atelier-francois-junod-00116-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "The Scream Abstract Take",
+          "caption": "Junod's abstract homage to Edvard Munch's famous painting The Scream, mechanically animated."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/9fd85c95-b199-4dc8-98f2-d6c162304792/tan2h-atelier-francois-junod-00211-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Junod record player"
+        }
+      ],
+      "excerpt": "François Junod, as I wrote in my deep dive last year on his collaboration with Vacheron Constantin on La Quête Du Temps clock with…",
       "details": [],
-      "checkedAt": "2026-12-21T13:34:14.833Z"
+      "checkedAt": "2026-12-21T21:51:46.865Z"
     }
   },
   {
@@ -750,7 +1700,7 @@
           "value": "42 hours"
         }
       ],
-      "checkedAt": "2026-12-21T13:34:15.190Z"
+      "checkedAt": "2026-12-21T21:51:47.728Z"
     }
   },
   {
@@ -763,13 +1713,96 @@
     "summary": "From Tokyo archives to dial-making at the foot of Mt. Fuji and movement assembly in Nagano, a closer look at the history, scale, and…",
     "mosaicId": "hodinkee:https://www.hodinkee.com/articles/the-23-story-of-26-a-week-in-japan-with-citizen-celebrating-50-years-of-eco-drive",
     "readable": true,
+    "alternateImage": "https://hodinkee.imgix.net/uploads/images/73702775-e412-479e-a886-39577eb0ea68/citizen-header.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1200&h=630&fit=crop",
     "reader": {
       "byline": "Griffin Bartsch",
-      "lead": "",
-      "images": [],
-      "excerpt": "",
+      "lead": "https://hodinkee.imgix.net/uploads/images/73702775-e412-479e-a886-39577eb0ea68/citizen-header.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1200&h=630&fit=crop",
+      "images": [
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/73702775-e412-479e-a886-39577eb0ea68/citizen-header.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&fit=crop&ch=Width%2CDPR%2CSave-Data&alt=",
+          "alt": "Citizen"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/c28f0709-e79b-4577-b19c-bf691555dd99/c503.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "citizen"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/2831f0c1-47f1-4233-8573-8b1a2c33ad2b/citizen50-76-2.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Citizen Crystron Solar Cell",
+          "caption": "The original Eco-Drive watch, the Citizen Crystron Solar Cell, from 1976."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/f465eb2c-bcec-4fba-8d95-121c86654a0b/citizen50-23-2.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Citizen Reflector"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/3e07aafa-aa57-4399-9df0-c6fbebe50b9a/citizen50-24-2.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Citizen Solar Cell"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/66f5dd08-9a9d-4eca-8a45-36f1676e1a52/citizen50-69-2.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Shoichiro Morita",
+          "caption": "Mr. Shoichiro Morita, one of Citizen's leading movement developers, wears the Citizen 0100, a watch whose movement he was crucial in developing, and which…"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/6f43262a-63e8-4fa3-afed-fa181896959b/citizen50-80-2.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Citizen Leopard",
+          "caption": "A vintage, automatic Citizen Leopard with a unique day and date setting mechanism."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/5aef08f4-2f1a-47ec-b464-4572238fcf06/citizen50-5-2.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "blueprints",
+          "caption": "Original Blueprints for the first Citizen Pocket Watch."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/a98c8c90-9f9b-41d7-8573-83d2c15bf717/c502.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "watchmaker"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/82427b80-3af8-4d3b-8537-a9390cb23201/citizen50-17-2.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Citizen Campanola",
+          "caption": "A Japanese exclusive Citizen Campanola."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/9a2df577-24c9-4b55-a8f2-ec160ac0fc6f/citizen50-16-2.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Vintage Citizen"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/f9abec9b-50f7-4c8d-ae32-4b15af78a20e/citizen50-18-2.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Citizen Exceed"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/47428eec-15d7-4bbe-837f-5d0061cf62aa/citizen50-32.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "mother of pearl sheets",
+          "caption": "Mother-of-pearl sheets are delivered to Citizen already cut to 1/100th of an inch thick — thin enough to read a newspaper through. Shaping it…"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/8d23f0d2-e129-40a6-b445-0d638b681730/c501.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "archives",
+          "caption": "The archives are extensive."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/92861fcb-b7b4-464f-a522-7b6fa0d51aa9/citizen50-49-2.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "steel blocks",
+          "caption": "To achieve tolerances tight enough for this display piece, the cut-out and insert pieces need to be cut from separate blocks of steel. The…"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/2e9eaaab-4705-46b5-ab15-80a66a950d2b/citizen50-41-2.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "brass display"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/8287b6c3-e3c7-4d6c-ab25-21c30b48b2c9/citizen50-48-2.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "sign"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/d4799bab-cf11-4eb4-beec-3bcbb462868e/citizen50-67-2.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "wood plaques",
+          "caption": "These wood plaques mark the certifications of watchmakers working in the Miyota Saku Movement Factory."
+        }
+      ],
+      "excerpt": "We're not paying enough attention to Citizen. Or, at least, I haven't been. Sure, the occasional Aqualand or Promaster might sneak through my net…",
       "details": [],
-      "checkedAt": "2026-12-21T13:34:15.338Z"
+      "checkedAt": "2026-12-21T21:51:48.887Z"
     }
   },
   {
@@ -827,7 +1860,7 @@
           "value": "11 mm"
         }
       ],
-      "checkedAt": "2026-12-21T13:34:14.555Z"
+      "checkedAt": "2026-12-21T21:51:48.895Z"
     }
   },
   {
@@ -913,7 +1946,7 @@
           "value": "70 hours · 42 hours"
         }
       ],
-      "checkedAt": "2026-12-21T13:34:14.402Z"
+      "checkedAt": "2026-12-21T21:51:48.682Z"
     }
   },
   {
@@ -963,7 +1996,7 @@
           "value": "39 mm · 38 mm"
         }
       ],
-      "checkedAt": "2026-12-21T13:34:15.971Z"
+      "checkedAt": "2026-12-21T21:51:49.007Z"
     }
   },
   {
@@ -1061,7 +2094,7 @@
           "value": "42 hours"
         }
       ],
-      "checkedAt": "2026-12-21T13:34:17.382Z"
+      "checkedAt": "2026-12-21T21:51:50.407Z"
     }
   },
   {
@@ -1139,7 +2172,7 @@
           "value": "80 hours · 120 hours"
         }
       ],
-      "checkedAt": "2026-12-21T13:34:16.713Z"
+      "checkedAt": "2026-12-21T21:51:51.061Z"
     }
   },
   {
@@ -1245,7 +2278,7 @@
           "value": "13.5 mm"
         }
       ],
-      "checkedAt": "2026-12-21T13:34:15.989Z"
+      "checkedAt": "2026-12-21T21:51:51.101Z"
     }
   },
   {
@@ -1323,7 +2356,7 @@
           "value": "168 hours"
         }
       ],
-      "checkedAt": "2026-12-21T13:34:17.241Z"
+      "checkedAt": "2026-12-21T21:51:52.312Z"
     }
   },
   {
@@ -1343,7 +2376,7 @@
       "images": [],
       "excerpt": "Authentic Watch Conversations Since 2007",
       "details": [],
-      "checkedAt": "2026-12-21T13:34:19.210Z"
+      "checkedAt": "2026-12-21T21:51:51.383Z"
     }
   },
   {
@@ -1356,477 +2389,34 @@
     "summary": "Charles Tian and Hamza Masood discuss what's driving secondary market watch prices, what brands and models are hot and which are lagging, and whether…",
     "mosaicId": "hodinkee:https://www.hodinkee.com/articles/the-24-story-of-26-the-business-of-watches-podcast-with-watchcharts-top-executives-talk-market-repor",
     "readable": true,
+    "alternateImage": "https://hodinkee.imgix.net/uploads/images/db9dbca0-cd15-412a-9188-7d5f151c2e3b/BusinessOfWatcheshero01.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1200&h=630&fit=crop",
     "reader": {
       "byline": "Andy Hoffman",
-      "lead": "",
-      "images": [],
-      "excerpt": "",
-      "details": [],
-      "checkedAt": "2026-12-21T13:34:17.999Z"
-    }
-  },
-  {
-    "id": "ce0b0ea3a5dfe23293",
-    "title": "Watches, Stories, & Gear: Diana’s Revenge Dress, Topo Designs’ Collab with Field Notes, and the Moser Exploration Lab",
-    "source": "Worn & Wound",
-    "date": "2026-12-19T15:00:25.000Z",
-    "url": "https://wornandwound.com/watches-stories-gear-a-3-d-printed-clock-dune-inspired-shoes-and-dating-in-the-age-of-ai-copy/",
-    "image": "https://wornandwound.com/library/uploads/2026/12/dd598a01e30fbd55a3e80cf26b3b45.jpg",
-    "summary": "Topo Designs x Field Notes Kit As many of you know, nothing is worse than inspiration striking and then having nowhere to put your…",
-    "mosaicId": "wornandwound:https://wornandwound.com/watches-stories-gear-a-3-d-printed-clock-dune-inspired-shoes-and-dating-in-the-age-of-ai-copy/",
-    "readable": true,
-    "alternateImage": "https://wornandwound.com/library/uploads/2026/12/F26-FieldNotesxTopoDesigns-MiniShoulderBag-Terracotta_Grid-932641812_4.avif",
-    "reader": {
-      "byline": "Brett Braley-Palko",
-      "lead": "https://wornandwound.com/library/uploads/2026/12/dd598a01e30fbd55a3e80cf26b3b45.jpg",
+      "lead": "https://hodinkee.imgix.net/uploads/images/db9dbca0-cd15-412a-9188-7d5f151c2e3b/BusinessOfWatcheshero01.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1200&h=630&fit=crop",
       "images": [
         {
-          "src": "https://wornandwound.com/library/uploads/2026/12/F26-FieldNotesxTopoDesigns-MiniShoulderBag-Terracotta_Grid-932641812_4.avif",
-          "alt": ""
+          "src": "https://hodinkee.imgix.net/uploads/images/db9dbca0-cd15-412a-9188-7d5f151c2e3b/BusinessOfWatcheshero01.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&fit=crop&ch=Width%2CDPR%2CSave-Data&alt=",
+          "alt": "\""
         },
         {
-          "src": "https://wornandwound.com/library/uploads/2026/12/PE1025639-1.avif",
-          "alt": ""
-        },
-        {
-          "src": "https://wornandwound.com/library/uploads/2026/12/GettyImages-73399197-scaled.webp",
-          "alt": ""
-        },
-        {
-          "src": "https://wornandwound.com/library/uploads/2026/12/images.jpg",
-          "alt": ""
-        }
-      ],
-      "excerpt": "As many of you know, nothing is worse than inspiration striking and then having nowhere to put your idea for the Next Great American…",
-      "details": [],
-      "checkedAt": "2026-12-21T13:34:17.855Z"
-    }
-  },
-  {
-    "id": "e84892766f37ba2e24",
-    "title": "The ABCs of Time – Regulator Watches Explained: History, Design and Notable Models",
-    "source": "Monochrome Watches",
-    "date": "2026-12-19T15:00:15.000Z",
-    "url": "https://monochrome-watches.com/abcs-of-time-regulator-watches-history-origins-best-models/",
-    "image": "https://monochrome-watches.com/app/uploads/2019/12/Chronoswiss-Regulator-Manufacture-Review-7-600x237.jpg",
-    "summary": "Regulator dials emerged in the early 18th century with a focused intent: to allow watch and clock makers to easily set the time on…",
-    "mosaicId": "monochrome:https://monochrome-watches.com/abcs-of-time-regulator-watches-history-origins-best-models/",
-    "readable": true,
-    "alternateImage": "https://monochrome-watches.com/app/uploads/2019/12/Chronoswiss-Regulator-Manufacture-Review-7.jpg",
-    "reader": {
-      "byline": "Erik Slaven",
-      "lead": "https://monochrome-watches.com/app/uploads/2019/12/Chronoswiss-Regulator-Manufacture-Review-7.jpg",
-      "images": [
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2025/02/Huygens_first_pendulum_clock.jpeg",
-          "alt": "Huygens_first_pendulum_clock"
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2025/02/Huygens_first_pendulum_clock_-_front_view.jpeg",
-          "alt": "Huygens_first_pendulum_clock_-_front_view"
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/12/annexe_2_clememt_william_1670_echappement_a_ancre_de_clement_et_son_pendulepp36-38_c_olivier_laesser-5f7cb.jpg",
+          "src": "https://hodinkee.imgix.net/uploads/images/93883ee7-f89d-492e-b78b-57f369ffa376/Charles-3.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
           "alt": "",
-          "caption": "Illustration of an anchor escapement by William Clement, based on the work of Robert Hooke – image by Olivier Laesser"
+          "caption": "WatchCharts founder and CEO Charles Tian. Photo credit: Brandon Moore"
         },
         {
-          "src": "https://monochrome-watches.com/app/uploads/2026/12/1811-William-Hardy-Regulator-transit-Clock-Royal-Observatory-Greenwich-2.jpg",
+          "src": "https://hodinkee.imgix.net/uploads/images/ecd1cb9b-6faa-42f7-97f8-342902a2965c/Image11-3-26at7.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
           "alt": "",
-          "caption": "1811 William Hardy Regulator transit Clock – Image from Royal Museums, Greenwich"
+          "caption": "Image and data courtesy WatchCharts and Morgan Stanley."
         },
         {
-          "src": "https://monochrome-watches.com/app/uploads/2026/12/1811-William-Hardy-Regulator-transit-Clock-Royal-Observatory-Greenwich-1.jpg",
-          "alt": "1811 William Hardy Regulator transit Clock - Royal Observatory Greenwich - 1"
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/12/1811-William-Hardy-Regulator-transit-Clock-Royal-Observatory-Greenwich-3.jpg",
-          "alt": "1811 William Hardy Regulator transit Clock - Royal Observatory Greenwich - 3"
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/12/Greenwich-Walnut_close-up_web.jpg",
+          "src": "https://hodinkee.imgix.net/uploads/images/87638af1-9501-4de8-9326-9d011c6ffbde/Hamza-1.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
           "alt": "",
-          "caption": "The Greenwich Wall Clock regulator by Hermle"
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2018/05/Breguet-Tourbillon-pocket-watch-No-1176-2.jpg",
-          "alt": "Breguet Tourbillon pocket watch No 1176"
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/04/chronoswiss-delphis-art-deco-jumping-hours-retrograde-minutes-introducing-8.jpg",
-          "alt": "chronoswiss-delphis-art-deco-jumping-hours-retrograde-minutes-introducing-8"
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2023/02/ChronoSwiss-Open-Gear-ReSec-Hurricane-Limited-edition-5.jpg",
-          "alt": "ChronoSwiss Open Gear ReSec Hurricane Limited edition"
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2021/01/Louis-Erard-Excellence-Triptych-Collection-review-4.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2025/06/Louis-Erard-x-Konstantin-Chaykin-Regulator-Time-Eater-III-review-6.jpg",
-          "alt": "Louis Erard x Konstantin Chaykin Regulator Time Eater III - review - 6"
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2025/03/Louis-Erard-Regulator-X-GoS-Damascus-steel-dial-review-9.jpg",
-          "alt": "Louis Erard Regulator X GoS Damascus steel dial - review - 9"
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2019/02/Hamilton-Jazzmaster-Regulator-Cinema-review-1.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2019/11/Patek-Philippe-Annual-Calendar-Regulator-5235R-Rose-Gold-Review-7.jpg",
-          "alt": "Patek Philippe Annual Calendar Regulator 5235R"
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2022/02/Raul-Pages-Regulateur-a-Detente-RP1-and-Detent-Escapement-Explained-review-10.jpg",
-          "alt": "Raúl Pagès Régulateur à Détente RP1"
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/02/Moritz-Grossmann-Tourbillon-Titanium-review-8.jpg",
-          "alt": "Moritz Grossmann Tourbillon Titanium review - 8"
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/08/Chopard-L.U.C-1963-Heritage-Regulator-review-4.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2024/05/jacob-and-co-astronomia-regulateur-hands-on-1.jpg",
-          "alt": ""
+          "caption": "Hamza Masood, WatchCharts head of partnerships. Photo credit: Brandon Moore"
         }
       ],
-      "excerpt": "Regulator dials emerged in the early 18th century with a focused intent: to allow watch and clock makers to easily set the time on…",
+      "excerpt": "This week on The Business of Watches, an extended chat with a duo whose business is watch market data. Charles Tian is the founder…",
       "details": [],
-      "checkedAt": "2026-12-21T13:34:17.732Z"
-    }
-  },
-  {
-    "id": "35b89ae723ff628c76",
-    "title": "Year In Review: The #25 Story of '26: A Long Layover In Newport For The Audrain Concours d'Elegance",
-    "source": "Hodinkee",
-    "date": "2026-12-19T14:00:00.000Z",
-    "url": "https://www.hodinkee.com/articles/a-long-layover-in-newport-for-the-audrain-concours-delegance-2",
-    "image": "https://hodinkee.imgix.net/uploads/articles/dc60a4fa-a5e5-43ac-af14-bde0ff844338/Concours-Hero.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=2000",
-    "summary": "Here's the perfect itinerary for 72 hours in The City By The Sea.",
-    "mosaicId": "hodinkee:https://www.hodinkee.com/articles/a-long-layover-in-newport-for-the-audrain-concours-delegance-2",
-    "readable": true,
-    "reader": {
-      "byline": "Tim Jeffreys",
-      "lead": "",
-      "images": [],
-      "excerpt": "",
-      "details": [],
-      "checkedAt": "2026-12-21T13:34:18.001Z"
-    }
-  },
-  {
-    "id": "ab9d0e95064f7a2a7f",
-    "title": "Hands-On: Approachable Chrono Performance With The Brellum Pilot 39 Power Reserve Black DLC Chronometer Watch",
-    "source": "aBlogtoWatch",
-    "date": "2026-12-19T13:00:54.000Z",
-    "url": "https://www.ablogtowatch.com/hands-on-the-limited-edition-brellum-pilot-39-power-reserve-black-dlc-chronometer-watch-delivers-approachable-chronograph-performance/",
-    "image": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Brellum-Pilot-39-Black-DLC-Chronometer-LOR-Crop-768x346.jpg",
-    "summary": "As much as it pains me to say it as a die-hard chronograph fan, modern chronographs (especially automatic chronographs) are becoming increasingly difficult to…",
-    "mosaicId": "ablogtowatch:https://www.ablogtowatch.com/hands-on-the-limited-edition-brellum-pilot-39-power-reserve-black-dlc-chronometer-watch-delivers-approachable-chronograph-performance/",
-    "readable": true,
-    "alternateImage": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Brellum-Pilot-39-Black-DLC-Chronometer-LOR-Crop.jpg",
-    "reader": {
-      "byline": "Sean Lorentzen",
-      "lead": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Brellum-Pilot-39-Black-DLC-Chronometer-LOR-Crop.jpg",
-      "images": [
-        {
-          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Brellum-Pilot-39-Black-DLC-Chronometer-LOR-Crop-7-1536x1024.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Brellum-Pilot-39-Black-DLC-Chronometer-LOR-Crop-9-1536x1024.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Brellum-Pilot-39-Black-DLC-Chronometer-LOR-Crop-8-1229x1536.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Brellum-Pilot-39-Black-DLC-Chronometer-LOR-Crop-5-1536x1024.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Brellum-Pilot-39-Black-DLC-Chronometer-LOR-Crop-11-1536x1024.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Brellum-Pilot-39-Black-DLC-Chronometer-LOR-Crop-2-1536x1024.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Brellum-Pilot-39-Black-DLC-Chronometer-LOR-Crop-10-1229x1536.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Brellum-Pilot-39-Black-DLC-Chronometer-LOR-Crop-6-1536x1024.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Brellum-Pilot-39-Black-DLC-Chronometer-LOR-Crop-4-1536x1024.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Brellum-Pilot-39-Black-DLC-Chronometer-LOR-Crop-3-1229x1536.jpg",
-          "alt": ""
-        }
-      ],
-      "excerpt": "As much as it pains me to say it as a die-hard chronograph fan, modern chronographs (especially automatic chronographs) are becoming increasingly difficult to…",
-      "details": [
-        {
-          "label": "Power reserve",
-          "value": "46 hours"
-        }
-      ],
-      "checkedAt": "2026-12-21T13:34:19.924Z"
-    }
-  },
-  {
-    "id": "43fef59d7574bdd713",
-    "title": "Marc Michel-Amadry on the Future of Girard-Perregaux",
-    "source": "Revolution",
-    "date": "2026-12-19T12:45:55.000Z",
-    "url": "https://revolutionwatch.com/marc-michel-amadry-on-the-future-of-girard-perregaux/",
-    "image": "https://revolutionwatch.com/wp-content/uploads/2026/12/Interview-Marc-Michel-Amadry-Web-Banner.jpg",
-    "summary": "",
-    "mosaicId": "revolution:https://revolutionwatch.com/marc-michel-amadry-on-the-future-of-girard-perregaux/",
-    "readable": true,
-    "alternateImage": "https://revolutionwatch.com/wp-content/uploads/2026/12/Marc-Michel-Amadry-on-the-Future-of-Girard-Perregaux-Historical-Three-Gold-Bridges-pocket-watch.jpg",
-    "reader": {
-      "byline": "Joyceline Tully",
-      "lead": "https://revolutionwatch.com/wp-content/uploads/2026/12/Interview-Marc-Michel-Amadry-Web-Banner.jpg",
-      "images": [
-        {
-          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/Marc-Michel-Amadry-on-the-Future-of-Girard-Perregaux-Historical-Three-Gold-Bridges-pocket-watch.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/Marc-Michel-Amadry-on-the-Future-of-Girard-Perregaux-Girard-Perregaux-Minute-Repeater-Flying-Bridges.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/Marc-Michel-Amadry-on-the-Future-of-Girard-Perregaux-The-symmetrical-movement-architecture-of-the-self-winding-Caliber-GP9530-viewed-through-the-caseback.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/Marc-Michel-Amadry-on-the-Future-of-Girard-Perregaux-Assembling-the-tourbillon-of-the-Caliber-GP9530.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/Marc-Michel-Amadry-on-the-Future-of-Girard-Perregaux-Girard-Perregaux-Laureato-Fifty-featuring-the-manufacture-Caliber-GP4800-%C2%A9-Revolution.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/Marc-Michel-Amadry-on-the-Future-of-Girard-Perregaux-Girard-Perregaux-Laureato-Three-Gold-Bridges-powered-by-the-Caliber-GP9620.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/Marc-Michel-Amadry-on-the-Future-of-Girard-Perregaux-Girard-Perregaux-Neo-Constant-Escapement-in-pink-gold.jpg",
-          "alt": ""
-        }
-      ],
-      "excerpt": "— Marc Michel-Amadry, managing director of Girard-Perregaux",
-      "details": [],
-      "checkedAt": "2026-12-21T13:34:20.038Z"
-    }
-  },
-  {
-    "id": "1a301a7543b7d8b553",
-    "title": "Chanel shows how it can do diamonds two ways",
-    "source": "Time+Tide",
-    "date": "2026-12-19T12:00:01.000Z",
-    "url": "https://timeandtidewatches.com/chanel-j12-bleu-diamond-monsieur-de-chanel-hands-on/",
-    "image": "https://timeandtidewatches.com/wp-content/uploads/2026/12/chanel-j12-bleu-diamond-7.jpg",
-    "summary": "There is more than one way to do diamonds on a watch and here Chanel is proving it can do it all with high…",
-    "mosaicId": "timeandtide:https://timeandtidewatches.com/chanel-j12-bleu-diamond-monsieur-de-chanel-hands-on/",
-    "readable": true,
-    "alternateImage": "https://timeandtidewatches.com/wp-content/uploads/2026/12/chanel-j12-bleu-diamond-6-1000x667.jpg.webp",
-    "reader": {
-      "byline": "Russell Sheldrake",
-      "lead": "https://timeandtidewatches.com/wp-content/uploads/2026/12/chanel-j12-bleu-diamond-7.jpg",
-      "images": [
-        {
-          "src": "https://timeandtidewatches.com/wp-content/uploads/2026/12/chanel-j12-bleu-diamond-6-1000x667.jpg.webp",
-          "alt": "chanel j12 bleu diamond 6"
-        },
-        {
-          "src": "https://timeandtidewatches.com/wp-content/uploads/2026/12/chanel-j12-bleu-diamond-3-1000x667.jpg.webp",
-          "alt": "chanel j12 bleu diamond 3"
-        },
-        {
-          "src": "https://timeandtidewatches.com/wp-content/uploads/2026/12/chanel-j12-bleu-diamond-2-1000x667.jpg.webp",
-          "alt": "chanel j12 bleu diamond 2"
-        },
-        {
-          "src": "https://timeandtidewatches.com/wp-content/uploads/2026/12/chanel-j12-bleu-diamond-5-1000x667.jpg.webp",
-          "alt": "chanel j12 bleu diamond 5"
-        },
-        {
-          "src": "https://timeandtidewatches.com/wp-content/uploads/2026/12/chanel-j12-bleu-diamond-4-1000x667.jpg.webp",
-          "alt": "chanel j12 bleu diamond 4"
-        },
-        {
-          "src": "https://timeandtidewatches.com/wp-content/uploads/2026/12/chanel-j12-bleu-diamond-1-1000x667.jpg.webp",
-          "alt": "chanel j12 bleu diamond 1"
-        },
-        {
-          "src": "https://timeandtidewatches.com/wp-content/uploads/2026/12/chanel-monsieur-de-chanel-diamond-edition-1-1000x667.jpg.webp",
-          "alt": "chanel monsieur de chanel diamond edition 1"
-        },
-        {
-          "src": "https://timeandtidewatches.com/wp-content/uploads/2026/12/chanel-monsieur-de-chanel-diamond-edition-4-1000x667.jpg.webp",
-          "alt": "chanel monsieur de chanel diamond edition 4"
-        },
-        {
-          "src": "https://timeandtidewatches.com/wp-content/uploads/2026/12/chanel-monsieur-de-chanel-diamond-edition-5-1000x667.jpg.webp",
-          "alt": "chanel monsieur de chanel diamond edition 5"
-        },
-        {
-          "src": "https://timeandtidewatches.com/wp-content/uploads/2026/12/chanel-monsieur-de-chanel-diamond-edition-6-1000x667.jpg.webp",
-          "alt": "chanel monsieur de chanel diamond edition 6"
-        },
-        {
-          "src": "https://timeandtidewatches.com/wp-content/uploads/2026/12/chanel-monsieur-de-chanel-diamond-edition-3-1000x667.jpg.webp",
-          "alt": "chanel monsieur de chanel diamond edition 3"
-        },
-        {
-          "src": "https://timeandtidewatches.com/wp-content/uploads/2026/12/chanel-monsieur-de-chanel-diamond-edition-2-1000x667.jpg.webp",
-          "alt": "chanel monsieur de chanel diamond edition 2"
-        }
-      ],
-      "excerpt": "19.12.26",
-      "details": [
-        {
-          "label": "Power reserve",
-          "value": "42 hours · 72 hours"
-        }
-      ],
-      "checkedAt": "2026-12-21T13:34:19.833Z"
-    }
-  },
-  {
-    "id": "26230501dc9190dfc6",
-    "title": "The Stolen Rolex That Wouldn’t Stay Lost",
-    "source": "Fratello",
-    "date": "2026-12-19T10:00:00.000Z",
-    "url": "https://www.fratellowatches.com/the-stolen-rolex-that-wouldnt-stay-lost/",
-    "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Stolen-Rolex-1-scaled.jpg",
-    "summary": "Most stolen watches are never seen again. Police recovered this Rolex within months, but it then spent years in evidence storage without anyone knowing…",
-    "mosaicId": "fratello:https://www.fratellowatches.com/the-stolen-rolex-that-wouldnt-stay-lost/",
-    "readable": true,
-    "alternateImage": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/rolex-day-date-36-128238-yellow-gold-white-mother-of-pearl-diamond-dial-2026-rolex-1250945290.jpg",
-    "reader": {
-      "byline": "Henry Black",
-      "lead": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Stolen-Rolex-1-scaled.jpg",
-      "images": [
-        {
-          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/rolex-day-date-36-128238-yellow-gold-white-mother-of-pearl-diamond-dial-2026-rolex-1250945290.jpg",
-          "alt": "Rolex Day-Date 36 ref. 128238 head on, up close"
-        },
-        {
-          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/rolex-day-date-36-128238-yellow-gold-white-mother-of-pearl-diamond-dial-2026-rolex-1250945289.jpg",
-          "alt": "Rolex Day-Date 36 ref. 128238 on wrist"
-        },
-        {
-          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/rolex-day-date-36-128238-yellow-gold-white-mother-of-pearl-diamond-dial-2026-rolex-1250945288.jpg",
-          "alt": "Rolex Day-Date 36 ref. 128238 pocket shot"
-        },
-        {
-          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Mr-Kim-with-Ms-Clark.jpg",
-          "alt": "Lisa Clark from NZ Police returns the stolen Rolex to its original owner, Matt Kim"
-        },
-        {
-          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/rolex-day-date-36-128238-yellow-gold-white-mother-of-pearl-diamond-dial-2026-rolex-1250199924.jpg",
-          "alt": "Rolex Day-Date 36 ref. 128238 case back"
-        },
-        {
-          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Rolex-Cosmograph-Daytona-ref.-126502-0001-1.jpg",
-          "alt": "Rolex Cosmograph Daytona ref. 126502-0001 with a Grand Feu enemal dial"
-        },
-        {
-          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/06/watches-safe-cover.jpg",
-          "alt": "watch collection in box and safe keypad"
-        },
-        {
-          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Fratello-Talks-Are-We-Entering-A-New-Era-Of-Watch-Design-Omega-Rolex-Unimatic3.jpg",
-          "alt": ""
-        }
-      ],
-      "excerpt": "Five months, three countries, one Rolex, and a New Zealand reunion",
-      "details": [],
-      "checkedAt": "2026-12-21T13:34:19.978Z"
-    }
-  },
-  {
-    "id": "6e768062469085f16b",
-    "title": "The Petrolhead Corner – The New Tridente Brings Back V8-Power to Maserati",
-    "source": "Monochrome Watches",
-    "date": "2026-12-19T09:35:41.000Z",
-    "url": "https://monochrome-watches.com/the-petrolhead-corner-maserati-tridente-concept-car-nettuno-v8-gt-enrico-galliera-ceo-2027/",
-    "image": "https://monochrome-watches.com/app/uploads/2026/12/Maserati-Tridente-Concept-Car-Nettuno-V8-Featured-600x237.jpg",
-    "summary": "Founded in 1914 by three of the six Maserati brothers, Alfieri, Ettore and Ernesto, Maserati is among the most-loved car manufacturers around. It had…",
-    "mosaicId": "monochrome:https://monochrome-watches.com/the-petrolhead-corner-maserati-tridente-concept-car-nettuno-v8-gt-enrico-galliera-ceo-2027/",
-    "readable": true,
-    "alternateImage": "https://monochrome-watches.com/app/uploads/2026/12/Maserati-Tridente-Concept-Car-Nettuno-V8-Featured.jpg",
-    "reader": {
-      "byline": "Robin Nooy",
-      "lead": "https://monochrome-watches.com/app/uploads/2026/12/Maserati-Tridente-Concept-Car-Nettuno-V8-Featured.jpg",
-      "images": [
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/12/Maserati-Tridente-Concept-Car-Nettuno-V8-4.jpg",
-          "alt": "The Maserati Tridente Concept Car is a two-door four-seater Gran Turnismo with a sharply penned design that includes many historic references."
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/12/Maserati-Tridente-Concept-Car-Nettuno-V8-10.jpg",
-          "alt": "The Maserati Tridente Concept Car comes with Gullwing style doors, boomerang rear lights, and a very dramatic silhouette."
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/12/Maserati-Tridente-Concept-Car-Nettuno-V8-3.jpg",
-          "alt": "The Maserati Tridente Concept Car is fitted with an newly-deveoped V8 engine based on the Nettuno V6 architecture."
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/12/Maserati-Tridente-Concept-Car-Nettuno-V8-1.jpg",
-          "alt": "The Tridente Concept Car by Maserati proudly shows its Trident logo at the front, with a moveable flap underneath that hints at active aero."
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/12/Maserati-Tridente-Concept-Car-Nettuno-V8-8.jpg",
-          "alt": "One of the most defyning styling cues on the Tridente Concept Car by Maserati is the V-shaped fold runnign down the length of the hood."
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/12/Maserati-Tridente-Concept-Car-Nettuno-V8-9.jpg",
-          "alt": "The Maserati Tridente Concept Car is a proper Gran Turismo, with a long nose and a short, cut-off rear section."
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/12/Maserati-Tridente-Concept-Car-Nettuno-V8-2.jpg",
-          "alt": "The Maserati Tridente Concept Car with its Gullwing doors closed."
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/12/Maserati-Tridente-Concept-Car-Nettuno-V8-5.jpg",
-          "alt": "The Maserati Tridente Concept Car with its Gullwing doors opened."
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/12/Maserati-Nettuno-V6.jpg",
-          "alt": "The Maserati Nettuno V6 engine, a turbo-charged 3.0-litre unit producing 630 horsepower.",
-          "caption": "The Maserati Nettuno V6"
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/12/Maserati-Tridente-Concept-Car-Nettuno-V8-7.jpg",
-          "alt": "The Gullwing doors of the Maserati Tridente Concept Car give entry to a leather and Alcantara clad interior with four individual seats."
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/12/Maserati-Tridente-Concept-Car-Nettuno-V8-6.jpg",
-          "alt": "The Maserati Tridente Concept Car has a squircle-shaped steering wheel inspired by the 1971 Maserati Boomerang concept."
-        }
-      ],
-      "excerpt": "Founded in 1914 by three of the six Maserati brothers, Alfieri, Ettore and Ernesto, Maserati is among the most-loved car manufacturers around. It had…",
-      "details": [],
-      "checkedAt": "2026-12-21T13:34:19.356Z"
+      "checkedAt": "2026-12-21T21:51:50.996Z"
     }
   }
 ]
