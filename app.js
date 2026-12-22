@@ -1595,49 +1595,6 @@ function renderPage(page, id) {
   return home();
 }
 
-function setupAnnouncement() {
-  const announcement = document.querySelector('.announcement');
-  if (!announcement) return;
-  if (Date.now() >= Date.parse('2026-12-20T00:00:00+02:00')) {
-    for (const message of announcement.querySelectorAll('[data-christmas-shipping]')) {
-      message.hidden = true;
-    }
-  }
-  const viewport = announcement.querySelector('.announcement-window');
-  const track = announcement.querySelector('.announcement-track');
-  const group = announcement.querySelector('.announcement-group');
-  const message = announcement.querySelector('.announcement-message');
-  const duplicate = group.cloneNode(false);
-  duplicate.setAttribute('aria-hidden', 'true');
-  track.append(duplicate);
-  announcement.setAttribute('data-ready', '');
-
-  let previousCount = 0;
-  function fillBanner() {
-    const messageWidth = message.getBoundingClientRect().width;
-    if (!messageWidth) return;
-    const count = Math.max(1, Math.ceil(viewport.clientWidth / messageWidth));
-    if (count !== previousCount) {
-      group.replaceChildren(message);
-      for (let index = 1; index < count; index++) {
-        const copy = message.cloneNode(true);
-        copy.setAttribute('aria-hidden', 'true');
-        group.append(copy);
-      }
-      duplicate.replaceChildren(...Array.from({ length: count }, () => message.cloneNode(true)));
-      previousCount = count;
-    }
-    // The brand strip moves one row of at least 868px in 30 seconds.
-    const brandSpeed = Math.max(window.innerWidth, 868) / 30;
-    track.style.setProperty('--announcement-duration', (messageWidth * count / brandSpeed) + 's');
-  }
-
-  fillBanner();
-  const observer = new ResizeObserver(fillBanner);
-  observer.observe(viewport);
-  observer.observe(message);
-}
-
 function setupEditionCarousel() {
   const carousel = main.querySelector('#edition-carousel');
   if (!carousel) return;
@@ -1708,7 +1665,6 @@ function startPage() {
   }
   refreshSaved();
   setupCart();
-  setupAnnouncement();
   window.setupHomeMotion(main);
   void loadWatchNews();
 }

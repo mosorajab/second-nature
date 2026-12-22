@@ -857,43 +857,17 @@ header nav a[href="/horology-news/"] { white-space: nowrap; }
 .announcement {
   position: relative;
   z-index: 6;
-  display: flex;
-  align-items: stretch;
-  min-height: 38px;
+  display: grid;
+  place-items: center;
+  min-height: 32px;
+  padding: 6px var(--gutter);
   background: transparent;
-  color: #fff;
-  border-bottom: 1px solid #ffffff26;
-  font-size: 13px;
-  letter-spacing: .01em;
-}
-.announcement-window { flex: 1; min-width: 0; overflow: hidden; }
-.announcement-track { display: flex; }
-.announcement-group { display: flex; flex: 0 0 100%; }
-.announcement-message {
-  flex: 1 0 100%;
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  align-items: center;
-  gap: 2px 64px;
-  padding: 8px 14px;
+  color: var(--muted);
+  border-bottom: 1px solid var(--line);
+  font-size: 12px;
+  line-height: 1.4;
   text-align: center;
 }
-.announcement [aria-hidden="true"] { display: none; }
-@media (prefers-reduced-motion: no-preference) {
-  .announcement[data-ready] .announcement-track {
-    width: max-content;
-    animation: announcement-scroll var(--announcement-duration, 26s) linear infinite;
-  }
-  .announcement[data-ready] .announcement-group,
-  .announcement[data-ready] .announcement-message { display: flex; flex: 0 0 auto; }
-  .announcement[data-ready] .announcement-message {
-    flex-wrap: nowrap;
-    white-space: nowrap;
-    padding-inline: 32px;
-  }
-}
-@keyframes announcement-scroll { to { transform: translateX(-50%); } }
 
 .news-reader .news-image { aspect-ratio: auto; min-height: 150px; }
 .news-reader .news-image img {
@@ -1168,7 +1142,7 @@ header .bag:has(#count:not([hidden])) .bookmark-outline { fill: currentColor; }
   --active-surface: #eeebe8;
   --light-accent: #84273b;
 }
-:root[data-theme="light"] :is(header, .hero, .hero-copy .kicker, .hero-description, .announcement) {
+:root[data-theme="light"] :is(header, .hero, .hero-copy .kicker, .hero-description) {
   color: var(--ink);
 }
 :root[data-theme="light"] :is(.announcement, header, .footer-base) { border-color: var(--line); }
