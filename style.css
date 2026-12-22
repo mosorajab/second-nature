@@ -418,7 +418,7 @@ header .header-actions svg { width: 21px; height: 21px; }
   inset: 0;
   z-index: -1;
   pointer-events: none;
-  opacity: calc(.72 - var(--hero-progress, 0) * .56);
+  opacity: calc(.5 - var(--hero-progress, 0) * .38);
   background: radial-gradient(ellipse at 74% 36%, #631120, transparent 48%);
 }
 :root[data-theme="light"] .home-art { background: radial-gradient(ellipse at 74% 36%, #cfc1cb, transparent 56%); }
@@ -428,11 +428,11 @@ header .header-actions svg { width: 21px; height: 21px; }
   position: relative;
   isolation: isolate;
   overflow: hidden;
-  background: radial-gradient(ellipse 42% 85% at 74% 44%, #9a2035a6, #550a1869 48%, transparent 100%),
-    linear-gradient(90deg, #000 2%, #000c 29%, transparent 70%);
+  background: radial-gradient(ellipse 32% 68% at 73% 45%, #7115278a, transparent),
+    linear-gradient(90deg, #000 10%, #000c 32%, transparent 67%);
 }
 :root[data-theme="light"] .hero {
-  background: radial-gradient(ellipse 45% 90% at 74% 42%, #cab5cebc, #e3dbe74d 63%, transparent),
+  background: radial-gradient(ellipse 34% 70% at 73% 45%, #cebcd5a8, transparent),
     linear-gradient(90deg, var(--page) 3%, #faf9f7bd 29%, transparent 70%);
 }
 .hero-content {
@@ -440,66 +440,63 @@ header .header-actions svg { width: 21px; height: 21px; }
   display: grid;
   grid-template-columns: 52% 48%;
   align-items: center;
-  min-height: clamp(436px, 39vw, 628px);
+  min-height: clamp(404px, 35.5vw, 540px);
 }
 .hero-copy { position: relative; z-index: 1; padding-block: 52px; }
 .hero-copy .kicker {
   display: flex;
   align-items: center;
   gap: 14px;
-  font-size: clamp(10px, .84vw, 12px);
-  letter-spacing: .19em;
+  font-size: clamp(10px, .8vw, 11px);
+  letter-spacing: .16em;
   color: var(--secondary-ink);
 }
 .hero-copy .kicker::before { content: ''; width: 32px; height: 1px; background: var(--accent); }
 .hero h1 {
-  font-size: clamp(60px, 7.2vw, 109px);
-  font-weight: 385;
-  line-height: .96;
-  letter-spacing: -.073em;
-  margin: .24em 0 .4em -.052em;
+  font-size: clamp(54px, 6.1vw, 92px);
+  font-weight: 365;
+  line-height: 1;
+  letter-spacing: -.065em;
+  margin: .26em 0 .32em -.05em;
 }
 .hero h1 span { color: var(--accent); }
 .shop-link {
   display: inline-flex;
   justify-content: space-between;
   align-items: center;
-  gap: 28px;
-  min-height: 50px;
-  padding: 12px 22px;
-  background: var(--ink);
-  color: var(--page);
+  gap: 21px;
+  min-height: 44px;
+  border-bottom: 1px solid currentColor;
+  color: var(--ink);
   font-size: 14px;
   letter-spacing: -.015em;
   font-weight: 550;
-  transition: background-color .22s, color .22s;
+  transition: border-color .22s;
 }
-.shop-link:hover { background: #871e32; color: #fff; }
+.shop-link .arrow { width: 19px; }
+.shop-link:hover { border-color: var(--accent); }
 .shop-link:focus-visible { outline-color: var(--ink); }
 .showcase {
   position: relative;
   align-self: stretch;
   min-width: 0;
   touch-action: pan-y pinch-zoom;
-  --caption: 22px;
-  --controls: min(320px, 96%);
+  --caption: clamp(16px, 1.8vw, 28px);
+  --controls: min(278px, 100%);
 }
 .hero-watch, .showcase-slides { position: absolute; inset: 0; }
 .hero-watch:focus-visible { outline-offset: -6px; }
 .hero-watch .watch-photo.card-image {
   background: transparent;
   position: absolute;
-  inset: 0;
+  /* Leave the entire cutout in frame, with a separate row for navigation. */
+  inset: 8% 0 calc(var(--caption) + 56px);
   overflow: visible;
   aspect-ratio: auto;
-  mask-image: linear-gradient(to bottom, #000b, black 17%, black 70%, #0002 89%, transparent 96%);
 }
 .hero-watch .watch-photo-image {
-  filter: drop-shadow(-18px 20px 23px #09000499);
-  transform: translateY(calc(var(--hero-progress, 0) * 3%));
+  filter: drop-shadow(0 12px 16px #08000380);
 }
-.hero-watch .watch-photo .watch-photo-image img { height: 174%; top: 50%; }
-.hero-watch .watch-photo[data-display="swatch-london-1948"] .watch-photo-image img { height: 116%; top: 45%; }
 .hero-watch-label {
   display: flex;
   align-items: center;
@@ -511,12 +508,11 @@ header .header-actions svg { width: 21px; height: 21px; }
   right: 0;
   height: 44px;
   font-size: 13px;
-  font-weight: 500;
-  color: white;
-  text-shadow: 0 1px 7px #000a;
+  font-weight: 450;
+  letter-spacing: -.01em;
+  color: var(--ink);
 }
-.hero-watch-label .arrow { transform: rotate(-45deg); width: 16px; }
-.hero-watch:hover .hero-watch-label .arrow { transform: rotate(-45deg) translateX(4px); }
+.hero-watch:hover .hero-watch-label { text-decoration: underline; text-underline-offset: 4px; }
 .showcase-controls:not([hidden]) {
   position: absolute;
   bottom: var(--caption);
@@ -533,20 +529,18 @@ header .header-actions svg { width: 21px; height: 21px; }
   pointer-events: auto;
   width: 44px;
   height: 44px;
-  border-radius: 50%;
-  border: 1px solid #ffffff59;
-  color: #fff;
-  background: #10040729;
-  transition: border-color .22s, background-color .22s;
+  padding: 0;
+  border: 0;
+  color: var(--muted);
+  transition: color .22s;
 }
 .showcase-controls button:first-child svg { transform: rotate(180deg); }
-.showcase-controls button:hover { border-color: #fff; background: #fff2; }
-.showcase-controls .arrow { width: 19px; }
-:root[data-theme="light"] .hero-watch .watch-photo {
-  mask-image: linear-gradient(#000c, black 15%, black 69%, transparent 87%);
+.showcase-controls .arrow { width: 18px; }
+@media (hover: hover) and (pointer: fine) {
+  .showcase-controls button:hover { color: var(--ink); }
+  .showcase-controls button:first-child:hover svg { transform: translateX(-3px) rotate(180deg); }
+  .showcase-controls button:last-child:hover svg { transform: translateX(3px); }
 }
-:root[data-theme="light"] .hero-watch-label { color: var(--ink); text-shadow: none; }
-:root[data-theme="light"] .showcase-controls button { color: var(--ink); background: #faf9f750; border-color: #30222866; }
 @media (prefers-reduced-motion: no-preference) {
   .hero-watch:not([hidden]), .hero-copy { animation: appear .66s var(--ease) both; }
 }
@@ -554,10 +548,10 @@ header .header-actions svg { width: 21px; height: 21px; }
 .brand-strip {
   background: color-mix(in srgb, var(--page) 83%, transparent);
   border-color: var(--line);
-  padding-block: 8px;
+  padding-block: 4px;
 }
-.brand-logo { opacity: .85; }
-.brand-track { animation-duration: 42s; }
+.brand-logo { opacity: .78; }
+.brand-track { animation-duration: 52s; }
 .home-page .wrap:not(.hero-content) { padding-block: var(--space) 0; }
 .home-page .wrap.edition { padding-top: clamp(30px, 3.5vw, 54px); }
 .home-page .home-inventory {
@@ -578,39 +572,36 @@ header .header-actions svg { width: 21px; height: 21px; }
 .home-story h2 { max-width: 32ch; margin: 18px auto; text-wrap: balance; font-weight: 370; line-height: 1.15; }
 .home-story .section-link { border-bottom: 1px solid var(--control-line); }
 @media (max-width: 940px) {
-  .hero-content { min-height: 400px; }
-  .hero-watch .watch-photo .watch-photo-image img { height: 165%; }
+  .hero-content { min-height: 362px; }
 }
 @media (max-width: 760px) {
-  .hero h1 { font-size: 7.6vw; }
+  .hero h1 { font-size: 7vw; }
   .hero-copy .kicker { font-size: 9px; letter-spacing: .12em; gap: 8px; }
   .hero-copy .kicker::before { width: 20px; }
   .hero-content { min-height: 330px; }
-  .hero-watch .watch-photo .watch-photo-image img { height: 150%; }
   .showcase { --caption: 8px; }
   .hero-watch-label { font-size: 12px; }
   .brand-strip { padding-block: 3px; }
   .brand-row { --brand-gap: 34px; }
   .brand-logo { transform: scale(.86); }
-  .shop-link { padding-inline: 16px; min-height: 46px; gap: 15px; font-size: 13px; }
+  .shop-link { gap: 15px; font-size: 13px; }
   .home-page .wrap.home-inventory { padding-top: 12px; }
   .home-inventory .inventory-all { padding-right: 12px; }
 }
 @media (max-width: 620px) {
   .hero-content { grid-template-columns: 100%; justify-items: center; }
-  .hero { background: radial-gradient(ellipse 80% 50% at 50% 20%, #8a192cbb, transparent), linear-gradient(transparent 30%, var(--page) 60%); }
-  :root[data-theme="light"] .hero { background: radial-gradient(ellipse 80% 50% at 50% 20%, #c7accac9, transparent), linear-gradient(transparent 30%, var(--page) 60%); }
-  .hero-copy { text-align: center; padding: 15px 0 32px; }
+  .hero, :root[data-theme="light"] .hero {
+    --glow: #71172a91;
+    background: radial-gradient(ellipse 60% 35% at 50% 25%, var(--glow), transparent),
+      linear-gradient(transparent 16%, var(--page) 62%);
+  }
+  :root[data-theme="light"] .hero { --glow: #c7b3ce91; }
+  .hero-copy { text-align: center; padding: 20px 0 32px; }
   .hero-copy .kicker { justify-content: center; letter-spacing: .16em; font-size: 10px; }
   .hero-copy .kicker::before { display: none; }
-  .hero h1 { font-size: clamp(48px, 14vw, 70px); margin: 12px 0 22px; }
-  .showcase { grid-row: 1; width: 100%; height: clamp(250px, 74vw, 345px); --controls: 100%; --caption: 0px; }
-  .showcase-controls:not([hidden]) { bottom: 52%; transform: translate(-50%, 50%); }
-  .hero-watch .watch-photo.card-image, :root[data-theme="light"] .hero-watch .watch-photo.card-image { mask-image: linear-gradient(black 67%, transparent 92%); }
-  .hero-watch .watch-photo .watch-photo-image img { top: 47%; height: 166%; }
-  .hero-watch .watch-photo[data-display="swatch-london-1948"] .watch-photo-image img { height: 108%; top: 43%; }
-  .hero-watch-label { font-size: 12px; height: 34px; }
-  .hero-watch-label .arrow { width: 13px; }
+  .hero h1 { font-size: clamp(40px, 11.6vw, 57px); margin: 11px 0 14px; }
+  .showcase { grid-row: 1; width: 100%; height: clamp(226px, 66vw, 302px); --controls: 254px; --caption: 0px; }
+  .hero-watch .watch-photo.card-image { inset: 7% 0 46px; }
 }
 
 /* The same studio surface and framing are shared by every watch cover. */
@@ -902,6 +893,8 @@ header .header-actions svg { width: 21px; height: 21px; }
 }
 .catalog-card-shell .cart-add::before { content: '+'; margin-right: 6px; font-size: 16px; }
 .catalog-card-shell .cart-add[aria-pressed="true"]::before { content: ''; }
+.cart-add svg, .bag-check, .cart-add[aria-pressed="true"] .bag-plus { display: none; }
+.cart-add[aria-pressed="true"] .bag-check { display: block; }
 .catalog-card-shell .cart-add:is(:hover, [aria-pressed="true"]) {
   background: transparent;
   text-decoration: underline;
@@ -917,11 +910,23 @@ header .header-actions svg { width: 21px; height: 21px; }
   .card-caption { padding-top: 10px; gap: 4px; }
   .card-caption h3 { font-size: clamp(15px, 4vw, 18px); }
   .card-price { font-size: 13px; }
-  .card-caption .kicker { font-size: 9px; letter-spacing: .085em; }
+  .card-caption .kicker { font-size: 10px; letter-spacing: .075em; }
+  .card-reference { display: none; }
   .card-save { top: 0; right: 0; }
   .card-save svg { width: 16px; }
-  .catalog-card-shell .cart-add { font-size: 12px; padding-left: 3px; }
-  .catalog-card-shell .cart-add::before { margin-right: 3px; font-size: 13px; }
+  .catalog-page .card-price { min-height: 44px; }
+  .catalog-card-shell .cart-add {
+    display: grid;
+    align-items: center;
+    justify-items: end;
+    width: 44px;
+    min-height: 44px;
+    padding: 0;
+  }
+  .catalog-card-shell .cart-add::before, .catalog-card-shell .cart-add span { display: none; }
+  .catalog-card-shell .cart-add svg { display: block; }
+  .catalog-card-shell .cart-add[aria-pressed="true"] svg > path:first-child { fill: var(--ink); }
+  .catalog-card-shell .cart-add .bag-check { stroke: var(--page); }
   .watch-sorts { justify-content: space-between; max-width: 400px; gap: 5px; margin-bottom: 10px; }
   .watch-sort { font-size: 12px; gap: 4px; }
   .watch-sort [data-sort-direction] { font-size: 11px; }
@@ -941,7 +946,6 @@ header .header-actions svg { width: 21px; height: 21px; }
 @media (max-width: 355px) {
   .watch-sort { flex-direction: column; justify-content: center; gap: 1px; }
   .watch-sort::after { bottom: 0; }
-  .catalog-card-shell .cart-add { font-size: 11px; }
   .card-price { font-size: 12px; }
 }
 
@@ -1048,6 +1052,8 @@ header .header-actions svg { width: 21px; height: 21px; }
 .horology-news-index:has(.news-reader) .section-heading { max-width: 760px; margin-inline: auto; }
 .horology-news-index:has(.news-reader) h1 { font-size: 21px; }
 .news-reader .news-image-fallback { min-height: 140px; }
+.news-reader .news-return { display: flex; width: fit-content; margin-top: 28px; }
+.horology-news [data-news-navigation].text-link::before { content: '←'; margin-right: 8px; }
 @media (min-width: 761px) {
   .horology-news-index .news-card:first-child { grid-column: 1 / -1; }
   .horology-news-index .news-card:first-child a {
@@ -1302,7 +1308,36 @@ header .cart-nav:hover, header .cart-nav:focus-visible { color: var(--ink); }
 header .cart-nav:focus-visible { outline-offset: -4px; }
 #cart-count { position: absolute; top: 3px; right: 2px; font-size: 10px; font-weight: 500; line-height: 1; color: var(--ink); font-variant-numeric: tabular-nums; }
 #cart-count[hidden], .cart-notice[hidden], .cart-checkout[hidden] { display: none; }
-.cart-notice { position: absolute; z-index: 8; right: var(--gutter); top: 100%; max-width: min(320px, calc(100vw - 2 * var(--gutter))); padding: 10px 14px; border: 1px solid var(--line); background: var(--page); color: var(--ink); font-size: 12px; }
+.cart-notice {
+  position: fixed;
+  bottom: calc(22px + env(safe-area-inset-bottom));
+  left: 50%;
+  transform: translateX(-50%);
+  width: max-content;
+  max-width: min(340px, calc(100vw - 2 * var(--gutter)));
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  padding: 12px 18px;
+  background: var(--ink);
+  color: var(--page);
+  box-shadow: 0 5px 24px #0002;
+  font-size: 13px;
+}
+.cart-notice:has(a) { padding-block: 0; }
+.cart-notice a {
+  display: flex;
+  align-items: center;
+  min-height: 46px;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  font-weight: 550;
+}
+body:has(.analytics-preferences:not([hidden])) .cart-notice {
+  position: absolute;
+  top: 100%;
+  bottom: auto;
+}
 
 .cart-add { min-height: 42px; padding: 7px 12px; border: 1px solid var(--control-line); border-radius: 4px; color: var(--ink); background: transparent; font-size: 13px; line-height: 1.25; }
 .cart-add:hover, .cart-add[aria-pressed="true"] { border-color: var(--ink); background: var(--active-surface); }

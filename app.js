@@ -143,7 +143,7 @@ const watches = [
     },
     "photos": [
       [
-        "https://static.swatch.com/images/product/SO33J100/sa200/SO33J100_sa200_er006.png",
+        "moonswatch-mission-to-the-sun.png",
         "Official Swatch catalogue front view of Mission to the Sun"
       ],
       [
@@ -509,20 +509,68 @@ let cartIds=readCart(), cartSubmitting=false;
 function saveCart(ids){const next=cartItems(ids).map(w=>w.id);try{sessionStorage.setItem('sn-cart-v1',JSON.stringify(next));}catch{return false;}cartIds=next;return true;}
 function cartMoney(items){return items.reduce((sum,w)=>sum+Math.round(w.price*100),0)/100;}
 function cartEscape(value){return String(value).replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));}
-function cartButton(watch){return watch.sold?'':`<button type="button" class="cart-add" data-cart-add="${watch.id}" aria-pressed="false">Add to cart</button>`;}
+function cartButton(watch) {
+  if (watch.sold) return '';
+  return `<button type="button" class="cart-add" data-cart-add="${watch.id}" aria-pressed="false" aria-label="Add to cart — ${cartEscape(watch.name)}">
+    <span>Add to cart</span>
+    <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M5 8h14l1 13H4L5 8ZM9 9V6a3 3 0 0 1 6 0v3"/>
+      <path class="bag-plus" d="M12 12v5m-2.5-2.5h5"/>
+      <path class="bag-check" d="m9 14.5 2 2 4-4"/>
+    </svg>
+  </button>`;
+}
 function cartPage(){return `<section class="wrap watch-request cart-page" aria-labelledby="cart-title"><a class="back" href="/available/">Continue shopping</a><h1 class="page" id="cart-title">Your cart</h1><p id="cart-feedback" role="status" aria-live="polite"></p><div class="cart-layout"><section class="cart-summary" aria-label="Order summary"><div id="cart-items"><p>Your cart will load here.</p></div><noscript><p>Please enable JavaScript to use your session cart, or purchase each watch from its own product page.</p></noscript></section><section class="cart-checkout" id="cart-checkout" hidden><h2>Checkout</h2><div class="payment-note"><h2>How buying works</h2><ol><li>Send one purchase request for all watches in your cart.</li><li>We confirm availability and email your invoice and banking details for EFT.</li><li>Pay within 12 hours of that email to keep your reservation.</li></ol><a class="text-link" href="/delivery-returns/">Delivery &amp; returns</a></div><form class="form" data-cart-checkout method="post" action="https://api.web3forms.com/submit"><input type="hidden" name="access_key" value="${web3FormsAccessKey}"><input type="hidden" name="subject" value="Second Nature cart purchase request"><input type="hidden" name="service" value="Buy"><div hidden><input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off"></div><fieldset data-cart-fields disabled><label>Your name<input name="name" autocomplete="name" maxlength="100" required></label><label>Email address<input type="email" name="email" autocomplete="email" maxlength="200" required></label><label>Phone number<input type="tel" name="phone" autocomplete="tel" maxlength="30" required></label>${purchaseDeliveryFields()}<label>Order notes <span class="optional-field">(optional)</span><textarea name="message" maxlength="4000"></textarea></label><p class="preview-note">Your details and every watch in your cart will be sent to Second Nature by email. This is a purchase request, not an online payment or confirmed reservation.</p><button class="btn purchase-button" type="submit">Send purchase request</button></fieldset><p id="status" role="status" aria-live="polite"></p></form></section></div></section>`;}
 function cartSummary(items){if(!items.length)return '<p class="cart-empty">Your cart is empty.</p><a class="text-link" href="/available/">Browse available watches</a>';const subtotal=cartMoney(items);return `<ul class="cart-lines">${items.map(w=>`<li><a class="cart-photo" href="/watch/${w.id}/">${watchDisplay(w, 'card-image')}</a><div class="cart-line-copy"><a href="/watch/${w.id}/">${cartEscape(w.name)}</a><span class="cart-reference">Ref. ${cartEscape(w.reference||w.id)}</span>${arrivalNotice(w)}<button type="button" class="text-link cart-remove" data-cart-remove="${w.id}" aria-label="Remove ${cartEscape(w.name)} from cart">Remove</button></div><strong>${watchPrice(w)}</strong></li>`).join('')}</ul><div class="cart-total"><span>Subtotal · ${items.length} ${items.length===1?'watch':'watches'}</span><strong>${watchPrice({price:subtotal})}</strong></div><p class="cart-shipping">${subtotal>1999?'Qualifies for free nationwide delivery within South Africa.':'Nationwide delivery from R99. Any charge will be confirmed on your invoice.'}</p><p class="cart-shipping">Availability confirmed before payment.</p>`;}
 function cartPayload(payload,items){const total=cartMoney(items);payload.set('subject',`Second Nature purchase request — cart (${items.length} ${items.length===1?'watch':'watches'})`);payload.set('service','Buy');payload.set('watch',items.map((w,i)=>`${i+1}. ${w.name} | Ref. ${w.reference||'Not recorded'} | ID: ${w.id} | Qty: 1 | ${watchPrice(w)}${w.arrivalDate?' | Available from '+w.arrivalDate:''}`).join('\n'));payload.set('watch_count',String(items.length));payload.set('subtotal_zar',total.toFixed(2));payload.set('currency','ZAR');payload.set('delivery_charge',total>1999?'Free nationwide delivery (South Africa)':'To be confirmed on invoice');payload.set('order_type','Cart purchase request');return payload;}
 let cartNoticeTimer;
-function cartNotice(message) {
+function cartNotice(message, showCart = false) {
   const node = document.querySelector('#cart-notice');
   if (!node) return;
   clearTimeout(cartNoticeTimer);
   node.textContent = message;
+  if (showCart) {
+    const link = document.createElement('a');
+    link.href = '/cart/';
+    link.textContent = 'View cart';
+    link.addEventListener('focus', () => clearTimeout(cartNoticeTimer));
+    link.addEventListener('blur', () => { node.hidden = true; });
+    node.append(link);
+  }
   node.hidden = !message;
   if (message) cartNoticeTimer = setTimeout(() => { node.hidden = true; }, 4500);
 }
-function refreshCart(){const items=cartItems();const ids=new Set(items.map(w=>w.id));const nav=document.querySelector('#cart-link');const count=document.querySelector('#cart-count');if(nav&&count){count.textContent=items.length;count.hidden=!items.length;nav.setAttribute('aria-label',`Open cart (${items.length} ${items.length===1?'watch':'watches'})`);}for(const button of document.querySelectorAll('[data-cart-add]')){const valid=watches.some(w=>w.id===button.dataset.cartAdd&&!w.sold&&!w.hidden);const active=ids.has(button.dataset.cartAdd);button.disabled=!valid||cartSubmitting;button.setAttribute('aria-pressed',String(active));button.textContent=!valid?'Unavailable':active?'In cart · view':'Add to cart';}const summary=document.querySelector('#cart-items');const checkout=document.querySelector('#cart-checkout');if(summary&&checkout){summary.innerHTML=cartSummary(items);checkout.hidden=!items.length;const form=checkout.querySelector('form');form.querySelector('[data-cart-fields]').disabled=!items.length;const delivery=form.querySelector('[data-request-delivery]');delivery.hidden=delivery.disabled=!items.length;if(items.length)updateDeliveryMethod(form);for(const button of summary.querySelectorAll('[data-cart-remove]'))button.disabled=cartSubmitting;}}
+function refreshCart() {
+  const items = cartItems();
+  const ids = new Set(items.map(w => w.id));
+  const nav = document.querySelector('#cart-link');
+  const count = document.querySelector('#cart-count');
+  if (nav && count) {
+    count.textContent = items.length;
+    count.hidden = !items.length;
+    nav.setAttribute('aria-label', `Open cart (${items.length} ${items.length === 1 ? 'watch' : 'watches'})`);
+  }
+  for (const button of document.querySelectorAll('[data-cart-add]')) {
+    const watch = watches.find(w => w.id === button.dataset.cartAdd && !w.sold && !w.hidden);
+    const active = ids.has(button.dataset.cartAdd);
+    const label = !watch ? 'Unavailable' : active ? 'In cart · view' : 'Add to cart';
+    button.disabled = !watch || cartSubmitting;
+    button.setAttribute('aria-pressed', String(active));
+    button.setAttribute('aria-label', watch ? label + ' — ' + watch.name : label);
+    button.querySelector('span').textContent = label;
+  }
+  const summary = document.querySelector('#cart-items');
+  const checkout = document.querySelector('#cart-checkout');
+  if (!summary || !checkout) return;
+  summary.innerHTML = cartSummary(items);
+  checkout.hidden = !items.length;
+  const form = checkout.querySelector('form');
+  form.querySelector('[data-cart-fields]').disabled = !items.length;
+  const delivery = form.querySelector('[data-request-delivery]');
+  delivery.hidden = delivery.disabled = !items.length;
+  if (items.length) updateDeliveryMethod(form);
+  for (const button of summary.querySelectorAll('[data-cart-remove]')) button.disabled = cartSubmitting;
+}
 function setupCart(){cartIds=readCart();refreshCart();if(location.pathname==='/cart/'){try{sessionStorage.setItem('sn-cart-v1',JSON.stringify(cartIds));}catch{cartNotice('Session storage is unavailable. Enable it to keep a cart between pages.');}}}
 const watchPrice = watch => 'R' + watch.price.toLocaleString('en-GB', {
   minimumFractionDigits: Number.isInteger(watch.price) ? 0 : 2,
@@ -547,12 +595,13 @@ const bookmark = '<svg aria-hidden="true" viewBox="0 0 24 24" width="19" height=
 function productCard(watch, arrival = false) {
   const { id, name, sold, reference, brand, era = 'Vintage' } = watch;
   const modelInName = name.split(' ').some(part => part.includes('-') && reference?.startsWith(part));
-  const label = reference && !name.includes(reference) && !modelInName ? era + ' · ' + reference : era;
+  const referenceLabel = reference && !name.includes(reference) && !modelInName
+    ? `<span class="card-reference"> · ${cartEscape(reference)}</span>` : '';
   return `<div class="catalog-card-shell" data-brand="${cartEscape(brand)}">
     <a class="card" href="/watch/${id}/" data-price="${watch.price}" data-era="${era}">
       ${watchDisplay(watch, 'card-image')}
       <div class="card-caption">
-        <span class="kicker">${cartEscape(label)}${sold ? ' · <strong class="sold-label">Sold</strong>' : ''}</span>
+        <span class="kicker">${cartEscape(era)}${referenceLabel}${sold ? ' · <strong class="sold-label">Sold</strong>' : ''}</span>
         <h3>${cartEscape(name)}</h3>
         <span class="card-price">${watchPrice(watch)}</span>
         ${arrivalNotice(watch) ? '<span class="arrival-note">' + arrivalNotice(watch) + '</span>' : ''}
@@ -661,7 +710,7 @@ function featuredWatches() {
     <div class="showcase-slides" aria-live="polite" aria-atomic="true">
       ${selection.map((watch, i) => `<a class="hero-watch" href="/watch/${watch.id}/" ${i ? 'hidden' : ''}>
         ${watchDisplay(watch, 'card-image', {priority: i === 0 ? 'high' : 'low'})}
-        <span class="hero-watch-label">${cartEscape(watch.name)} ${arrow}</span>
+        <span class="hero-watch-label">${cartEscape(watch.name)}</span>
       </a>`).join('')}
     </div>
     ${selection.length > 1 ? `<div class="showcase-controls" hidden>
@@ -972,10 +1021,11 @@ function showNewsArticle(grid, story) {
   back.className = 'text-link';
   back.dataset.newsNavigation = '';
   back.href = '/horology-news/';
-  back.textContent = 'All watch news';
+  back.textContent = 'Back to news';
   const section = grid.closest('.horology-news');
   section.querySelector('.section-heading').append(back);
   const title = document.createElement('h2');
+  title.tabIndex = -1;
   title.textContent = story.title;
   article.append(newsByline(story), title);
   const reader = story.reader;
@@ -1030,6 +1080,9 @@ function showNewsArticle(grid, story) {
     publisher.textContent = 'Read the full article on ' + story.source;
     article.append(publisher);
   }
+  const bottomLink = back.cloneNode(true);
+  bottomLink.classList.add('news-return');
+  article.append(bottomLink);
   grid.classList.add('news-grid--reading');
   grid.replaceChildren(article);
   document.title = story.title + ' | Horology News · Second Nature';
@@ -1200,6 +1253,10 @@ function setupWatchSort() {
   }
   const controls = main.querySelector('.watch-sorts');
   if (!controls) return;
+  if (cards.filter(card => !card.hidden).length < 2) {
+    controls.remove();
+    return;
+  }
   const galleries = [...main.querySelectorAll('[data-sort-gallery]')].map(gallery => ({
     gallery,
     entries: [...gallery.querySelectorAll('.card')].map(link => ({
@@ -1634,6 +1691,14 @@ function setupFeature() {
   const [previous, next] = controls.querySelectorAll('button');
   previous.addEventListener('click', () => move(-1));
   next.addEventListener('click', () => move(1));
+  showcase.addEventListener('keydown', event => {
+    if (event.altKey || event.metaKey || event.ctrlKey) return;
+    if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') return;
+    event.preventDefault();
+    const browsingSlides = slides[active].contains(event.target);
+    move(event.key === 'ArrowLeft' ? -1 : 1);
+    if (browsingSlides) slides[active].focus({ preventScroll: true });
+  });
   let start;
   showcase.addEventListener('touchstart', event => {
     start = event.touches.length === 1 ? event.touches[0] : null;
@@ -1725,7 +1790,7 @@ document.addEventListener('click', event => {
     if (cartIds.includes(id)) { location.assign('/cart/'); return; }
     if (!saveCart([...cartIds,id])) { cartNotice('Unable to save your cart. Please enable browser session storage or use Buy this watch.'); return; }
     refreshCart();
-    cartNotice('Added to cart. Continue shopping or open your cart.');
+    cartNotice('Added to cart', true);
     return;
   }
   if (button.hasAttribute('data-cart-remove')) {
@@ -1771,19 +1836,40 @@ main.addEventListener('click', event => {
     option.setAttribute('aria-pressed', String(option === button));
   }
 });
-main.addEventListener('click', async event => {
+async function navigateNews() {
+  const url = location.href;
+  await loadWatchNews();
+  if (url !== location.href) return;
+  const position = history.state?.newsPosition;
+  if (position && !new URLSearchParams(location.search).has('article')) {
+    const storyLink = [...main.querySelectorAll('.news-card a')].find(a => a.href === position.href);
+    if (storyLink) {
+      const top = Math.min(Math.max(position.top, 96), Math.max(96, innerHeight - 120));
+      window.scrollBy(0, storyLink.getBoundingClientRect().top - top);
+      storyLink.focus({ preventScroll: true });
+      return;
+    }
+  }
+  main.querySelector('.horology-news')?.scrollIntoView({ block: 'start' });
+  main.querySelector('.news-reader h2')?.focus({ preventScroll: true });
+}
+main.addEventListener('click', event => {
   const link = event.target.closest('a[data-news-navigation]');
   if (!link || location.pathname !== '/horology-news/' || event.defaultPrevented ||
       event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
   event.preventDefault();
-  history.pushState(null, '', link.href);
-  await loadWatchNews();
-  main.querySelector('.horology-news')?.scrollIntoView({ block: 'start' });
+  // Remember the story as well as its offset in case the edition changes.
+  if (link.closest('.news-card')) {
+    const newsPosition = { href: link.href, top: link.getBoundingClientRect().top };
+    history.replaceState({ ...history.state, newsPosition }, '');
+  }
+  history.pushState({ newsPosition: history.state?.newsPosition }, '', link.href);
+  void navigateNews();
 });
 
 window.addEventListener('pageshow', event => { if (event.persisted && !cartSubmitting) setupCart(); });
 window.addEventListener('popstate', () => {
-  if (location.pathname === '/horology-news/') void loadWatchNews();
+  if (location.pathname === '/horology-news/') void navigateNews();
 });
 
 document.querySelector('.skip').addEventListener('click',e=>{e.preventDefault();main.focus();main.scrollIntoView()});
