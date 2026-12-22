@@ -513,7 +513,15 @@ function cartButton(watch){return watch.sold?'':`<button type="button" class="ca
 function cartPage(){return `<section class="wrap watch-request cart-page" aria-labelledby="cart-title"><a class="back" href="/available/">Continue shopping</a><h1 class="page" id="cart-title">Your cart</h1><p id="cart-feedback" role="status" aria-live="polite"></p><div class="cart-layout"><section class="cart-summary" aria-label="Order summary"><div id="cart-items"><p>Your cart will load here.</p></div><noscript><p>Please enable JavaScript to use your session cart, or purchase each watch from its own product page.</p></noscript></section><section class="cart-checkout" id="cart-checkout" hidden><h2>Checkout</h2><div class="payment-note"><h2>How buying works</h2><ol><li>Send one purchase request for all watches in your cart.</li><li>We confirm availability and email your invoice and banking details for EFT.</li><li>Pay within 12 hours of that email to keep your reservation.</li></ol><a class="text-link" href="/delivery-returns/">Delivery &amp; returns</a></div><form class="form" data-cart-checkout method="post" action="https://api.web3forms.com/submit"><input type="hidden" name="access_key" value="${web3FormsAccessKey}"><input type="hidden" name="subject" value="Second Nature cart purchase request"><input type="hidden" name="service" value="Buy"><div hidden><input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off"></div><fieldset data-cart-fields disabled><label>Your name<input name="name" autocomplete="name" maxlength="100" required></label><label>Email address<input type="email" name="email" autocomplete="email" maxlength="200" required></label><label>Phone number<input type="tel" name="phone" autocomplete="tel" maxlength="30" required></label>${purchaseDeliveryFields()}<label>Order notes <span class="optional-field">(optional)</span><textarea name="message" maxlength="4000"></textarea></label><p class="preview-note">Your details and every watch in your cart will be sent to Second Nature by email. This is a purchase request, not an online payment or confirmed reservation.</p><button class="btn purchase-button" type="submit">Send purchase request</button></fieldset><p id="status" role="status" aria-live="polite"></p></form></section></div></section>`;}
 function cartSummary(items){if(!items.length)return '<p class="cart-empty">Your cart is empty.</p><a class="text-link" href="/available/">Browse available watches</a>';const subtotal=cartMoney(items);return `<ul class="cart-lines">${items.map(w=>`<li><a class="cart-photo" href="/watch/${w.id}/">${watchDisplay(w, 'card-image')}</a><div class="cart-line-copy"><a href="/watch/${w.id}/">${cartEscape(w.name)}</a><span class="cart-reference">Ref. ${cartEscape(w.reference||w.id)}</span>${arrivalNotice(w)}<button type="button" class="text-link cart-remove" data-cart-remove="${w.id}" aria-label="Remove ${cartEscape(w.name)} from cart">Remove</button></div><strong>${watchPrice(w)}</strong></li>`).join('')}</ul><div class="cart-total"><span>Subtotal · ${items.length} ${items.length===1?'watch':'watches'}</span><strong>${watchPrice({price:subtotal})}</strong></div><p class="cart-shipping">${subtotal>1999?'Qualifies for free nationwide delivery within South Africa.':'Nationwide delivery from R99. Any charge will be confirmed on your invoice.'}</p><p class="cart-shipping">Availability confirmed before payment.</p>`;}
 function cartPayload(payload,items){const total=cartMoney(items);payload.set('subject',`Second Nature purchase request — cart (${items.length} ${items.length===1?'watch':'watches'})`);payload.set('service','Buy');payload.set('watch',items.map((w,i)=>`${i+1}. ${w.name} | Ref. ${w.reference||'Not recorded'} | ID: ${w.id} | Qty: 1 | ${watchPrice(w)}${w.arrivalDate?' | Available from '+w.arrivalDate:''}`).join('\n'));payload.set('watch_count',String(items.length));payload.set('subtotal_zar',total.toFixed(2));payload.set('currency','ZAR');payload.set('delivery_charge',total>1999?'Free nationwide delivery (South Africa)':'To be confirmed on invoice');payload.set('order_type','Cart purchase request');return payload;}
-function cartNotice(message){const node=document.querySelector('#cart-notice');if(node){node.textContent=message;node.hidden=!message;}}
+let cartNoticeTimer;
+function cartNotice(message) {
+  const node = document.querySelector('#cart-notice');
+  if (!node) return;
+  clearTimeout(cartNoticeTimer);
+  node.textContent = message;
+  node.hidden = !message;
+  if (message) cartNoticeTimer = setTimeout(() => { node.hidden = true; }, 4500);
+}
 function refreshCart(){const items=cartItems();const ids=new Set(items.map(w=>w.id));const nav=document.querySelector('#cart-link');const count=document.querySelector('#cart-count');if(nav&&count){count.textContent=items.length;count.hidden=!items.length;nav.setAttribute('aria-label',`Open cart (${items.length} ${items.length===1?'watch':'watches'})`);}for(const button of document.querySelectorAll('[data-cart-add]')){const valid=watches.some(w=>w.id===button.dataset.cartAdd&&!w.sold&&!w.hidden);const active=ids.has(button.dataset.cartAdd);button.disabled=!valid||cartSubmitting;button.setAttribute('aria-pressed',String(active));button.textContent=!valid?'Unavailable':active?'In cart · view':'Add to cart';}const summary=document.querySelector('#cart-items');const checkout=document.querySelector('#cart-checkout');if(summary&&checkout){summary.innerHTML=cartSummary(items);checkout.hidden=!items.length;const form=checkout.querySelector('form');form.querySelector('[data-cart-fields]').disabled=!items.length;const delivery=form.querySelector('[data-request-delivery]');delivery.hidden=delivery.disabled=!items.length;if(items.length)updateDeliveryMethod(form);for(const button of summary.querySelectorAll('[data-cart-remove]'))button.disabled=cartSubmitting;}}
 function setupCart(){cartIds=readCart();refreshCart();if(location.pathname==='/cart/'){try{sessionStorage.setItem('sn-cart-v1',JSON.stringify(cartIds));}catch{cartNotice('Session storage is unavailable. Enable it to keep a cart between pages.');}}}
 const watchPrice = watch => 'R' + watch.price.toLocaleString('en-GB', {
@@ -525,18 +533,35 @@ const arrivalNotice = watch => !watch.sold && watch.arrivalDate
   ? `Available from <time datetime="${watch.arrivalDate}">${new Date(watch.arrivalDate).toLocaleDateString('en-ZA', { day: 'numeric', month: 'long', timeZone: 'Africa/Johannesburg' })}</time>`
   : '';
 const watchPhotoUrl = file => file.startsWith('https://static.swatch.com/images/product/SO33J100/') ? file : '/assets/' + file;
-const photo = ([file, alt], priority = false) => `<img src="${watchPhotoUrl(file)}" alt="${alt}" ${priority ? 'fetchpriority="high"' : 'loading="lazy" decoding="async"'}>`;
-function watchDisplay(watch, frame, {priority = false, drift = false, galleryPhoto = watch.photos[0]} = {}) {
-  const thumbnail = frame === 'card-image' && watch.thumbnail;
-  return `<div class="${frame} watch-photo" data-display="${watch.id}"${watch.studioCover === false && !thumbnail ? ' data-original' : ''}${drift ? ' data-drift' : ''}>
+const photo = ([file, alt], priority) => `<img src="${watchPhotoUrl(file)}" alt="${alt}" ${priority ? 'fetchpriority="' + priority + '"' : 'loading="lazy" decoding="async"'}>`;
+function watchDisplay(watch, frame, {priority, galleryPhoto = watch.photos[0]} = {}) {
+  const thumbnail = frame.split(' ').includes('card-image') && watch.thumbnail;
+  return `<div class="${frame} watch-photo" data-display="${watch.id}"${watch.studioCover === false && !thumbnail ? ' data-original' : ''}>
     <div class="watch-photo-image">${photo(thumbnail || galleryPhoto, priority)}</div>
   </div>`;
 }
-const card = watch => `
-  <a class="card" href="/watch/${watch.id}/" data-price="${watch.price}" data-era="${watch.era || 'Vintage'}">
-    ${watchDisplay(watch, 'card-image')}
-    <div class="card-caption"><h3>${watch.name}</h3><span class="kicker">${watch.era || 'Vintage'}${watch.sold ? ' · <strong class="sold-label">Sold</strong>' : ''} · ${watchPrice(watch)}</span>${arrivalNotice(watch) ? `<span class="arrival-note">${arrivalNotice(watch)}</span>` : ''}</div>
-  </a>`;
+
+const arrow = '<svg class="arrow" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 12h19m-7-7 7 7-7 7"/></svg>';
+const bookmark = '<svg aria-hidden="true" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><path d="M5 4a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v17l-7-4.5L5 21Z"/></svg>';
+
+function productCard(watch, arrival = false) {
+  const { id, name, sold, reference, brand, era = 'Vintage' } = watch;
+  const modelInName = name.split(' ').some(part => part.includes('-') && reference?.startsWith(part));
+  const label = reference && !name.includes(reference) && !modelInName ? era + ' · ' + reference : era;
+  return `<div class="catalog-card-shell" data-brand="${cartEscape(brand)}">
+    <a class="card" href="/watch/${id}/" data-price="${watch.price}" data-era="${era}">
+      ${watchDisplay(watch, 'card-image')}
+      <div class="card-caption">
+        <span class="kicker">${cartEscape(label)}${sold ? ' · <strong class="sold-label">Sold</strong>' : ''}</span>
+        <h3>${cartEscape(name)}</h3>
+        <span class="card-price">${watchPrice(watch)}</span>
+        ${arrivalNotice(watch) ? '<span class="arrival-note">' + arrivalNotice(watch) + '</span>' : ''}
+      </div>
+    </a>
+    ${sold ? '' : `<button class="card-save" type="button" data-save="${id}" aria-label="Save ${cartEscape(name)}" aria-pressed="false">${bookmark}</button>`}
+    ${arrival ? '' : cartButton(watch)}
+  </div>`;
+}
 
 const brands = [
   ['swatch', 'Swatch'],
@@ -567,18 +592,6 @@ const homepageFavourites = [
   ['seiko-lord-marvel-5740-8000', 'From 1966, this hand-wound Seiko pairs raised numerals with a beautifully restrained silver dial.'],
 ];
 
-function homeArrivalCard(watch, featured = false) {
-  return `<a class="arrival-object${featured ? ' arrival-feature' : ' arrival-compact'}" href="/watch/${watch.id}/">
-    ${watchDisplay(watch, 'card-image')}
-    <div class="arrival-copy">
-      ${featured ? '<span class="arrival-feature-label">Featured arrival</span>' : ''}
-      <h3>${cartEscape(watch.name)}</h3>
-      <div class="arrival-meta"><span class="arrival-spec">${cartEscape(watch.era || 'Vintage')}${watch.reference ? ' · Ref. ' + cartEscape(watch.reference) : ''}</span><span class="arrival-price">${watchPrice(watch)}</span></div>
-      ${arrivalNotice(watch) ? `<span class="arrival-note">${arrivalNotice(watch)}</span>` : ''}
-    </div>
-  </a>`;
-}
-
 function homeFavourites() {
   const cards = homepageFavourites.flatMap(([id, note]) => {
     const watch = watches.find(item => item.id === id);
@@ -595,7 +608,7 @@ function homeFavourites() {
   if (!cards.length) return '';
 
   return `<section class="wrap home-favourites" aria-labelledby="favourites-title">
-    <h2 id="favourites-title" data-reveal>Our favourites</h2>
+    <div class="section-heading" data-reveal><h2 id="favourites-title">Our favourites</h2><a class="section-link" href="/collection/">Full collection ${arrow}</a></div>
     <div class="favourites-grid">${cards.join('')}</div>
   </section>`;
 }
@@ -603,37 +616,13 @@ function homeFavourites() {
 
 function homeInventory(catalogue = watches) {
   const available = catalogue.filter(watch => !watch.sold && !watch.hidden);
-  const total = available.length;
+  if (!available.length) return '';
   const counts = new Map();
-  for (const watch of available) {
-    const brand = watch.brand || 'Other';
-    counts.set(brand, (counts.get(brand) || 0) + 1);
-  }
-  const groups = [...counts].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
-  const safe = value => String(value).replace(/[&<>"']/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
-  let offset = 0;
-  const segments = groups.map(([brand, count], index) => {
-    const x = offset / total * 1000;
-    offset += count;
-    const width = offset / total * 1000 - x;
-    return `<rect class="inventory-tone-${index % 6}" x="${x.toFixed(9)}" y="0" width="${width.toFixed(9)}" height="20"/>`;
-  }).join('');
-  return `<section class="wrap home-inventory" aria-labelledby="inventory-title">
-    <div class="inventory-heading">
-      <h2 id="inventory-title">Available inventory</h2>
-      <a class="text-link" href="/available/">View available watches</a>
-    </div>
-    <div class="inventory-layout">
-      <div class="inventory-total">
-        <span class="inventory-count">${total}</span>
-        <p>${total === 1 ? 'watch' : 'watches'} available</p>
-        <span class="inventory-brands">${groups.length} ${groups.length === 1 ? 'brand' : 'brands'} in stock</span>
-      </div>
-      <div class="inventory-breakdown">
-        ${total ? `<svg class="inventory-bar" viewBox="0 0 1000 20" preserveAspectRatio="none" aria-hidden="true" focusable="false">${segments}</svg>
-        <ul class="inventory-legend" aria-label="Available watches by brand">${groups.map(([brand, count], index) => `<li><span class="inventory-key inventory-tone-${index % 6}" aria-hidden="true"></span><span class="inventory-brand">${safe(brand)}</span><span class="inventory-brand-count"><strong>${count}</strong><span class="inventory-unit">${count === 1 ? 'watch' : 'watches'}</span></span></li>`).join('')}</ul>` : '<p class="inventory-empty">Our next selection is coming soon.</p>'}
-      </div>
-    </div>
+  for (const { brand } of available) counts.set(brand, (counts.get(brand) || 0) + 1);
+  const groups = [...counts].sort(([a], [b]) => a.localeCompare(b));
+  return `<section class="wrap home-inventory" aria-label="Available watches by brand">
+    <a href="/available/" class="inventory-all">In stock <sup>${available.length}</sup></a>
+    ${groups.map(([brand, count]) => `<a href="/available/?brand=${encodeURIComponent(brand)}">${cartEscape(brand)} <sup>${count}</sup></a>`).join('')}
   </section>`;
 }
 
@@ -642,7 +631,7 @@ function selectHomeArrivals(catalogue = watches) {
   const available = catalogue.filter(watch => !watch.sold && !watch.hidden);
   // Feature Oongawah for the current homepage edit only. A newer
   // available listing automatically restores the usual recency rule.
-  const featured = available[0]?.id === 'swatch-musicall-katarina-witt-slz105'
+  const featured = available[0]?.id === 'swatch-dancing-hands-supp101'
     ? available.find(watch => watch.id === 'swatch-oongawah-gk193')
     : null;
   const selected = featured ? [featured] : [];
@@ -663,58 +652,63 @@ function selectHomeArrivals(catalogue = watches) {
   return selected;
 }
 
+function featuredWatches() {
+  const selection = ['seiko-6300-8000', 'swatch-n-igma-white-gw717', 'swatch-london-1948']
+    .map(id => watches.find(w => w.id === id && !w.sold)).filter(Boolean);
+  if (!selection.length) selection.push(...selectHomeArrivals());
+  if (!selection.length) return '';
+  return `<div class="showcase" role="group" aria-label="Featured watches">
+    <div class="showcase-slides" aria-live="polite" aria-atomic="true">
+      ${selection.map((watch, i) => `<a class="hero-watch" href="/watch/${watch.id}/" ${i ? 'hidden' : ''}>
+        ${watchDisplay(watch, 'card-image', {priority: i === 0 ? 'high' : 'low'})}
+        <span class="hero-watch-label">${cartEscape(watch.name)} ${arrow}</span>
+      </a>`).join('')}
+    </div>
+    ${selection.length > 1 ? `<div class="showcase-controls" hidden>
+      <button type="button" aria-label="Previous featured watch">${arrow}</button>
+      <button type="button" aria-label="Next featured watch">${arrow}</button>
+    </div>` : ''}
+  </div>`;
+}
+
 function home() {
   const recentWatches = selectHomeArrivals();
   return `
-    <div class="home-art" aria-hidden="true">
-      <canvas class="liquid"></canvas>
-    </div>
+    <div class="home-art" aria-hidden="true"><canvas class="liquid"></canvas></div>
     <section class="hero" aria-labelledby="hero-title">
-      <div class="hero-stage">
-        <div class="hero-content">
-          <div class="hero-copy">
-            <h1 id="hero-title"><span>intentionally</span> <span>sourced</span></h1>
-            <p class="hero-description">vintage and modern watches</p>
-            <div class="hero-shopping-links">
-              <a href="/available/">Shop available watches</a>
-            </div>
-          </div>
-          <a class="hero-watch" href="/watch/seiko-6300-8000/" aria-label="Explore Seiko 6300-8000">
-            <div class="card-image watch-photo" data-display="seiko-6300-8000">
-              <div class="watch-photo-image"><img src="/assets/seiko-6300-8000-studio-source.jpg" alt="Seiko 6300-8000 with olive strap and silver dial" fetchpriority="high"></div>
-            </div>
-            <span class="hero-watch-label">Seiko 6300-8000</span>
-          </a>
+      <div class="hero-content wrap">
+        <div class="hero-copy">
+          <p class="kicker">Vintage and modern watches</p>
+          <h1 id="hero-title">intentionally<br>sourced<span>.</span></h1>
+          <a class="shop-link" href="/available/">Shop available watches ${arrow}</a>
         </div>
+        ${featuredWatches()}
       </div>
     </section>
     ${brandStrip()}
     <section class="wrap edition" aria-labelledby="edition-title">
-      <div class="edition-heading arrivals-heading" data-reveal>
+      <div class="section-heading" data-reveal>
         <h2 id="edition-title">New arrivals</h2>
-        <a class="text-link arrivals-all" href="/available/">View available watches</a>
+        <a class="section-link" href="/available/">View all ${arrow}</a>
       </div>
-      <div class="arrivals-edit" data-arrival-count="${recentWatches.length}" data-reveal>
-        ${recentWatches.length ? homeArrivalCard(recentWatches[0], true) : '<p class="arrival-empty">More watches coming soon.</p>'}
-        ${recentWatches.length > 1 ? `<div class="arrivals-index">${recentWatches.slice(1).map(watch => homeArrivalCard(watch)).join('')}</div>` : ''}
+      <div class="arrivals-edit" data-reveal>
+        ${recentWatches.length ? recentWatches.map(watch => productCard(watch, true)).join('') : '<p>More watches coming soon.</p>'}
       </div>
     </section>
+    ${homeInventory()}
     ${watchNews(true)}
     ${homeFavourites()}
-    ${homeInventory()}
     <section class="wrap home-story" aria-labelledby="our-story-title">
-      <div class="home-story-heading">
-        <p class="kicker">Independent watch retailer · South Africa</p>
-        <h2 id="our-story-title">Timepieces chosen for their character, craftsmanship and enduring design.</h2>
-        <a class="text-link" href="/services/">Sourcing &amp; consignment</a>
-      </div>
+      <p class="kicker">Independent watch retailer · South Africa</p>
+      <h2 id="our-story-title">Timepieces chosen for their character, craftsmanship and enduring design.</h2>
+      <a class="section-link" href="/services/">Sourcing &amp; consignment ${arrow}</a>
     </section>`;
 }
 
 function watchNews(preview = false) {
   return `<section class="wrap horology-news${preview ? '' : ' horology-news-index'}" aria-labelledby="news-title">
     <div class="section-heading">
-      ${preview ? '<h2 id="news-title">Horology news</h2><a class="text-link" href="/horology-news/">All stories</a>'
+      ${preview ? `<h2 id="news-title">Horology news</h2><a class="section-link" href="/horology-news/">All stories ${arrow}</a>`
         : '<h1 class="page" id="news-title">Horology News</h1>'}
     </div>
     <div class="news-grid" data-watch-news="${preview ? 'preview' : 'full'}" aria-busy="true">
@@ -734,7 +728,16 @@ function safeNewsURL(value) {
   }
 }
 
-function newsImage(story, eager = false) {
+function imageKey(value) {
+  try {
+    const url = new URL(value);
+    return url.hostname.replace(/^www\./, '') + url.pathname.replace(/^\/cdn-cgi\/image\/[^/]+/, '').replace(/-\d{2,5}x\d{2,5}(?=\.)/g, '');
+  } catch {
+    return '';
+  }
+}
+
+function newsImage(story, eager = false, feature = eager) {
   const frame = document.createElement('div');
   frame.className = 'news-image';
   const fallback = document.createElement('span');
@@ -742,8 +745,11 @@ function newsImage(story, eager = false) {
   fallback.textContent = story.source;
   fallback.setAttribute('aria-hidden', 'true');
   frame.append(fallback);
-  const primary = safeNewsURL(story.image);
+  const small = safeNewsURL(story.image);
+  const large = safeNewsURL(story.reader?.lead);
   const alternate = safeNewsURL(story.alternateImage);
+  const primary = small || large || alternate;
+  const backup = [large, alternate].find(src => src && src !== primary);
   if (primary) {
     const image = document.createElement('img');
     image.alt = '';
@@ -751,12 +757,21 @@ function newsImage(story, eager = false) {
     image.referrerPolicy = 'no-referrer';
     image.decoding = 'async';
     image.addEventListener('error', () => {
-      if (alternate && image.getAttribute('src') !== alternate) {
-        image.src = alternate;
-      } else {
-        image.remove();
-      }
+      if (backup && image.src !== backup) image.src = backup;
+      else image.remove();
     });
+    // Upgrade the same cover only. An alternate may show a different watch.
+    if (feature && large && large !== primary && imageKey(large) === imageKey(primary)) {
+      image.addEventListener('load', () => {
+        if (image.src !== primary) return;
+        const full = new Image();
+        full.alt = '';
+        full.decoding = 'async';
+        full.referrerPolicy = 'no-referrer';
+        full.onload = () => image.replaceWith(full);
+        full.src = large;
+      }, { once: true });
+    }
     image.src = primary;
     frame.append(image);
   }
@@ -840,10 +855,6 @@ let activeNewsReader;
 function renderNewsBlocks(blocks, cover) {
   const body = document.createElement('div');
   body.className = 'news-article-body';
-  const imageKey = value => {
-    try { const url = new URL(value); return url.hostname.replace(/^www\./, '') + url.pathname.replace(/^\/cdn-cgi\/image\/[^/]+/, '').replace(/-\d{2,5}x\d{2,5}(?=\.)/g, ''); }
-    catch { return ''; }
-  };
   const seen = new Set(cover ? [imageKey(cover)] : []);
   let list, figure, skipCaption = false;
   function inline(target, parts) {
@@ -974,7 +985,7 @@ function showNewsArticle(grid, story) {
     byline.textContent = /^by /i.test(reader.byline) ? reader.byline : 'By ' + reader.byline;
     article.append(byline);
   }
-  if (safeNewsURL(story.image)) article.append(newsImage(story, true));
+  if (safeNewsURL(story.image) || safeNewsURL(reader?.lead)) article.append(newsImage(story, true));
 
   const status = document.createElement('p');
   status.className = 'news-reading-status';
@@ -1118,7 +1129,7 @@ async function loadWatchNews() {
       return;
     }
     if (!preview) document.title = 'Horology News | Second Nature';
-    const cards = stories.slice(0, preview ? 3 : 30).map(story => {
+    const cards = stories.slice(0, preview ? 3 : 30).map((story, index) => {
       const card = document.createElement('article');
       card.className = 'news-card';
       const link = document.createElement('a');
@@ -1126,7 +1137,19 @@ async function loadWatchNews() {
       link.dataset.newsNavigation = '';
       const title = document.createElement(preview ? 'h3' : 'h2');
       title.textContent = story.title;
-      link.append(newsImage(story), newsByline(story), title);
+      link.append(newsImage(story, !preview && index === 0, index === 0), newsByline(story), title);
+      if (index === 0 && !preview) {
+        if (story.summary) {
+          const summary = document.createElement('p');
+          summary.className = 'news-summary';
+          summary.textContent = story.summary;
+          link.append(summary);
+        }
+        const read = document.createElement('span');
+        read.className = 'section-link';
+        read.innerHTML = 'Read story ' + arrow;
+        link.append(read);
+      }
       card.append(link);
       return card;
     });
@@ -1153,7 +1176,7 @@ function watchSortControls({nameDescending = false, nameAscending = false, byBra
 }
 
 function watchGrid(items) {
-  return `<div class="gallery collection-gallery" data-sort-gallery>${items.map(watch => watch.sold ? card(watch) : `<div class="catalog-card-shell">${card(watch)}${cartButton(watch)}</div>`).join('')}</div>`;
+  return `<div class="gallery collection-gallery" data-sort-gallery>${items.map(watch => productCard(watch)).join('')}</div>`;
 }
 
 function sortableGallery(items, nameDescending = false, nameAscending = false) {
@@ -1182,6 +1205,13 @@ function brandGalleries(items) {
 }
 
 function setupWatchSort() {
+  const brand = new URLSearchParams(location.search).get('brand');
+  const cards = [...main.querySelectorAll('.catalog-page .catalog-card-shell')];
+  if (location.pathname === '/available/' && brand && cards.some(card => card.dataset.brand === brand)) {
+    for (const card of cards) card.hidden = card.dataset.brand !== brand;
+    main.querySelector('h1').textContent = 'Available ' + brand + ' watches';
+    main.querySelector('.catalog-page > .kicker').innerHTML = '<a class="back" href="/available/">All available watches</a>';
+  }
   const controls = main.querySelector('.watch-sorts');
   if (!controls) return;
   const galleries = [...main.querySelectorAll('[data-sort-gallery]')].map(gallery => ({
@@ -1285,28 +1315,35 @@ function watchSpecifications(watch) {
   </dl>`;
 }
 
+function galleryPhotos(watch) {
+  return watch.thumbnail ? [watch.thumbnail, ...watch.photos] : watch.photos;
+}
+
 function detail(watch) {
+  const photos = galleryPhotos(watch);
   const alternatives = watch.sold
     ? watches.filter(item => !item.sold && item.brand === watch.brand).slice(0, 2)
     : [];
   return `
     <article class="wrap detail">
       <div class="product-photo">
-        ${watchDisplay(watch, 'product-photo-current', {priority: true})}
-        ${watch.photos.length > 1 ? `
+        ${watchDisplay(watch, watch.thumbnail ? 'product-photo-current card-image' : 'product-photo-current', {priority: 'high'})}
+        ${photos.length > 1 ? `
         <div class="photo-picker" role="group" aria-label="Watch photos">
-          ${watch.photos.map(([file, alt], index) => `
+          ${photos.map(([file, alt], index) => `
             <button type="button" data-photo="${index}" data-watch="${watch.id}" aria-label="${alt}" aria-pressed="${index === 0}">
-              ${watch.studioGallery ? watchDisplay(watch, 'photo-picker-preview', {galleryPhoto: [file, '']}) : photo([file, ''])}
+              ${index === 0 || watch.studioGallery
+                ? watchDisplay(watch, index === 0 && watch.thumbnail ? 'photo-picker-preview card-image' : 'photo-picker-preview', {galleryPhoto: [file, '']})
+                : photo([file, ''])}
             </button>`).join('')}
         </div>
         ` : ''}
       </div>
       <div class="detail-copy">
         <a class="back" href="${watch.sold ? '/archive/' : '/available/'}">${watch.sold ? 'Sold watch archive' : 'Available watches'}</a>
-        <p class="kicker">${watch.era || 'Vintage'}${watch.sold ? ' · <span class="sold-label">Sold</span>' : ''}</p>
+        <p class="kicker">${watch.era || 'Vintage'}${watch.reference && !watch.name.includes(watch.reference) ? ' · Ref. ' + watch.reference : ''}${watch.sold ? ' · <span class="sold-label">Sold</span>' : ''}</p>
         <h1 class="page">${watch.name}</h1>
-        <p><strong>${watchPrice(watch)}</strong></p>
+        <p class="detail-price">${watchPrice(watch)}</p>
         ${arrivalNotice(watch) ? `<p class="arrival-note">${arrivalNotice(watch)}</p>` : ''}
         ${watch.sold ? '' : `
           <div class="actions watch-actions">
@@ -1317,7 +1354,6 @@ function detail(watch) {
               <button type="button" class="watch-action-link" data-save="${watch.id}" aria-pressed="false"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 4h12v16l-6-4-6 4z"/></svg><span data-save-label>Save watch</span></button>
             </div>
           </div>`}
-        ${watch.reference ? `<p>Ref. ${watch.reference}</p>` : ''}
         ${watch.note ? `<p>${watch.note}</p>` : ''}
         ${watchSpecifications(watch)}
         ${Number.isFinite(watch.condition) ? '<p><a class="text-link" href="/journal/condition/">What to look for in a condition report</a></p>' : ''}
@@ -1405,7 +1441,7 @@ function services(id) {
   const watch = watches.find(item => item.id === id && !item.sold);
   const subject = watch ? 'Second Nature enquiry: ' + watch.name : 'New Second Nature enquiry';
   return `
-    <section class="wrap${watch ? ' watch-request' : ''}">
+    <section class="wrap service-page${watch ? ' watch-request' : ''}">
       ${watch ? `<a class="back" href="/watch/${watch.id}/">Back to watch</a>` : '<p class="kicker">Personal service</p>'}
       <h1 class="page">${watch ? watch.name : 'Sourcing &amp; consignment'}</h1>
       ${watch ? `<p class="request-price">${watchPrice(watch)}</p>` : ''}
@@ -1595,45 +1631,34 @@ function renderPage(page, id) {
   return home();
 }
 
-function setupEditionCarousel() {
-  const carousel = main.querySelector('#edition-carousel');
-  if (!carousel) return;
+function setupFeature() {
+  const showcase = main.querySelector('.showcase');
+  const controls = showcase?.querySelector('.showcase-controls');
+  if (!controls) return;
+  const slides = [...showcase.querySelectorAll('.hero-watch')];
+  let active = 0;
 
-  const controls = main.querySelector('.edition-carousel-controls');
-  const progress = main.querySelector('.edition-carousel-progress');
+  function move(step) {
+    slides[active].hidden = true;
+    active = (active + step + slides.length) % slides.length;
+    slides[active].hidden = false;
+  }
+
+  controls.hidden = false;
   const [previous, next] = controls.querySelectorAll('button');
-  const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
-
-  function updateControls() {
-    const { scrollWidth, clientWidth, scrollLeft } = carousel;
-    const maxScroll = scrollWidth - clientWidth;
-    const hasOverflow = maxScroll > 1;
-    controls.hidden = !hasOverflow;
-    previous.setAttribute('aria-disabled', String(scrollLeft <= 1));
-    next.setAttribute('aria-disabled', String(scrollLeft >= maxScroll - 1));
-    if (!progress) return;
-    progress.hidden = !hasOverflow;
-    if (hasOverflow) {
-      const position = Math.max(0, Math.min(scrollLeft, maxScroll));
-      progress.style.setProperty('--thumb-size', (100 * clientWidth / scrollWidth) + '%');
-      progress.style.setProperty('--thumb-offset', (100 * position / scrollWidth) + '%');
-    }
-  }
-
-  for (const button of [previous, next]) {
-    button.addEventListener('click', () => {
-      if (button.getAttribute('aria-disabled') === 'true') return;
-      const gap = parseFloat(getComputedStyle(carousel).columnGap);
-      carousel.scrollBy({
-        left: Number(button.dataset.carouselStep) * (carousel.clientWidth + gap),
-        behavior: reducedMotion.matches ? 'instant' : 'smooth',
-      });
-    });
-  }
-
-  carousel.addEventListener('scroll', updateControls, {passive: true});
-  new ResizeObserver(updateControls).observe(carousel);
-  updateControls();
+  previous.addEventListener('click', () => move(-1));
+  next.addEventListener('click', () => move(1));
+  let start;
+  showcase.addEventListener('touchstart', event => {
+    start = event.touches.length === 1 ? event.touches[0] : null;
+  }, { passive: true });
+  showcase.addEventListener('touchend', event => {
+    if (!start || event.touches.length) return;
+    const dx = event.changedTouches[0].clientX - start.clientX;
+    const dy = event.changedTouches[0].clientY - start.clientY;
+    if (Math.abs(dx) > 45 && Math.abs(dx) > Math.abs(dy) * 1.5) move(dx < 0 ? 1 : -1);
+    start = null;
+  }, { passive: true });
 }
 
 function startPage() {
@@ -1649,7 +1674,7 @@ function startPage() {
   }
 
   setupWatchSort();
-  setupEditionCarousel();
+  setupFeature();
   const activePage = location.pathname.split('/')[1];
   const navPage = activePage === 'watch' ? 'collection' : activePage;
   for (const link of document.querySelectorAll('header nav a')) {
@@ -1679,13 +1704,14 @@ function refreshSaved() {
   for (const button of main.querySelectorAll('[data-save]')) {
     const active = saved.includes(button.dataset.save);
     button.setAttribute('aria-pressed', String(active));
-    (button.querySelector('[data-save-label]') || button).textContent = active ? 'Saved' : 'Save watch';
+    const label = button.querySelector('[data-save-label]');
+    if (label) label.textContent = active ? 'Saved' : 'Save watch';
   }
   document.querySelector('#saved').innerHTML = saved.length
     ? saved.map(id => {
       const watch = watches.find(item => item.id === id);
       return `<div class="entry saved-watch">
-        <div class="saved-watch-heading">
+        <div class="saved-watch-heading"><div class="saved-photo" aria-hidden="true">${watchDisplay(watch, 'card-image')}</div>
           <div>
             <a class="text-link" href="/watch/${id}/">${watch.name}</a>
             <p>${watch.sold ? 'Sold · ' : ''}${watchPrice(watch)}</p>
@@ -1746,9 +1772,12 @@ main.addEventListener('click', event => {
   if (!button) return;
   const watch = watches.find(item => item.id === button.dataset.watch);
   const photoIndex = Number(button.dataset.photo);
-  const [file, alt] = watch.photos[photoIndex];
+  const [file, alt] = galleryPhotos(watch)[photoIndex];
   const display = main.querySelector('.product-photo-current');
-  display.toggleAttribute('data-original', watch.studioCover === false || (!watch.studioGallery && photoIndex !== 0));
+  const studio = Boolean(watch.thumbnail && photoIndex === 0);
+  display.classList.toggle('card-image', studio);
+  const originalIndex = photoIndex - (watch.thumbnail ? 1 : 0);
+  display.toggleAttribute('data-original', !studio && (watch.studioCover === false || (!watch.studioGallery && originalIndex !== 0)));
   const image = display.querySelector('img');
   image.src = watchPhotoUrl(file);
   image.alt = alt;
@@ -1763,7 +1792,7 @@ main.addEventListener('click', async event => {
   event.preventDefault();
   history.pushState(null, '', link.href);
   await loadWatchNews();
-  main.querySelector('.news-reader h2, #news-title')?.scrollIntoView({ block: 'center' });
+  main.querySelector('.horology-news')?.scrollIntoView({ block: 'start' });
 });
 
 window.addEventListener('pageshow', event => { if (event.persisted && !cartSubmitting) setupCart(); });

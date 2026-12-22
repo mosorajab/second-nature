@@ -1,4 +1,4 @@
-// An original interference pattern, drawn at the background's display ratio.
+// A flowing, ring-shaped reflection behind the storefront.
 function liquidRenderer(canvas) {
   const gl = canvas.getContext('webgl', { alpha: false, antialias: false, powerPreference: 'low-power' });
   if (!gl) return;
@@ -11,33 +11,24 @@ function liquidRenderer(canvas) {
       uniform float time, scroll, lightMode;
       void main(){
         vec2 uv = gl_FragCoord.xy / size;
-        vec2 p = (uv - .5) * vec2(size.x / size.y, 1.);
-        float t = time * .22;
-        p *= 1. + scroll * .20;
-        p += vec2(.08*sin(t), .08*cos(t*.77));
-        float r = length(p * vec2(.82, 1.17));
-        float u = p.x + .3 * sin(p.y * 3. - t);
-        float v = p.y + .24 * cos(u * 3.8 + t*.71);
-        float warp = sin(6.*u + 4.*v + 2.1*sin(v*3.-t*.5) + .7*cos(u*5.+t));
-        float rings = sin(r*21. - t*.9 + warp*1.15);
-        float ridge = pow(1.-abs(rings*.90+.06), 5.);
-        float silk = pow(.5+.5*warp, 6.);
-        // Cycle the colour along each line as well as over time.
-        float phase = .54*u - .32*v + .12*warp + time*.055 + .26;
-        float blend = smoothstep(.16,.84,.5 + .5*cos(6.283185*phase));
-        vec3 red = vec3(.69,.077,.17);
-        vec3 grey = vec3(.42,.42,.42);
-        vec3 hue = mix(red, grey, blend);
-        float gloss = (.072 + ridge*.52 + silk*.23) * (.62+.38*cos(5.*v+t));
-        float vignette = 1.-.58*smoothstep(.24,1.,length((uv-.5)*1.55));
-        float halo = exp(-abs(r-.29)*19.)*.08;
+        // A slow fan of fine reflections, like light across a sunburst dial.
+        float t = time * .10 + scroll*.35;
+        vec2 p = uv - vec2(.76, .62);
+        p.x *= size.x / size.y;
+        float r = length(p);
+        float a = atan(p.y, p.x);
+        float flow = r + smoothstep(0.,.25,r)*(.08*sin(2.*a + t) + .035*cos(3.*a - t)) + .04*sin(6.*p.x - t);
+        float band = .5 + .5*cos(18.*flow + t);
+        float filament = pow(.5 + .5*cos(185.*flow - t), 4.);
+        float rim = pow(band, 20.);
+        float light = exp(-2.4*r) * (.18 + .52*band + .23*rim + filament*.16);
+        float shade = .5 + smoothstep(0.,.22,r)*.5*sin(a*2. + r*5. - t);
+        vec3 ink = mix(vec3(.38,.34,.35), vec3(.79,.065,.14), .16 + .84*shade);
         float grain = fract(sin(dot(gl_FragCoord.xy, vec2(12.9898,78.233)))*43758.5453)*.017;
-        vec3 dark = (vec3(.017,.017,.019) + hue*(gloss + halo))*vignette + grain;
+        vec3 dark = ink*light + grain;
         vec3 paper = vec3(250.,249.,247.) / 255.;
-        vec3 print = mix(vec3(.50,.26,.32), vec3(.48,.45,.43), blend);
-        float impression = min(.42, (ridge*.38 + silk*.16 + halo) * vignette);
-        vec3 light = mix(paper, print, impression) - grain*.26;
-        gl_FragColor = vec4(mix(dark, light, lightMode), 1.);
+        vec3 lightPaper = paper - light*mix(vec3(.2,.22,.20), vec3(.27,.38,.28), shade) - grain*.22;
+        gl_FragColor = vec4(mix(dark, lightPaper, lightMode), 1.);
       }`]
   ];
   for (const [type, source] of sources) {
@@ -94,11 +85,9 @@ window.setupHomeMotion = main => {
   if (!hero) return;
 
   const preference = matchMedia('(prefers-reduced-motion: reduce)');
-  const announcement = document.querySelector('.announcement');
   const canvas = main.querySelector('.home-art .liquid');
   if (!canvas) return;
   const reveals = main.querySelectorAll('[data-reveal]');
-  const drift = [...main.querySelectorAll('[data-drift]')];
   let renderer = liquidRenderer(canvas);
   const start = performance.now();
   let frame = 0;
@@ -113,7 +102,7 @@ window.setupHomeMotion = main => {
       entry.target.classList.add('revealed');
       revealObserver.unobserve(entry.target);
     }
-  }, { threshold: .12 });
+  }, { rootMargin: '0px 0px 80px', threshold: 0 });
   for (const element of reveals) revealObserver.observe(element);
   main.classList.add('motion-ready');
 
@@ -121,19 +110,11 @@ window.setupHomeMotion = main => {
     frame = 0;
     const reduced = preference.matches;
     if (dirty) {
-      const viewport = innerHeight;
       const heroRect = hero.getBoundingClientRect();
       backdropVisible = main.getBoundingClientRect().bottom > 0;
       const distance = Math.max(1, heroRect.height * .85);
       progress = Math.max(0, Math.min(1, window.scrollY / distance));
       main.style.setProperty('--hero-progress', progress.toFixed(3));
-      document.body.classList.toggle('home-scrolled', announcement.getBoundingClientRect().bottom <= 0);
-      for (const image of drift) {
-        const rect = image.getBoundingClientRect();
-        const center = (rect.top + rect.height / 2 - viewport / 2) / viewport;
-        const offset = reduced ? 0 : Math.max(-6, Math.min(6, center * 12));
-        image.style.setProperty('--image-drift', offset.toFixed(2) + '%');
-      }
     }
     const interval = progress >= 1 ? 47 : 31;
     if (renderer && backdropVisible && !document.hidden && (dirty || now - lastPaint >= interval)) {
@@ -173,7 +154,6 @@ window.setupHomeMotion = main => {
     cancelAnimationFrame(frame);
     main.classList.remove('motion-ready');
     main.style.removeProperty('--hero-progress');
-    document.body.classList.remove('home-scrolled');
     renderer?.destroy();
   };
 };
