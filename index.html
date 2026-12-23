@@ -22,9 +22,9 @@
   <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg?v=1">
   <script src="/theme.js?v=3"></script>
   <link rel="preload" as="font" href="/assets/inter.woff2" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/style.css?v=studio-edition-4">
+  <link rel="stylesheet" href="/style.css?v=studio-edition-5">
   <script defer src="/motion.js?v=studio-edition-1"></script>
-  <script defer src="/app.js?v=studio-edition-4"></script>
+  <script defer src="/app.js?v=studio-edition-5"></script>
   <script defer src="/analytics.js?v=1"></script>
 </head>
 <body id="top" class="home-page">
@@ -186,10 +186,18 @@
       <div class="hero-content wrap">
         <div class="hero-copy">
           <p class="kicker">Vintage and modern watches</p>
-          <h1 id="hero-title">intentionally<br>sourced<span>.</span></h1>
+          <h1 id="hero-title">intentionally<br>sourced</h1>
           <a class="shop-link" href="/available/">Shop available watches <svg class="arrow" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 12h19m-7-7 7 7-7 7"/></svg></a>
         </div>
-        <div class="showcase" role="group" aria-label="Featured watches">
+        <div class="showcase" role="group" aria-label="Available watches" aria-roledescription="carousel">
+    <button type="button" class="showcase-playback" aria-label="Pause rotation" hidden>
+      <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor">
+        <circle cx="12" cy="12" r="10" opacity=".3"/>
+        <circle class="elapsed" cx="12" cy="12" r="10" pathLength="1" stroke-dasharray="1" transform="rotate(-90 12 12)"/>
+        <path class="pause" d="M10 8.5v7m4-7v7" stroke-width="1.6"/>
+        <path class="play" d="M10 8l6 4-6 4z" fill="currentColor" stroke="none"/>
+      </svg>
+    </button>
     <div class="showcase-slides" aria-live="polite" aria-atomic="true">
       <a class="hero-watch" href="/watch/seiko-6300-8000/" >
         <div class="card-image watch-photo" data-display="seiko-6300-8000">
@@ -198,14 +206,39 @@
         <span class="hero-watch-label">Seiko 6300-8000</span>
       </a><a class="hero-watch" href="/watch/swatch-n-igma-white-gw717/" hidden>
         <div class="card-image watch-photo" data-display="swatch-n-igma-white-gw717">
-    <div class="watch-photo-image"><img src="/assets/swatch-gw717-studio-source.jpg" alt="Front view of the Swatch N-IGMA WHITE with its white strap" fetchpriority="low"></div>
+    <div class="watch-photo-image"><img src="/assets/swatch-gw717-studio-source.jpg" alt="Front view of the Swatch N-IGMA WHITE with its white strap" loading="lazy" decoding="async"></div>
   </div>
         <span class="hero-watch-label">Swatch N-IGMA WHITE</span>
       </a><a class="hero-watch" href="/watch/swatch-london-1948/" hidden>
         <div class="card-image watch-photo" data-display="swatch-london-1948">
-    <div class="watch-photo-image"><img src="/assets/swatch-scz102-straight-on.jpg" alt="Straight-on view of the Swatch London 1948 Olympic chronograph, ref. SCZ102" fetchpriority="low"></div>
+    <div class="watch-photo-image"><img src="/assets/swatch-scz102-straight-on.jpg" alt="Straight-on view of the Swatch London 1948 Olympic chronograph, ref. SCZ102" loading="lazy" decoding="async"></div>
   </div>
         <span class="hero-watch-label">Swatch London 1948</span>
+      </a><a class="hero-watch" href="/watch/casio-f91wb-1a/" hidden>
+        <div class="card-image watch-photo" data-display="casio-f91wb-1a">
+    <div class="watch-photo-image"><img src="/assets/casio-f91wb-1a-front.webp" alt="Front view of the black Casio F-91WB-1A" loading="lazy" decoding="async"></div>
+  </div>
+        <span class="hero-watch-label">Casio F-91WB-1A</span>
+      </a><a class="hero-watch" href="/watch/swatch-dancing-hands-supp101/" hidden>
+        <div class="card-image watch-photo" data-display="swatch-dancing-hands-supp101">
+    <div class="watch-photo-image"><img src="/assets/swatch-supp101-front.jpg" alt="Swatch Dancing Hands SUPP101 front view" loading="lazy" decoding="async"></div>
+  </div>
+        <span class="hero-watch-label">Swatch Dancing Hands</span>
+      </a><a class="hero-watch" href="/watch/casio-ltp-v007d-7b/" hidden>
+        <div class="card-image watch-photo" data-display="casio-ltp-v007d-7b">
+    <div class="watch-photo-image"><img src="/assets/casio-ltp-v007d-7b-front-hd.webp" alt="Front view of the silver-tone Casio LTP-V007D-7B" loading="lazy" decoding="async"></div>
+  </div>
+        <span class="hero-watch-label">Casio LTP-V007D-7B</span>
+      </a><a class="hero-watch" href="/watch/swatch-wild-laugh-gj117/" hidden>
+        <div class="card-image watch-photo" data-display="swatch-wild-laugh-gj117">
+    <div class="watch-photo-image"><img src="/assets/swatch-gj117-front.jpg" alt="Swatch Wild Laugh GJ117 with Yue Minjun’s illustrated dial and blue star-patterned strap" loading="lazy" decoding="async"></div>
+  </div>
+        <span class="hero-watch-label">Swatch Gent Wild Laugh</span>
+      </a><a class="hero-watch" href="/watch/swatch-oongawah-gk193/" hidden>
+        <div class="card-image watch-photo" data-display="swatch-oongawah-gk193">
+    <div class="watch-photo-image"><img src="/assets/swatch-gk193-front.jpg" alt="Swatch Gent Oongawah GK193 illustrated dial and leopard-print leather strap" loading="lazy" decoding="async"></div>
+  </div>
+        <span class="hero-watch-label">Swatch Gent Oongawah!</span>
       </a>
     </div>
     <div class="showcase-controls" hidden>

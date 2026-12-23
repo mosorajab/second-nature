@@ -252,7 +252,7 @@ header {
   margin-inline: auto;
   grid-template-columns: 1fr auto 1fr;
   align-items: center;
-  min-height: 74px;
+  min-height: 70px;
   gap: 12px;
   font-size: 14px;
 }
@@ -260,12 +260,13 @@ header {
   display: inline-flex;
   align-items: center;
   justify-self: start;
-  font-size: 25px;
+  font-size: 23px;
   font-weight: 550;
   letter-spacing: -.065em;
   line-height: 1.2;
   white-space: nowrap;
 }
+.site-navigation .wordmark { min-height: 44px; }
 .wordmark span { color: var(--accent); }
 .ring-mark {
   position: relative;
@@ -306,10 +307,10 @@ header nav a:is(:hover, [aria-current])::after { transform: scaleX(1); }
 header .header-actions { margin-right: -10px; gap: 3px; }
 header .header-actions :is(button, a) { color: var(--ink); }
 header .header-actions :is(button, a):hover { color: var(--muted); }
-header .header-actions svg { width: 21px; height: 21px; }
+header .header-actions svg { width: 20px; height: 20px; }
 @media (max-width: 940px) {
   :root { --gutter: 4.5vw; }
-  .wordmark { font-size: 21px; }
+  .site-navigation .wordmark { font-size: 19.5px; }
   header nav { gap: 18px; }
   .site-navigation { font-size: 13px; }
 }
@@ -325,10 +326,9 @@ header .header-actions svg { width: 21px; height: 21px; }
   .section-link .arrow { width: 15px; }
   .kicker { font-size: 10px; }
   .section-heading { margin-bottom: 12px; }
-  .site-navigation .wordmark { font-size: clamp(18px, 5.5vw, 23px); }
+  .site-navigation .wordmark { font-size: clamp(16px, 5vw, 21px); }
 }
 @media (max-width: 380px) {
-  .site-navigation .wordmark { font-size: clamp(17px,5.45vw,20px); }
   .site-navigation .ring-mark { margin-right: .2em; }
 }
 
@@ -458,7 +458,7 @@ header .header-actions svg { width: 21px; height: 21px; }
   letter-spacing: -.065em;
   margin: .26em 0 .32em -.05em;
 }
-.hero h1 span { color: var(--accent); }
+.hero-copy:only-child { grid-column: 1 / -1; }
 .shop-link {
   display: inline-flex;
   justify-content: space-between;
@@ -489,7 +489,7 @@ header .header-actions svg { width: 21px; height: 21px; }
 .hero-watch .watch-photo::before {
   content: '';
   position: absolute;
-  top: 46%;
+  top: 50%;
   left: 50%;
   height: 80%;
   aspect-ratio: 1;
@@ -499,6 +499,7 @@ header .header-actions svg { width: 21px; height: 21px; }
   opacity: .36;
   pointer-events: none;
 }
+.hero-watch :is([data-display="seiko-6300-8000"], [data-display="swatch-n-igma-white-gw717"])::before { top: 46%; }
 .hero-watch [data-display="swatch-london-1948"]::before { top: 49%; left: 49%; }
 .hero-watch, .showcase-slides { position: absolute; inset: 0; }
 .hero-watch:focus-visible { outline-offset: -6px; }
@@ -528,8 +529,33 @@ header .header-actions svg { width: 21px; height: 21px; }
   font-weight: 450;
   letter-spacing: -.01em;
   color: var(--ink);
+  text-align: center;
+  text-wrap: balance;
+  margin-inline: auto;
+  max-width: calc(var(--controls) - 88px);
 }
-.hero-watch:hover .hero-watch-label { text-decoration: underline; text-underline-offset: 4px; }
+@media (hover: hover) and (pointer: fine) {
+  .hero-watch:hover .hero-watch-label { text-decoration: underline; text-underline-offset: 4px; }
+}
+.showcase-playback:not([hidden]) {
+  position: absolute;
+  z-index: 2;
+  top: clamp(8px, 2vw, 28px);
+  right: -10px;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  color: var(--secondary-ink);
+}
+.showcase-playback:hover { color: var(--ink); }
+.showcase[data-auto] .play,
+.showcase:not([data-auto]) :is(.pause, .elapsed) { display: none; }
+.showcase[data-auto] .elapsed { animation: watch-interval 6s linear infinite paused; }
+.showcase[data-running] .elapsed { animation-play-state: running; }
+@keyframes watch-interval { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
 .showcase-controls:not([hidden]) {
   position: absolute;
   z-index: 2;
@@ -560,9 +586,16 @@ header .header-actions svg { width: 21px; height: 21px; }
   .showcase-controls button:last-child:hover svg { transform: translateX(3px); }
 }
 @media (prefers-reduced-motion: no-preference) {
-  .hero-watch:not([hidden]), .hero-copy { animation: appear .66s var(--ease) both; }
+  .hero-copy { animation: appear .66s var(--ease) both; }
+  .hero-watch:not([hidden]) { animation: watch-in .48s ease-out both; }
+  .showcase[data-auto] .hero-watch[hidden] {
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity .26s ease-out, display .26s allow-discrete;
+  }
 }
 @keyframes appear { from { opacity: 0; transform: translateY(8px); } }
+@keyframes watch-in { from { opacity: 0; } }
 .brand-strip {
   background: color-mix(in srgb, var(--page) 83%, transparent);
   border-color: var(--line);
@@ -633,7 +666,8 @@ header .header-actions svg { width: 21px; height: 21px; }
     gap: clamp(6px, 2.5vw, 15px);
     font-size: clamp(12px, 3.35vw, 14px);
   }
-  .shop-link::after { content: ''; position: absolute; inset: auto 0 6px; height: 1px; background: currentColor; }
+  .shop-link::after { content: ''; position: absolute; inset: auto 0 6px; height: 1px; background: currentColor; transition: background .22s; }
+  .shop-link:focus-visible::after { background: var(--accent); }
   .shop-link .arrow { width: 16px; }
   .showcase {
     --caption: var(--baseline);
@@ -658,7 +692,8 @@ header .header-actions svg { width: 21px; height: 21px; }
   .showcase-controls button:first-child::before { transform: rotate(-135deg); }
   .showcase-controls .arrow { display: none; }
   .hero-watch .watch-photo::before { height: 66%; opacity: .48; }
-  .hero-watch-label { font-size: clamp(11px, 2.9vw, 12px); line-height: 1.25; text-align: center; }
+  .hero-watch-label { font-size: clamp(11px, 2.9vw, 12px); line-height: 1.25; max-width: 100%; }
+  .showcase-playback svg { width: 19px; height: 19px; }
 }
 @media (max-width: 355px) {
   .shop-link .arrow { display: none; }
@@ -890,10 +925,21 @@ header .header-actions svg { width: 21px; height: 21px; }
   color: var(--ink);
 }
 .card-save svg { transition: transform .25s var(--ease); }
-.card-save:hover svg { transform: translateY(-2px); }
 .card-save[aria-pressed="true"] svg { fill: currentColor; }
 .catalog-card-shell .watch-photo-image, .favourite-card .watch-photo-image { scale: .87; }
-:is(.card, .favourite-card):is(:hover, :focus-visible) .watch-photo-image { scale: .92; }
+@media (hover: hover) and (pointer: fine) {
+  .card-save:hover svg { transform: translateY(-2px); }
+  :is(.card, .favourite-card) .card-image::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(ellipse at 55% 36%, #fff2, transparent 68%);
+    opacity: 0;
+    transition: opacity .55s var(--ease);
+  }
+  :is(.card, .favourite-card):is(:hover, :focus-visible) .card-image::before { opacity: 1; }
+  :is(.card, .favourite-card):is(:hover, :focus-visible) .watch-photo-image { scale: .91; }
+}
 .favourites-grid { grid-template-columns: repeat(4, minmax(0,1fr)); }
 .favourite-caption p { color: var(--muted); font-size: 14px; line-height: 1.55; margin-bottom: 4px; }
 .favourite-caption .kicker { margin-top: auto; }

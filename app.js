@@ -665,8 +665,12 @@ function homeFavourites() {
 }
 
 
+function availableWatches(catalogue = watches) {
+  return catalogue.filter(watch => !watch.sold && !watch.hidden);
+}
+
 function homeInventory(catalogue = watches) {
-  const available = catalogue.filter(watch => !watch.sold && !watch.hidden);
+  const available = availableWatches(catalogue);
   if (!available.length) return '';
   const counts = new Map();
   for (const { brand } of available) counts.set(brand, (counts.get(brand) || 0) + 1);
@@ -679,7 +683,7 @@ function homeInventory(catalogue = watches) {
 
 function selectHomeArrivals(catalogue = watches, limit = 3) {
   // Catalogue entries are inserted at the top when new watches are listed.
-  const available = catalogue.filter(watch => !watch.sold && !watch.hidden);
+  const available = availableWatches(catalogue);
   // Feature Oongawah for the current homepage edit only. A newer
   // available listing automatically restores the usual recency rule.
   const featured = available[0]?.id === 'swatch-dancing-hands-supp101'
@@ -703,15 +707,29 @@ function selectHomeArrivals(catalogue = watches, limit = 3) {
   return selected;
 }
 
-function featuredWatches() {
-  const selection = ['seiko-6300-8000', 'swatch-n-igma-white-gw717', 'swatch-london-1948']
-    .map(id => watches.find(w => w.id === id && !w.sold)).filter(Boolean);
-  if (!selection.length) selection.push(...selectHomeArrivals());
-  if (!selection.length) return '';
-  return `<div class="showcase" role="group" aria-label="Featured watches">
+function featuredWatches(catalogue = watches) {
+  const stock = availableWatches(catalogue);
+  if (!stock.length) return '';
+  // Keep the opening edit while in stock, then alternate makers where possible.
+  const opening = ['seiko-6300-8000', 'swatch-n-igma-white-gw717', 'swatch-london-1948'];
+  const selection = opening.map(id => stock.find(w => w.id === id)).filter(Boolean);
+  const remaining = stock.filter(w => !opening.includes(w.id));
+  while (remaining.length) {
+    const next = remaining.findIndex(w => w.brand !== selection.at(-1)?.brand);
+    selection.push(remaining.splice(Math.max(0, next), 1)[0]);
+  }
+  return `<div class="showcase" role="group" aria-label="Available watches" aria-roledescription="carousel">
+    ${selection.length > 1 ? `<button type="button" class="showcase-playback" aria-label="Pause rotation" hidden>
+      <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor">
+        <circle cx="12" cy="12" r="10" opacity=".3"/>
+        <circle class="elapsed" cx="12" cy="12" r="10" pathLength="1" stroke-dasharray="1" transform="rotate(-90 12 12)"/>
+        <path class="pause" d="M10 8.5v7m4-7v7" stroke-width="1.6"/>
+        <path class="play" d="M10 8l6 4-6 4z" fill="currentColor" stroke="none"/>
+      </svg>
+    </button>` : ''}
     <div class="showcase-slides" aria-live="polite" aria-atomic="true">
       ${selection.map((watch, i) => `<a class="hero-watch" href="/watch/${watch.id}/" ${i ? 'hidden' : ''}>
-        ${watchDisplay(watch, 'card-image', {priority: i === 0 ? 'high' : 'low'})}
+        ${watchDisplay(watch, 'card-image', {priority: i === 0 ? 'high' : undefined})}
         <span class="hero-watch-label">${cartEscape(watch.name)}</span>
       </a>`).join('')}
     </div>
@@ -731,8 +749,9 @@ function home() {
       <div class="hero-content wrap">
         <div class="hero-copy">
           <p class="kicker">Vintage and modern watches</p>
-          <h1 id="hero-title">intentionally<br>sourced<span>.</span></h1>
-          <a class="shop-link" href="/available/">Shop available watches ${arrow}</a>
+          <h1 id="hero-title">intentionally<br>sourced</h1>
+          ${recentWatches.length ? `<a class="shop-link" href="/available/">Shop available watches ${arrow}</a>`
+            : `<a class="shop-link" href="/collection/">Explore the collection ${arrow}</a>`}
         </div>
         ${featuredWatches()}
       </div>
@@ -1298,7 +1317,7 @@ function setupWatchSort() {
 }
 
 function collection(availableOnly = false) {
-  const items = availableOnly ? watches.filter(watch => !watch.sold) : watches;
+  const items = availableOnly ? availableWatches() : watches;
   const gallery = availableOnly
     ? (items.length ? sortableGallery(items, false, true) : '<p>No watches are currently in stock.</p>')
     : brandGalleries(items);
@@ -1681,14 +1700,74 @@ function setupFeature() {
   const showcase = main.querySelector('.showcase');
   const controls = showcase?.querySelector('.showcase-controls');
   if (!controls) return;
+  const playback = showcase.querySelector('.showcase-playback');
+  const track = showcase.querySelector('.showcase-slides');
   const slides = [...showcase.querySelectorAll('.hero-watch')];
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)');
   let active = 0;
+  let automatic = true;
+  let inView = false;
+  let hovering = false;
 
-  function move(step) {
+  function updatePlayback() {
+    const enabled = automatic && !reduced.matches;
+    const running = enabled && inView && !document.hidden && !hovering && !dialog.open;
+    playback.hidden = reduced.matches;
+    playback.setAttribute('aria-label', enabled ? 'Pause rotation' : 'Start rotation');
+    showcase.toggleAttribute('data-auto', enabled);
+    showcase.toggleAttribute('data-running', running);
+    track.setAttribute('aria-live', running ? 'off' : 'polite');
+    if (running) slides[(active + 1) % slides.length].querySelector('img').loading = 'eager';
+  }
+
+  function move(step, manual = true) {
+    if (manual) automatic = false;
     slides[active].hidden = true;
     active = (active + step + slides.length) % slides.length;
     slides[active].hidden = false;
+    updatePlayback();
   }
+
+  // The indicator is also the clock. Hovering pauses both in the same place.
+  playback.querySelector('.elapsed').addEventListener('animationiteration', () => {
+    if (!showcase.hasAttribute('data-running')) return;
+    for (let step = 1; step < slides.length; step++) {
+      const image = slides[(active + step) % slides.length].querySelector('img');
+      if (!image.complete) {
+        image.loading = 'eager';
+        return;
+      }
+      if (image.naturalWidth) return move(step, false);
+    }
+  });
+  playback.addEventListener('click', () => {
+    automatic = !automatic;
+    updatePlayback();
+  });
+  showcase.addEventListener('focusin', event => {
+    if (event.target === playback) return;
+    automatic = false;
+    updatePlayback();
+  });
+  showcase.addEventListener('pointerover', event => {
+    const inspecting = !playback.contains(event.target);
+    if (hovering === inspecting) return;
+    hovering = inspecting;
+    updatePlayback();
+  });
+  showcase.addEventListener('pointerleave', () => {
+    hovering = false;
+    updatePlayback();
+  });
+  const observer = new IntersectionObserver(([entry]) => {
+    inView = entry.intersectionRatio >= .5;
+    updatePlayback();
+  }, { threshold: .5 });
+  observer.observe(showcase);
+  document.addEventListener('visibilitychange', updatePlayback);
+  dialog.addEventListener('toggle', updatePlayback);
+  reduced.addEventListener('change', updatePlayback);
+  updatePlayback();
 
   controls.hidden = false;
   const [previous, next] = controls.querySelectorAll('button');
