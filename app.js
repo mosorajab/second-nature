@@ -1796,29 +1796,38 @@ function setupFeature() {
 
 function setupMobileHeader() {
   const header = document.querySelector('header');
+  const actions = header.querySelector('.header-actions');
   const mobile = matchMedia('(max-width: 760px)');
-  let turningPoint = 0;
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+  let position = 28;
+  let progress = 0;
+  let frame = 0;
 
   function update() {
-    const y = Math.max(0, window.scrollY);
-    const compact = header.classList.contains('is-compact');
-    if (!mobile.matches || y < 48 || header.querySelector(':focus-visible')) {
-      header.classList.remove('is-compact');
-      turningPoint = y;
-    } else if (compact) {
-      turningPoint = Math.max(turningPoint, y);
-      if (turningPoint - y >= 16) {
-        header.classList.remove('is-compact');
-        turningPoint = y;
-      }
+    frame = 0;
+    const y = Math.max(28, window.scrollY);
+    if (!mobile.matches || y === 28 || header.querySelector(':focus-visible')) {
+      progress = 0;
+      position = y;
     } else {
-      turningPoint = Math.min(turningPoint, y);
-      if (y - turningPoint >= 32) header.classList.add('is-compact');
+      // Ignore small reversals at the end of a swipe.
+      const delta = y - position;
+      if (Math.abs(delta) < 6 && progress > 0 && progress < 1) return;
+      if (progress === 1 && delta < 0 && delta > -6) return;
+      const distance = delta > 0 ? 76 : 42;
+      progress = Math.max(0, Math.min(1, progress + delta / distance));
+      position = y;
     }
+    const amount = reduced.matches ? Number(progress >= .5) : progress;
+    header.style.setProperty('--collapse', amount);
+    actions.inert = amount >= 2 / 3;
   }
 
-  window.addEventListener('scroll', update, { passive: true });
+  window.addEventListener('scroll', () => {
+    if (mobile.matches && !frame) frame = requestAnimationFrame(update);
+  }, { passive: true });
   mobile.addEventListener('change', update);
+  reduced.addEventListener('change', update);
   header.addEventListener('focusin', update);
   update();
 }
