@@ -327,6 +327,27 @@ header .header-actions svg { width: 20px; height: 20px; }
   .kicker { font-size: 10px; }
   .section-heading { margin-bottom: 12px; }
   .site-navigation .wordmark { font-size: clamp(16px, 5vw, 21px); }
+  /* Keep the header's space in the document so the page never jumps. */
+  header { --compact-offset: 23px; }
+  header.is-compact { transform: translateY(calc(-1 * var(--compact-offset))); }
+  header.is-compact .wordmark {
+    transform: translateY(9px);
+    font-size: 16px;
+    min-height: 26px;
+  }
+  header.is-compact .ring-mark {
+    width: 0;
+    margin-right: 0;
+    opacity: 0;
+  }
+  header.is-compact .header-actions {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+  }
+  header, .site-navigation .wordmark { transition: transform .24s ease, font-size .24s ease; }
+  .site-navigation .ring-mark { transition: width .24s ease, margin-right .24s ease, opacity .15s ease; }
+  header .header-actions { transition: opacity .15s ease; }
 }
 @media (max-width: 380px) {
   .site-navigation .ring-mark { margin-right: .2em; }
@@ -486,21 +507,6 @@ header .header-actions svg { width: 20px; height: 20px; }
   --photo-bottom: calc(var(--caption) + 48px);
   --dial-center: calc(50% + (var(--photo-top) - var(--photo-bottom)) / 2);
 }
-.hero-watch .watch-photo::before {
-  content: '';
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  height: 80%;
-  aspect-ratio: 1;
-  transform: translate(-50%, -50%);
-  background: var(--ink);
-  mask: url('./assets/minute-track.svg') center / contain no-repeat;
-  opacity: .36;
-  pointer-events: none;
-}
-.hero-watch :is([data-display="seiko-6300-8000"], [data-display="swatch-n-igma-white-gw717"])::before { top: 46%; }
-.hero-watch [data-display="swatch-london-1948"]::before { top: 49%; left: 49%; }
 .hero-watch, .showcase-slides { position: absolute; inset: 0; }
 .hero-watch:focus-visible { outline-offset: -6px; }
 .hero-watch .watch-photo.card-image {
@@ -691,7 +697,6 @@ header .header-actions svg { width: 20px; height: 20px; }
   }
   .showcase-controls button:first-child::before { transform: rotate(-135deg); }
   .showcase-controls .arrow { display: none; }
-  .hero-watch .watch-photo::before { height: 66%; opacity: .48; }
   .hero-watch-label { font-size: clamp(11px, 2.9vw, 12px); line-height: 1.25; max-width: 100%; }
   .showcase-playback svg { width: 19px; height: 19px; }
 }

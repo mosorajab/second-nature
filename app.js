@@ -1794,6 +1794,35 @@ function setupFeature() {
   }, { passive: true });
 }
 
+function setupMobileHeader() {
+  const header = document.querySelector('header');
+  const mobile = matchMedia('(max-width: 760px)');
+  let turningPoint = 0;
+
+  function update() {
+    const y = Math.max(0, window.scrollY);
+    const compact = header.classList.contains('is-compact');
+    if (!mobile.matches || y < 48 || header.querySelector(':focus-visible')) {
+      header.classList.remove('is-compact');
+      turningPoint = y;
+    } else if (compact) {
+      turningPoint = Math.max(turningPoint, y);
+      if (turningPoint - y >= 16) {
+        header.classList.remove('is-compact');
+        turningPoint = y;
+      }
+    } else {
+      turningPoint = Math.min(turningPoint, y);
+      if (y - turningPoint >= 32) header.classList.add('is-compact');
+    }
+  }
+
+  window.addEventListener('scroll', update, { passive: true });
+  mobile.addEventListener('change', update);
+  header.addEventListener('focusin', update);
+  update();
+}
+
 function startPage() {
   const legacyRoute = location.hash.slice(1);
   const [legacyPage, legacyId] = legacyRoute.split('/');
@@ -1807,6 +1836,7 @@ function startPage() {
   }
 
   setupWatchSort();
+  setupMobileHeader();
   setupFeature();
   const activePage = location.pathname.split('/')[1];
   const navPage = activePage === 'watch' ? 'collection' : activePage;
