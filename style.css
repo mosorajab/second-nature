@@ -478,37 +478,39 @@ header .header-actions svg { width: 20px; height: 20px; }
 }
 .hero-copy { position: relative; z-index: 1; padding: 40px 0 40px clamp(0px, 12vw - 91px, 10%); }
 .hero-copy .kicker {
-  display: flex;
-  align-items: center;
-  gap: 14px;
-  font-size: clamp(10px, .8vw, 11px);
-  letter-spacing: .16em;
+  font-size: clamp(11px, .85vw, 12px);
+  letter-spacing: .12em;
   color: var(--secondary-ink);
 }
-.hero-copy .kicker::before { content: ''; width: 32px; height: 1px; background: var(--accent); }
 .hero h1 {
   font-size: min(94px, max(4vw + 28px, 6.25vw));
   font-weight: 365;
   line-height: 1;
   letter-spacing: -.065em;
-  margin: .26em 0 .32em -.05em;
+  margin: .22em 0 .24em -.05em;
 }
 .hero-copy:only-child { grid-column: 1 / -1; }
 .shop-link {
+  position: relative;
   display: inline-flex;
-  justify-content: space-between;
   align-items: center;
-  gap: 21px;
+  gap: 14px;
   min-height: 44px;
-  border-bottom: 1px solid currentColor;
   color: var(--ink);
   font-size: 14px;
   letter-spacing: -.015em;
   font-weight: 550;
-  transition: border-color .22s;
 }
-.shop-link .arrow { width: 19px; }
-.shop-link:hover { border-color: var(--accent); }
+.shop-link::after {
+  content: '';
+  position: absolute;
+  inset: auto 0 6px;
+  height: 1px;
+  background: currentColor;
+  transition: background .22s;
+}
+.shop-link .arrow { width: 18px; }
+.shop-link:is(:hover, :focus-visible)::after { background: var(--accent); }
 .shop-link:focus-visible { outline-color: var(--ink); }
 .showcase {
   position: relative;
@@ -646,14 +648,13 @@ header .header-actions svg { width: 20px; height: 20px; }
   .hero-content { min-height: clamp(238px, 68vw, 328px); }
   .hero-copy { padding: 28px 0; }
   .hero h1 { font-size: 8.1vw; }
-  .hero-copy .kicker { font-size: 10px; letter-spacing: .1em; gap: 8px; }
-  .hero-copy .kicker::before { width: 20px; }
+  .hero-copy .kicker { font-size: 10px; letter-spacing: .1em; }
   .showcase { --caption: 8px; }
   .hero-watch-label { font-size: 12px; }
   .brand-strip { padding-block: 3px; }
   .brand-row { --brand-gap: 34px; }
   .brand-logo { transform: scale(.86); }
-  .shop-link { gap: 15px; font-size: 13px; }
+  .shop-link { font-size: 13px; }
   .home-page .wrap.edition { padding-top: 22px; }
   .home-page .wrap.home-inventory { padding-top: 12px; }
   .home-inventory .inventory-all { padding-right: 12px; }
@@ -676,18 +677,13 @@ header .header-actions svg { width: 20px; height: 20px; }
     font-weight: 430;
     text-wrap: balance;
   }
-  .hero-copy .kicker::before { display: none; }
   .hero h1 { font-size: 9.35vw; line-height: 1.04; margin-block: 12px; }
   .shop-link {
     position: absolute;
     bottom: var(--baseline);
-    min-height: 44px;
-    border: 0;
     gap: clamp(6px, 2.5vw, 15px);
     font-size: clamp(12px, 3.35vw, 14px);
   }
-  .shop-link::after { content: ''; position: absolute; inset: auto 0 6px; height: 1px; background: currentColor; transition: background .22s; }
-  .shop-link:focus-visible::after { background: var(--accent); }
   .shop-link .arrow { width: 16px; }
   .showcase {
     --caption: var(--baseline);
