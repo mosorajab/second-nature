@@ -1,5 +1,350 @@
 [
   {
+    "id": "79091032c05c58c5b3",
+    "title": "In Partnership - Gatherings: F1 Weekend at Watches of Switzerland in the Wynn Hotel with Jacob & Co.",
+    "source": "Hodinkee",
+    "date": "2026-12-24T20:00:00.000Z",
+    "url": "https://www.hodinkee.com/articles/f1-jacob-co-wos-wynn",
+    "image": "https://hodinkee.imgix.net/uploads/articles/8f906591-c905-45b4-831f-5d21a367d928/hero_wos-vegas-j-co.jpeg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=2000",
+    "summary": "Here's what Jacob & Co. brought to the Strip for its second F1 weekend in Vegas",
+    "mosaicId": "hodinkee:https://www.hodinkee.com/articles/f1-jacob-co-wos-wynn",
+    "readable": true,
+    "alternateImage": "https://hodinkee.imgix.net/uploads/articles/8f906591-c905-45b4-831f-5d21a367d928/hero_wos-vegas-j-co.jpeg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1200&h=630&fit=crop",
+    "reader": {
+      "byline": "Hodinkee Inc.",
+      "lead": "https://hodinkee.imgix.net/uploads/articles/8f906591-c905-45b4-831f-5d21a367d928/hero_wos-vegas-j-co.jpeg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1200&h=630&fit=crop",
+      "images": [
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/c8a59b2d-d82a-49d4-bb50-7e24b2ac2174/CMSHorizontalImageTemplate6.png?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/ac8b07fa-dd10-45f7-9e9f-ddb42fc75b80/jcowosvegas_vert_14.jpeg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/a0b8a93c-4734-4808-8339-ab85b5433a92/jcowosvegas_vert_18.jpeg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/d533183e-9b8a-4c1a-aa9e-45f502d03de7/jcowosvegas_hor_1.jpeg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/9d2ae05e-664e-4f14-a10a-ff6c5bc2b7e3/h_jacob-toast_jco-wos-vegas.jpeg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/ef2aba67-d98a-4959-99ff-4edc4b3ae128/h_jco-wos-vegas_watches.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/8c4250f3-17bb-446d-93af-2f240e9fbf44/v_jc-wos-vegas-watch.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1067&ar=3%3A2&fit=crop&crop=focalpoint&fp-x=0.52&fp-y=0.53",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/0d2b284c-c488-46f2-8a94-84d9e9f42f72/h_crowd-shot_jco-wos-vegas-2.jpeg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/27f9064a-77b2-4218-9d36-2bd4e88c1b72/jcowosvegas_vert_1.jpeg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/b0cc93d2-45b9-4a85-8fa3-f4b129949472/jcowosvegas_vert_6.jpeg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/737eedb6-9017-41cb-a934-666f9a5c320f/v_article-add-2.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/b999f0c1-f5a8-460f-b329-4c7f4c293409/jcowosvegas_vert_5.jpeg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&ar=16%3A9&fit=crop",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/694c20d0-f174-4339-ad1b-e96f92a50a03/jcowosvegas_vert_8.jpeg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&ar=16%3A9&fit=crop",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/a4934b8f-3baf-4e70-83b7-f52c259be65c/jcowosvegas_vert_9.jpeg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&ar=16%3A9&fit=crop",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/da7eb0b5-eb57-47db-8176-ea3328f3f959/v_replace-in-gallery.jpeg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&ar=16%3A9&fit=crop",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/e8ef61fa-394c-4db4-a842-d9ad57a2aa7e/jcowosvegas_vert_3.jpeg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&ar=16%3A9&fit=crop",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/cfa5c96d-8d95-4aaa-86de-cbdee8ad2fd1/jcowosvegas_vert_15.jpeg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&ar=16%3A9&fit=crop",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/06b66c34-b480-4b0c-b4ea-f87037cdde55/jcowosvegas_vert_13.jpeg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&ar=16%3A9&fit=crop",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/ad15e76b-949e-425a-bfbc-11c1bae4f585/jcowosvegas_vert_11.jpeg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&ar=16%3A9&fit=crop",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/9446e523-a869-4a13-bdad-368087f306ca/jcowosvegas_vert_7.jpeg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&ar=16%3A9&fit=crop",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/fb4dbdf0-9466-4da6-af6a-1d77e1bcd30c/v_jco-wos-vegas_watch-add.jpeg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&ar=16%3A9&fit=crop",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/2ab5a677-86e3-43c6-a822-f929ec1f3564/jcowosvegas_hor_3.jpeg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&ar=16%3A9&fit=crop",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/b4d3c11f-ff62-4d23-bb9f-026e70b2a3d0/v_article-add-2.jpeg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&ar=16%3A9&fit=crop",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/19985f4c-4f74-40ad-9459-5b75528e6c07/v_bugatti_jco-wos-vegas.jpeg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&ar=16%3A9&fit=crop",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/fdb794e4-cd10-4df4-a413-457ba5a1be93/h_jack-toast_jco-wos-vegas.jpeg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&ar=16%3A9&fit=crop",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/2396ef4e-e711-4a52-baa8-c0e10068b806/v_casino-watches_jco-wos-vegas.jpeg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&ar=16%3A9&fit=crop",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/7e4d201f-e2d1-49e3-b7bd-b4a0486e4484/jcowosvegas_vert_16.jpeg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&ar=16%3A9&fit=crop",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/4b2a9799-aff6-4136-bc86-1b250b79fd1f/watches-on-display.jpeg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&ar=16%3A9&fit=crop",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/df0b9d9a-850f-424e-8b33-36c5e1ca42ac/jcowosvegas_vert_17.jpeg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&ar=16%3A9&fit=crop",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/01fcec72-b49d-4c36-a88a-c4e0afcb9196/v_table-watches_jco-wos-vegas.jpeg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&ar=16%3A9&fit=crop",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/1458ed8b-9963-4c56-ae04-0f519422bae8/v_diner_jco-wos-vegas.jpeg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&ar=16%3A9&fit=crop",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/04c6c6bb-19e5-4d37-9f1a-5605595f67dd/v_jacob-toast_jco-wos-vegas.jpeg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&ar=16%3A9&fit=crop",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/8fb4fba1-b22f-4414-85e1-52289d565d57/v_dinner-card_jco-wos-vegas.jpeg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&ar=16%3A9&fit=crop&crop=focalpoint&fp-x=0.55&fp-y=0.58",
+          "alt": ""
+        }
+      ],
+      "excerpt": "Formula 1 weekend turns Las Vegas into the most kinetic city on earth, and this year Jacob & Co. came back for more. For…",
+      "details": [],
+      "checkedAt": "2026-12-24T22:12:42.739Z"
+    }
+  },
+  {
+    "id": "b3e853d13c39986b20",
+    "title": "Year In Review: The #14 Story of '26: A Historical, Technical, and Practical Look At Breguet's Expérimentale 1 — Plus, How The Magnetic Escapement Actually Works",
+    "source": "Hodinkee",
+    "date": "2026-12-24T18:00:00.000Z",
+    "url": "https://www.hodinkee.com/articles/the-14-story-of-26-a-historical-technical-and-practical-look-at-breguets-experimentale-1-plus-how-th",
+    "image": "https://hodinkee.imgix.net/uploads/articles/1fe4399b-a7ab-4688-8dae-321a0616ce27/Breguet-Experimental-HO.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=2000",
+    "summary": "Breguet celebrated its 250th Anniversary with a big technical achievement that has a lot to do with its founder’s vision and a decent amount…",
+    "mosaicId": "hodinkee:https://www.hodinkee.com/articles/the-14-story-of-26-a-historical-technical-and-practical-look-at-breguets-experimentale-1-plus-how-th",
+    "readable": true,
+    "alternateImage": "https://hodinkee.imgix.net/uploads/images/6dd7bb5e-a2ce-4c76-9b96-c15c7ec247c1/20251201_Breguet_358.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1200&h=630&fit=crop",
+    "reader": {
+      "byline": "Mark Kauzlarich",
+      "lead": "https://hodinkee.imgix.net/uploads/images/6dd7bb5e-a2ce-4c76-9b96-c15c7ec247c1/20251201_Breguet_358.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1200&h=630&fit=crop",
+      "images": [
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/73d32b6d-b338-4b80-b7e3-e37a79e96042/20251201_Breguet_358.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Breguet Expérimentale 1"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/bc13688d-d9d7-4bc3-ad6a-759ea1147995/20251201_Breguet_184.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Breguet CEO Gregory Kissling",
+          "caption": "Breguet CEO Gregory Kissling presenting the brand's Expérimentale 1 and explaining their use of antimagnetic materials."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/cef2b617-5156-41ac-afa9-3a33c8630478/download.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Breguet 106",
+          "caption": "The Breguet no. 106 Marine Chronometer. Photo courtesy Sotheby's."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/c4d6fec8-5b88-43f0-b753-7ad0c03e9b5c/download1.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Breguet 1176",
+          "caption": "The movement of the early Breguet no. 1176 tourbillon, sold at Christie's in 2014 for CHF 821,000."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/200dfb23-2195-44e7-8889-b1e0a52bdf45/BREGUETN1252_DESSUS_Collectionparticuliere.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Demonstrator",
+          "caption": "Breguet no. 1252, in a private collection. Image courtesy and copyright by the collector."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/51b72b29-9bbf-41a9-be24-322fc1c3f3ca/US2690646-1.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Patent"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/276f3f96-d48d-48bb-a13e-60efa95d5c1d/US2690646-2.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Patent"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/f037a141-07ab-48c7-af62-0e0cf026b887/download.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Hamilton 992B",
+          "caption": "The Hamilton 992B prototype with Clifford magnetic escapement, as seen to be sold sold at Antiquorum in 2012. The estimate was CHF 20,000 -…"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/3bb15344-7214-4b98-a742-7c7a5ceecbf6/download1B.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Hamilton 992B",
+          "caption": "The Clifford magnetic escapement 992B prototype movement, serial number C390218. Photo courtesy Antiquorum."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/5860824a-fc95-4869-80bf-faadb645a41a/20251028_Breguet10Hz_006.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Breguet 10Hz",
+          "caption": "The ref. 7225 with 10Hz escapement and magnetic pivot."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/bf5cb311-e7d0-43f5-b6b2-da30633904a8/20251201_Breguet_256.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Grande et Petite Sonnerie",
+          "caption": "The Grande et Petite Sonnerie ref. 1905 was released the night before the Expérimentale 1."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/e0ee50a7-b569-4f80-9038-1301c3579a99/EP3208667B1-12.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Patent",
+          "caption": "Figure 3 from EP3208667 shows the fork at (21) interacting with the balance wheel (3) rotating on pivot (A2) while the arm (20) cycles…"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/6d2441b6-aa27-4206-b0f1-670aca272429/EP3208667B1-14.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Figure 12",
+          "caption": "Figure 12 from EP3208667 is more similar to a Swiss lever escapement. From the patent, translated from the original French: \"Figure 12 illustrates an…"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/b45ea3b2-f8a2-4eae-892c-04151471d014/EP3208667B1-15.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Figure 20 Patent",
+          "caption": "Quoting from a translation of the French patent in Patent EP3208667, \"Figure 20 shows a variant with mechanical stops (19) on the wheel (1)…"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/d3b31a7b-7f94-4dbc-85ef-2510edf18b4f/BRE004_MACRO_03_Background_V2.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Breguet Escapement",
+          "caption": "Photo courtesy Breguet."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/528ffa65-0146-438e-ade9-f2a3de30ac15/EP3882713A1-14.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Escapement",
+          "caption": "This overhead view of the escapement from Patent EP3882713 with the top wheel removed to see the function. In Figure 1I, the wheel has…"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/ebf803c6-57d5-4dc1-9789-e2661d6ad7c3/EP3882713A1-12.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "",
+          "caption": "Illustration by Mark Kauzlarich based on Patent EP3882713."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/09482b64-46a4-4537-ad85-3250756139da/EP3882713A1-12B.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Sliding force",
+          "caption": "Patent EP3882713."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/c7b7b170-5316-4a3a-9966-220e80d7fe06/20251201_Breguet_323.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Breguet Expérimentale 1"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/04d42e4a-a753-4ccc-adff-0a1e1eeec803/20251201_Breguet_314.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Breguet"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/4eb324e1-a6ae-48ee-ad4e-af9690b8b621/20251201_Breguet_301.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Breguet Expérimentale 1"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/0fb69231-b41d-4bea-b3cf-9091ce4187c3/20251201_Breguet_361.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Breguet Expérimentale 1"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/fd22680c-a3fe-4dde-9e3d-3f7ec6794e60/20251201_Breguet_341.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Breguet Expérimentale 1"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/06ca4b08-3284-4d94-aa21-51033991a273/20251201_Breguet_346.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Breguet Expérimentale 1"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/148e5993-f4af-4f2c-96f2-eccdd48441a4/20251201_Breguet_319.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Breguet Expérimentale 1"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/d8bccae0-db0d-4a3b-8682-6545d6bc79e8/Breguet_Souscription_MasaEdited_4.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Souscription",
+          "caption": "The Classique Souscription. Photo by Masaharu Wada."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/bc7590ca-d244-4ffe-9af7-b74d1c5b5792/20250603_BreguetTypeXX_003.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Breguet Type XX Chronographe 2075BH",
+          "caption": "The Breguet Type XX Chronographe 2075BH released earlier this year."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/c5338197-d14a-423d-bb50-3192baed1490/20251201_Breguet_307.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Breguet Expérimentale 1"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/dfccdf33-56bc-464f-83e5-bc181e0fdf65/20251201_Breguet_312.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Breguet Expérimentale 1"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/32f68c2e-3809-4281-a29e-9e3eec9eeee3/20251201_Breguet_315.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Breguet Expérimentale 1"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/41c7d89d-6ee4-438d-be7e-f0888faa03fc/20251201_Breguet_322.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Breguet Expérimentale 1"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/7f773acd-ab46-4027-9336-d34420d049d1/20251201_Breguet_325.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Breguet Expérimentale 1"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/021ac4ff-95bf-47aa-93a5-f39d4e90ea42/20251201_Breguet_327.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Breguet Expérimentale 1"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/8eb5e278-ff55-4a49-b653-72cae6c521be/20251201_Breguet_328.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Breguet Expérimentale 1"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/5f9cd053-d5ec-4ff9-b073-058a382c81a9/20250605_UrbanJurgensenRelaunch_012.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Urban Jürgensen UJ-1",
+          "caption": "The Urban Jürgensen UJ-1, which was another constant force tourbillon released this year."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/7caf0cde-981b-4f65-9e39-a26b0fe84f1c/20251201_Breguet_305.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Breguet Expérimentale 1"
+        }
+      ],
+      "excerpt": "Breguet closed out the year with a watch that could be considered the most innovative release of last year. If widely industrialized, Breguet's new…",
+      "details": [
+        {
+          "label": "Case diameter",
+          "value": "13.3 mm"
+        },
+        {
+          "label": "Power reserve",
+          "value": "72 hours"
+        }
+      ],
+      "checkedAt": "2026-12-24T22:12:43.207Z"
+    }
+  },
+  {
     "id": "46e71ecafd10a0fcf5",
     "title": "Recap – The Best Chronograph Watches of 2026",
     "source": "Monochrome Watches",
@@ -1914,6 +2259,92 @@
     }
   },
   {
+    "id": "c176ae565808b026ba",
+    "title": "The Palimpsest: My Journey with the Urban Jürgensen UJ-2",
+    "source": "Revolution",
+    "date": "2026-12-23T13:00:52.000Z",
+    "url": "https://revolutionwatch.com/my-journey-with-the-urban-jurgensen-uj-2/",
+    "image": "https://revolutionwatch.com/wp-content/uploads/2026/12/12-UJ-2.jpg",
+    "summary": "",
+    "mosaicId": "revolution:https://revolutionwatch.com/my-journey-with-the-urban-jurgensen-uj-2/",
+    "readable": true,
+    "alternateImage": "https://revolutionwatch.com/wp-content/uploads/2026/12/15-UJ-2.jpg",
+    "reader": {
+      "byline": "Wei Koh",
+      "lead": "https://revolutionwatch.com/wp-content/uploads/2026/12/12-UJ-2.jpg",
+      "images": [
+        {
+          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/15-UJ-2.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/07-UJ-2.jpg",
+          "alt": "Four stunning iterations of the Urban Jürgensen UJ-2, featuring an off-centered chapter ring, a small seconds at 5 o’clock, and a power reserve indicator at 12"
+        },
+        {
+          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/16-UJ-2.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/03-UJ-2.jpg",
+          "alt": "The manual winding, 5N rose-gold-plated Caliber UJ-2, one of the most beautiful new movements the author has seen in a long while"
+        },
+        {
+          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/10-UJ-2.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/04-UJ-2.jpg",
+          "alt": "The incredible movement is defined by its distinctive bridge architecture and a natural escapement in which two contrarotating escape wheels alternately deliver direct, tangential "
+        },
+        {
+          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/02-UJ-2.jpg",
+          "alt": "Stéphan"
+        },
+        {
+          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/06-UJ-2.jpg",
+          "alt": "All of the bridges on the Caliber UJ-2 feature a marvelous frosted “grené” (grained) finish"
+        },
+        {
+          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/05-UJ-2.jpg",
+          "alt": "Alex Rosenfield (left) and Kari Voutilainen with their GPHG Award for UJ-2"
+        },
+        {
+          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/01-UJ-2.jpg",
+          "alt": "Mathilde"
+        },
+        {
+          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/UJ-2-Crown-Detail-scaled-e1797407487855.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/UJ-2-Dial-Detail-01-scaled-e1797407593231.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/14-UJ-2.jpg",
+          "alt": ""
+        }
+      ],
+      "excerpt": "It is not lost on me that I am a very lucky man. Because I get to wake up every morning with the absolute…",
+      "details": [
+        {
+          "label": "Case diameter",
+          "value": "39 mm"
+        },
+        {
+          "label": "Water resistance",
+          "value": "30 m"
+        },
+        {
+          "label": "Power reserve",
+          "value": "52 hours"
+        }
+      ],
+      "checkedAt": "2026-12-24T22:12:48.097Z"
+    }
+  },
+  {
     "id": "0ce1812b81c55c0b95",
     "title": "Video – Inside the Patek Philippe Museum",
     "source": "Monochrome Watches",
@@ -2307,195 +2738,6 @@
         }
       ],
       "checkedAt": "2026-12-24T17:27:47.003Z"
-    }
-  },
-  {
-    "id": "82fe295d551d82538e",
-    "title": "Upmarket, Down Deep: Timex Deepwater Reef 200 Automatic Titanium Diver’s Watch Review",
-    "source": "aBlogtoWatch",
-    "date": "2026-12-23T08:01:05.000Z",
-    "url": "https://www.ablogtowatch.com/upmarket-down-deep-timex-deepwater-reef-200-automatic-titanium-divers-watch-review/",
-    "image": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Timex-Deepwater-Reef-200-Titanium-watch-4-768x432.jpg",
-    "summary": "Even though this article title mentions “upmarket,” the pictured timepiece isn’t the most expensive dive watch currently offered by Timex. That honor currently goes…",
-    "mosaicId": "ablogtowatch:https://www.ablogtowatch.com/upmarket-down-deep-timex-deepwater-reef-200-automatic-titanium-divers-watch-review/",
-    "readable": true,
-    "alternateImage": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Timex-Deepwater-Reef-200-Titanium-watch-4.jpg",
-    "reader": {
-      "byline": "Ariel Adams",
-      "lead": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Timex-Deepwater-Reef-200-Titanium-watch-4.jpg",
-      "images": [
-        {
-          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Timex-Deepwater-Reef-200-Titanium-watch-5-1536x2048.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Timex-Deepwater-Reef-200-Titanium-watch-1-1536x1536.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Timex-Deepwater-Reef-200-Titanium-watch-6-1536x1229.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Timex-Deepwater-Reef-200-Titanium-watch-3-1536x1536.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Timex-Deepwater-Reef-Titanium-200-watch-12-1229x1536.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Timex-Deepwater-Reef-Titanium-200-watch-10-1536x1025.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Timex-Deepwater-Reef-Titanium-200-watch-14-1536x692.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Timex-Deepwater-Reef-Titanium-200-watch-13-1536x864.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Timex-Deepwater-Reef-Titanium-200-watch-11-1536x2048.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Timex-Deepwater-Reef-200-Titanium-watch-9-1536x1025.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Timex-Deepwater-Reef-200-Titanium-watch-8-1536x1024.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Timex-Deepwater-Reef-200-Titanium-watch-7-1366x2048.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Timex-Deepwater-Reef-200-Titanium-watch-2-1536x2048.jpg",
-          "alt": ""
-        }
-      ],
-      "excerpt": "Even though this article title mentions “upmarket,” the pictured timepiece isn’t the most expensive dive watch currently offered by Timex. That honor currently goes…",
-      "details": [
-        {
-          "label": "Case thickness",
-          "value": "13 mm"
-        }
-      ],
-      "checkedAt": "2026-12-24T17:27:47.481Z"
-    }
-  },
-  {
-    "id": "7ae2e074c02c59ea39",
-    "title": "First Look – Airain Type 20 70 Ans Horizon Blue, Celebrating 70 Years of the French Pilot’s Icon",
-    "source": "Monochrome Watches",
-    "date": "2026-12-23T08:00:47.000Z",
-    "url": "https://monochrome-watches.com/airain-type-20-horizon-blue-70th-anniversary-flyback-pilot-chronograph-review-price/",
-    "image": "https://monochrome-watches.com/app/uploads/2026/12/Airain-Type-20-70-ans-Horizon-Blue-70th-Anniversary-Edition-Flyback-Chronograph-review-11-600x237.jpg",
-    "summary": "The Type 20 (or Type XX, if you talk about civilian versions) is one of the most recognisable chapters in French watchmaking, and Airain…",
-    "mosaicId": "monochrome:https://monochrome-watches.com/airain-type-20-horizon-blue-70th-anniversary-flyback-pilot-chronograph-review-price/",
-    "readable": true,
-    "alternateImage": "https://monochrome-watches.com/app/uploads/2026/12/Airain-Type-20-70-ans-Horizon-Blue-70th-Anniversary-Edition-Flyback-Chronograph-review-11.jpg",
-    "reader": {
-      "byline": "Brice Goulard",
-      "lead": "https://monochrome-watches.com/app/uploads/2026/12/Airain-Type-20-70-ans-Horizon-Blue-70th-Anniversary-Edition-Flyback-Chronograph-review-11.jpg",
-      "images": [
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/12/Airain-Type-20-70-ans-Horizon-Blue-70th-Anniversary-Edition-Flyback-Chronograph-review-9.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/12/Airain-Type-20-70-ans-Horizon-Blue-70th-Anniversary-Edition-Flyback-Chronograph-review-10.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/12/Airain-Type-20-70-ans-Horizon-Blue-70th-Anniversary-Edition-Flyback-Chronograph-review-6.jpg",
-          "alt": "Airain Type 20 70 ans Horizon Blue 70th Anniversary Edition Flyback Chronograph review - 6"
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/12/Airain-Type-20-70-ans-Horizon-Blue-70th-Anniversary-Edition-Flyback-Chronograph-review-4.jpg",
-          "alt": "Airain Type 20 70 ans Horizon Blue 70th Anniversary Edition Flyback Chronograph review - 4"
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/12/Airain-Type-20-70-ans-Horizon-Blue-70th-Anniversary-Edition-Flyback-Chronograph-review-7.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/12/Airain-Type-20-70-ans-Horizon-Blue-70th-Anniversary-Edition-Flyback-Chronograph-review-3.jpg",
-          "alt": "Airain Type 20 70 ans Horizon Blue 70th Anniversary Edition Flyback Chronograph review - 3"
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/12/Airain-Type-20-70-ans-Horizon-Blue-70th-Anniversary-Edition-Flyback-Chronograph-review-2.jpg",
-          "alt": "Airain Type 20 70 ans Horizon Blue 70th Anniversary Edition Flyback Chronograph review - 2"
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/12/Airain-Type-20-70-ans-Horizon-Blue-70th-Anniversary-Edition-Flyback-Chronograph-review-8.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/12/Airain-Type-20-70-ans-Horizon-Blue-70th-Anniversary-Edition-Flyback-Chronograph-review-5.jpg",
-          "alt": ""
-        }
-      ],
-      "excerpt": "The Type 20 (or Type XX, if you talk about civilian versions) is one of the most recognisable chapters in French watchmaking, and Airain…",
-      "details": [
-        {
-          "label": "Case diameter",
-          "value": "39 mm"
-        },
-        {
-          "label": "Case thickness",
-          "value": "97 mm"
-        },
-        {
-          "label": "Power reserve",
-          "value": "63 hours"
-        }
-      ],
-      "checkedAt": "2026-12-24T17:27:46.705Z"
-    }
-  },
-  {
-    "id": "237b8ce79b09d9dfda",
-    "title": "The Watch And The Wearer: A Navy Bomb-Disposal Diver’s Doxa",
-    "source": "Fratello",
-    "date": "2026-12-23T06:00:48.000Z",
-    "url": "https://www.fratellowatches.com/the-watch-and-the-wearer-a-navy-bomb-disposal-divers-doxa/",
-    "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Doxa-Sub-300-4-cover.jpg",
-    "summary": "Some dive watches were bought for holidays and some for careers. This Doxa Sub 300T belongs firmly in the second group. Its first and…",
-    "mosaicId": "fratello:https://www.fratellowatches.com/the-watch-and-the-wearer-a-navy-bomb-disposal-divers-doxa/",
-    "readable": true,
-    "alternateImage": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Doxa-Sub-300-2-e1797983449712.jpg",
-    "reader": {
-      "byline": "Henry Black",
-      "lead": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Doxa-Sub-300-4-cover.jpg",
-      "images": [
-        {
-          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Doxa-Sub-300-2-e1797983449712.jpg",
-          "alt": "US Navy EOD Diver's vintage Doxa Sub 300T angled"
-        },
-        {
-          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Doxa-Sub-300-e1797983208177.jpg",
-          "alt": "US Navy EOD Diver's vintage Doxa Sub 300T head on"
-        },
-        {
-          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Doxa-Sub-300-5-e1797983160129.jpg",
-          "alt": "US Navy EOD divers on boat"
-        },
-        {
-          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Doxa-Sub-300-6-e1797983093448.jpg",
-          "alt": "US Navy EOD divers at work"
-        },
-        {
-          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Doxa-Sub-300-3-e1797985046102.jpg",
-          "alt": "US Navy EOD Diver's vintage Doxa Sub 300T case back"
-        }
-      ],
-      "excerpt": "A Sub 300T with an interesting story",
-      "details": [],
-      "checkedAt": "2026-12-24T17:27:47.627Z"
     }
   }
 ]
