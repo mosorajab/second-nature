@@ -637,22 +637,22 @@ function brandStrip() {
 }
 
 const homepageFavourites = [
-  ['oris-pointer-date-6651', 'A red-tipped hand traces the date around the dial, a charming alternative to the familiar date window.'],
-  ['seiko-6300-8000', 'Hand-wound simplicity from the late 1970s, pairing a silver dial with an understated olive-green strap.'],
-  ['swatch-oongawah-gk193', 'A 1995 Swatch with a jungle-comic dial and leopard-print leather strap. Playful, unapologetically ’90s design.'],
-  ['seiko-lord-marvel-5740-8000', 'From 1966, this hand-wound Seiko pairs raised numerals with a beautifully restrained silver dial.'],
+  ['oris-pointer-date-6651', 'Follow the red tip around the dial to read the date.'],
+  ['seiko-6300-8000', 'A silver dial, an olive strap and the daily ritual of winding by hand.'],
+  ['swatch-oongawah-gk193', 'Comic-book art meets leopard print on this 1995 Swatch.'],
+  ['seiko-lord-marvel-5740-8000', 'Raised numerals catch the light on this hand-wound Seiko from 1966.'],
 ];
 
 function homeFavourites() {
   const cards = homepageFavourites.flatMap(([id, note]) => {
     const watch = watches.find(item => item.id === id);
-    if (!watch) return [];
+    if (!watch || watch.hidden) return [];
     return [`<a class="favourite-card" href="/watch/${watch.id}/" data-reveal>
       ${watchDisplay(watch, 'card-image')}
       <div class="card-caption favourite-caption">
+        <span class="kicker">${watch.sold ? '<strong class="sold-label">Sold</strong>' : 'Available'}</span>
         <h3>${watch.name}</h3>
         <p>${note}</p>
-        <span class="kicker">${watch.sold ? '<strong class="sold-label">Sold</strong>' : 'Available'}</span>
       </div>
     </a>`];
   });
@@ -675,10 +675,11 @@ function homeInventory(catalogue = watches) {
   const counts = new Map();
   for (const { brand } of available) counts.set(brand, (counts.get(brand) || 0) + 1);
   const groups = [...counts].sort(([a], [b]) => a.localeCompare(b));
-  return `<section class="wrap home-inventory" aria-label="Available watches by brand">
-    <a href="/available/" class="inventory-all">In stock <sup>${available.length}</sup></a>
-    ${groups.map(([brand, count]) => `<a href="/available/?brand=${encodeURIComponent(brand)}">${cartEscape(brand)} <sup>${count}</sup></a>`).join('')}
-  </section>`;
+  return `<a class="section-link" href="/available/">${available.length === 1 ? 'In stock' : 'View all ' + available.length} ${arrow}</a>
+    <nav class="home-inventory" aria-label="Available watches by brand">
+      <span class="kicker">Shop by brand</span>
+      ${groups.map(([brand, count]) => `<a href="/available/?brand=${encodeURIComponent(brand)}">${cartEscape(brand)} <sup>${count}</sup></a>`).join('')}
+    </nav>`;
 }
 
 function selectHomeArrivals(catalogue = watches, limit = 3) {
@@ -760,19 +761,17 @@ function home() {
     <section class="wrap edition" aria-labelledby="edition-title">
       <div class="section-heading" data-reveal>
         <h2 id="edition-title">New arrivals</h2>
-        <a class="section-link" href="/available/">View all ${arrow}</a>
+        ${homeInventory()}
       </div>
       <div class="arrivals-edit" data-reveal>
         ${recentWatches.length ? recentWatches.map(watch => productCard(watch, true)).join('') : '<p>More watches coming soon.</p>'}
       </div>
     </section>
-    ${homeInventory()}
     ${watchNews(true)}
     ${homeFavourites()}
-    <section class="wrap home-story" aria-labelledby="our-story-title">
-      <p class="kicker">Independent watch retailer · South Africa</p>
-      <h2 id="our-story-title">Timepieces chosen for their character, craftsmanship and enduring design.</h2>
-      <a class="section-link" href="/services/">Sourcing &amp; consignment ${arrow}</a>
+    <section class="wrap home-story" aria-labelledby="our-story-title" data-reveal>
+      <h2 id="our-story-title">Our story</h2>
+      <p>Second Nature is an independent South African watch shop. From a hand-wound Seiko to a colourful Swatch, we choose watches we’d wear ourselves.</p>
     </section>`;
 }
 
