@@ -1,5 +1,6 @@
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { createContext, runInContext } from 'node:vm';
+import { buildPreviews } from './previews.mjs';
 
 const root = new URL('../', import.meta.url);
 const site = 'https://2ndnature.co.za';
@@ -20,6 +21,11 @@ if (!app.trimEnd().endsWith(browserStart)) throw new Error('Storefront startup c
 runInContext(app.slice(0, app.lastIndexOf(browserStart)), context);
 const { watches, stories, renderPage, watchPhotoUrl, watchPrice } = runInContext(
   '({ watches, stories, renderPage, watchPhotoUrl, watchPrice })', context);
+const previews = runInContext('photoPreviews', context);
+await buildPreviews(watches, previews, process.argv.includes('--previews'));
+// The saved drawer and cart render dynamically and reuse the same cached covers.
+const covers = watches.map(watch => (watch.thumbnail || watch.photos[0])[0]);
+const coverPreviews = JSON.stringify([...previews].filter(([file]) => covers.includes(file)));
 
 const organization = {
   '@type': 'OnlineStore',
@@ -147,6 +153,8 @@ for (const page of pages) {
     .replace("connect-src 'self' https://api.web3forms.com ", "connect-src 'self' https://api.web3forms.com https://mosaicnews.co.za ") : shell;
   const initialShell = page.path === '/' ? pageShell.replace('<body id="top">', '<body id="top" class="home-page">') : pageShell;
   const html = initialShell.replace('<!-- page metadata -->', () => metadata)
+    .replace('<!-- cover previews -->', () => escape(coverPreviews))
+    .replace('  <!-- home motion -->\n', page.path === '/' ? '  <script defer src="/motion.js?v=studio-edition-2"></script>\n' : '')
     .replace('<!-- page content -->', () => body);
   const directory = new URL('.' + page.path, root);
   await mkdir(directory, { recursive: true });

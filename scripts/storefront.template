@@ -10,9 +10,9 @@
   <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg?v=1">
   <script src="/theme.js?v=3"></script>
   <link rel="preload" as="font" href="/assets/inter.woff2" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/style.css?v=studio-edition-9">
-  <script defer src="/motion.js?v=studio-edition-1"></script>
-  <script defer src="/app.js?v=studio-edition-9"></script>
+  <link rel="stylesheet" href="/style.css?v=studio-edition-10">
+  <!-- home motion -->
+  <script defer src="/app.js?v=studio-edition-10"></script>
   <script defer src="/analytics.js?v=1"></script>
 </head>
 <body id="top">
@@ -206,7 +206,7 @@
       <button type="button" data-analytics-choice="allow">Accept analytics cookies</button>
     </div>
   </aside>
-  <dialog id="drawer" aria-labelledby="saved-title">
+  <dialog id="drawer" aria-labelledby="saved-title" data-previews="<!-- cover previews -->">
     <button id="close">Close</button>
     <h2 id="saved-title">Saved watches</h2>
     <div id="saved"></div>

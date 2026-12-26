@@ -581,18 +581,26 @@ const arrivalNotice = watch => !watch.sold && watch.arrivalDate
   ? `Available from <time datetime="${watch.arrivalDate}">${new Date(watch.arrivalDate).toLocaleDateString('en-ZA', { day: 'numeric', month: 'long', timeZone: 'Africa/Johannesburg' })}</time>`
   : '';
 const watchPhotoUrl = file => file.startsWith('https://static.swatch.com/images/product/SO33J100/') ? file : '/assets/' + file;
-const photo = ([file, alt], priority) => `<img src="${watchPhotoUrl(file)}" alt="${alt}" ${priority ? 'fetchpriority="' + priority + '"' : 'loading="lazy" decoding="async"'}>`;
-function watchDisplay(watch, frame, {priority, galleryPhoto = watch.photos[0]} = {}) {
+// Populated by the static build. Keep src pointing to the original for the
+// per-watch masks and as a fallback if a preview fails to load.
+const photoPreviews = new Map(JSON.parse(dialog?.dataset?.previews || '[]'));
+function photo([file, alt], priority, preview = false) {
+  const small = preview && photoPreviews.get(file);
+  const source = small ? ` srcset="${small} 1x"` : '';
+  const loading = priority ? `fetchpriority="${priority}"` : 'loading="lazy" decoding="async"';
+  return `<img src="${watchPhotoUrl(file)}"${source} alt="${alt}" ${loading}>`;
+}
+function watchDisplay(watch, frame, {priority, galleryPhoto = watch.photos[0], preview = true} = {}) {
   const thumbnail = frame.split(' ').includes('card-image') && watch.thumbnail;
   return `<div class="${frame} watch-photo" data-display="${watch.id}"${watch.studioCover === false && !thumbnail ? ' data-original' : ''}>
-    <div class="watch-photo-image">${photo(thumbnail || galleryPhoto, priority)}</div>
+    <div class="watch-photo-image">${photo(thumbnail || galleryPhoto, priority, preview)}</div>
   </div>`;
 }
 
 const arrow = '<svg class="arrow" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 12h19m-7-7 7 7-7 7"/></svg>';
 const bookmark = '<svg aria-hidden="true" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><path d="M5 4a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v17l-7-4.5L5 21Z"/></svg>';
 
-function productCard(watch, arrival = false) {
+function productCard(watch, arrival = false, priority) {
   const { id, name, sold, reference, brand, era = 'Vintage' } = watch;
   const separateBrand = arrival && brand && name.startsWith(brand + ' ');
   const title = separateBrand ? name.slice(brand.length + 1) : name;
@@ -601,7 +609,7 @@ function productCard(watch, arrival = false) {
     ? `<span class="card-reference"> · ${cartEscape(reference)}</span>` : '';
   return `<div class="catalog-card-shell" data-brand="${cartEscape(brand)}">
     <a class="card" href="/watch/${id}/" data-price="${watch.price}" data-era="${era}">
-      ${watchDisplay(watch, 'card-image')}
+      ${watchDisplay(watch, 'card-image', {priority})}
       <div class="card-caption">
         <span class="kicker">${separateBrand ? cartEscape(brand) + ' · ' : ''}${cartEscape(era)}${referenceLabel}${sold ? ' · <strong class="sold-label">Sold</strong>' : ''}</span>
         <h3${separateBrand ? ` aria-label="${cartEscape(name)}"` : ''}>${cartEscape(title)}</h3>
@@ -807,7 +815,7 @@ function imageKey(value) {
   }
 }
 
-function newsImage(story, eager = false, feature = eager) {
+function newsImage(story, reader = false) {
   const frame = document.createElement('div');
   frame.className = 'news-image';
   const fallback = document.createElement('span');
@@ -818,31 +826,25 @@ function newsImage(story, eager = false, feature = eager) {
   const small = safeNewsURL(story.image);
   const large = safeNewsURL(story.reader?.lead);
   const alternate = safeNewsURL(story.alternateImage);
-  const primary = small || large || alternate;
-  const backup = [large, alternate].find(src => src && src !== primary);
+  // Only the article reader needs a full-resolution cover. An alternate
+  // can be a different watch, so only upgrade a matching photo.
+  const primary = reader && large && imageKey(large) === imageKey(small) ? large : small || large || alternate;
+  const backups = [...new Set([small, large, alternate])].filter(src => src && src !== primary);
   if (primary) {
     const image = document.createElement('img');
     image.alt = '';
-    image.loading = eager ? 'eager' : 'lazy';
+    image.loading = reader ? 'eager' : 'lazy';
     image.referrerPolicy = 'no-referrer';
     image.decoding = 'async';
     image.addEventListener('error', () => {
-      if (backup && image.src !== backup) image.src = backup;
+      if (backups.length) image.src = backups.shift();
       else image.remove();
     });
-    // Upgrade the same cover only. An alternate may show a different watch.
-    if (feature && large && large !== primary && imageKey(large) === imageKey(primary)) {
-      image.addEventListener('load', () => {
-        if (image.src !== primary) return;
-        const full = new Image();
-        full.alt = '';
-        full.decoding = 'async';
-        full.referrerPolicy = 'no-referrer';
-        full.onload = () => image.replaceWith(full);
-        full.src = large;
-      }, { once: true });
+    if (reader || !newsImageObserver) image.src = primary;
+    else {
+      image.dataset.src = primary;
+      newsImageObserver.observe(frame);
     }
-    image.src = primary;
     frame.append(image);
   }
   return frame;
@@ -1110,13 +1112,14 @@ function showNewsArticle(grid, story) {
   void loadNewsArticleBody(article, story, status, fallback, publisher);
 }
 
+let newsImageObserver;
 let watchNewsRequest;
 let watchNewsRequestedAt = 0;
 async function fetchNewsJSON(url, timeout = 6000) {
   const controller = new AbortController();
   const timer = setTimeout(() => controller.abort(), timeout);
   try {
-    const response = await fetch(url, { cache: 'no-store', credentials: 'omit', signal: controller.signal });
+    const response = await fetch(url, { cache: 'no-cache', credentials: 'omit', signal: controller.signal });
     if (!response.ok) throw new Error('News feed unavailable');
     return await response.json();
   } finally {
@@ -1157,6 +1160,7 @@ async function loadWatchNews() {
   activeNewsReader = undefined;
   const grid = main.querySelector('[data-watch-news]');
   if (!grid) return;
+  newsImageObserver?.disconnect();
   const selected = new URLSearchParams(location.search).get('article');
   const moreNews = grid.closest('.horology-news').querySelector('.news-more');
   if (moreNews) moreNews.hidden = Boolean(selected);
@@ -1166,7 +1170,7 @@ async function loadWatchNews() {
       watchNewsRequest = readWatchFeed();
     }
     const stories = await watchNewsRequest;
-    if (!grid.isConnected) return;
+    if (!grid.isConnected || new URLSearchParams(location.search).get('article') !== selected) return;
     grid.closest('.horology-news').querySelector('.section-heading [data-news-navigation]')?.remove();
     grid.classList.remove('news-grid--reading');
     const preview = grid.dataset.watchNews === 'preview';
@@ -1189,6 +1193,20 @@ async function loadWatchNews() {
       return;
     }
     if (!preview) document.title = 'Horology News | Second Nature';
+    // Browser lazy loading alone can pull several screens of third-party
+    // photographs into the initial request queue on fast connections.
+    if ('IntersectionObserver' in window) {
+      newsImageObserver = new IntersectionObserver((entries, observer) => {
+        for (const { target, isIntersecting } of entries) {
+          if (!isIntersecting) continue;
+          observer.unobserve(target);
+          const image = target.querySelector('img[data-src]');
+          if (!image) continue;
+          image.src = image.dataset.src;
+          delete image.dataset.src;
+        }
+      }, { rootMargin: '360px 0px' });
+    }
     const cards = stories.slice(0, preview ? 3 : 30).map((story, index) => {
       const card = document.createElement('article');
       card.className = 'news-card';
@@ -1197,7 +1215,7 @@ async function loadWatchNews() {
       link.dataset.newsNavigation = '';
       const title = document.createElement(preview ? 'h3' : 'h2');
       title.textContent = story.title;
-      link.append(newsImage(story, !preview && index === 0, index === 0), newsByline(story), title);
+      link.append(newsImage(story), newsByline(story), title);
       if (index === 0 && !preview) {
         if (story.summary) {
           const summary = document.createElement('p');
@@ -1235,8 +1253,8 @@ function watchSortControls({nameDescending = false, nameAscending = false, byBra
     </div>`;
 }
 
-function watchGrid(items) {
-  return `<div class="gallery collection-gallery" data-sort-gallery>${items.map(watch => productCard(watch)).join('')}</div>`;
+function watchGrid(items, firstGroup = true) {
+  return `<div class="gallery collection-gallery" data-sort-gallery>${items.map((watch, index) => productCard(watch, false, firstGroup && index < 2 ? 'high' : undefined)).join('')}</div>`;
 }
 
 function sortableGallery(items, nameDescending = false, nameAscending = false) {
@@ -1259,7 +1277,7 @@ function brandGalleries(items) {
     <div class="catalog-brands">
       ${brandNames.map((brand, index) => `<section class="catalog-brand" aria-labelledby="catalog-brand-${index}">
           <h2 id="catalog-brand-${index}">${brand}</h2>
-          ${watchGrid(groups.get(brand).sort((a, b) => watchNameOrder.compare(a.name, b.name)))}
+          ${watchGrid(groups.get(brand).sort((a, b) => watchNameOrder.compare(a.name, b.name)), index === 0)}
         </section>`).join('\n      ')}
     </div>`;
 }
@@ -1391,14 +1409,14 @@ function detail(watch) {
   return `
     <article class="wrap detail">
       <div class="product-photo">
-        ${watchDisplay(watch, watch.thumbnail ? 'product-photo-current card-image' : 'product-photo-current', {priority: 'high'})}
+        ${watchDisplay(watch, watch.thumbnail ? 'product-photo-current card-image' : 'product-photo-current', {priority: 'high', preview: false})}
         ${photos.length > 1 ? `
         <div class="photo-picker" role="group" aria-label="Watch photos">
           ${photos.map(([file, alt], index) => `
             <button type="button" data-photo="${index}" data-watch="${watch.id}" aria-label="${alt}" aria-pressed="${index === 0}">
               ${index === 0 || watch.studioGallery
-                ? watchDisplay(watch, index === 0 && watch.thumbnail ? 'photo-picker-preview card-image' : 'photo-picker-preview', {galleryPhoto: [file, '']})
-                : photo([file, ''])}
+                ? watchDisplay(watch, index === 0 && watch.thumbnail ? 'photo-picker-preview card-image' : 'photo-picker-preview', {galleryPhoto: [file, ''], preview: index > 0})
+                : photo([file, ''], undefined, true)}
             </button>`).join('')}
         </div>
         ` : ''}
@@ -1800,6 +1818,7 @@ function setupMobileHeader() {
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
   let position = 28;
   let progress = 0;
+  let applied = 0;
   let frame = 0;
 
   function update() {
@@ -1818,6 +1837,8 @@ function setupMobileHeader() {
       position = y;
     }
     const amount = reduced.matches ? Number(progress >= .5) : progress;
+    if (applied === amount) return;
+    applied = amount;
     header.style.setProperty('--collapse', amount);
     actions.inert = amount >= 2 / 3;
   }
@@ -1832,6 +1853,15 @@ function setupMobileHeader() {
 }
 
 function startPage() {
+  function useOriginal(image) {
+    if (image instanceof HTMLImageElement && image.srcset?.startsWith('/assets/previews/')) {
+      image.removeAttribute('srcset');
+    }
+  }
+  document.addEventListener('error', event => useOriginal(event.target), true);
+  for (const image of main.querySelectorAll('img[srcset]')) {
+    if (image.complete && !image.naturalWidth) useOriginal(image);
+  }
   const legacyRoute = location.hash.slice(1);
   const [legacyPage, legacyId] = legacyRoute.split('/');
   const validLegacyRoute = ['collection', 'available', 'archive', 'horology-news'].includes(legacyPage) && !legacyId
@@ -1861,7 +1891,7 @@ function startPage() {
   }
   refreshSaved();
   setupCart();
-  window.setupHomeMotion(main);
+  window.setupHomeMotion?.(main);
   void loadWatchNews();
 }
 
@@ -1949,9 +1979,20 @@ main.addEventListener('click', event => {
   display.classList.toggle('card-image', studio);
   const originalIndex = photoIndex - (watch.thumbnail ? 1 : 0);
   display.toggleAttribute('data-original', !studio && (watch.studioCover === false || (!watch.studioGallery && originalIndex !== 0)));
-  const image = display.querySelector('img');
-  image.src = watchPhotoUrl(file);
-  image.alt = alt;
+  // Show the already loaded thumbnail while its original decodes. A later
+  // click replaces this node, so late responses cannot overwrite the choice.
+  const preview = button.querySelector('img').cloneNode();
+  preview.loading = 'eager';
+  preview.alt = alt;
+  display.querySelector('img').replaceWith(preview);
+  if (preview.srcset) {
+    const full = new Image();
+    full.alt = alt;
+    full.src = watchPhotoUrl(file);
+    full.decode().then(() => preview.replaceWith(full)).catch(() => {
+      // Keep the working thumbnail if the full-size request fails.
+    });
+  }
   for (const option of main.querySelectorAll('[data-photo]')) {
     option.setAttribute('aria-pressed', String(option === button));
   }

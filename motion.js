@@ -53,7 +53,7 @@ function liquidRenderer(canvas) {
   const scroll = gl.getUniformLocation(program, 'scroll');
   const lightMode = gl.getUniformLocation(program, 'lightMode');
   return {
-    draw(seconds, progress) {
+    resize() {
       const displayWidth = canvas.clientWidth;
       const displayHeight = canvas.clientHeight;
       const scale = Math.min(1, 1280 / displayWidth, Math.sqrt(750_000 / (displayWidth * displayHeight)));
@@ -65,6 +65,8 @@ function liquidRenderer(canvas) {
         gl.viewport(0, 0, width, height);
       }
       gl.uniform2f(size, width, height);
+    },
+    draw(seconds, progress) {
       gl.uniform1f(time, seconds);
       gl.uniform1f(scroll, progress);
       gl.uniform1f(lightMode, document.documentElement.dataset.theme === 'light' ? 1 : 0);
@@ -88,13 +90,15 @@ window.setupHomeMotion = main => {
   const canvas = main.querySelector('.home-art .liquid');
   if (!canvas) return;
   const reveals = main.querySelectorAll('[data-reveal]');
-  let renderer = liquidRenderer(canvas);
-  const start = performance.now();
+  const art = canvas.parentElement;
+  let renderer;
   let frame = 0;
   let lastPaint = -Infinity;
-  let dirty = true;
-  let progress = 0;
+  let distance = 1;
+  let progress = -1;
   let backdropVisible = true;
+  let contextLost = false;
+  let start = 0;
 
   const revealObserver = new IntersectionObserver(entries => {
     for (const entry of entries) {
@@ -106,54 +110,81 @@ window.setupHomeMotion = main => {
   for (const element of reveals) revealObserver.observe(element);
   main.classList.add('motion-ready');
 
-  function draw(now) {
-    frame = 0;
-    const reduced = preference.matches;
-    if (dirty) {
-      const heroRect = hero.getBoundingClientRect();
-      backdropVisible = main.getBoundingClientRect().bottom > 0;
-      const distance = Math.max(1, heroRect.height * .85);
-      progress = Math.max(0, Math.min(1, window.scrollY / distance));
-      main.style.setProperty('--hero-progress', progress.toFixed(3));
-    }
-    const interval = progress >= 1 ? 47 : 31;
-    if (renderer && backdropVisible && !document.hidden && (dirty || now - lastPaint >= interval)) {
-      renderer.draw(reduced ? 0 : (now - start) / 1000, reduced ? 0 : progress);
-      lastPaint = now;
-    }
-    dirty = false;
-    if (!reduced && renderer && backdropVisible && !document.hidden) frame = requestAnimationFrame(draw);
+  function updateProgress() {
+    const next = Math.max(0, Math.min(1, window.scrollY / distance));
+    if (next === progress) return;
+    progress = next;
+    // Keep style invalidation inside the backdrop, away from the catalogue.
+    art.style.setProperty('--hero-progress', progress.toFixed(3));
   }
 
-  function schedule() {
-    dirty = true;
+  function resize() {
+    distance = Math.max(1, hero.offsetHeight * .85);
+    updateProgress();
+    renderer?.resize();
+  }
+
+  function draw(now) {
+    frame = 0;
+    if (document.hidden || !backdropVisible || preference.matches || contextLost) return;
+    if (renderer === undefined) {
+      renderer = liquidRenderer(canvas) || null;
+      renderer?.resize();
+      start = now;
+    }
+    if (!renderer) return;
+    // Scroll changes opacity independently. The slow reflection never needs
+    // to render at the panel's full refresh rate, especially below the hero.
+    const interval = progress >= 1 ? 80 : 31;
+    if (now - lastPaint >= interval) {
+      renderer.draw((now - start) / 1000, progress);
+      lastPaint = now;
+    }
+    frame = requestAnimationFrame(draw);
+  }
+
+  function resume() {
+    if (preference.matches) canvas.classList.remove('rendered');
+    lastPaint = -Infinity;
     if (!frame) frame = requestAnimationFrame(draw);
   }
 
+  const visibility = new IntersectionObserver(([entry]) => {
+    backdropVisible = entry.isIntersecting;
+    if (backdropVisible) resume();
+  });
   const events = new AbortController();
   const options = { signal: events.signal, passive: true };
-  window.addEventListener('scroll', schedule, options);
-  window.addEventListener('resize', schedule, options);
-  document.addEventListener('visibilitychange', schedule, options);
-  document.addEventListener('sn-theme-change', schedule, options);
-  preference.addEventListener('change', schedule, options);
+  window.addEventListener('scroll', updateProgress, options);
+  window.addEventListener('resize', resize, options);
+  document.addEventListener('visibilitychange', resume, options);
+  document.addEventListener('sn-theme-change', resume, options);
+  preference.addEventListener('change', resume, options);
   canvas.addEventListener('webglcontextlost', event => {
     event.preventDefault();
-    renderer = null;
+    contextLost = true;
+    renderer = undefined;
     canvas.classList.remove('rendered');
   }, { signal: events.signal });
   canvas.addEventListener('webglcontextrestored', () => {
-    renderer = liquidRenderer(canvas);
-    schedule();
+    contextLost = false;
+    resume();
   }, options);
-  schedule();
+
+  // Leave first paint free for the static hero before compiling shaders.
+  frame = requestAnimationFrame(() => {
+    frame = 0;
+    resize();
+    visibility.observe(main);
+  });
 
   stopHomeMotion = () => {
     events.abort();
     revealObserver.disconnect();
+    visibility.disconnect();
     cancelAnimationFrame(frame);
     main.classList.remove('motion-ready');
-    main.style.removeProperty('--hero-progress');
+    art.style.removeProperty('--hero-progress');
     renderer?.destroy();
   };
 };
