@@ -890,6 +890,13 @@ header .header-actions svg { width: 20px; height: 20px; }
   height: 100%;
 }
 
+.watch-photo img[src$="/citizen-bullhead-front.jpg"] {
+  --studio-photo-mask: url("./assets/citizen-bullhead-front-mask.svg");
+  --photo-mask: inset(26.8% 18% 14.75% 14.7%);
+  --photo-height: 155%;
+  --photo-x: -48.2%;
+  --photo-y: -56%;
+}
 /* Citizen Eagle 7: trace the actual watch and let the shared studio surface show through. */
 .watch-photo img[src$="/citizen-eagle-7-front.webp"] {
   --studio-photo-mask: url("./assets/citizen-eagle-7-front-mask.svg");
@@ -1557,14 +1564,10 @@ body:has(.analytics-preferences:not([hidden])) .cart-notice {
 }
 .footer-main {
   display: grid;
-  grid-template-columns: minmax(0, 1.4fr) minmax(0, .75fr) minmax(0, 1fr);
+  grid-template-columns: 2fr 1fr;
   align-items: start;
-  gap: clamp(22px, 5vw, 66px);
-  padding-block: clamp(42px, 6vw, 76px);
-}
-.footer-brand .wordmark {
-  display: inline-block;
-  font-size: clamp(30px, 4.1vw, 56px);
+  gap: 22px var(--gap);
+  padding-block: clamp(24px, 3.5vw, 48px);
 }
 .footer-main h2 {
   margin-bottom: 12px;
@@ -1572,7 +1575,7 @@ body:has(.analytics-preferences:not([hidden])) .cart-notice {
   font-weight: 650;
   letter-spacing: 0;
 }
-.footer-nav ul { display: grid; gap: 4px; padding: 0; margin: 0; list-style: none; }
+.footer-nav ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 4px var(--gap); padding: 0; margin: 0; list-style: none; }
 .footer-nav a, .footer-connect > a { font-size: 14px; color: var(--secondary-ink); }
 .footer-nav a { display: inline-block; padding-block: 4px; }
 .footer-nav a:hover, .footer-connect > a:hover, .footer-base a:hover {
@@ -1610,12 +1613,13 @@ dialog button { padding: 7px 16px; }
 @media (max-width: 760px) {
   .entry { grid-template-columns: 1fr; gap: 6px 12px; }
   .entry > .kicker { grid-column: 1 / -1; }
-  .footer-main { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 26px 18px; }
-  .footer-brand { grid-column: 1 / -1; }
+  .footer-main { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (min-width: 481px) and (max-width: 760px) {
+  .footer-nav ul { grid-template-columns: 1fr; }
 }
 @media (max-width: 480px) {
   .footer-main { grid-template-columns: minmax(0, 1fr); }
-  .footer-nav ul { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -1687,7 +1691,6 @@ dialog button { padding: 7px 16px; }
 #drawer .saved-watch-heading { gap: 12px; }
 #drawer .purchase-button { min-height: 44px; }
 .site-footer { background: var(--page); }
-.site-footer .wordmark { display: inline-flex; font-size: clamp(30px, 3vw, 46px); }
 .footer-main h2 { font-size: 16px; letter-spacing: -.03em; font-weight: 500; }
 .footer-base { border-color: var(--line); }
 .footer-base a, .footer-base .analytics-settings { font-size: inherit; }

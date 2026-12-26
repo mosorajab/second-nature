@@ -1,5 +1,31 @@
 const watches = [
   {
+    id: 'citizen-bullhead-an3660-81a',
+    brand: 'Citizen',
+    name: 'Citizen Bullhead',
+    reference: 'AN3660-81A',
+    era: 'Modern',
+    sold: false,
+    price: 7999,
+    condition: 'New',
+    studioCover: false,
+    thumbnail: ['citizen-bullhead-front.jpg', 'Citizen Bullhead with a white dial, black subdials and orange hands'],
+    seoDescription: 'New 2026 Citizen Bullhead AN3660-81A quartz chronograph with a 38 mm steel case, steel bracelet, original box and papers.',
+    details: {
+      year: '2026',
+      caseSize: '38 mm diameter',
+      caseMaterial: 'Steel',
+      movement: 'Quartz chronograph with date',
+      strapMaterial: 'Steel bracelet',
+      waterResistance: '5 ATM',
+      included: 'Watch, original box and papers',
+    },
+    photos: [
+      ['citizen-bullhead-side.jpg', 'Side view of the Citizen Bullhead showing the crown and chronograph pushers'],
+      ['citizen-bullhead-back.jpg', 'Citizen Bullhead caseback, steel bracelet and clasp'],
+    ],
+  },
+  {
     id: 'swatch-musicall-katarina-witt-slz105',
     brand: 'Swatch',
     name: 'Swatch MusiCall Katarina Witt',

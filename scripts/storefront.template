@@ -10,9 +10,9 @@
   <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg?v=1">
   <script src="/theme.js?v=3"></script>
   <link rel="preload" as="font" href="/assets/inter.woff2" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/style.css?v=studio-edition-10">
+  <link rel="stylesheet" href="/style.css?v=studio-edition-11">
   <!-- home motion -->
-  <script defer src="/app.js?v=studio-edition-10"></script>
+  <script defer src="/app.js?v=studio-edition-11"></script>
   <script defer src="/analytics.js?v=1"></script>
 </head>
 <body id="top">
@@ -172,9 +172,6 @@
   <footer class="site-footer">
     <div class="footer-inner">
       <div class="footer-main">
-        <div class="footer-brand">
-          <a class="wordmark" href="/"><i class="ring-mark" aria-hidden="true"></i>second nature<span>.</span></a>
-        </div>
         <nav class="footer-nav" aria-label="Footer">
           <h2>Explore</h2>
           <ul>
