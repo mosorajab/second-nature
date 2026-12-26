@@ -521,7 +521,6 @@ header .header-actions svg { width: 20px; height: 20px; }
   --controls: min(264px, 100%);
   --photo-top: 8%;
   --photo-bottom: calc(var(--caption) + 48px);
-  --dial-center: calc(50% + (var(--photo-top) - var(--photo-bottom)) / 2);
 }
 .hero-watch, .showcase-slides { position: absolute; inset: 0; }
 .hero-watch:focus-visible { outline-offset: -6px; }
@@ -687,53 +686,41 @@ header .header-actions svg { width: 20px; height: 20px; }
 }
 @media (max-width: 620px) {
   .hero { --spot-x: 75%; }
-  .hero-content { grid-template-columns: 55% 45%; --baseline: clamp(14px, 4.5vw, 22px); }
-  .hero-copy {
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    justify-content: center;
-    align-self: stretch;
-    padding: 16px 0 52px;
-  }
+  .hero-content { grid-template-columns: 54% 46%; min-height: clamp(222px, 62vw, 318px); }
+  .hero-copy { padding: 24px 0 18px; }
   .hero-copy .kicker {
-    font-size: clamp(10.5px, 2.9vw, 13px);
-    letter-spacing: .01em;
+    font-size: clamp(10px, 2.75vw, 13px);
+    letter-spacing: .02em;
     text-transform: lowercase;
-    font-weight: 430;
+    font-weight: 450;
     text-wrap: balance;
   }
-  .hero h1 { font-size: 9.35vw; line-height: 1.04; margin-block: 12px; }
+  .hero h1 { font-size: 9vw; line-height: 1.03; margin-block: .32em .38em; }
   .shop-link {
-    position: absolute;
-    bottom: var(--baseline);
-    gap: clamp(6px, 2.5vw, 15px);
-    font-size: clamp(12px, 3.35vw, 14px);
+    gap: clamp(6px, 2.25vw, 13px);
+    font-size: clamp(11.5px, 3.15vw, 14px);
+    font-weight: 520;
   }
+  .shop-link::after { bottom: 8px; }
   .shop-link .arrow { width: 16px; }
   .showcase {
-    --caption: var(--baseline);
+    --caption: clamp(7px, 2vw, 14px);
     --photo-top: 9%;
-    --photo-bottom: calc(var(--caption) + 38px);
-    --controls: min(228px, calc(100% + 30px));
-  }
-  .showcase-controls:not([hidden]) {
-    top: calc(var(--dial-center) - 2%);
-    bottom: auto;
-    transform: translate(-50%, -50%);
+    --photo-bottom: calc(var(--caption) + 42px);
+    --controls: min(222px, calc(100% + 30px));
   }
   .showcase-controls button { color: var(--secondary-ink); }
   .showcase-controls button::before {
     content: '';
-    width: 7px;
-    height: 7px;
+    width: 6px;
+    height: 6px;
     transform: rotate(45deg);
     border: solid currentColor;
     border-width: 1px 1px 0 0;
   }
   .showcase-controls button:first-child::before { transform: rotate(-135deg); }
   .showcase-controls .arrow { display: none; }
-  .hero-watch-label { font-size: clamp(11px, 2.9vw, 12px); line-height: 1.25; max-width: 100%; }
+  .hero-watch-label { font-size: clamp(10.5px, 2.8vw, 12px); line-height: 1.22; }
   .showcase-playback svg { width: 19px; height: 19px; }
 }
 @media (max-width: 355px) {
