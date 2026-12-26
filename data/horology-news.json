@@ -1,5 +1,61 @@
 [
   {
+    "id": "7bd64a8ed31722ac60",
+    "title": "Year In Review: The #10 Story of '26: A Visit to Philippe Dufour's Workshop, Thirteen Years Since Our Last",
+    "source": "Hodinkee",
+    "date": "2026-12-26T18:00:00.000Z",
+    "url": "https://www.hodinkee.com/articles/the-10-story-of-26-a-visit-to-philippe-dufours-workshop-thirteen-years-since-our-last",
+    "image": "https://hodinkee.imgix.net/uploads/articles/f9084fc4-675d-4c51-9183-4dce2994d05b/Dufours-Workshop.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=2000",
+    "summary": "It's been 59 years since Dufour finished his school watch, and he's still going strong.",
+    "mosaicId": "hodinkee:https://www.hodinkee.com/articles/the-10-story-of-26-a-visit-to-philippe-dufours-workshop-thirteen-years-since-our-last",
+    "readable": true,
+    "reader": {
+      "byline": "Mark Kauzlarich",
+      "lead": "",
+      "images": [],
+      "excerpt": "",
+      "details": [],
+      "checkedAt": "2026-12-26T19:43:31.628Z"
+    }
+  },
+  {
+    "id": "a8b6ec80e7de9435cc",
+    "title": "Our Horological Wishes for 2027, Part 2",
+    "source": "Revolution",
+    "date": "2026-12-26T15:59:12.000Z",
+    "url": "https://revolutionwatch.com/our-horological-wishes-for-2027-part-2/",
+    "image": "https://revolutionwatch.com/wp-content/uploads/2026/12/23-Horological-Wishes-2027.jpg",
+    "summary": "",
+    "mosaicId": "revolution:https://revolutionwatch.com/our-horological-wishes-for-2027-part-2/",
+    "readable": true,
+    "alternateImage": "https://revolutionwatch.com/wp-content/uploads/2026/11/THE-HOUR-GLASS-x-IAMWATCH-2026Event-D3-599-scaled.jpg",
+    "reader": {
+      "byline": "Revolution",
+      "lead": "https://revolutionwatch.com/wp-content/uploads/2026/12/23-Horological-Wishes-2027.jpg",
+      "images": [
+        {
+          "src": "https://revolutionwatch.com/wp-content/uploads/2026/11/THE-HOUR-GLASS-x-IAMWATCH-2026Event-D3-599-scaled.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://revolutionwatch.com/wp-content/uploads/2026/03/09-Longines-Hydroconquest.jpg",
+          "alt": "Longines Hydroconquest"
+        },
+        {
+          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/30-Horological-Wishes-2027.jpg",
+          "alt": "Grand Seiko Heritage Collection Annual Accuracy Quartz SBGX361"
+        },
+        {
+          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/31-Horological-Wishes-2027.jpg",
+          "alt": "Caliber 9F51 is a 2026 Grand Seiko high-accuracy quartz movement"
+        }
+      ],
+      "excerpt": "As 2026 rolls to an end, our eyes are firmly focused on 2027, and what it might hold, horologically speaking. Following up from Tracey…",
+      "details": [],
+      "checkedAt": "2026-12-26T19:43:31.749Z"
+    }
+  },
+  {
     "id": "4185d2eb0453db1cf1",
     "title": "Our Horological Wishes for 2027, Part 1",
     "source": "Revolution",
@@ -1463,128 +1519,6 @@
         }
       ],
       "checkedAt": "2026-12-26T15:41:51.666Z"
-    }
-  },
-  {
-    "id": "00bc798f1a915f87ce",
-    "title": "Barrington Watch Winders: A Quiet Way To Keep Your Automatic Watches Running",
-    "source": "Fratello",
-    "date": "2026-12-24T10:00:01.000Z",
-    "url": "https://www.fratellowatches.com/barrington-watch-winders-a-quiet-way-to-keep-your-automatic-watches-running/",
-    "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Barrington-watch-winder-2.jpg",
-    "summary": "Watch enthusiasts recognize the moment. You pick up an automatic watch you haven’t worn for a week, and it has stopped. The time is…",
-    "mosaicId": "fratello:https://www.fratellowatches.com/barrington-watch-winders-a-quiet-way-to-keep-your-automatic-watches-running/",
-    "readable": true,
-    "alternateImage": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Barrington-watch-winder-4-1.jpg",
-    "reader": {
-      "byline": "Jorg Weppelink",
-      "lead": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Barrington-watch-winder-2.jpg",
-      "images": [
-        {
-          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Barrington-watch-winder-4-1.jpg",
-          "alt": "Straum Jan Mayen inside red Barrington Oxford winder"
-        },
-        {
-          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Barrington-watch-winder-13-1.jpg",
-          "alt": "Holthinrichs Signature Ornament White Rhodium inside white Barrington Oxford winder"
-        },
-        {
-          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Barrington-watch-winder-6-1.jpg",
-          "alt": "Blancpain × Swatch Scuba Fifty Fathoms inside black Barrington Oxford winder"
-        },
-        {
-          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Barrington-watch-winder-3-1.jpg",
-          "alt": "Christopher Ward C65 Dune GMT inside blue Barrington Oxford winder 2"
-        },
-        {
-          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Barrington-watch-winder-8-1.jpg",
-          "alt": "back of Barrington Oxford watch winder"
-        },
-        {
-          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Barrington-watch-winder-10-1.jpg",
-          "alt": "Barrington Oxford winder controls"
-        },
-        {
-          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Barrington-watch-winder-11-1.jpg",
-          "alt": "Barrington Oxford winder cushion"
-        },
-        {
-          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Barrington-watch-winder-18-1.jpg",
-          "alt": "Barrington 12-watch winder"
-        },
-        {
-          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Barrington-watch-winder-17-1.jpg",
-          "alt": "Barrington 12-watch winder display"
-        },
-        {
-          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Barrington-watch-winder-20-1.jpg",
-          "alt": "Barrington 4-watch winder"
-        },
-        {
-          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Barrington-watch-winder-16-1.jpg",
-          "alt": "Barrington 12-watch winder, door open, top two rows"
-        },
-        {
-          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Barrington-watch-winder-19-1.jpg",
-          "alt": "Barrington 12-watch winder drawer pulled out"
-        },
-        {
-          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Barrington-watch-winder-24-1.jpg",
-          "alt": "slots inside Barrington 12-slot winder"
-        },
-        {
-          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Barrington-watch-winder-1.jpg",
-          "alt": "Christopher Ward C65 Dune GMT inside blue Barrington Oxford winder 3"
-        },
-        {
-          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Barrington-watch-winder-15-1.jpg",
-          "alt": "Holthinrichs Signature Ornament White Rhodium inside white Barrington Oxford winder, up close, head on"
-        }
-      ],
-      "excerpt": "Watch enthusiasts recognize the moment. You pick up an automatic watch you haven’t worn for a week, and it has stopped. The time is…",
-      "details": [],
-      "checkedAt": "2026-12-26T15:41:51.679Z"
-    }
-  },
-  {
-    "id": "26ae1b69f24873d416",
-    "title": "Team aBlogtoWatch’s Picks: The Watches We Want Under Our Tree In 2026",
-    "source": "aBlogtoWatch",
-    "date": "2026-12-24T08:01:10.000Z",
-    "url": "https://www.ablogtowatch.com/team-ablogtowatchs-picks-the-watches-we-want-under-our-tree-in-2026/",
-    "image": "https://www.ablogtowatch.com/wp-content/uploads/2026/11/Zenith-GFJ-Double-Signed-JN-Shapiro-Guilloche-Dial-watch-15-768x346.jpg",
-    "summary": "After a long, fascinating year in the watch industry, the 2026 holiday season is upon us at last. As team aBlogtoWatch settles in for…",
-    "mosaicId": "ablogtowatch:https://www.ablogtowatch.com/team-ablogtowatchs-picks-the-watches-we-want-under-our-tree-in-2026/",
-    "readable": true,
-    "alternateImage": "https://www.ablogtowatch.com/wp-content/uploads/2026/11/Zenith-GFJ-Double-Signed-JN-Shapiro-Guilloche-Dial-watch-15.jpg",
-    "reader": {
-      "byline": "aBlogtoWatch",
-      "lead": "https://www.ablogtowatch.com/wp-content/uploads/2026/11/Zenith-GFJ-Double-Signed-JN-Shapiro-Guilloche-Dial-watch-15.jpg",
-      "images": [
-        {
-          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Hamilton-Ventura-Vintage-LOR-Crop-1229x1536.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/11/Berneron-Mirage-Mirror-Skeleton-watches-2-1229x1536.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/03/Sinn-544-16-1536x1095.jpeg",
-          "alt": ""
-        },
-        {
-          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Seiko-Rotocall-HFL001-1536x766.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/04/Vacheron-Constantin-Overseas-Dual-Time-Cardinal-Points-WIT-crop-1-2-1229x1536.jpg",
-          "alt": ""
-        }
-      ],
-      "excerpt": "After a long, fascinating year in the watch industry, the 2026 holiday season is upon us at last. As team aBlogtoWatch settles in for…",
-      "details": [],
-      "checkedAt": "2026-12-26T15:41:52.218Z"
     }
   }
 ]
