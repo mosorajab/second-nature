@@ -9,13 +9,232 @@
     "summary": "It's been 59 years since Dufour finished his school watch, and he's still going strong.",
     "mosaicId": "hodinkee:https://www.hodinkee.com/articles/the-10-story-of-26-a-visit-to-philippe-dufours-workshop-thirteen-years-since-our-last",
     "readable": true,
+    "alternateImage": "https://hodinkee.imgix.net/uploads/images/1250b513-d8cb-4df8-bf22-bfe2c270af52/20260521_PhilippeDufour_365.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1200&h=630&fit=crop",
     "reader": {
       "byline": "Mark Kauzlarich",
-      "lead": "",
-      "images": [],
-      "excerpt": "",
+      "lead": "https://hodinkee.imgix.net/uploads/images/1250b513-d8cb-4df8-bf22-bfe2c270af52/20260521_PhilippeDufour_365.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1200&h=630&fit=crop",
+      "images": [
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/ed8c2857-d1b9-4e91-992e-7c4001c6aac1/20260521_PhilippeDufour_305.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Philippe"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/463e377f-2cd4-4e1c-9af3-4b3985cedba3/20260521_PhilippeDufour_132.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Philippe Dufour's workshop",
+          "caption": "Tools on the display cases inside Philippe Dufour's workshop and a selection of pocket watches"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/e54940db-826b-4d9d-94aa-d3ee3312c61c/20220309_MEYLAN_016.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "",
+          "caption": "A landscape of trees of the Jura mountain range and the Dent de Vaulion mountain over L'Abbaye in the Vallée de Joux, Switzerland."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/f5445483-f467-471a-8732-bccbf9fd0c01/20260521_PhilippeDufour_373.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Philippe Dufour"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/90ead2c4-05e5-47ad-9e96-d07fe3b3c65e/20260521_PhilippeDufour_150.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Dufour graduation watch"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/d3250b9f-3eda-48b0-bbfd-5f3d6268ca8f/20260521_PhilippeDufour_140.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Dufour graduation watch"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/4063f200-f88a-4154-a851-17341f52ff8f/20260521_PhilippeDufour_017.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Philippe Dufour",
+          "caption": "Dufour, looking at a Waltham Model 1884 Chronograph, created by Henri-Alfred Lugrin, while a Waltham Model 1884 Five Minute Repeater with a module done…"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/bb47f957-10ec-4591-a4df-8a0ec5a88202/20260521_PhilippeDufour_228.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Walthams"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/98b259d2-acaa-4838-b129-8d2d08c6d740/20260521_PhilippeDufour_025.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Philippe Dufour"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/385ebf84-9570-47c6-8880-216d24b4c311/20260521_PhilippeDufour_201.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "AP Royal Oak",
+          "caption": "The watch that he was wearing when I stopped by."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/51a6ab81-4b4c-4a67-9ef3-20a1aef391e3/20260521_PhilippeDufour_212.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Ludovic Ballouard",
+          "caption": "Another one of Philippe's favorites, and a friend of his, a custom watch from Ludovic Ballouard."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/a20c7610-9485-4660-b471-4b5b891e6c48/20260521_PhilippeDufour_077.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Philippe Dufour",
+          "caption": "Dufour started pulling out boxes with watches to share. Some were relatively simple but with interesting case finishing and with large displays for military…"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/195a866f-3167-4d75-a714-407438b532b3/20260521_PhilippeDufour_039.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Pocket watches",
+          "caption": "You can see that despite being \"simple\" watches, two of them in the top corner have Niello (or Nielled-Silver) cases, where a pattern is…"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/27781a45-f045-4ff7-84cd-2d13129ca7ea/20260521_PhilippeDufour_041.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Pocket watches",
+          "caption": "A watch made to fit the \"General Service Trade Pattern\" for the British Ministry of Defense. This one belongs to Danièla Dufour."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/63eb020a-0505-411d-8aaa-39544be2df47/20260521_PhilippeDufour_335.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Philippe Dufour's Workshop",
+          "caption": "The space in Le Solliat. Dufour occupies the first floor, and his daughter, Danièla, works in the chair at the left."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/d6c1d1c2-943f-4a5e-bd1d-43efcdd619f5/20260521_PhilippeDufour_348.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Philippe Dufour",
+          "caption": "Philippe Dufour at his bench in Le Solliat."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/403476f8-b9fb-495a-995d-44b74ea96c0c/20260521_PhilippeDufour_150.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Philippe Dufour",
+          "caption": "The school watch of Philippe Dufour."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/65082c39-13bd-421f-ac8a-37c9ca8edf1e/20260521_PhilippeDufour_140.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Philippe Dufour",
+          "caption": "The movement of that school watch, finished by the man himself."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/4f781a24-e95b-4769-8539-06605749c908/20260521_PhilippeDufour_183.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Philippe Dufour",
+          "caption": "The story of his first watches, the sonnerie pocket watches. Five were made for AP and a sixth has his name on the dial…"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/3b1ca133-1181-4375-844e-f7ca774e91a0/20260521_PhilippeDufour_300.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Philippe Dufour",
+          "caption": "The Duality movement demonstrator. For those who haven't seen the watch before, the idea is that you have two balances evened out in rate…"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/b9f5e67a-3b02-4589-b29a-003c786d2490/20260521_PhilippeDufour_319.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Philippe Dufour"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/d7682a55-e017-42b8-8e09-95b36bcd0dff/20260521_PhilippeDufour_323.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Philippe Dufour"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/e4737b21-0c55-4029-b2a9-2e8306a25397/20260521_PhilippeDufour_407.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Philippe Dufour"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/1a3e95b0-df0f-41ab-b1ce-2ef354608a65/20260521_PhilippeDufour_255.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Philippe Dufour"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/db9da2cd-a965-40ef-bcf0-e457c9d918e2/20260521_PhilippeDufour_253.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Philippe Dufour",
+          "caption": "Mainplates for the 37mm Simplicity."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/44bd21f3-dbfc-4390-9bf9-98c186c0020c/20260521_PhilippeDufour_236.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Philippe Dufour"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/c827fcde-ec94-490e-8588-785363ddfcf7/20260521_PhilippeDufour_287.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Philippe Dufour"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/d17fde37-8b36-47ba-a60c-6e7671aad917/20260521_PhilippeDufour_392.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Philippe Dufour",
+          "caption": "Tools scattered around the workshop."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/82d47143-3455-4964-b383-0932ab67053e/20260521_PhilippeDufour_378.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Philippe Dufour"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/8dfa3f0d-c1c1-46ad-9651-24d5001424a1/20260521_PhilippeDufour_404.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Philippe Dufour"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/f246ab28-d9a1-4da7-b331-ef289a2abc51/20260521_PhilippeDufour_386.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Philippe Dufour"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/36c43621-cfc2-4d91-9954-aeb475808979/20260521_PhilippeDufour_290.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Philippe Dufour"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/5c5992a0-5eab-4573-a57e-dd0ecf17a4ca/20260521_PhilippeDufour_155.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Philippe Dufour"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/806d91d0-0d44-4ead-9618-d57d3f108d26/20260521_PhilippeDufour_168.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Philippe Dufour"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/ae3129af-c2e8-49b7-8c4f-04148af6279d/20260521_PhilippeDufour_098.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Philippe Dufour",
+          "caption": "Dufour had to grab a tool to actuate the pusher on this watch, which was without a full pocket watch case but had a…"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/fb4b06f7-955e-4727-8e01-0f561e5f7cc0/20260521_PhilippeDufour_121.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Philippe Dufour",
+          "caption": "It was an Ami LeCoultre split-second wristwatch with foudroyante or jumping seconds. Dufour was able to show how you can activate the start, stop…"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/347b61df-146e-4b01-a907-ede67c76fffa/20260521_PhilippeDufour_127.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Philippe Dufour",
+          "caption": "The Ami LeCoultre caliber. It reminds me that Ami LeCoultre probably deserves his own story. This was a design that Ami LeCoultre was known…"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/9c5592c1-3101-40ff-b337-318446b0dcaa/20260521_PhilippeDufour_108.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Philippe Dufour"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/f8182156-80e7-4031-a4e4-16c4443a5e90/20260521_PhilippeDufour_382.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Philippe Dufour"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/7762abcd-5323-4a8a-994c-84aaa362962d/20260521_PhilippeDufour_410.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Philippe Dufour"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/99e01452-72d8-4f86-aaba-18a4ea7b9260/20260521_PhilippeDufour_072.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Philippe Dufour",
+          "caption": "Years ago, a friend came to Dufour with a box that he had found at the local dump. They had gone to drop off…"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/4743332a-2c6e-401e-ac57-6a78876eeda4/20260521_PhilippeDufour_083.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Philippe Dufour"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/d880553b-53e5-48f6-acd1-57f27073da55/20260521_PhilippeDufour_088.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Philippe Dufour"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/33eef545-2b19-41e7-bc03-0e85de1b9075/20260521_PhilippeDufour_044.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Philippe Dufour",
+          "caption": "An early quarter-repeating pocket watch with a LeCoultre-designed ébauche."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/bd45a036-ea04-4a59-9807-927f853f4a6e/20260521_PhilippeDufour_219.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Philippe Dufour",
+          "caption": "Pipes and machine parts. Tools of the trade in the Dufour workshop."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/f58b72d9-71d3-4ca3-bdd2-914ebc16403e/20260521_PhilippeDufour_058.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Philippe Dufour",
+          "caption": "This was a fun one. Imagine being a student in the 1950s and having your school project be a perpetual calendar, minute-repeating, chronograph pocket…"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/40573b21-2a47-4cbe-abfa-4fc677d6b36d/20260521_PhilippeDufour_052.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Philippe Dufour",
+          "caption": "The finishing is incredible, especially for a student."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/2df133b4-62b4-4019-84a8-7c371d805cff/20260521_PhilippeDufour_192.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Philippe Dufour",
+          "caption": "That's all from Le Solliat. Happy birthday to Mr. Dufour."
+        }
+      ],
+      "excerpt": "It's been some time since we visited Philippe Dufour's workshop—at least officially. I'm not sure if my colleagues have stopped in before, which wouldn't…",
       "details": [],
-      "checkedAt": "2026-12-26T19:43:31.628Z"
+      "checkedAt": "2026-12-27T02:34:27.990Z"
     }
   },
   {
@@ -52,7 +271,7 @@
       ],
       "excerpt": "As 2026 rolls to an end, our eyes are firmly focused on 2027, and what it might hold, horologically speaking. Following up from Tracey…",
       "details": [],
-      "checkedAt": "2026-12-26T19:43:31.749Z"
+      "checkedAt": "2026-12-27T02:34:28.239Z"
     }
   },
   {
