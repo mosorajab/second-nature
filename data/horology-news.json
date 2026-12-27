@@ -1,5 +1,146 @@
 [
   {
+    "id": "f5920a8627cdd9df9f",
+    "title": "aBlogtoWatch Weekly Podcast #253: Seiko Unleashes Its Creativity, Rolex Gets Hacked, & the Illusion of Swiss Watch Scarcity",
+    "source": "aBlogtoWatch",
+    "date": "2026-12-27T18:00:33.000Z",
+    "url": "https://www.ablogtowatch.com/ablogtowatch-weekly-podcast-253-seiko-unleashes-its-creativity-rolex-gets-hacked-the-illusion-of-swiss-watch-scarcity/",
+    "image": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/ABTWW-253-FI-768x346.jpg",
+    "summary": "This week on aBlogtoWatch Weekly, Rick, Ariel, David, and Ripley kick off our Christmas episode with a discussion about holiday traditions before diving into…",
+    "mosaicId": "ablogtowatch:https://www.ablogtowatch.com/ablogtowatch-weekly-podcast-253-seiko-unleashes-its-creativity-rolex-gets-hacked-the-illusion-of-swiss-watch-scarcity/",
+    "readable": true,
+    "reader": {
+      "byline": "Hayden Doerr",
+      "lead": "",
+      "images": [],
+      "excerpt": "",
+      "details": [],
+      "checkedAt": "2026-12-27T21:01:56.760Z"
+    }
+  },
+  {
+    "id": "1b7a53608ecfb6fb48",
+    "title": "Year In Review: The #8 Story of '26: Making A Tudor — A Behind-The-Scenes Look, From Raw Material To Finished Product [Video]",
+    "source": "Hodinkee",
+    "date": "2026-12-27T18:00:00.000Z",
+    "url": "https://www.hodinkee.com/articles/the-8-story-of-26-making-a-tudor-a-behind-the-scenes-look-from-raw-material-to-finished-product-vide",
+    "image": "https://hodinkee.imgix.net/uploads/articles/998a7cb4-8b2f-47a8-9147-020ccc6f7b7c/Making-Tudor.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=2000",
+    "summary": "In this video, we spend multiple days inside Tudor's Swiss manufacturing network, watching the case, dial, and movement of a single watch come together.",
+    "mosaicId": "hodinkee:https://www.hodinkee.com/articles/the-8-story-of-26-making-a-tudor-a-behind-the-scenes-look-from-raw-material-to-finished-product-vide",
+    "readable": true,
+    "alternateImage": "https://hodinkee.imgix.net/w?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1200&h=630&fit=crop",
+    "reader": {
+      "byline": "James Stacey",
+      "lead": "https://hodinkee.imgix.net/w?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1200&h=630&fit=crop",
+      "images": [
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/07c1cc90-1998-4f13-8916-c79512e084ad/L1000485.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Making A Tudor – Part 1: Case and Bracelet",
+          "caption": "Titanium case blanks are the start of the story."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/2d707fa4-43e1-4d72-8318-8b82da6df910/L1000481.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Making A Tudor – Part 1: Case and Bracelet"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/a9accdf1-705f-4d66-bbc7-12d5221a391b/L1000499.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Making A Tudor – Part 1: Case and Bracelet"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/7a36fb1c-85c4-4069-b754-e9a4034c0399/L1000540.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Making A Tudor – Part 1: Case and Bracelet"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/68ed34c4-8489-4a10-a9ef-33212044ffec/L1000544.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Making A Tudor – Part 1: Case and Bracelet"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/07f28094-1f99-4fec-a98c-c86186cab337/L1000562.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Making A Tudor – Part 1: Case and Bracelet",
+          "caption": "My own Pelagos 39 next to a not-quite-ready case."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/9901c867-54cf-41ad-a29c-86fe3857cdd5/L1000630.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Making A Tudor – Part 1: Case and Bracelet",
+          "caption": "Bracelet components are milled from specifically shaped bars of steel and titanium."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/a77a12f7-c4e6-49bf-b797-4bdef45560f4/L1000635.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Making A Tudor – Part 1: Case and Bracelet",
+          "caption": "The rectifying stage, which is a bit like sanding, helps to achieve tight tolerances of parts that rotate together."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/18c9fc15-755f-4abc-a8ca-0624019af770/L1000660.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Making a Tudor the dial",
+          "caption": "Cutting a recognizable element for a modern Tudor watch."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/aa3ce36b-d9e9-4736-a72c-64260a055d5f/L1000644.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Making A Tudor The Dial"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/9ebd54f3-9f6f-4ae3-b8ae-5cfde53bee88/L1000638.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Making A Tudor The Dial"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/469cfd43-725d-4520-9283-040e6a5d61e2/L1000671.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Making A Tudor The Dial"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/0ed333b6-41bd-442c-8a09-5320bd0b650e/L1000683.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Making A Tudor The Dial"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/07cdee6e-3d94-48b7-8a7e-f86114a9adcb/L1000730.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Making A Tudor The Dial",
+          "caption": "The dials after a galvanic bath to ensure the perfect black coloring for the chronograph subdials."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/bbfffe8f-2ec3-452a-b0e5-5260cd4b8cd5/dial.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Making A Tudor The Dial"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/54e6fa56-eecc-440f-8cf6-7d31775352f0/L1000391.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Making a Tudor",
+          "caption": "Movement blanks before automated machining."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/9d0e4b08-949d-4c84-aeb5-40081125c199/L1000396.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Making a Tudor"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/77ccea5e-c31a-446e-8d15-745639d6b66d/L1000451.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Making a Tudor"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/c3eea39d-382b-4bac-9cbd-bcdd8b9c1310/L1000462.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Making a Tudor",
+          "caption": "Just one of the many machines that shape a hairspring."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/ddf83578-4d56-4dc8-9694-ae697ef2e0a6/L1000803.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Making a Tudor"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/88395760-5b62-40c7-b39e-dc59afc24688/L1000824.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Making a Tudor"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/856e4d1d-4f98-470c-9940-1d08a93200ee/L1000795.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Making a Tudor",
+          "caption": "A movement technician prepares movements for final watches. Notice the conveyor belt of RFID-tracked movements that is integrated into the workbench."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/d9ee8d05-fe42-4b8a-94dc-3905950bfbdb/L1000815.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Making a Tudor"
+        }
+      ],
+      "excerpt": "Earlier this year, Tudor invited a small group of watch media into its Swiss manufacturing network to see what \"Swiss Made\" actually means in…",
+      "details": [],
+      "checkedAt": "2026-12-27T21:01:55.785Z"
+    }
+  },
+  {
     "id": "4da9b49bf551809fba",
     "title": "The 5 best releases from Rolex in 2026",
     "source": "Time+Tide",
@@ -1464,113 +1605,6 @@
       "excerpt": "It’s been a weird, wild year of watch releases in 2026, and as the year draws to a close, it’s only natural to reflect…",
       "details": [],
       "checkedAt": "2026-12-27T16:38:48.188Z"
-    }
-  },
-  {
-    "id": "2c8cb4f140e4bd592b",
-    "title": "Introducing The Laurent Ferrier Square Auto Jubilé: Mixing And Matching",
-    "source": "Fratello",
-    "date": "2026-12-25T06:00:43.000Z",
-    "url": "https://www.fratellowatches.com/laurent-ferrier-square-auto-jubile/",
-    "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/LF_Square-Auto-Jubile_LCF047.R5.V2R1_Lifestyle1-kopie.jpg",
-    "summary": "Mixing and matching can be a good idea, but it can also go horribly wrong. Nothing good comes from clashing combinations. When proportions, textures…",
-    "mosaicId": "fratello:https://www.fratellowatches.com/laurent-ferrier-square-auto-jubile/",
-    "readable": true,
-    "alternateImage": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/LF_Square-Auto-Jubile_LCF047.R5.V2R1_Lifestyle3.jpg",
-    "reader": {
-      "byline": "Lex Stolk",
-      "lead": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/LF_Square-Auto-Jubile_LCF047.R5.V2R1_Lifestyle1-kopie.jpg",
-      "images": [
-        {
-          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/LF_Square-Auto-Jubile_LCF047.R5.V2R1_Lifestyle3.jpg",
-          "alt": "Laurent Ferrier Square Auto Jubilé head on"
-        },
-        {
-          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/LF_Square-Auto-Jubile_LCF047.R5.V2R1_Lifestyle2.jpg",
-          "alt": "Laurent Ferrier Square Auto Jubilé on wrist, arms crossed"
-        },
-        {
-          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/LF_Square-Auto-Jubile_LCF047.R5.V2R1_Lifestyle4.jpg",
-          "alt": "Laurent Ferrier Square Auto Jubilé on the wrist"
-        },
-        {
-          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/LF_Square-Auto-Jubile_LCF047.R5.V2R1_Lifestyle6.jpg",
-          "alt": "Movement side of the Laurent Ferrier Square Auto Jubilé"
-        },
-        {
-          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/LF_Square-Auto-Jubile_LCF047.R5.V2R1_Lifestyle5.jpg",
-          "alt": "Close-up of the Laurent Ferrier Square Auto Jubilé, head on"
-        }
-      ],
-      "excerpt": "What happens when you put the Sport Auto’s date movement inside a classic Galet Square case?",
-      "details": [
-        {
-          "label": "Water resistance",
-          "value": "30 m"
-        },
-        {
-          "label": "Power reserve",
-          "value": "72 hours"
-        }
-      ],
-      "checkedAt": "2026-12-27T16:38:47.875Z"
-    }
-  },
-  {
-    "id": "a696f66a19f122ae71",
-    "title": "From Rolex surprises to Cartier comebacks – the 10 biggest watch stories of 2026",
-    "source": "Time+Tide",
-    "date": "2026-12-25T06:00:33.000Z",
-    "url": "https://timeandtidewatches.com/our-favourite-stories-from-2026/",
-    "image": "https://timeandtidewatches.com/wp-content/uploads/2026/12/favourite-articles-2026-featured-image-2.jpg",
-    "summary": "From surprise Rolex releases to the return of the Cartier Roadster, we revisit 10 of our favourite watch stories from 2026.",
-    "mosaicId": "timeandtide:https://timeandtidewatches.com/our-favourite-stories-from-2026/",
-    "readable": true,
-    "alternateImage": "https://timeandtidewatches.com/wp-content/uploads/2026/10/hamilton-khaki-field-cod-mw4-hands-on-2-1000x667.jpg.webp",
-    "reader": {
-      "byline": "Tom Austin",
-      "lead": "https://timeandtidewatches.com/wp-content/uploads/2026/12/favourite-articles-2026-featured-image-2.jpg",
-      "images": [
-        {
-          "src": "https://timeandtidewatches.com/wp-content/uploads/2026/10/hamilton-khaki-field-cod-mw4-hands-on-2-1000x667.jpg.webp",
-          "alt": "hamilton khaki field cod mw4 hands on 2"
-        },
-        {
-          "src": "https://timeandtidewatches.com/wp-content/uploads/2026/11/yema-senans-grande-lune-10-1000x667.jpg.webp",
-          "alt": "yema senans grande lune 10"
-        },
-        {
-          "src": "https://timeandtidewatches.com/wp-content/uploads/2026/07/leica-watches-interview-7-1000x667.jpg.webp",
-          "alt": "leica watches interview 7"
-        },
-        {
-          "src": "https://timeandtidewatches.com/wp-content/uploads/2026/10/yema-depancel-reservoir-featured-image-3-french-watch-brands-2-1000x667.jpg.webp",
-          "alt": "yema depancel reservoir featured image 3 french watch brands 2"
-        },
-        {
-          "src": "https://timeandtidewatches.com/wp-content/uploads/2026/03/Rolex-Land-Dweller-36-ref-127234-6-1000x667.jpg.webp",
-          "alt": "Rolex Land Dweller 36 ref 127234 6"
-        },
-        {
-          "src": "https://timeandtidewatches.com/wp-content/uploads/2026/11/patek-philippe-3970-3-1000x667.jpg.webp",
-          "alt": "patek philippe 3970 3"
-        },
-        {
-          "src": "https://timeandtidewatches.com/wp-content/uploads/2026/09/cartier-roadster-novelties-2026-3-1000x667.jpg.webp",
-          "alt": "cartier roadster novelties 2026 3"
-        },
-        {
-          "src": "https://timeandtidewatches.com/wp-content/uploads/2026/12/jlc-jerome-lambert-ceo-1-1000x667.jpg.webp",
-          "alt": "jlc jerome lambert ceo 1"
-        },
-        {
-          "src": "https://timeandtidewatches.com/wp-content/uploads/2026/12/rolex-perpetual-paddelone-2026-1000x667.jpg.webp",
-          "alt": "rolex perpetual paddelone 2026"
-        }
-      ],
-      "excerpt": "25.12.26",
-      "details": [],
-      "checkedAt": "2026-12-27T16:38:48.304Z"
     }
   }
 ]
