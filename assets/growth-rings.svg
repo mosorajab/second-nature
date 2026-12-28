@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="-500 -300 1000 600" preserveAspectRatio="none" fill="none" stroke="white">
+  <!-- Off-centre contours echo the annual rings in the Second Nature mark. -->
+  <defs>
+    <path id="ring" d="M -211 21 C -159 -45 -197 -148 -74 -164 S 66 -172 146 -208 C 252 -255 329 -154 256 -51 S 222 110 83 145 S -31 207 -171 229 C -284 247 -336 180 -211 21Z"/>
+    <g id="grain">
+      <use xlink:href="#ring"/>
+      <use xlink:href="#ring" transform="scale(1.022) rotate(0.4)"/>
+      <use xlink:href="#ring" transform="scale(1.045) rotate(0.8)"/>
+      <use xlink:href="#ring" transform="scale(1.068) rotate(1.2)"/>
+      <use xlink:href="#ring" transform="scale(1.092) rotate(1.6)"/>
+      <use xlink:href="#ring" transform="scale(1.116) rotate(2)"/>
+      <use xlink:href="#ring" transform="scale(1.141) rotate(2.4)"/>
+      <use xlink:href="#ring" transform="scale(1.166) rotate(2.8)"/>
+    </g>
+  </defs>
+  <use xlink:href="#grain" transform="scale(.59) rotate(-9.6)" opacity=".32"/>
+  <use xlink:href="#grain" transform="scale(.704) rotate(-6.4)" opacity=".56"/>
+  <use xlink:href="#grain" transform="scale(.839) rotate(-3.2)" opacity=".74"/>
+  <use xlink:href="#grain"/>
+  <use xlink:href="#grain" transform="scale(1.192) rotate(3.2)"/>
+  <use xlink:href="#grain" transform="scale(1.422) rotate(6.4)" opacity=".85"/>
+  <use xlink:href="#grain" transform="scale(1.696) rotate(9.6)" opacity=".75"/>
+  <use xlink:href="#grain" transform="scale(2.022) rotate(12.8)" opacity=".5"/>
+  <use xlink:href="#grain" transform="scale(2.412) rotate(16)" opacity=".25"/>
+</svg>

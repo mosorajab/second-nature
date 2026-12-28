@@ -460,44 +460,86 @@ header .header-actions svg { width: 20px; height: 20px; }
 .liquid { width: 100%; height: 100%; opacity: 0; transition: opacity .65s var(--ease); }
 .liquid.rendered { opacity: 1; }
 .hero {
-  --glow: #7715298a;
-  --spot-x: 72%;
+  --wash: #771427;
+  --highlight: #cd3447;
+  --engraving: #ffaaa6;
+  --centre: calc(50% + min(22%, 330px));
   position: relative;
   isolation: isolate;
   overflow: hidden;
-  background: radial-gradient(ellipse 32% 72% at var(--spot-x) 45%, var(--glow), transparent),
-    linear-gradient(90deg, var(--page) 10%, color-mix(in srgb, var(--page) 78%, transparent) 36%, transparent 70%);
+  background: linear-gradient(90deg, var(--page) 9%, transparent 69%);
 }
-:root[data-theme="light"] .hero { --glow: #cbb3d390; }
+:root[data-theme="light"] .hero {
+  --wash: #b6a1c0;
+  --highlight: #fdf3fe;
+  --engraving: #55375e;
+}
+.hero::before, .hero::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  left: var(--centre);
+  transform: translateX(-50%);
+  width: min(94%, 1400px);
+  top: 0;
+  height: 100%;
+  pointer-events: none;
+}
+.hero::before {
+  background:
+    radial-gradient(ellipse 32% 60% at 52% 102%, var(--page), transparent),
+    linear-gradient(122deg, transparent 28%, var(--highlight) 45%, transparent 52% 67%, var(--highlight) 78%, transparent 86%),
+    var(--wash);
+  mask-image: radial-gradient(ellipse 48% 100% at 52% 40%, #000 12%, transparent 94%);
+  opacity: .71;
+}
+.hero::after {
+  background:
+    radial-gradient(ellipse 21% 25% at 50% 90%, var(--page) 20%, transparent),
+    linear-gradient(122deg, transparent 25%, var(--engraving) 40%, transparent 49% 57%, var(--engraving) 72%, transparent 88%);
+  mask: url('./assets/growth-rings.svg') center / 100% 100% no-repeat;
+  opacity: .41;
+}
+@media (min-width: 1800px) {
+  /* Feather the engraving where the artwork ends inside a wide screen. */
+  @supports (mask-composite: intersect) {
+    .hero::after {
+      mask-image: url('./assets/growth-rings.svg'), linear-gradient(90deg, transparent, black 10% 90%, transparent);
+      mask-composite: intersect;
+    }
+  }
+}
 .hero-content {
   padding-block: 0;
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   align-items: center;
-  min-height: clamp(350px, 35vw, 530px);
+  min-height: clamp(350px, 37vw, 555px);
 }
-.hero-copy { position: relative; z-index: 1; padding: 40px 0; }
+.hero-copy { padding: 40px 0; }
 .hero-copy .kicker {
-  font-size: clamp(11px, .85vw, 12px);
-  letter-spacing: .12em;
+  font-size: clamp(10px, .82vw, 12px);
+  letter-spacing: .17em;
   color: var(--secondary-ink);
 }
 .hero h1 {
-  font-size: clamp(60px, 6.9vw, 102px);
-  font-weight: 365;
-  line-height: 1;
-  letter-spacing: -.065em;
-  margin: .22em 0 .24em -.05em;
+  font-size: clamp(54px, 7.45vw, 112px);
+  font-weight: 345;
+  line-height: .98;
+  letter-spacing: -.064em;
+  word-spacing: .04em;
+  margin: .24em 0 .36em -.045em;
 }
+.hero h1 span { font-weight: 485; }
 .hero-copy:only-child { grid-column: 1 / -1; }
 .shop-link {
   position: relative;
   display: inline-flex;
   align-items: center;
-  gap: 14px;
+  gap: 24px;
   min-height: 44px;
   color: var(--ink);
-  font-size: 14px;
+  font-size: 15px;
   letter-spacing: -.015em;
   font-weight: 550;
 }
@@ -563,14 +605,23 @@ header .header-actions svg { width: 20px; height: 20px; }
   z-index: 2;
   top: clamp(8px, 2vw, 28px);
   right: -10px;
-  display: grid;
-  place-items: center;
-  width: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  min-width: 44px;
   height: 44px;
-  padding: 0;
+  padding: 0 10px;
   border: 0;
   color: var(--secondary-ink);
 }
+.showcase-count {
+  font-size: 11px;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: .08em;
+  word-spacing: .22em;
+}
+.showcase-count span { color: var(--ink); font-weight: 600; }
 .showcase-playback:hover { color: var(--ink); }
 .showcase[data-auto] .play,
 .showcase:not([data-auto]) :is(.pause, .elapsed) { display: none; }
@@ -674,8 +725,9 @@ header .header-actions svg { width: 20px; height: 20px; }
 @media (max-width: 760px) {
   .hero-content { min-height: clamp(238px, 68vw, 328px); }
   .hero-copy { padding: 28px 0; }
-  .hero h1 { font-size: 8.1vw; }
+  .hero h1 { font-size: 7.6vw; }
   .hero-copy .kicker { font-size: 10px; letter-spacing: .1em; }
+  .showcase-count { display: none; }
   .showcase { --caption: 8px; }
   .hero-watch-label { font-size: 12px; }
   .brand-strip { padding-block: 3px; }
@@ -685,21 +737,18 @@ header .header-actions svg { width: 20px; height: 20px; }
   .home-page .wrap.edition { padding-top: 22px; }
 }
 @media (max-width: 620px) {
-  .hero { --spot-x: 75%; }
-  .hero-content { grid-template-columns: 54% 46%; min-height: clamp(222px, 62vw, 318px); }
+  .hero { --centre: 74.5%; }
+  .hero::after { width: 108%; opacity: .32; }
+  .hero-content { grid-template-columns: 54% 46%; min-height: clamp(225px, 65vw, 330px); }
   .hero-copy { padding: 24px 0 18px; }
   .hero-copy .kicker {
-    font-size: clamp(10px, 2.75vw, 13px);
-    letter-spacing: .02em;
-    text-transform: lowercase;
-    font-weight: 450;
-    text-wrap: balance;
+    font-size: clamp(9px, 2.46vw, 11px);
+    letter-spacing: .07em;
   }
-  .hero h1 { font-size: 9vw; line-height: 1.03; margin-block: .32em .38em; }
+  .hero h1 { font-size: 8.6vw; line-height: 1.02; margin-block: .43em .53em; }
   .shop-link {
-    gap: clamp(6px, 2.25vw, 13px);
-    font-size: clamp(11.5px, 3.15vw, 14px);
-    font-weight: 520;
+    gap: clamp(12px, 4vw, 22px);
+    font-size: clamp(12px, 3.3vw, 14px);
   }
   .shop-link::after { bottom: 8px; }
   .shop-link .arrow { width: 16px; }
@@ -722,9 +771,6 @@ header .header-actions svg { width: 20px; height: 20px; }
   .showcase-controls .arrow { display: none; }
   .hero-watch-label { font-size: clamp(10.5px, 2.8vw, 12px); line-height: 1.22; }
   .showcase-playback svg { width: 19px; height: 19px; }
-}
-@media (max-width: 355px) {
-  .shop-link .arrow { display: none; }
 }
 
 /* The same studio surface and framing are shared by every watch cover. */

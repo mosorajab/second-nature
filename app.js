@@ -755,6 +755,7 @@ function featuredWatches(catalogue = watches) {
   }
   return `<div class="showcase" role="group" aria-label="Available watches" aria-roledescription="carousel">
     ${selection.length > 1 ? `<button type="button" class="showcase-playback" aria-label="Pause rotation" hidden>
+      <span class="showcase-count" aria-hidden="true"><span>01</span> / ${String(selection.length).padStart(2, '0')}</span>
       <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor">
         <circle cx="12" cy="12" r="10" opacity=".3"/>
         <circle class="elapsed" cx="12" cy="12" r="10" pathLength="1" stroke-dasharray="1" transform="rotate(-90 12 12)"/>
@@ -783,9 +784,9 @@ function home() {
     <section class="hero" aria-labelledby="hero-title">
       <div class="hero-content wrap">
         <div class="hero-copy">
-          <p class="kicker">Vintage and modern watches</p>
-          <h1 id="hero-title">intentionally<br>sourced</h1>
-          ${recentWatches.length ? `<a class="shop-link" href="/available/">Shop available watches ${arrow}</a>`
+          <p class="kicker">Vintage &amp; modern watches</p>
+          <h1 id="hero-title">worth a<br><span>second look</span></h1>
+          ${recentWatches.length ? `<a class="shop-link" href="/available/">Shop watches ${arrow}</a>`
             : `<a class="shop-link" href="/collection/">Explore the collection ${arrow}</a>`}
         </div>
         ${featuredWatches()}
@@ -1744,6 +1745,7 @@ function setupFeature() {
   const controls = showcase?.querySelector('.showcase-controls');
   if (!controls) return;
   const playback = showcase.querySelector('.showcase-playback');
+  const counter = playback.querySelector('.showcase-count span');
   const track = showcase.querySelector('.showcase-slides');
   const slides = [...showcase.querySelectorAll('.hero-watch')];
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
@@ -1768,6 +1770,7 @@ function setupFeature() {
     slides[active].hidden = true;
     active = (active + step + slides.length) % slides.length;
     slides[active].hidden = false;
+    counter.textContent = String(active + 1).padStart(2, '0');
     updatePlayback();
   }
 
