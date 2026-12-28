@@ -227,7 +227,7 @@ h3 { font-size: clamp(17px, 1.45vw, 22px); letter-spacing: -.035em; line-height:
 }
 .section-link .arrow { width: 18px; }
 .arrow { flex: none; transition: transform .35s var(--ease); }
-:is(.section-link, .shop-link, .news-card a):hover .arrow { transform: translateX(4px); }
+:is(.section-link, .news-card a):hover .arrow { transform: translateX(4px); }
 .announcement {
   position: relative;
   z-index: 6;
@@ -533,27 +533,34 @@ header .header-actions svg { width: 20px; height: 20px; }
 .hero h1 span { font-weight: 485; }
 .hero-copy:only-child { grid-column: 1 / -1; }
 .shop-link {
+  --arrow-gap: .62em;
+  --arrow-size: 1.12em;
   position: relative;
   display: inline-flex;
   align-items: center;
-  gap: 24px;
+  gap: var(--arrow-gap);
   min-height: 44px;
   color: var(--ink);
-  font-size: 15px;
+  font-size: 14px;
   letter-spacing: -.015em;
-  font-weight: 550;
+  font-weight: 500;
+  line-height: 1.25;
 }
 .shop-link::after {
   content: '';
   position: absolute;
-  inset: auto 0 6px;
+  inset: calc(50% + .8em) calc(var(--arrow-gap) + var(--arrow-size)) auto 0;
   height: 1px;
   background: currentColor;
-  transition: background .22s;
+  opacity: .48;
+  transition: right .35s var(--ease), opacity .25s;
 }
-.shop-link .arrow { width: 18px; }
-.shop-link:is(:hover, :focus-visible)::after { background: var(--accent); }
-.shop-link:focus-visible { outline-color: var(--ink); }
+.shop-link .arrow { width: var(--arrow-size); height: var(--arrow-size); }
+@media (hover: hover) and (pointer: fine) {
+  .shop-link:hover::after { right: -3px; opacity: 1; }
+  .shop-link:hover .arrow { transform: translateX(3px); }
+}
+.shop-link:focus-visible::after { right: 0; opacity: 1; }
 .showcase {
   position: relative;
   align-self: stretch;
@@ -746,12 +753,6 @@ header .header-actions svg { width: 20px; height: 20px; }
     letter-spacing: .07em;
   }
   .hero h1 { font-size: 8.6vw; line-height: 1.02; margin-block: .43em .53em; }
-  .shop-link {
-    gap: clamp(12px, 4vw, 22px);
-    font-size: clamp(12px, 3.3vw, 14px);
-  }
-  .shop-link::after { bottom: 8px; }
-  .shop-link .arrow { width: 16px; }
   .showcase {
     --caption: clamp(7px, 2vw, 14px);
     --photo-top: 9%;
