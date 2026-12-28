@@ -1,5 +1,1129 @@
 [
   {
+    "id": "4d1bf4c4794b6b9fec",
+    "title": "Year In Review: The #6 Story of '26: The Patek Philippe Split-Seconds Wristwatch",
+    "source": "Hodinkee",
+    "date": "2026-12-28T18:00:00.000Z",
+    "url": "https://www.hodinkee.com/articles/the-6-story-of-26-the-patek-philippe-split-seconds-wristwatch",
+    "image": "https://hodinkee.imgix.net/uploads/articles/faced948-10ce-4032-8700-b495fd03ef0f/The-Patek-Philippe-Split-Seconds-Wristwatch.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=2000",
+    "summary": "The split-second wristwatch is arguably Patek Philippe’s most under-appreciated complication. It’s also one of the brand’s rarest, with only thirteen serially produced references. We…",
+    "mosaicId": "hodinkee:https://www.hodinkee.com/articles/the-6-story-of-26-the-patek-philippe-split-seconds-wristwatch",
+    "readable": true,
+    "alternateImage": "https://hodinkee.imgix.net/uploads/images/09900a2c-a240-4d1f-980c-9692cac44c10/20260520_PatekSplitVideo_009.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1200&h=630&fit=crop",
+    "reader": {
+      "byline": "Mark Kauzlarich",
+      "lead": "https://hodinkee.imgix.net/uploads/images/09900a2c-a240-4d1f-980c-9692cac44c10/20260520_PatekSplitVideo_009.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1200&h=630&fit=crop",
+      "images": [
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/0a0c74c7-19b3-4bb2-94b9-f81d692bc6cc/20260520_PatekSplitVideo_766.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Patek 5373",
+          "caption": "The Patek Philippe ref. 5373."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/2ef862f7-0327-4247-9470-7bcbc32f1fc4/20260520_PatekSplitVideo_238.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Patek 1436",
+          "caption": "The Patek Philippe ref. 1436 \"Hilaleah Park.\""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/97a59b97-d9b8-401f-af80-0a2a2abe8d6e/download.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Philippe and Henry Stern",
+          "caption": "The recently departed Philippe Stern (left) and his father, Henri Stern. Photo courtesy Patek Philippe."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/e3db9c8c-87f7-4e23-95d1-56a999ddc826/20260520_PatekSplitVideo_095.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Patek Philippe"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/07e47d87-fc44-4ccf-a19a-c06e09018aed/20230418_MonacoLegends_656_2200px.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "A Minerva 55VBR",
+          "caption": "A vintage Minerva Split-Second wristwatch."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/9a78eb2d-ac3e-4015-8fce-3db2aeeb3fe3/download3.jpeg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "",
+          "caption": "The Louis Moinet Compteur de Tierces from 1816. Photo courtesy Louis Moinet."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/4b84bd35-8036-4ca0-ad1d-01ab93fdda99/download6.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "https://www.christies.com/en/lot/lot-5553519",
+          "caption": "A Nicole & Capt chronograph minute repeater from ca. 1867, just five years after the creation of the first fully-functioning chronograph. Photo courtesy Christie's."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/1379619d-d977-42c6-bb0d-9856d2f12503/download5.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "E.J. Dent, London, Very Rare Nicole's Patent Keyless Duplex Split Subsidiary Seconds Chronograph, circa 1856",
+          "caption": "An E.J. Dent, London watch with Nicole's Patent keyless mechanism and a duplex split-seconds chronograph. Photo courtesy Heritage Auctions."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/438a5940-dcde-4757-acf0-7aaddfbb8e1b/download4.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "E.J. Dent, London, Very Rare Nicole's Patent Keyless Duplex Split Subsidiary Seconds Chronograph, circa 1856",
+          "caption": "You can see that the keyless works system of Nicole's patent was integrated into a movement that had a subsidiary seconds dial where, by…"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/e7fb5958-5220-4827-95ca-a242f39f31cc/PatekChronograph.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Patek ébauche",
+          "caption": "An example of an early Patek Philippe ébauche chronograph, with added calendar (date) complication, from circa 1870. Within a short period, Patek would stop…"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/00cbec7b-6032-44b1-b907-2e0ab6e33b0a/20260520_PatekSplitVideo_188.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Patek Pocket watch",
+          "caption": "A Patek Philippe & Co. split-seconds wristwatch, movement no. 66'1xx with a 19''' Piguet Fréres ébauche, likely from around 1886-1887."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/8ec97c03-50c3-44c0-b1cd-dae1d3944e0c/20260520_PatekSplitVideo_195.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "A Patek Philippe & Co. split-seconds wristwatch, movement no. 65'023, with a 19''' Piguet Fréres ébauche"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/96282d12-b08d-4243-8883-cf877dbca3d8/20260520_PatekSplitVideo_203.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "A Patek Philippe & Co. split-seconds wristwatch, movement no. 65'023, with a 19''' Piguet Fréres ébauche"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/cf3110ff-33fa-4c44-bdaa-ad2291cced6e/PatekFirstSplitChronograph.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Patek First Split Chronograph",
+          "caption": "Patek Philippe's first chronograph wristwatch, which was also a rattrapante, was made in 1923. Photo courtesy Patek Philippe."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/7ade8402-387d-464d-8323-551ac176192e/20240418_MonacoLegendGroupPreview_059_2200px.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Patek split",
+          "caption": "A Patek Philippe single-button Victorin Piguet-based split-second wristwatch that belonged to famed racer Henry Segrave and later to Amelia Earhart, both of whom died…"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/5730ead2-a510-44e7-9ea0-120c2c8036fc/HenriSternandJeanPfister.jpeg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Henri Stern and Jean Pfister",
+          "caption": "Henri Stern and Jean Pfister in 1958, twelve years after Pfister's retirement."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/f78f2751-7519-4b65-a5cd-175d7cb6024c/download.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "The 1436 A",
+          "caption": "A Patek Philippe ref. 1436 in steel, when this example appeared for the first time at auction in 2009 and Antiquorum."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/85685bf5-999d-4329-9034-050964be6069/20260520_PatekSplitVideo_871.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Hialeah Park 1436"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/22d3fb6f-fa05-48d3-a8da-4a76a8377fc1/20260520_PatekSplitVideo_215.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "1436 Hialeah"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/025396d5-affa-4e79-b545-d540a003220e/20260520_PatekSplitVideo_223.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Patek"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/4356ccbe-6f3c-44b4-982e-13d6ce037454/WendellEads.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "https://www.kentuckyderby.com/horses/news/kentucky-derby-lucky-losers-market-wise-1941/",
+          "caption": "Market Wise, with Wendell Eads up, after winning the McLennan Handicap at Hialeah Park in 1942. Market Wise was owned by Calumet Farms, which…"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/d2d7d8de-5566-4bc8-b79a-652ae8e03e0f/Hialeahbeforerestoration.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Dial Photos",
+          "caption": "The \"Hialeah Park\" in 2012 before the dial restoration. Photo courtesy Christie's."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/7339108f-7563-4b9d-90a3-76238508291e/download8.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "1436",
+          "caption": "An example of a 1436 dial (without applied numerals) that has undergone minor restoration, with an aged zapon layer. Photo courtesy Sotheby's."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/74c5adf6-6371-407e-9cc8-a9a3dae7aa73/Patek-1463-dial-621854.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Post restoration"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/623ebad0-390a-43a6-949d-948338cb7261/Patek-1463-dial-back-621854.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Post restoration"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/b5414e89-f3bb-4747-b244-ce1fbb92b027/DialText.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Dial text",
+          "caption": "The black engraved enamel on the watch, seen under a microscope, reveals some of the brushed surface post-restoration and missing enamel in several places.…"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/44df7d22-32e3-4143-984e-e9bf7c19f4ac/20260520_PatekSplitVideo_829.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Patek 1436 Hialeah Park"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/b4c4d39a-23ea-4341-8f54-e327c2bb7cd7/20260520_PatekSplitVideo_290.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Crown"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/708a2d51-cdd8-4a37-ab46-5a02f3eb868a/download1.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Ponti Gennari",
+          "caption": "A second series version of the Patek 1436 with a Ponti, Gennari & Cie. case with coaxial crown pusher. Photo courtesy Christie's."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/d15bfb09-66b9-4972-82f8-b457d9075df7/20260520_PatekSplitVideo_285.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Patek 1436"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/7ff50c64-4158-4c52-a7c1-633e15e179ef/download1.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "13-130"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/5585d7bb-ab9d-4682-8f9e-ad59f425c7fe/download2.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "V23"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/8e59b628-6ad7-4626-a264-bff61793b629/TwoMovements.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Victorin Piguet",
+          "caption": "The 13''' Victorin Piguet movement at left, with the successor Valjoux 23-based caliber 13-130 R. Photos courtesy Patek Philippe."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/8fdabe65-7daf-4699-9131-4af4a37ece4d/20260520_PatekSplitVideo_234.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "1436",
+          "caption": "Here you can see the PXP marking for U.S. export, plus the two Geneva seals and the swan-neck regulators."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/8db3a569-8476-4eef-923d-80e9c64e6e46/20260520_PatekSplitVideo_233.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "1436 movement",
+          "caption": "The capped column wheel for the base chronograph section of the chronograph works, possibly due to the fact that the pivot point for the…"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/02b47a93-856c-4667-99f1-4404e8352359/20260520_PatekSplitVideo_289.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Patek",
+          "caption": "A relatively thin watch, in addition to the small 33mm size."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/dc287374-454c-4655-bd39-71995799649f/Enamel1436.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Patek 1436",
+          "caption": "A unique yellow gold 1436 with hard enamel Breguet numerals and oversized registers. This is a very early example, made in 1942, and it…"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/e8eda1ab-9746-4dd1-be4e-d6ac1df7b143/Freccero1436.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Patek 1436 Freccero"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/b46d6b95-bb0e-4007-aaee-5ff6a6e79eb2/Gubelin1436.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Gubelin 1436"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/baadcc36-3ca3-4028-bbc7-5abe3782719a/download5.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Walser Wald 1436",
+          "caption": "An example with a two-tone sector dial and Walser Wald retail signature, which was last seen at auction in 2012, when it sold for…"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/f0acb4f0-7b1f-4fb2-92df-2e6990a93440/download7.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Tiffany 1436"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/cac92cbb-5dcb-4b48-95ec-3292c462d45c/download1.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Cartier 1436"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/effe164f-b57f-4283-9e23-542b6f14f5dd/SterileDial1436.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Patek Sterile Dial",
+          "caption": "A sterile tachymeter dial Patek 1436, made in 1950 and sold in 1951. It was last seen at auction in 2003, where it sold…"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/64d0a66d-035f-4d56-a313-066bbd55ac35/20260520_PatekSplitVideo_544.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "1563 and 1436",
+          "caption": "Siblings, yet very different. The successor, the 1563, on the left, and the 1436 on the right."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/ddffd068-7b38-4d16-b17f-c27f9f786971/20260520_PatekSplitVideo_656.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Patek 1563",
+          "caption": "\"The Doctor,\" a unique reference 1563 with a dial graduated for 15 pulsations, used for measuring heart rates."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/06e38ccb-337c-4772-8544-f92618e843a6/download1.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Patek",
+          "caption": "The Taubert/Borgel case on the final reference 1563 (a watch that actually used a 1463 case). The case is otherwise the same visually from…"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/87658353-61b9-452b-a00a-6c98c847fe26/20260520_PatekSplitVideo_540.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Patek 1563 and 1436",
+          "caption": "Two examples of the caliber 13-130 R, but you can see that the example on the left, the 1563, has a larger case diameter…"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/b8b43f61-d033-4c8d-a5e7-d129534daa3f/20260520_PatekSplitVideo_514.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "1563"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/b1871bc1-af2b-4dcb-813a-7ebe70fffb04/20260520_PatekSplitVideo_533.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "1563"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/ac5b70cb-1215-4b68-8f38-7a40eecf44d8/20260520_PatekSplitVideo_518.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "1563"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/c3cb76aa-92d2-401c-ba47-9429fb9121b1/20260520_PatekSplitVideo_535.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "1563"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/3f0a6a2f-19b8-48c4-8471-734d52f1e4fe/20260520_PatekSplitVideo_5431.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "1563"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/f21b9d95-68d6-4f73-ba78-2fb6df8abf55/20260520_PatekSplitVideo_682.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Patek 1563"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/3a9a2f63-c65c-4841-97dc-fcf8aee07357/Patek-1563-dial-coaxial-630552.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "",
+          "caption": "A photo of the pulsation dial out of the case. You can see that there are multiple abrasions around the dial and a lot…"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/c491cec7-4a4f-4a72-bf72-813eb6b3d6d7/Patek-1563-12-630552.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "1563 dial"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/f9af2db0-b457-4ab4-950e-b237e00502de/Patek-1563-dial-back-630552.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "1563 dial"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/808e3b17-700e-4580-aa5c-c604096041ef/Patek-1563-patek-coaxial-630552.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "1563 dial",
+          "caption": "A close-up of the signature, including the accent over the È. Photos courtesy the owner."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/bf2e9a54-c521-4052-8135-2df253450c3b/DukeEllington.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Duke Ellington",
+          "caption": "The \"Duke Ellington\" 1563. Photo courtesy Patek Philippe."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/1779942d-6d04-4f4a-9b7e-59e54cf925e7/20240921_Tokyo_285.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Patek 1563",
+          "caption": "The Breguet luminous 1563."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/38fc3386-75f8-4385-9f48-a3141da801ef/download2.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "The Taubert/Borgel case on the reference 1563 (a version that actually used a 1463 case). Photo courtesy Sotheby's."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/c105b5bd-8e8f-4e83-95a2-a66eb245a5e1/download.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "The Taubert/Borgel case on the reference 1563 (a version that actually used a 1463 case). Photo courtesy Sotheby's."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/a54768e0-9518-4ee1-a69d-c0753fcf57d1/Untitled-1.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Patek 2512",
+          "caption": "The Patek Philippe ref. 2512, with caliber 13-130R. Photo courtesy Patek Philippe."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/57f77c2f-157b-4976-89fd-7eccfa7d0bd9/P0606_a_200.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Patek 2571",
+          "caption": "The ref. 2571, with the same Valjoux 23-based movement. Photo courtesy Patek Philippe."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/233dbbb8-2de9-4228-9fac-610e81832fb6/Patek2571.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Patek 2571",
+          "caption": "The movement of the 2571. Photo courtesy Patek Philippe."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/c6e5ebd2-cc20-492a-947b-5c2d24ea60e2/2571Gubelin.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "The \"missing\" ref. 2571 Gübelin. Photo courtesy Pièce Unique on Instagram.",
+          "caption": "The \"missing\" ref. 2571 Gübelin. Photo courtesy Pièce Unique on Instagram."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/6f20969c-0cfc-4504-81cc-be436610e8a8/Patek2571ChristiesMay1986_WatchOnly.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Patek 2571",
+          "caption": "A newly unearthed photo of the 2571 in the Patek museum. Photo courtesy Christie's."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/f5dc7971-5d18-4652-b872-d6114719b3c0/Untitled-1.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Patek 3973",
+          "caption": "The unique 3973 made for Philippe Stern. Photo courtesy Patek Philippe."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/74b7a7f3-3f1c-463a-8e60-6849fd78134f/20260520_PatekSplitVideo_336.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Patek 5004"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/c6989caf-3992-46b3-956b-252db0c7fbe1/20260520_PatekSplitVideo_708.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Patek 5004"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/bffe0111-6277-4284-9a11-52677ddeb922/20260520_PatekSplitVideo_301.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Patek 5004"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/f66bc608-f5a9-478b-9da2-9b2dc8427b3e/20260520_PatekSplitVideo_302.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Patek 5004"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/d137a5aa-9578-464c-914d-c80822a26c9b/20260520_PatekSplitVideo_296.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Patek 5004"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/ca9833ad-4c61-44bf-bcff-f00550d29866/20260612_PhillipsPreview_003.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Clapton 5004",
+          "caption": "One of Eric Clapton's (many) Patek 5004s, this one in white gold with a custom tachymeter Breguet salmon dial. It sold for $5.2 million…"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/a8b31e27-fecc-4a9a-8023-00e98fdf4f46/20240221_Patek5004A_058.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Patek 5004a",
+          "caption": "A Patek Philippe 5004 in steel (one of 75 to 100, not 50 as often reported)."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/37677c04-2dfb-4c60-80b3-780c8b49901e/20260612_PhillipsPreview_007.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Patek movement",
+          "caption": "The caliber CHR 27-70 Q found in the 5004."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/69f4cdb2-bb0a-4d84-8b72-5c0857f23dbd/20260612_PhillipsPreview_009.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Patek 5004 octopus",
+          "caption": "The split-second bridge and isolator."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/380e33e6-c1c3-451b-88d8-3426609f12f6/download4.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Patek 5004 first series movement",
+          "caption": "A first-generation \"block\" movement of the 5004 made in 1997. This style of movement was made from 1995 to 1998. Photo courtesy Christie's."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/a1863504-f681-40c2-b42b-a8f167843c30/download3.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Patek 5004"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/2e485fdf-71d0-4ac1-a6fd-c7ab8e406f8e/20240221_Patek5004A_230A.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Patek 5004"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/d972cd68-8084-422b-8318-c1cc853d8bec/download2.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "5004",
+          "caption": "A Patek 5004 from 1998 with the standard configuration of a platinum case and a silver opaline dial. However, this is one of the…"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/f3fa16fe-49b3-40fa-ba58-96a36df5115a/All5004Materials.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "All Materials",
+          "caption": "The first dial designs of the 5004 in platinum, white gold, rose gold, yellow gold, and platinum with diamond indices. You can see that…"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/dfe289a7-3c7a-4ff6-b811-5d93e9eef58e/OvitzInspiration.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Ovitz",
+          "caption": "The watch on the left, a ref. 3970P, was made as a special order for Michael Steven Ovitz, along with the 5004P next to…"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/1549492596701-cyw2tmwscqh-7dd217180afe2464eb5f7883640f5bcb/pp_2_copy.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "5004G Mayer",
+          "caption": "John Mayer wearing his unique 5004G with luminous hands and salmon dial in our Talking Watches 2."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/cd2b0b4d-ceb4-4a29-a994-6fefc927a02c/download1.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Patek 5004",
+          "caption": "A Patek Philippe 5004R with ruby indices. One of these was made as part of a set, and then more were made. Photo courtesy…"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/53fe305c-85b9-4678-a495-dc46ffcbb4f5/download.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Patek 5004G"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/ad7a81a7-006f-4534-882b-65982879d00b/download2.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "5004T"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/db0d88c1-0cbf-4ec0-9a4e-7a422ebc4b9f/20260520_PatekSplitVideo_293.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "5004G",
+          "caption": "The rare 5004G in our Reference Points video."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/e81fc5a2-564d-4791-8016-660dacd46263/20260520_PatekSplitVideo_843A.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "5959"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/2404c656-3ea5-4e8c-afa6-23a8e0f5fac6/CombinedPhotos5959.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "5959",
+          "caption": "Patek Philippe's first split second chronograph (left) and the 5959. Photos courtesy Patek Philippe and Christie's."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/dfc68184-9e19-4c4f-9dd2-325493a54c15/CaliberComparison.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Patek Caliber Comparison",
+          "caption": "The original 13''' Victorin Piguet-based caliber and the in-house CHR 27-525 Q launched in 2005. Photos courtesy Patek Philippe."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/35f75787-036a-4453-a6f0-cf83410330b5/20260520_PatekSplitVideo_482.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Patek 5959"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/c5c46ae0-502c-4c78-a992-87473d60da41/20260520_PatekSplitVideo_474.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Patek 5959"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/8b33d9bd-cfd9-4250-baee-68003831df06/20260520_PatekSplitVideo_510.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Patek 5959"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/a194553f-966e-41ac-b050-93b9c9ed29e1/20260520_PatekSplitVideo_508.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Patek 5959"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/bba5d942-0a70-4ae7-a1a4-4542e066a467/download.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Patek 5959",
+          "caption": "A Patek Philippe ref. 5959R-001. Photo courtesy Christie's."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/dc8d82e7-921c-48ad-94d6-0c73d3a394a2/20260520_PatekSplitVideo_551.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Patek 5959"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/7e528edc-9c46-4fb5-8141-6584373058f1/20260520_PatekSplitVideo_549.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "patek"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/43dac3f3-c1ff-4878-bb88-1fa93daac310/20260520_PatekSplitVideo_546.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Patek"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/93eff5ef-8bb9-4822-8603-d8893a702394/20260520_PatekSplitVideo_798.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "5950"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/9d467e4b-7cdc-4062-9e6f-b063885b4c03/20260520_PatekSplitVideo_431.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "5950"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/f21ddd4a-4b56-44e9-9c94-d4fefabb56e0/20260520_PatekSplitVideo_426.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "5950"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/17e0ec84-6b82-435f-9fe4-a1de154e7917/20260520_PatekSplitVideo_433.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "5950"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/54626c02-4c08-45ee-befb-038377945632/20260520_PatekSplitVideo_443.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "5950"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/2e05eafc-a8d4-4290-835b-72ab8bc28262/Patek5950.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Patek 5950",
+          "caption": "Six of the eight Patek 5950 variants. The only one not pictured in this story is the watch in live pictures above, with the…"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/d974ee57-e118-40d5-82ab-ddb0fd865486/20260520_PatekSplitVideo_907.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Patek 5951"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/7d94f352-b4da-4a66-ac65-eb0542d15c79/20260520_PatekSplitVideo_419.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Patek 5951"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/32e0c093-b219-4fa2-b705-8bd93c55fb02/20260520_PatekSplitVideo_460.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Patek 5951"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/8563b88d-d0cc-4d69-8637-cdf66d917387/20260520_PatekSplitVideo_458.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Patek 5951"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/884b446b-6f39-445b-b581-737cb3b255ac/5951.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "5951",
+          "caption": "The three other versions of the 5951. Photos courtesy Christie's and Patek Philippe."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/ef24df6d-5d81-4b85-84a5-111c4493327a/SJX7059.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "SJX",
+          "caption": "Photo courtesy WatchesBySJX."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/0e4df591-c66f-4f2b-8966-5f9bba560277/20260520_PatekSplitVideo_412.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Patek 5204 and 5004",
+          "caption": "The Patek 5204 (left) and the 5004."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/3aef1d72-2821-4b0e-841f-ab0103bf36bf/20260520_PatekSplitVideo_408.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Patek 5204 and 5004 movements"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/a65fc47c-3dec-45e2-8e7d-349bed48cbf7/20260520_PatekSplitVideo_406.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "5204 movement"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/3b28120d-3f76-47ee-83ca-d941d79389ef/20260520_PatekSplitVideo_400.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Patek 5204 movement"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/fcab9ae4-a8dd-47f3-82c6-76bbe86add07/20260520_PatekSplitVideo_414.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Patek 5204 movement"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/1f5460b8-457b-4f8d-bb9f-ec4694d3f180/20260520_PatekSplitVideo_714.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Patek 5204"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/2c84e72f-2181-4123-bcff-617962d712a6/Patek5204Firstgrou.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Patek 5204"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/68b3b5fc-cb5c-4449-b13a-e6589878fe5d/Patek5204SecondGroup.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Patek 5204"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/b7e16f23-171e-4613-abf0-5c44dd007e1b/Patek5204.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "5204",
+          "caption": "Photo courtesy Patek Philippe."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/bbe7fe50-a86d-4075-bc60-b01e2c5b0293/Patek5370P.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Patek 5370P",
+          "caption": "The original 5370P-001. Photo courtesy Christie's."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/1594663556939-zcysub1hhdo-12ef6321dfab8703f35dade16b6b240c/5370p-011-7.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Patek 5370P",
+          "caption": "The blue enamel dial 5370P-011. Photo courtesy Patek Philippe."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/b8d89ea3-fa2b-4ece-843b-bae14217480e/download.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "5370R",
+          "caption": "From our Hands-On with the 5370R."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/ef9dd4e6-c888-4260-84b8-47ae72b5bc0a/5372.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Patek 5372",
+          "caption": "The Patek 5372. Photos courtesy Christie's."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/11712f7a-5bea-4af3-8c40-4e8a77dcb7ee/Patek5372Movement.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Patek 5372",
+          "caption": "The movement of the 5372, built on the same base as the 5959 and shared identically with the 5951. Photo courtesy Christie's."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/9705913e-e167-4893-b29d-37f9673d5eba/20260520_PatekSplitVideo_920.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Patek 5373"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/20bf9719-b039-404d-8ece-49f723ee1f3f/CA435_79.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Left-Handed Victorin Piguet",
+          "caption": "A unique left-handed version of the Victorin Piguet split-second Patek wristwatch, most recently sold by Christie's in 2006. Photo courtesy Christie's."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/e186eaab-229f-4dc1-b81f-066738b94f3e/20260520_PatekSplitVideo_495.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "5373"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/c532b27a-139a-4ee8-997a-964ea2092249/20260520_PatekSplitVideo_496.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Patek 5373"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/42a379aa-84d2-4a39-8bc2-9db418096570/20260520_PatekSplitVideo_588.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Patek 5373"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/3b2bd03d-ec9f-4bf2-9800-ae81d3a6ddbe/20260520_PatekSplitVideo_582.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Patek 5950 and 5372",
+          "caption": "The Patek Philippe 5950 and 5373."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/4caa82ef-92ab-403f-9844-865d4a7a7166/20260520_PatekSplitVideo_502.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Patek 5373"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/04872c86-71fd-4b9f-882c-37de38ca516b/20260520_PatekSplitVideo_504.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Patek 5373"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/33ea86f7-832d-4337-ba86-b48b6f48cef5/20260520_PatekSplitVideo_472.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "5951 and 5373",
+          "caption": "The Patek Philippe 5959 and 5373, the base movement and the most recent execution"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/2f8b6fcc-d28a-41d2-8961-43c74856cbb4/20260520_PatekSplitVideo_575.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Patek lineage",
+          "caption": "Every watch based on the CH 27-525 movement, except for the 5372."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/67746120-d7a1-4b9e-ad84-f2dfbcc9eb41/20260520_PatekSplitVideo_554.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Patek 5308G"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/bfaec3c8-71c5-428b-8362-bcce6f04a10d/20260520_PatekSplitVideo_568.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Patek 5308G"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/a84b9417-7b52-4a66-9a34-31530139df81/20260520_PatekSplitVideo_563.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Patek 5308g"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/ba04a723-f183-4289-9a86-23d5a3f5b7ea/20260520_PatekSplitVideo_562.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Patek 5308g"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/6cc87464-2562-41dd-b8f4-6de7133ecfce/20250902_PatekGrandComps_009.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Repeater"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/a27f3d8b-0543-4e49-a8a9-dc7509fa8904/20250902_PatekGrandComps_080.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Patek 5308",
+          "caption": "From our 2025 Hands-On."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/f7a876de-89c8-4f5c-bfdb-32ce5e13ad8e/20250902_PatekGrandComps_018.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Patek 5308"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/abdcfa32-ebc3-4ab5-bffb-072ea9c87117/20250902_PatekGrandComps_083.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Patek 5308"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/290c90fe-22b9-491a-a2ab-5cb09d564026/20260520_PatekSplitVideo_560.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Patek 5308G"
+        }
+      ],
+      "excerpt": "You could make the argument that, among all brands, models, and complications, the Patek Philippe split-seconds wristwatch is one of the most overlooked, underappreciated…",
+      "details": [
+        {
+          "label": "Case diameter",
+          "value": "40 mm"
+        },
+        {
+          "label": "Case thickness",
+          "value": "15 mm · 35 mm · 93 mm"
+        }
+      ],
+      "checkedAt": "2026-12-28T19:00:22.345Z"
+    }
+  },
+  {
+    "id": "f43046fa347d98c419",
+    "title": "Recap – The Best Integrated-Bracelet Sports Watches of 2026",
+    "source": "Monochrome Watches",
+    "date": "2026-12-28T16:00:32.000Z",
+    "url": "https://monochrome-watches.com/the-best-integrated-bracelet-sports-watches-of-2026/",
+    "image": "https://monochrome-watches.com/app/uploads/2026/12/patek-philippe-nautilus-38mm-platinum-5610P-50th-anniversary-600x237.jpg",
+    "summary": "As we’ve seen in this article earlier this year, luxury sports watches and integrated bracelets remain one of the most competitive segments in contemporary…",
+    "mosaicId": "monochrome:https://monochrome-watches.com/the-best-integrated-bracelet-sports-watches-of-2026/",
+    "readable": true,
+    "alternateImage": "https://monochrome-watches.com/app/uploads/2026/12/patek-philippe-nautilus-38mm-platinum-5610P-50th-anniversary.jpg",
+    "reader": {
+      "byline": "Denis Peshkov",
+      "lead": "https://monochrome-watches.com/app/uploads/2026/12/patek-philippe-nautilus-38mm-platinum-5610P-50th-anniversary.jpg",
+      "images": [
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2026/11/Jaeger-LeCoultre-Master-Control-Chronometre-Date-Integrated-Bracelet-Luxury-Watch-Review-18.jpg",
+          "alt": "The Jaeger-LeCoultre Master Control Chronometre Date in steel with a gradient blue dial"
+        },
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2026/11/Jaeger-LeCoultre-Master-Control-Chronometre-Date-Integrated-Bracelet-Luxury-Watch-Review-11.jpg",
+          "alt": "The in-house automatic calibre 899 of the Jaeger-LeCoultre Master Control Chronometre Date, with HPG seal"
+        },
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2026/11/Jaeger-LeCoultre-Master-Control-Chronometre-Date-Integrated-Bracelet-Luxury-Watch-Review-4.jpg",
+          "alt": "The 38mm case of the Jaeger-LeCoultre Master Control Chronometre Date in steel sits perfectly on a 16.5cm wrist"
+        },
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2026/03/2026-Bulgari-Octo-Finissimo-Automatic-37mm-video-review-4.jpg",
+          "alt": "The Bulgari Octo Finissimo Automatic 37"
+        },
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2026/03/2026-Bulgari-Octo-Finissimo-Automatic-37mm-video-review-7.jpg",
+          "alt": "2026 Bulgari Octo Finissimo Automatic 37mm - video review - 7"
+        },
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2026/03/2026-Bulgari-Octo-Finissimo-Automatic-37mm-video-review-5.jpg",
+          "alt": "2026 Bulgari Octo Finissimo Automatic 37mm - video review - 5"
+        },
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2026/09/IWC-Schaffhausen-Ingenieur-Automatic-40-IW328910-4.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2026/09/IWC-Schaffhausen-Ingenieur-Automatic-40-IW328910-2.jpg",
+          "alt": "IWC Schaffhausen Ingenieur Automatic 40 IW328910 - 2"
+        },
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2026/09/IWC-Schaffhausen-Ingenieur-Automatic-40-IW328910-3.jpg",
+          "alt": "IWC Schaffhausen Ingenieur Automatic 40 IW328910 - 3"
+        },
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2026/04/Patek-Philippe-Nautilus-38mm-Platinum-50th-Anniversary-5610P-review-3.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2026/04/Patek-Philippe-Nautilus-50th-Anniversary-38mm-5610P-3.jpg",
+          "alt": "Patek Philippe Nautilus 50th Anniversary 38mm 5610P - 3"
+        },
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2026/04/Patek-Philippe-Nautilus-38mm-Platinum-50th-Anniversary-5610P-review-2.jpg",
+          "alt": "Patek Philippe Nautilus 38mm Platinum 50th Anniversary 5610P - review - 2"
+        },
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2026/04/Vacheron-Constantin-Overseas-Self-Winding-Ultra-Thin-2500V-New-in-house-micro-rotor-calibre-2550-video-review-10.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2026/04/Vacheron-Constantin-Overseas-Self-Winding-Ultra-Thin-2500V-New-in-house-micro-rotor-calibre-2550-video-review-6.jpg",
+          "alt": "Vacheron Constantin Overseas Self-Winding Ultra-Thin 2500V - New in-house micro-rotor calibre 2550 - video review - 6"
+        },
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2026/04/Vacheron-Constantin-Overseas-Self-Winding-Ultra-Thin-2500V-New-in-house-micro-rotor-calibre-2550-video-review-1.jpg",
+          "alt": "Vacheron Constantin Overseas Self-Winding Ultra-Thin 2500V - New in-house micro-rotor calibre 2550 - video review - 1"
+        },
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2026/12/Tissot-PRX-Powermatic-80-Gradient-Blue-Dial-US-Only-6.jpg",
+          "alt": "Available in the United States only, the Tissot PRX Powermatic 80 T.137.407.11.041.03 gets a light-to-dark blue gradient dial."
+        },
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2026/12/Tissot-PRX-Powermatic-80-Gradient-Blue-Dial-US-Only-5.jpg",
+          "alt": "On the wrist, the Tissot PRX Powermatic 80 US Only editions wears just as well as its globally available siblings."
+        },
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2026/12/Tissot-PRX-Powermatic-80-Gradient-Blue-Dial-US-Only-4.jpg",
+          "alt": "The Tissot PRX Powermatic 80 US Only edition relies on the familiair ETA C07.6711 automatic, otherwise known as the Powermatic 80."
+        }
+      ],
+      "excerpt": "As we’ve seen in this article earlier this year, luxury sports watches and integrated bracelets remain one of the most competitive segments in contemporary…",
+      "details": [
+        {
+          "label": "Case thickness",
+          "value": "8.4 mm · 45 mm · 35 mm · 6.9 mm · 2.4 mm"
+        },
+        {
+          "label": "Power reserve",
+          "value": "70 hours · 72 hours · 80 hours"
+        }
+      ],
+      "checkedAt": "2026-12-28T19:00:21.363Z"
+    }
+  },
+  {
+    "id": "f63394bfd250dbb23b",
+    "title": "The 3 watches Andrew wore most in 2026 are…",
+    "source": "Time+Tide",
+    "date": "2026-12-28T14:30:49.000Z",
+    "url": "https://timeandtidewatches.com/andrews-most-worn-watches-2026/",
+    "image": "https://timeandtidewatches.com/wp-content/uploads/2026/12/featured-image-andrew-mc-top-wears-2026-2.webp",
+    "summary": "Andrew McUtchen shares his three most-worn watches of 2026, from titanium sports watches by Tudor and Rolex to a very special Furlan Marri",
+    "mosaicId": "timeandtide:https://timeandtidewatches.com/andrews-most-worn-watches-2026/",
+    "readable": true,
+    "alternateImage": "https://timeandtidewatches.com/wp-content/uploads/2026/02/wrist-check-pod-3-watch-throw-down-7-1000x667.jpeg.webp",
+    "reader": {
+      "byline": "Andrew McUtchen",
+      "lead": "https://timeandtidewatches.com/wp-content/uploads/2026/12/featured-image-andrew-mc-top-wears-2026-2.webp",
+      "images": [
+        {
+          "src": "https://timeandtidewatches.com/wp-content/uploads/2026/02/wrist-check-pod-3-watch-throw-down-7-1000x667.jpeg.webp",
+          "alt": "wrist check pod 3 watch throw down 7"
+        },
+        {
+          "src": "https://timeandtidewatches.com/wp-content/uploads/2023/12/Rolex_Yacht-Master_RLX_Titanium_2023-1000x667.jpg.webp",
+          "alt": "Rolex Yacht Master RLX Titanium 2023"
+        },
+        {
+          "src": "https://timeandtidewatches.com/wp-content/uploads/2026/12/andrew-furlan-marri-songlines-edition-1-1000x667.jpg.webp",
+          "alt": "andrew furlan marri songlines edition 1"
+        }
+      ],
+      "excerpt": "29.12.26",
+      "details": [],
+      "checkedAt": "2026-12-28T19:00:22.780Z"
+    }
+  },
+  {
+    "id": "7c3d33ff63a61e3afb",
+    "title": "Year In Review: The #7 Story of '26: Talking Watches With Pusha T – On Rolex, Rap, And The Luxury Of Time",
+    "source": "Hodinkee",
+    "date": "2026-12-28T14:00:00.000Z",
+    "url": "https://www.hodinkee.com/articles/the-7-story-of-26-talking-watches-with-pusha-t-on-rolex-rap-and-the-luxury-of-time",
+    "image": "https://hodinkee.imgix.net/uploads/articles/69e164f1-6d4d-4a25-89f2-f40b903e2d73/TW-Pusha-T.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=2000",
+    "summary": "The Clipse rapper has spent more than two decades putting watches into his lyrics. Now he sits down to explain the factory-set Rolexes, hard-earned…",
+    "mosaicId": "hodinkee:https://www.hodinkee.com/articles/the-7-story-of-26-talking-watches-with-pusha-t-on-rolex-rap-and-the-luxury-of-time",
+    "readable": true,
+    "alternateImage": "https://hodinkee.imgix.net/uploads/images/1be472a8-2540-4dda-aaa6-6c19943ea1d3/pushat_hodinkeeheader.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1200&h=630&fit=crop",
+    "reader": {
+      "byline": "Hodinkee",
+      "lead": "https://hodinkee.imgix.net/uploads/images/1be472a8-2540-4dda-aaa6-6c19943ea1d3/pushat_hodinkeeheader.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1200&h=630&fit=crop",
+      "images": [
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/1be472a8-2540-4dda-aaa6-6c19943ea1d3/pushat_hodinkeeheader.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&fit=crop&ch=Width%2CDPR%2CSave-Data&alt=",
+          "alt": "Pusha T discusses his Rolex collection on HODINKEE’s Talking Watches."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/ee7cfb08-de86-427a-8e6c-12d8996de443/1C2A0147-Edit.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/91d0d8ab-8747-4a1f-b239-512f4d8fdb95/DSC09799.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "",
+          "caption": "Pusha's collection of Rolexes he brought that day."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/564cc682-6a07-4e5b-86c8-dd3ecde6c084/DSC09762.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/2cfae698-bf4e-4b9b-896a-ab84e3ce6f34/DSC09772.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/ed5d21ff-2b90-4bda-a8bd-3d6e489a90a5/DSC09764.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/04477b8c-96ed-4bc9-bab3-00e251a4fb12/DSC09768.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "",
+          "caption": "Pictured here on the Let God Sort Em Out Album (2025)"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/9007ba73-eb02-41e8-bb9d-c2a25cf017f6/gqrosegoldrubies.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "",
+          "caption": "Photo courtesy of GQ."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/8e714bab-549f-4597-a745-41a1b0468deb/DSC09756.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/16b5bdc2-790a-496d-84f7-ac10ea4f09b7/DSC09780.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/83d54393-e09d-4c4c-a60b-ee119c3384f2/DSC09757.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/b8b4264d-b232-4008-9044-1d6987656f8f/DSC09803.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/ffd29c9c-e278-4bba-ad6b-d1fd57a1537c/DSC09808.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/ffe46082-58e0-4442-815d-9a8f0279b80c/DSC09811.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": ""
+        }
+      ],
+      "excerpt": "In a Pusha T verse, every detail is chosen with purpose. Watches have long been a constant in his lyrics–they are part status symbol…",
+      "details": [],
+      "checkedAt": "2026-12-28T19:00:22.192Z"
+    }
+  },
+  {
+    "id": "a2925b0615f08d0844",
+    "title": "Omega Adds Two Bronze Gold Bracelets To The Seamaster 300 And Speedmaster Chronoscope Collections",
+    "source": "Fratello",
+    "date": "2026-12-28T12:00:25.000Z",
+    "url": "https://www.fratellowatches.com/omega-adds-two-bronze-gold-bracelets-to-the-seamaster-300-and-speedmaster-chronoscope-collections/",
+    "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Omega-Bronze-Gold-Seamaster-300-Speedmaster-Chronoscope-Dec-2026-cover-.jpg",
+    "summary": "Omega continues to explore its Bronze Gold alloy with two new additions to its catalog. The brand has introduced a 41mm Seamaster 300 and…",
+    "mosaicId": "fratello:https://www.fratellowatches.com/omega-adds-two-bronze-gold-bracelets-to-the-seamaster-300-and-speedmaster-chronoscope-collections/",
+    "readable": true,
+    "alternateImage": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Omega-Seamaster-300-Bronze-Gold-reference-234.90.41.21.10.001-4.jpg",
+    "reader": {
+      "byline": "Nacho Conde Garzón",
+      "lead": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Omega-Bronze-Gold-Seamaster-300-Speedmaster-Chronoscope-Dec-2026-cover-.jpg",
+      "images": [
+        {
+          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Omega-Seamaster-300-Bronze-Gold-reference-234.90.41.21.10.001-4.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Omega-Seamaster-300-Bronze-Gold-reference-234.90.41.21.10.001-1.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Omega-Seamaster-300-Bronze-Gold-reference-234.90.41.21.10.001-3.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Speedmaster-Chronoscope-Bronze-Gold-reference-329.90.43.51.10.001-3.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Speedmaster-Chronoscope-Bronze-Gold-reference-329.90.43.51.10.001-4.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Speedmaster-Chronoscope-Bronze-Gold-reference-329.90.43.51.10.001-2.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Speedmaster-Chronoscope-Bronze-Gold-reference-329.90.43.51.10.001-1.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Omega-Seamaster-300-Bronze-Gold-reference-234.90.41.21.10.001-2.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Omega-Seamaster-300-Bronze-Gold-reference-234.90.41.21.10.001-5.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Speedmaster-Chronoscope-Bronze-Gold-reference-329.90.43.51.10.001-7.jpg",
+          "alt": ""
+        }
+      ],
+      "excerpt": "The new Seamaster 300 and Speedmaster Chronoscope references pair Omega’s proprietary 9K Bronze Gold alloy with brown ceramic, bronze-toned dials, and matching bracelets",
+      "details": [
+        {
+          "label": "Case diameter",
+          "value": "41 mm · 43 mm"
+        },
+        {
+          "label": "Case thickness",
+          "value": "12.8 mm"
+        },
+        {
+          "label": "Power reserve",
+          "value": "60 hours"
+        }
+      ],
+      "checkedAt": "2026-12-28T19:00:22.552Z"
+    }
+  },
+  {
+    "id": "e8ed946cc1d2b5b34e",
+    "title": "Why I Bought The Blancpain × Swatch Scuba Fifty Fathoms Green Abyss",
+    "source": "Fratello",
+    "date": "2026-12-28T10:00:36.000Z",
+    "url": "https://www.fratellowatches.com/why-i-bought-the-blancpain-x-swatch-scuba-fifty-fathoms-green-abyss/",
+    "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Blancpain-x-Swatch-Fifty-Fathoms-Green-Abyss.jpg",
+    "summary": "The most widely used definition of “impulse buying” comes from D. W. Rook in 1987: “a consumer experiences a sudden, often powerful and persistent…",
+    "mosaicId": "fratello:https://www.fratellowatches.com/why-i-bought-the-blancpain-x-swatch-scuba-fifty-fathoms-green-abyss/",
+    "readable": true,
+    "alternateImage": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Blancpain-x-Swatch-Fifty-Fathoms-Green-Abyss-2.jpg",
+    "reader": {
+      "byline": "Lex Stolk",
+      "lead": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Blancpain-x-Swatch-Fifty-Fathoms-Green-Abyss.jpg",
+      "images": [
+        {
+          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Blancpain-x-Swatch-Fifty-Fathoms-Green-Abyss-2.jpg",
+          "alt": "Blancpain × Swatch Scuba Fifty Fathoms Green Abyss on marine rope"
+        },
+        {
+          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Blancpain-x-Swatch-Fifty-Fathoms-Green-Abyss-11.jpg",
+          "alt": "Dial close-up of the Blancpain × Swatch Scuba Fifty Fathoms Green Abyss"
+        },
+        {
+          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Blancpain-x-Swatch-Fifty-Fathoms-Green-Abyss-6.jpg",
+          "alt": "wearing the Blancpain × Swatch Scuba Fifty Fathoms Green Abyss, leaning up against marine rope"
+        },
+        {
+          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Blancpain-x-Swatch-Fifty-Fathoms-Green-Abyss-7.jpg",
+          "alt": "Blancpain × Swatch Scuba Fifty Fathoms Green Abyss pocket shot"
+        },
+        {
+          "src": "https://i0.wp.com/www.fratellowatches.com/cdn-cgi/image/anim%3Dfalse/wp-content/uploads/2026/12/Blancpain-x-Swatch-Fifty-Fathoms-Green-Abyss-3.jpg?w=496&h=496&crop=1&ssl=1",
+          "alt": "Blancpain × Swatch Scuba Fifty Fathoms Green Abyss case profile, left side"
+        },
+        {
+          "src": "https://i0.wp.com/www.fratellowatches.com/cdn-cgi/image/anim%3Dfalse/wp-content/uploads/2026/12/Blancpain-x-Swatch-Fifty-Fathoms-Green-Abyss-4.jpg?w=496&h=496&crop=1&ssl=1",
+          "alt": "Blancpain × Swatch Scuba Fifty Fathoms Green Abyss case profle, crown side"
+        },
+        {
+          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Blancpain-x-Swatch-Fifty-Fathoms-Green-Abyss-12.jpg",
+          "alt": "dial detail of the Blancpain × Swatch Scuba Fifty Fathoms Green Abyss"
+        },
+        {
+          "src": "https://i0.wp.com/www.fratellowatches.com/cdn-cgi/image/anim%3Dfalse/wp-content/uploads/2026/12/Blancpain-x-Swatch-Fifty-Fathoms-Green-Abyss-5.jpg?w=496&h=496&crop=1&ssl=1",
+          "alt": "Blancpain × Swatch Scuba Fifty Fathoms Green Abyss rear view"
+        },
+        {
+          "src": "https://i0.wp.com/www.fratellowatches.com/cdn-cgi/image/anim%3Dfalse/wp-content/uploads/2026/12/Blancpain-x-Swatch-Fifty-Fathoms-Green-Abyss-13.jpg?w=496&h=496&crop=1&ssl=1",
+          "alt": "Blancpain × Swatch Scuba Fifty Fathoms Green Abyss lume shot"
+        },
+        {
+          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Blancpain-x-Swatch-Fifty-Fathoms-Green-Abyss-8.jpg",
+          "alt": "Blancpain × Swatch Scuba Fifty Fathoms Green Abyss on wrist, arms crossed"
+        },
+        {
+          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Blancpain-x-Swatch-Fifty-Fathoms-Green-Abyss-9.jpg",
+          "alt": "Blancpain × Swatch Scuba Fifty Fathoms Green Abyss on the wrist"
+        }
+      ],
+      "excerpt": "Dealing with the consequences of impulse buying",
+      "details": [
+        {
+          "label": "Water resistance",
+          "value": "91 m"
+        },
+        {
+          "label": "Power reserve",
+          "value": "90 hours"
+        }
+      ],
+      "checkedAt": "2026-12-28T19:00:23.414Z"
+    }
+  },
+  {
+    "id": "3a3fd36d55f556ee23",
+    "title": "Recap – The Best Pilot and Military Watches of 2026",
+    "source": "Monochrome Watches",
+    "date": "2026-12-28T09:00:18.000Z",
+    "url": "https://monochrome-watches.com/the-best-pilot-and-military-watches-of-2026/",
+    "image": "https://monochrome-watches.com/app/uploads/2026/04/Hamilton-Khaki-Field-Mechanical-36mm-and-Khaki-Field-Mechanical-250-Limited-1-600x237.jpg",
+    "summary": "Although digital cockpits and satellite navigation are the new norm, mechanical pilot and military watches have never gone off the radar thanks to their…",
+    "mosaicId": "monochrome:https://monochrome-watches.com/the-best-pilot-and-military-watches-of-2026/",
+    "readable": true,
+    "alternateImage": "https://monochrome-watches.com/app/uploads/2026/04/Hamilton-Khaki-Field-Mechanical-36mm-and-Khaki-Field-Mechanical-250-Limited-1.jpg",
+    "reader": {
+      "byline": "Rebecca Doulton",
+      "lead": "https://monochrome-watches.com/app/uploads/2026/04/Hamilton-Khaki-Field-Mechanical-36mm-and-Khaki-Field-Mechanical-250-Limited-1.jpg",
+      "images": [
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2026/03/Tudor-Ranger-36mm-Dune-White-Review-Comparison-Ranger-39mm-13.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2026/03/Tudor-Ranger-36mm-Dune-White-Review-Comparison-Ranger-39mm-5.jpg",
+          "alt": "Tudor Ranger 36mm Dune White Review - Comparison Ranger 39mm - 5"
+        },
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2026/03/Tudor-Ranger-36mm-Dune-White-Review-Comparison-Ranger-39mm-10.jpg",
+          "alt": "Tudor Ranger 36mm Dune White Review - Comparison Ranger 39mm - 10"
+        },
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2026/06/Seiko-5-Field-Series-HBD006-HBD007-HBD008-HBD009-Featured.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2026/06/Seiko-5-Field-Series-HBD006-HBD007-HBD008-HBD009-7.jpg",
+          "alt": "Seiko 5 Field Series - HBD006 - HBD007 - HBD008 - HBD009 - 7"
+        },
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2026/06/Seiko-5-Field-Series-HBD006-HBD007-HBD008-HBD009-1.jpg",
+          "alt": "Seiko 5 Field Series - HBD006 - HBD007 - HBD008 - HBD009 - 1"
+        },
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2026/05/Serica-7505-Field-Chronometer-35mm-review-12.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2026/05/Serica-7505-Field-Chronometer-35mm-review-2.jpg",
+          "alt": "Serica 7505 Field Chronometer 35mm - review - 2"
+        },
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2026/05/Serica-7505-Field-Chronometer-35mm-review-9.jpg",
+          "alt": "Serica 7505 Field Chronometer 35mm - review - 9"
+        },
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2026/11/Brellum-Pilot-39-Power-Reserve-Black-DLC-Chronometer-review-8.jpg",
+          "alt": "The Brellum Pilot 39 Power Reserve Black DLC Chronometer is a compact yet powerful aviation chronograph"
+        },
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2026/11/Brellum-Pilot-39-Power-Reserve-Black-DLC-Chronometer-review-2.jpg",
+          "alt": "Wristshot of the Brellum Pilot 39 Power Reserve Black DLC Chronometer, the first 39mm chronograph in the pilot's collection"
+        },
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2026/11/Brellum-Pilot-39-Power-Reserve-Black-DLC-Chronometer-review-6.jpg",
+          "alt": "The open caseback revealing the Valjoux-based, COSC-certified chronometer movement"
+        },
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2026/04/Hamilton-Khaki-Field-Mechanical-36mm-and-Khaki-Field-Mechanical-250-Limited-5.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2026/04/Hamilton-Khaki-Field-Mechanical-36mm-and-Khaki-Field-Mechanical-250-Limited-6.jpg",
+          "alt": "Hamilton Khaki Field Mechanical 36mm and Khaki Field Mechanical 250 Limited - 6"
+        },
+        {
+          "src": "https://monochrome-watches.com/app/uploads/2026/04/Hamilton-Khaki-Field-Mechanical-36mm-and-Khaki-Field-Mechanical-250-Limited-4.jpg",
+          "alt": "Hamilton Khaki Field Mechanical 36mm and Khaki Field Mechanical 250 Limited - 4"
+        }
+      ],
+      "excerpt": "Although digital cockpits and satellite navigation are the new norm, mechanical pilot and military watches have never gone off the radar thanks to their…",
+      "details": [
+        {
+          "label": "Water resistance",
+          "value": "100 m"
+        },
+        {
+          "label": "Power reserve",
+          "value": "70 hours · 41 hours · 42 hours · 80 hours"
+        }
+      ],
+      "checkedAt": "2026-12-28T19:00:23.208Z"
+    }
+  },
+  {
     "id": "f4d5e7b1f93c033f88",
     "title": "Hands-On: Jack Mason Pursuit Pro Is A Rugged Multi-Purpose Tool Watch",
     "source": "aBlogtoWatch",
@@ -78,7 +1202,7 @@
           "value": "68 hours"
         }
       ],
-      "checkedAt": "2026-12-28T08:06:42.972Z"
+      "checkedAt": "2026-12-28T19:00:24.705Z"
     }
   },
   {
@@ -123,7 +1247,7 @@
       ],
       "excerpt": "28.12.26",
       "details": [],
-      "checkedAt": "2026-12-28T08:06:42.561Z"
+      "checkedAt": "2026-12-28T19:00:24.441Z"
     }
   },
   {
@@ -209,7 +1333,7 @@
           "value": "12 mm"
         }
       ],
-      "checkedAt": "2026-12-28T08:06:42.420Z"
+      "checkedAt": "2026-12-28T19:00:24.118Z"
     }
   },
   {
@@ -291,7 +1415,7 @@
           "value": "000 hours"
         }
       ],
-      "checkedAt": "2026-12-28T08:06:43.579Z"
+      "checkedAt": "2026-12-28T19:00:26.858Z"
     }
   },
   {
@@ -432,7 +1556,7 @@
       ],
       "excerpt": "Earlier this year, Tudor invited a small group of watch media into its Swiss manufacturing network to see what \"Swiss Made\" actually means in…",
       "details": [],
-      "checkedAt": "2026-12-28T08:06:44.519Z"
+      "checkedAt": "2026-12-28T19:00:25.830Z"
     }
   },
   {
@@ -473,7 +1597,7 @@
       ],
       "excerpt": "28.12.26",
       "details": [],
-      "checkedAt": "2026-12-28T08:06:45.042Z"
+      "checkedAt": "2026-12-28T19:00:25.103Z"
     }
   },
   {
@@ -521,7 +1645,7 @@
       ],
       "excerpt": "27.12.26",
       "details": [],
-      "checkedAt": "2026-12-28T08:06:44.786Z"
+      "checkedAt": "2026-12-28T19:00:28.577Z"
     }
   },
   {
@@ -615,7 +1739,7 @@
           "value": "72 hours · 70 hours · 100 hours"
         }
       ],
-      "checkedAt": "2026-12-28T08:06:43.943Z"
+      "checkedAt": "2026-12-28T19:00:27.109Z"
     }
   },
   {
@@ -697,7 +1821,7 @@
           "value": "120 hours"
         }
       ],
-      "checkedAt": "2026-12-28T08:06:46.130Z"
+      "checkedAt": "2026-12-28T19:00:28.029Z"
     }
   },
   {
@@ -738,7 +1862,7 @@
       ],
       "excerpt": "As in any year, 2026 brought a range of winners and losers in the global watch industry, with returning faces and surprising new power…",
       "details": [],
-      "checkedAt": "2026-12-28T08:06:47.189Z"
+      "checkedAt": "2026-12-28T19:00:39.453Z"
     }
   },
   {
@@ -847,12 +1971,12 @@
       ],
       "excerpt": "Another busy year is almost over, and it is time to look back at some of our favorite Sunday Morning Showdowns of the past…",
       "details": [],
-      "checkedAt": "2026-12-28T08:06:46.478Z"
+      "checkedAt": "2026-12-28T19:00:27.396Z"
     }
   },
   {
     "id": "aa710a03415a51788f",
-    "title": "The SUPERLATIVE Podcast: What The GPHG Awards Really Reveal About The Watch Industry With Chris of Free Sprung",
+    "title": "SUPERLATIVE Podcast: Unraveling The Reality Behind GPHG Watch Industry Awards With “Free Sprung” Chris",
     "source": "aBlogtoWatch",
     "date": "2026-12-26T20:00:22.000Z",
     "url": "https://www.ablogtowatch.com/the-superlative-podcast-what-the-gphg-awards-really-reveal-about-the-watch-industry-with-chris-of-free-sprung/",
@@ -1104,7 +2228,7 @@
       ],
       "excerpt": "It's been some time since we visited Philippe Dufour's workshop—at least officially. I'm not sure if my colleagues have stopped in before, which wouldn't…",
       "details": [],
-      "checkedAt": "2026-12-28T08:06:45.924Z"
+      "checkedAt": "2026-12-28T19:00:40.210Z"
     }
   },
   {
@@ -1141,7 +2265,7 @@
       ],
       "excerpt": "As 2026 rolls to an end, our eyes are firmly focused on 2027, and what it might hold, horologically speaking. Following up from Tracey…",
       "details": [],
-      "checkedAt": "2026-12-28T08:06:48.405Z"
+      "checkedAt": "2026-12-28T19:00:40.453Z"
     }
   },
   {
@@ -1166,7 +2290,7 @@
       ],
       "excerpt": "As 2026 rolls to an end, our eyes are firmly focused on 2027, and what it might hold, horologically speaking. So, with that in…",
       "details": [],
-      "checkedAt": "2026-12-28T08:06:48.185Z"
+      "checkedAt": "2026-12-28T19:00:41.283Z"
     }
   },
   {
@@ -1240,7 +2364,7 @@
           "value": "38 hours"
         }
       ],
-      "checkedAt": "2026-12-28T08:06:47.984Z"
+      "checkedAt": "2026-12-28T19:00:41.515Z"
     }
   },
   {
@@ -1277,7 +2401,7 @@
       ],
       "excerpt": "Stanley Kubrick’s influence on cinema is hard to overstate. The Shining and 2001: A Space Odyssey understandably get much of the attention (and, by…",
       "details": [],
-      "checkedAt": "2026-12-28T08:06:47.755Z"
+      "checkedAt": "2026-12-28T19:00:42.001Z"
     }
   },
   {
@@ -1310,7 +2434,7 @@
       ],
       "excerpt": "Besides our classic reviews, introducing or first-look articles, we have more than one special column on MONOCHROME. If you love cars as much as…",
       "details": [],
-      "checkedAt": "2026-12-28T08:06:47.531Z"
+      "checkedAt": "2026-12-28T19:00:41.647Z"
     }
   },
   {
@@ -1492,7 +2616,7 @@
           "value": "12 mm · 5 mm"
         }
       ],
-      "checkedAt": "2026-12-28T08:06:49.111Z"
+      "checkedAt": "2026-12-28T19:00:42.110Z"
     }
   },
   {
@@ -1542,681 +2666,7 @@
           "value": "8.2 mm"
         }
       ],
-      "checkedAt": "2026-12-28T08:06:49.009Z"
-    }
-  },
-  {
-    "id": "7eb69150740c73d377",
-    "title": "The Petrolhead Corner – The Best Stories of The Petrolhead Corner in 2026",
-    "source": "Monochrome Watches",
-    "date": "2026-12-26T09:35:19.000Z",
-    "url": "https://monochrome-watches.com/recap-petrolhead-corner-porsche-911-turbo-s-gt3-touring-donkervoort-p24-rs-auto-union-lucca-bmw-m3-touring-gt3-wells-vertige/",
-    "image": "https://monochrome-watches.com/app/uploads/2026/07/2026-Porsche-911-992.2-Turbo-S-Review-Featured-600x237.jpg",
-    "summary": "What better way to celebrate the natural connection of watches and cars than through a weekly automotive-inspired column? That was the basic idea when…",
-    "mosaicId": "monochrome:https://monochrome-watches.com/recap-petrolhead-corner-porsche-911-turbo-s-gt3-touring-donkervoort-p24-rs-auto-union-lucca-bmw-m3-touring-gt3-wells-vertige/",
-    "readable": true,
-    "alternateImage": "https://monochrome-watches.com/app/uploads/2026/07/2026-Porsche-911-992.2-Turbo-S-Review-Featured.jpg",
-    "reader": {
-      "byline": "Robin Nooy",
-      "lead": "https://monochrome-watches.com/app/uploads/2026/07/2026-Porsche-911-992.2-Turbo-S-Review-Featured.jpg",
-      "images": [
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/07/2026-Porsche-911-992.2-Turbo-S-Review-4.jpg",
-          "alt": "The 2026 Porsche 911 Turbo S is stunning autobahn missile thanks to its 711 horsepower turbocharged 3.0-litre flat-six."
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/07/2026-Porsche-911-992.2-Turbo-S-Review-3.jpg",
-          "alt": "A three-quarter rear view of the 992.2 generation Porsche 911 Turbo S."
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/07/2026-Porsche-911-992.2-Turbo-S-Review-2.jpg",
-          "alt": "The signature air intake ahead of the rear wheel of the Porsche 911 Turbo S is also present in the 992.2 generation."
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/05/2026-Porsche-911-GT3-Touring-992.2-Review-Featured.jpg",
-          "alt": "The 992.2-gen Porsche 911 GT3 Touring is as sharp as knife on the road."
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/05/2026-Porsche-911-GT3-Touring-992.2-Review-13.jpg",
-          "alt": "The Porsche 911 992.2 GT3 Touring offers all of the thrill without the massive GT3 rear wing."
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/05/2026-Porsche-911-GT3-Touring-992.2-Review-12.jpg",
-          "alt": "The 2026 Porsche 992.2-gen 911 GT3 Touring is one of the sharpest handling cars we experienced so far."
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/02/2026-Donkervoort-P24-RS-1.jpg",
-          "alt": "The Dutch-made Donkervoort P24 RS is a full-blown no-compromise supercar."
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/02/2026-Donkervoort-P24-RS-6.jpg",
-          "alt": "The Donkervoort P24 RS weighs only 780 kilos dry yet packs 600 horsepower."
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/02/2026-Donkervoort-P24-RS-7.jpg",
-          "alt": "The Donkervoort P24 RS comes with detacheable aero components that can take it up to 2.3 Gs when cornering."
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/05/Auto-Union-Lucca-1935-land-speed-record-car-recreation-Audi-Tradition-Featured.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/05/Auto-Union-Lucca-1935-land-speed-record-car-recreation-Audi-Tradition-2.jpg",
-          "alt": "Auto Union Typ B Lucca/Avus"
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/05/Auto-Union-Lucca-1935-land-speed-record-car-recreation-Audi-Tradition-4.jpg",
-          "alt": "Auto Union Typ B Lucca/Avus"
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/03/BMW-M3-Touring-GT3-1.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/03/BMW-M3-Touring-GT3-3.jpg",
-          "alt": "BMW M3 Touring GT3 - 3"
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/03/BMW-M3-Touring-GT3-2.jpg",
-          "alt": "BMW M3 Touring GT3 - 2"
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/09/Wells-Vertige-Robin-Wells-Robin-Hall-Featured.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/09/Wells-Vertige-Robin-Wells-Robin-Hall-10.jpg",
-          "alt": "Wells Vertige - Robin Wells, Robin Hall - 10"
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/09/Wells-Vertige-Robin-Wells-Robin-Hall-1.jpg",
-          "alt": "Wells Vertige - Robin Wells, Robin Hall - 1"
-        }
-      ],
-      "excerpt": "What better way to celebrate the natural connection of watches and cars than through a weekly automotive-inspired column? That was the basic idea when…",
-      "details": [],
-      "checkedAt": "2026-12-28T08:06:48.596Z"
-    }
-  },
-  {
-    "id": "60ab45895297a5d77a",
-    "title": "Team aBlogtoWatch’s Picks: The Watches We Wore Most In 2026",
-    "source": "aBlogtoWatch",
-    "date": "2026-12-26T08:01:30.000Z",
-    "url": "https://www.ablogtowatch.com/team-ablogtowatchs-picks-the-watches-we-wore-most-in-2026/",
-    "image": "https://www.ablogtowatch.com/wp-content/uploads/2026/08/Rolex-Oyster-Perpetual-36-Jubilee-Dial-126000-0016-featured-768x346.jpg",
-    "summary": "It’s been an exciting year of watches in 2026, and our team here at aBlogtoWatch is lucky enough to wear a wide variety of…",
-    "mosaicId": "ablogtowatch:https://www.ablogtowatch.com/team-ablogtowatchs-picks-the-watches-we-wore-most-in-2026/",
-    "readable": true,
-    "alternateImage": "https://www.ablogtowatch.com/wp-content/uploads/2026/08/Rolex-Oyster-Perpetual-36-Jubilee-Dial-126000-0016-featured.jpg",
-    "reader": {
-      "byline": "aBlogtoWatch",
-      "lead": "https://www.ablogtowatch.com/wp-content/uploads/2026/08/Rolex-Oyster-Perpetual-36-Jubilee-Dial-126000-0016-featured.jpg",
-      "images": [
-        {
-          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/11/Time-Machines-Ebel-Sport-Chronograph-El-Primero-LOR-Crop-8.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/RZE-UTD-8000-CKO-Orange-Cerakote-Ripley-Watch-1536x1536.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/03/Raymond-Weil-Millesime-Small-Seconds-Tuxedo-Grape-watch-7-1536x1536.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Fears-Brunswick-40-1-1229x1536.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/08/Rolex-Oyster-Perpetual-36-Jubilee-Dial-126000-0016-23-1229x1536.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://www.ablogtowatch.com/wp-content/uploads/2026/12/Omega-SMP-300-Seaweed-Ed-1229x1536.jpg",
-          "alt": ""
-        }
-      ],
-      "excerpt": "It’s been an exciting year of watches in 2026, and our team here at aBlogtoWatch is lucky enough to wear a wide variety of…",
-      "details": [
-        {
-          "label": "Power reserve",
-          "value": "68 hours"
-        }
-      ],
-      "checkedAt": "2026-12-28T08:06:50.336Z"
-    }
-  },
-  {
-    "id": "79fe238568d9e6545e",
-    "title": "The 5 best releases from Cartier in 2026",
-    "source": "Time+Tide",
-    "date": "2026-12-26T07:00:34.000Z",
-    "url": "https://timeandtidewatches.com/the-top-5-cartier-watch-releases-of-2026-list/",
-    "image": "https://timeandtidewatches.com/wp-content/uploads/2026/12/featured-image-top-5-cartier-2026-releases.webp",
-    "summary": "From the long-awaited return of the Roadster to the understated Santos “Ghost”, these are the 5 Cartier releases that impressed us most in 2026",
-    "mosaicId": "timeandtide:https://timeandtidewatches.com/the-top-5-cartier-watch-releases-of-2026-list/",
-    "readable": true,
-    "alternateImage": "https://timeandtidewatches.com/wp-content/uploads/2026/04/Cartier-Santos-Dumont-Gold-silver-prop-1000x667.jpg.webp",
-    "reader": {
-      "byline": "Tom Austin",
-      "lead": "https://timeandtidewatches.com/wp-content/uploads/2026/12/featured-image-top-5-cartier-2026-releases.webp",
-      "images": [
-        {
-          "src": "https://timeandtidewatches.com/wp-content/uploads/2026/04/Cartier-Santos-Dumont-Gold-silver-prop-1000x667.jpg.webp",
-          "alt": "Cartier Santos Dumont Gold silver prop"
-        },
-        {
-          "src": "https://timeandtidewatches.com/wp-content/uploads/2026/07/cartier-santos-de-cartier-chronograph-1-1000x667.jpg.webp",
-          "alt": "cartier santos de cartier chronograph 1"
-        },
-        {
-          "src": "https://timeandtidewatches.com/wp-content/uploads/2026/04/Cartier-Tortue-Monopoussoir-2026-1000x667.jpg.webp",
-          "alt": "Cartier Tortue Monopoussoir 2026"
-        },
-        {
-          "src": "https://timeandtidewatches.com/wp-content/uploads/2026/09/cartier-roadster-novelties-2026-5-1000x667.jpg.webp",
-          "alt": "cartier roadster novelties 2026 5"
-        },
-        {
-          "src": "https://timeandtidewatches.com/wp-content/uploads/2026/04/Cartier-Santos-de-Cartier-Medium-Ghost-1000x667.jpg.webp",
-          "alt": "Cartier Santos de Cartier Medium Ghost"
-        }
-      ],
-      "excerpt": "26.12.26",
-      "details": [
-        {
-          "label": "Case thickness",
-          "value": "7.3 mm · 83 mm"
-        }
-      ],
-      "checkedAt": "2026-12-28T08:06:50.800Z"
-    }
-  },
-  {
-    "id": "b29f270c5e25fbbed4",
-    "title": "The Watch And The Wearer: The GI’s Cigarette-Ration Patek",
-    "source": "Fratello",
-    "date": "2026-12-26T06:00:26.000Z",
-    "url": "https://www.fratellowatches.com/the-watch-and-the-wearer-the-gis-cigarette-ration-patek/",
-    "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/11/Screenshot-2026-11-22-at-12.57.38-pm.jpg",
-    "summary": "Most Patek Philippe stories are about the people who could afford one. Today’s story is about a young American soldier who couldn’t but found…",
-    "mosaicId": "fratello:https://www.fratellowatches.com/the-watch-and-the-wearer-the-gis-cigarette-ration-patek/",
-    "readable": true,
-    "alternateImage": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/11/The-Patek-source-Antiqorum.jpg",
-    "reader": {
-      "byline": "Henry Black",
-      "lead": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/11/Screenshot-2026-11-22-at-12.57.38-pm.jpg",
-      "images": [
-        {
-          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/11/The-Patek-source-Antiqorum.jpg",
-          "alt": "December 2007 Auction"
-        },
-        {
-          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/11/25-%E2%81%84-49-More-details-Union-soldiers-in-the-trenches-just-prior-to-the-Second-Battle-of-Fredericksburg-in-May-1863-Source-Patek-Philippe.jpg",
-          "alt": "The Patek manufacture in the 1850s"
-        },
-        {
-          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/11/Battle-of-Pleasant-Hill-April-9-1864.-Source-Wikipedia.jpg",
-          "alt": "Battle of Pleasant Hill, April 9, 1864"
-        },
-        {
-          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/11/25-%E2%81%84-49-More-details-Union-soldiers-in-the-trenches-just-prior-to-the-Second-Battle-of-Fredericksburg-in-May-1863-Source-Wikipedia.jpg",
-          "alt": "Union soldiers in the trenches, just prior to the Second Battle of Fredericksburg in May 1863 Source Wikipedia"
-        },
-        {
-          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/11/Camille-Armand-Jules-Marie-de-Polignac.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/11/Banks-army-crossing-the-Cane-River-March-31-1864.-Source-Wikipedia.jpg",
-          "alt": "Banks' army crossing the Cane River, March 31, 1864. Source: Wikipedia"
-        },
-        {
-          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/11/The-Franco-Prussian-War-source-Wikipedia.jpg",
-          "alt": "<i>The Siege Of Paris</i> (1870–71), a Franco-Prussian War painting by Ernest Meissonier"
-        },
-        {
-          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/11/Screenshot-2026-11-22-at-12.54.19-pm.jpg",
-          "alt": "The 96mm watch (lot 391) as sold by Antiquorum, compared to a 56mm pocket watch from the same auction (lot 307)"
-        }
-      ],
-      "excerpt": "A suitcase of cigarettes, a Paris flea market, and an outstanding discovery...",
-      "details": [],
-      "checkedAt": "2026-12-28T08:06:50.929Z"
-    }
-  },
-  {
-    "id": "b9ed1ae480cb5c950f",
-    "title": "Worn & Wound’s Best of 2026 Readers’ Poll: Best Debut Watch From a New Brand",
-    "source": "Worn & Wound",
-    "date": "2026-12-25T19:00:37.000Z",
-    "url": "https://wornandwound.com/worn-wounds-best-of-2026-readers-poll-best-debut-watch-from-a-new-brand/",
-    "image": "https://wornandwound.com/library/uploads/2026/04/UG-Polerouter-2026-79.jpg",
-    "summary": "This year saw the debut of several new brands, and the reemergence of a few very well known brands from the past. In our…",
-    "mosaicId": "wornandwound:https://wornandwound.com/worn-wounds-best-of-2026-readers-poll-best-debut-watch-from-a-new-brand/",
-    "readable": true,
-    "alternateImage": "https://wornandwound.com/library/uploads/2026/12/bestof26.jpg",
-    "reader": {
-      "byline": "Worn & Wound",
-      "lead": "https://wornandwound.com/library/uploads/2026/04/UG-Polerouter-2026-79.jpg",
-      "images": [
-        {
-          "src": "https://wornandwound.com/library/uploads/2026/12/bestof26.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://wornandwound.com/library/uploads/2026/08/Legare-Chapter-1-4.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://wornandwound.com/library/uploads/2026/04/UG-Polerouter-2026-75.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://wornandwound.com/library/uploads/2026/05/Parivas-Exo.1-Interview-97.jpg",
-          "alt": ""
-        }
-      ],
-      "excerpt": "This year saw the debut of several new brands, and the reemergence of a few very well known brands from the past. In our…",
-      "details": [],
-      "checkedAt": "2026-12-28T08:06:50.806Z"
-    }
-  },
-  {
-    "id": "6d7170dca636706d84",
-    "title": "Year In Review: The #12 Story of '26: A Deep Dive Into The Longines Heritage Workshop",
-    "source": "Hodinkee",
-    "date": "2026-12-25T18:00:00.000Z",
-    "url": "https://www.hodinkee.com/articles/the-12-story-of-26-a-deep-dive-into-the-longines-heritage-workshop",
-    "image": "https://hodinkee.imgix.net/uploads/articles/021ab573-761c-4dcb-84ad-645cb7ee9e47/Longines-Heritage.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=2000",
-    "summary": "Stepping inside the crown jewel of Longines headquarters in Saint-Imier, where a small team of watchmakers and jewelers works amid a treasure trove of…",
-    "mosaicId": "hodinkee:https://www.hodinkee.com/articles/the-12-story-of-26-a-deep-dive-into-the-longines-heritage-workshop",
-    "readable": true,
-    "alternateImage": "https://hodinkee.imgix.net/uploads/articles/04c6368b-b993-4ef7-ae80-6a06db313d1c/longines-heritage-workshop-header.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1200&h=630&fit=crop",
-    "reader": {
-      "byline": "TanTan Wang",
-      "lead": "https://hodinkee.imgix.net/uploads/articles/04c6368b-b993-4ef7-ae80-6a06db313d1c/longines-heritage-workshop-header.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1200&h=630&fit=crop",
-      "images": [
-        {
-          "src": "https://hodinkee.imgix.net/uploads/articles/04c6368b-b993-4ef7-ae80-6a06db313d1c/longines-heritage-workshop-header.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&fit=crop&ch=Width%2CDPR%2CSave-Data&alt=",
-          "alt": "\""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/images/0da541ed-96f3-467a-9140-197d6566e3ad/TanTan2.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&h=36&w=36&dpr=2",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/422315db-af88-47b5-9b93-8e6e6d64776e/tan2h-longines-heritage-workshop-archives-08808-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "Wide shot of the Longines Headquarters in St Imier"
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/30a62ebc-1ab2-4814-8714-f707a09f1589/tan2h-longines-heritage-workshop-archives-08799-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "A field of corn."
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/5b8c3652-4e56-4b83-85a0-551556ab1873/tan2h-longines-heritage-workshop-archives-08620--mainspringcompress.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "A wide shot of the heritage workshop stockroom."
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/43781844-9601-4c8d-abdc-a703ebaebdcf/tan2h-longines-heritage-workshop-archives-08368-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "A drawer of various Longines boxes in the storeroom."
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/a5677f2d-8544-44d1-ad06-1e48c03b2f1b/tan2h-longines-heritage-workshop-archives-08377-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "A closeup of parts boxes in the stockroom."
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/822e0fb7-e342-4347-8bac-2fc8e14e40ae/tan2h-longines-heritage-workshop-archives-08374-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "A closeup of red Longines boxes in the storeroom."
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/1bd1399c-4c4e-42b8-9111-54f0b91537d2/tan2h-longines-heritage-workshop-archives-08372-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "A closeup on a chronograph box labeled \"Fabrique des Longines\""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/a7512779-8137-4068-89a3-c15e2541136b/tan2h-longines-heritage-workshop-archives-08383-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "A tray of Longines parts opened up in a drawer."
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/ac7c1a94-77ea-43c9-880d-15760c41563e/tan2h-longines-heritage-workshop-archives-08379-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "A closeup of tray of parts."
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/c62d75ec-cdbe-4c7f-8085-ccd1ea1bd98a/tan2h-longines-heritage-workshop-archives-08393-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "A macro shot of watch parts."
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/2d389192-cd52-45a7-b077-e4dca4b91924/tan2h-longines-heritage-workshop-archives-08417--mainspringcompress.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "A wide shot of a parts tray sitting on top of an open drawer."
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/7dbd7337-f716-4ead-8f87-b47ec5abdc77/tan2h-longines-heritage-workshop-archives-08424-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "A 13zn plate and spring.",
-          "caption": "13ZN"
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/7864b2ba-7f9a-429a-b6b1-1dad9fb192b8/tan2h-longines-heritage-workshop-archives-08416-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "Another wide shot of an open drawer."
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/3d145993-ab95-428b-86b2-9842f77faa76/tan2h-longines-heritage-workshop-archives-08413-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "Tray of watch parts."
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/aae0c826-17cc-44c5-9799-842c3eed2229/tan2h-longines-heritage-workshop-archives-08412-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "A printed schematic of an old Longines movement."
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/1b5b9083-d420-40d5-a69d-2d64d589d939/tan2h-longines-heritage-workshop-archives-08439-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=crop&ar=3%3A2",
-          "alt": "A printed record."
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/8d18ec97-0ec8-46a9-93d8-29ec33649815/tan2h-longines-heritage-workshop-archives-08444-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=crop&ar=3%3A2",
-          "alt": "Header of the printed record."
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/11f2ab76-bba3-41e4-8d17-16b1a3ef7ffe/tan2h-longines-heritage-workshop-archives-08440-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=crop&ar=3%3A2",
-          "alt": "Body of the printed record."
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/b6f45208-2ea9-4530-a122-011922d64e84/tan2h-longines-heritage-workshop-archives-08463-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "A tray of little boxes all packed together in one drawer."
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/60d17afa-5612-4841-9ae3-56ca85eae9b7/tan2h-longines-heritage-workshop-archives-08452-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "A tray of gears."
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/089e1cf9-9957-491b-9d4f-bcae2d3f4312/tan2h-longines-heritage-workshop-archives-08467-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "Sapphire jewels."
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/39b44ade-20f4-4056-a6e0-909e17e88fe1/tan2h-longines-heritage-workshop-archives-08476-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "Blue sapphire jewels in a box."
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/c6d59768-e012-4b1b-a34b-685f30656e7a/tan2h-longines-heritage-workshop-archives-08483-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "A bin of crowns."
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/2b507ab9-8d31-4d91-8f76-b311a1d660e7/tan2h-longines-heritage-workshop-archives-08489-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/d9683f85-4430-49c9-90f6-2c99fd7c0499/tan2h-longines-heritage-workshop-archives-08492-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "",
-          "caption": "Crowns for pocket watches Longines supplied to the Ottoman Empire."
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/ceba2422-2e14-4add-98a7-bb95539d0dce/tan2h-longines-heritage-workshop-archives-08500-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "A drawer of watch crystals."
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/d7c01bb5-166b-440d-b747-3f2582823659/tan2h-longines-heritage-workshop-archives-08550-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "A tray of watch hands mixed together."
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/cbc765fd-e669-407f-b449-8e2c9199a43a/tan2h-longines-heritage-workshop-archives-08523-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "Another set of mixed watch hands."
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/e3a1c397-7a38-4931-bd23-2b4ac67ef2c9/tan2h-longines-heritage-workshop-archives-08517-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "An open box with cathedral hands inside."
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/e234c23c-ebcf-4ce7-972a-07a6bdf5c89a/tan2h-longines-heritage-workshop-archives-08519-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "Another drawer of boxes and part trays."
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/15bf8df4-fdc1-4983-9f5d-02344f22bd34/tan2h-longines-heritage-workshop-archives-08604-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "A closeup of the workshop lab coat with the vintage Longines logo printed on the pocket."
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/53554856-64e0-4742-8d0f-b51837be48be/tan2h-longines-heritage-workshop-archives-08629-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "The drawer labels."
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/6e771abe-55db-4318-b4b5-4947888589c7/tan2h-longines-heritage-workshop-archives-08595-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "A box with dials inside."
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/23f34b91-96d0-4053-9a86-faf5ca6c9992/tan2h-longines-heritage-workshop-archives-08589-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "A tray of watch dials."
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/7f50e3f5-73c0-4df9-86cb-63a434bb57b8/tan2h-longines-heritage-workshop-archives-08591-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "A closeup of a watch dial."
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/d6ba10ba-803a-47c2-89ef-6d31822bb507/tan2h-longines-heritage-workshop-archives-08563-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "Another closeup of a watch dial."
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/96084e2e-82eb-4cce-8b66-14e17e3a3aa7/tan2h-longines-heritage-workshop-archives-08565-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/897f7bf6-bee6-42f4-98de-a7b3e6f06c08/tan2h-longines-heritage-workshop-archives-08574-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "A closeup of a watch dial with three scales on it."
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/ec8c7289-cd1b-4e3a-9be0-1e5a356f39c4/tan2h-longines-heritage-workshop-archives-08597-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "A Longines Ferrari case held up by a hand.",
-          "caption": "The case for an old Longines chronograph, in collaboration with Ferrari."
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/88977d9c-b651-4d29-a906-babe08d1be36/tan2h-longines-heritage-workshop-archives-08615-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "A cuff watch case."
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/2311dd6c-9552-4668-bd7c-34ff3da10052/tan2h-longines-heritage-workshop-archives-08644-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "A printed old schematic."
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/3958f998-b857-4dd2-9245-6d1fd98cb37b/tan2h-longines-heritage-workshop-archives-08648-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "Another printed schematic."
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/f3a776c0-20fc-4e3d-bf68-2e9020de339a/tan2h-longines-heritage-workshop-archives-08661-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "Movement design on a page in the records."
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/786dbef3-56a1-422d-9d1a-cffd14b4e7aa/tan2h-longines-heritage-workshop-archives-08367-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "A wide shot of the hills in St. Imier"
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/49d7923f-2f1f-4fda-8971-01571c963da2/tan2h-longines-heritage-workshop-archives-08730--mainspringcompress.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "A wide shot of the Longines Heritage Workshop"
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/a8ae61d8-4590-47f1-8344-a09b5ff6092f/tan2h-longines-heritage-workshop-archives-08663-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "A Longines World Service plaque on a window."
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/5c044898-0455-4f72-8ec4-f3178851a589/tan2h-longines-heritage-workshop-archives-08779--mainspringcompress.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "A wristshot of a Longines Ultra Chron",
-          "caption": "On the wrist of a Longines staffer, a vintage Longines Ultra-Chron."
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/810b3a2c-e86f-4f08-a119-289e6bbcd728/tan2h-longines-heritage-workshop-archives-08668-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "Some machines in the workshop on a table."
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/d1e61f84-2499-4ccb-8fd4-debb17de84d3/tan2h-longines-heritage-workshop-archives-08665-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "More machines on a workshop table."
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/0be12c29-6d9d-4f1c-aaae-807e04e35411/tan2h-longines-heritage-workshop-archives-08767-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "A wachmaker at work with headphones on."
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/a1d768ca-e8fa-497f-9db2-b3bbbae488ec/tan2h-longines-heritage-workshop-archives-08678--mainspringcompress.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "A vintage Longines pocket watch."
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/287f6d0e-d965-4322-87a0-05c9a305b19a/tan2h-longines-heritage-workshop-archives-08689-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "Longines caseback."
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/a51ffee7-f158-4752-88d5-8c0bb4cb89ed/tan2h-longines-heritage-workshop-archives-08686-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "A closeup of the blued hands on the pocket watch."
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/31258d84-42f7-49af-b333-4545d7b9c338/tan2h-longines-heritage-workshop-archives-08676--mainspringcompress.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "Longines caliber inside the pocketwatch."
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/756eee62-8332-4d98-bb70-1310e102db47/tan2h-longines-heritage-workshop-archives-08771-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "Another watchmaker at work by the window."
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/6de1537d-d48f-42d5-a3a3-65c6b8ac7b19/tan2h-longines-heritage-workshop-archives-08724-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "A Longines movement being disassembled into a tray to wash."
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/fbe50e57-c4ec-43bc-b3d5-c7a4a9cb687b/tan2h-longines-heritage-workshop-archives-08719-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "An old tool box."
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/eea8a237-266c-4f6b-b710-1dd5c7dc3589/tan2h-longines-heritage-workshop-archives-08710--mainspringcompress.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "A tool for the balance regulation."
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/a13605a5-abe1-48c0-9668-e5a4c52a4ba9/tan2h-longines-heritage-workshop-archives-08744-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "A Longines framed tray."
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/media_library/6dc42084-4120-495a-bc95-c4dd7b7a1b43/tan2h-longines-heritage-workshop-archives-08365-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "A shot of the Longines facility."
-        }
-      ],
-      "excerpt": "In the quiet Swiss town of Saint-Imier, a thirty-minute drive from Neuchâtel and passed through the Jura mountains, sits Longines' headquarters. While the buildings…",
-      "details": [],
-      "checkedAt": "2026-12-28T08:06:50.862Z"
-    }
-  },
-  {
-    "id": "b317866679aeb3084b",
-    "title": "7 of the best 2026 watches priced between US$1,000 – US$5,000",
-    "source": "Time+Tide",
-    "date": "2026-12-25T14:31:50.000Z",
-    "url": "https://timeandtidewatches.com/7-of-the-best-2026-watches-priced-between-us1000-us5000-lists/",
-    "image": "https://timeandtidewatches.com/wp-content/uploads/2026/12/best-watches-of-2026-1000-to-5000.jpg",
-    "summary": "Zach picks 7 of the best watches launched in 2026 within a more entry-luxury segment between US$1,000 and US$5,000.",
-    "mosaicId": "timeandtide:https://timeandtidewatches.com/7-of-the-best-2026-watches-priced-between-us1000-us5000-lists/",
-    "readable": true,
-    "alternateImage": "https://timeandtidewatches.com/wp-content/uploads/2026/11/studio-underd0g-04series-1-1000x563.jpg.webp",
-    "reader": {
-      "byline": "Zach Blass",
-      "lead": "https://timeandtidewatches.com/wp-content/uploads/2026/12/best-watches-of-2026-1000-to-5000.jpg",
-      "images": [
-        {
-          "src": "https://timeandtidewatches.com/wp-content/uploads/2026/11/studio-underd0g-04series-1-1000x563.jpg.webp",
-          "alt": "studio underd0g 04series 1"
-        },
-        {
-          "src": "https://timeandtidewatches.com/wp-content/uploads/2026/11/studio-underd0g-04series-2-1000x667.jpg.webp",
-          "alt": "studio underd0g 04series 2"
-        },
-        {
-          "src": "https://timeandtidewatches.com/wp-content/uploads/2026/11/studio-underd0g-04series-13-1000x667.jpg.webp",
-          "alt": "studio underd0g 04series 13"
-        },
-        {
-          "src": "https://timeandtidewatches.com/wp-content/uploads/2026/08/echo-neutra-rivanera-rosa-depoca-founders-fest-34-1000x667.jpg.webp",
-          "alt": "echo neutra rivanera rosa d'epoca founders fest 34"
-        },
-        {
-          "src": "https://timeandtidewatches.com/wp-content/uploads/2026/08/echo-neutra-rivanera-rosa-depoca-founders-fest-15-1000x667.jpg.webp",
-          "alt": "echo neutra rivanera rosa d'epoca founders fest 15"
-        },
-        {
-          "src": "https://timeandtidewatches.com/wp-content/uploads/2026/11/baltic-stepgraph-pebble-11-1000x667.jpg.webp",
-          "alt": "baltic stepgraph pebble 11"
-        },
-        {
-          "src": "https://timeandtidewatches.com/wp-content/uploads/2026/11/baltic-stepgraph-pebble-5-1000x667.jpg.webp",
-          "alt": "baltic stepgraph pebble 5"
-        },
-        {
-          "src": "https://timeandtidewatches.com/wp-content/uploads/2026/11/baltic-stepgraph-pebble-8-1000x667.jpg.webp",
-          "alt": "baltic stepgraph pebble 8"
-        },
-        {
-          "src": "https://timeandtidewatches.com/wp-content/uploads/2026/03/longines-hydroconquest-3-1000x667.jpg.webp",
-          "alt": "longines hydroconquest 3"
-        },
-        {
-          "src": "https://timeandtidewatches.com/wp-content/uploads/2026/03/longines-hydroconquest-10-1000x667.jpg.webp",
-          "alt": "longines hydroconquest 10"
-        },
-        {
-          "src": "https://timeandtidewatches.com/wp-content/uploads/2026/03/longines-hydroconquest-2-1000x667.jpg.webp",
-          "alt": "longines hydroconquest 2"
-        },
-        {
-          "src": "https://timeandtidewatches.com/wp-content/uploads/2026/11/anoma-a2-2-1000x667.jpg.webp",
-          "alt": "anoma a2 2"
-        },
-        {
-          "src": "https://timeandtidewatches.com/wp-content/uploads/2026/11/anoma-a2-5-1000x667.jpg.webp",
-          "alt": "anoma a2 5"
-        },
-        {
-          "src": "https://timeandtidewatches.com/wp-content/uploads/2026/08/wren-diver-one-abyss-7-1000x667.jpg.webp",
-          "alt": "wren diver one abyss 7"
-        },
-        {
-          "src": "https://timeandtidewatches.com/wp-content/uploads/2026/10/wren-vessel-12-1000x667.jpg.webp",
-          "alt": "wren vessel 12"
-        },
-        {
-          "src": "https://timeandtidewatches.com/wp-content/uploads/2026/10/wren-vessel-10-1000x667.jpg.webp",
-          "alt": "wren vessel 10"
-        },
-        {
-          "src": "https://timeandtidewatches.com/wp-content/uploads/2026/10/wren-vessel-4-1000x667.jpg.webp",
-          "alt": "wren vessel 4"
-        },
-        {
-          "src": "https://timeandtidewatches.com/wp-content/uploads/2026/03/King-Seiko-titanium-VANAC-feature-1000x563.jpg.webp",
-          "alt": "King Seiko titanium VANAC feature"
-        },
-        {
-          "src": "https://timeandtidewatches.com/wp-content/uploads/2026/03/King-Seiko-Titanium-VANAC-purple-1000x667.jpg.webp",
-          "alt": "King Seiko Titanium VANAC purple"
-        },
-        {
-          "src": "https://timeandtidewatches.com/wp-content/uploads/2026/03/King-Seiko-Titanium-VANAC-caseback-1000x667.jpg.webp",
-          "alt": "King Seiko Titanium VANAC caseback"
-        },
-        {
-          "src": "https://timeandtidewatches.com/wp-content/uploads/2026/03/King-Seiko-Titanium-VANAC-black-1000x667.jpg.webp",
-          "alt": "King Seiko Titanium VANAC black"
-        }
-      ],
-      "excerpt": "26.12.26",
-      "details": [
-        {
-          "label": "Case diameter",
-          "value": "37 mm · 39 mm · 41 mm"
-        },
-        {
-          "label": "Case thickness",
-          "value": "13.5 mm · 7 mm · 14 mm · 11.7 mm · 9.8 mm"
-        },
-        {
-          "label": "Water resistance",
-          "value": "50 m · 30 m · 300 m · 70 m · 100 m"
-        },
-        {
-          "label": "Power reserve",
-          "value": "42 hours · 46 hours · 63 hours · 72 hours · 50 hours"
-        }
-      ],
-      "checkedAt": "2026-12-28T08:06:52.087Z"
+      "checkedAt": "2026-12-28T19:00:42.548Z"
     }
   }
 ]
