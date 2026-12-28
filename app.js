@@ -785,7 +785,7 @@ function home() {
       <div class="hero-content wrap">
         <div class="hero-copy">
           <p class="kicker">Vintage &amp; modern watches</p>
-          <h1 id="hero-title">worth a<br><span>second look</span></h1>
+          <h1 id="hero-title">intentionally<br><span>sourced</span></h1>
           ${recentWatches.length ? `<a class="shop-link" href="/available/">Shop watches ${arrow}</a>`
             : `<a class="shop-link" href="/collection/">Explore the collection ${arrow}</a>`}
         </div>

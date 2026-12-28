@@ -12,7 +12,7 @@
   <link rel="preload" as="font" href="/assets/inter.woff2" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/style.css?v=studio-edition-13">
   <!-- home motion -->
-  <script defer src="/app.js?v=studio-edition-13"></script>
+  <script defer src="/app.js?v=studio-edition-14"></script>
   <script defer src="/analytics.js?v=1"></script>
 </head>
 <body id="top">
