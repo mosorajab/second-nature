@@ -555,9 +555,10 @@ header .header-actions svg { width: 20px; height: 20px; }
   opacity: .48;
   transition: right .35s var(--ease), opacity .25s;
 }
+.shop-link[href="/available/"] { --arrow-gap: 0px; --arrow-size: 0px; }
 .shop-link .arrow { width: var(--arrow-size); height: var(--arrow-size); }
 @media (hover: hover) and (pointer: fine) {
-  .shop-link:hover::after { right: -3px; opacity: 1; }
+  .shop-link:hover::after { right: 0; opacity: 1; }
   .shop-link:hover .arrow { transform: translateX(3px); }
 }
 .shop-link:focus-visible::after { right: 0; opacity: 1; }
