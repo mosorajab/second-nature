@@ -1,5 +1,223 @@
 [
   {
+    "id": "14cc51b24e134fc174",
+    "title": "SJX Podcast: Best Complications of 2026",
+    "source": "SJX Watches",
+    "date": "2026-12-29T01:00:01.000Z",
+    "url": "https://watchesbysjx.com/2026/12/sjx-podcast-episode-60.html",
+    "image": "https://watchesbysjx.com/wp-content/uploads/2026/12/SJX-Podcast-EP60-3x2_HEADER-300x200.jpg",
+    "summary": "Following a landmark year for complications in 2025, this year was relatively quiet. On the latest episode of the SJX Podcast, Brandon Moore and…",
+    "mosaicId": "sjx:https://watchesbysjx.com/2026/12/sjx-podcast-episode-60.html",
+    "readable": true,
+    "reader": {
+      "byline": "Brandon Moore",
+      "lead": "",
+      "images": [],
+      "excerpt": "",
+      "details": [],
+      "checkedAt": "2026-12-29T02:24:33.211Z"
+    }
+  },
+  {
+    "id": "fa0297fb529228a40d",
+    "title": "Dispatch: A Day In Tokyo With Casio And The Man Who Invented The G-Shock",
+    "source": "Hodinkee",
+    "date": "2026-12-28T20:00:00.000Z",
+    "url": "https://www.hodinkee.com/articles/a-day-in-tokyo-with-g-shock-and-its-inventor",
+    "image": "https://hodinkee.imgix.net/uploads/articles/48b68cb5-a07d-40e0-8203-30b4a5c7b1a2/CasioTokyoDayHeader.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=2000",
+    "summary": "Going behind closed doors at Casio's R&D Lab, and revisiting horological history with the legendary Kikuo Ibe at the Toshio Kashio Memorial Museum of…",
+    "mosaicId": "hodinkee:https://www.hodinkee.com/articles/a-day-in-tokyo-with-g-shock-and-its-inventor",
+    "readable": true,
+    "alternateImage": "https://hodinkee.imgix.net/uploads/articles/48b68cb5-a07d-40e0-8203-30b4a5c7b1a2/CasioTokyoDayHeader.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1200&h=630&fit=crop",
+    "reader": {
+      "byline": "TanTan Wang",
+      "lead": "https://hodinkee.imgix.net/uploads/articles/48b68cb5-a07d-40e0-8203-30b4a5c7b1a2/CasioTokyoDayHeader.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1200&h=630&fit=crop",
+      "images": [
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/6434afd0-9e30-43fc-ade9-e3d8f5446c5d/tan2h-casio-tokyo-2026-00585-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/63b21e6f-9468-4631-b701-abacb81329da/tan2h-casio-tokyo-2026-00592-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "",
+          "caption": "The legendary playground next to Casio Hamura."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/1feddf02-c4f3-4a8f-8c3e-091553adce76/tan2h-casio-tokyo-2026-00680-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/8b737703-7aae-4530-9d5e-535aca27fa91/tan2h-casio-tokyo-2026-00626-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/154eb110-7a38-4dfc-8e29-24b1d304aa4b/tan2h-casio-tokyo-2026-00277-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/43db9935-3fc0-4a18-b2ab-3681fc1a7372/tan2h-casio-tokyo-2026-00037-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/a12460be-42d9-43d2-b97c-229982006ded/tan2h-casio-tokyo-2026-00040-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/0dc2bb11-4b99-4c60-a670-ee368eab7378/tan2h-casio-tokyo-2026-00032-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/d35734a7-fe25-41ce-92b9-b22125e4a72f/tan2h-casio-tokyo-2026-00061-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "",
+          "caption": "Artificial sweat. Mmmm."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/5426ef93-5b93-4e97-9874-b5e0dbaa59c4/tan2h-casio-tokyo-2026-00551-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "",
+          "caption": "A candidate for today's tests."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/a47eed3f-f6b1-4722-8081-10151a9166c9/tan2h-casio-tokyo-2026-00491-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/4bc4bc00-8d9e-4531-8234-05b6f8a587a2/tan2h-casio-tokyo-2026-00456-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/507cd545-18e2-4e26-ad82-fad0cff611b4/tan2h-casio-tokyo-2026-00439-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "",
+          "caption": "The ol' slam-a-watch-into-concrete-below contraption at work."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/b8c1a166-01a4-42d8-b749-ccb4bc0b9ded/tan2h-casio-tokyo-2026-00288-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/92e25cbc-d4cf-46b8-8f13-6540f0b07974/tan2h-casio-tokyo-2026-00289-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/8ba3e714-b4d3-495e-9890-728bfd6211f8/tan2h-casio-tokyo-2026-00314-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/9bfdd1bd-521c-43d9-87c1-58ba957fb578/tan2h-casio-tokyo-2026-00351-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "",
+          "caption": "An ESD simulator gun at work to test the anti-static standards."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/e23f0121-6b0d-4480-a489-5dcaebc2fc57/tan2h-casio-tokyo-2026-00423-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/cc6cf348-858b-4fe9-8222-4d1c3c9cea31/tan2h-casio-tokyo-2026-00408-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/691929ca-9ec6-4878-ab65-d113534549d0/tan2h-casio-tokyo-2026-00230-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=crop&ar=3%3A2",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/63821aa0-9fc6-4855-8a21-f8f159b92800/tan2h-casio-tokyo-2026-00249-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=crop&ar=3%3A2",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/580a09ff-6a00-4ebc-a9d7-2e37091bb8fe/tan2h-casio-tokyo-2026-00269-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=crop&ar=3%3A2",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/2d024aca-2cc4-4931-b33b-94267d2ce8f4/tan2h-casio-tokyo-2026-00202-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=crop&ar=3%3A2",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/08393e69-8cd0-4c58-9201-e5032e8f0523/tan2h-casio-tokyo-2026-00172-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=crop&ar=3%3A2",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/d50635f7-f330-4df1-ba32-6c2382ceba54/tan2h-casio-tokyo-2026-00151-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=crop&ar=3%3A2",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/a63a141a-d189-43e9-bec2-8228e84ed129/tan2h-casio-tokyo-2026-00141-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=crop&ar=3%3A2",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/20ffcad5-b6e8-4fc6-9e86-abc27c3f87b7/tan2h-casio-tokyo-2026-00109-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/23e4b227-df51-4cf7-b572-eeca0e265a66/tan2h-casio-tokyo-2026-00097-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/23a71b4b-d7d9-4a25-a949-94d5b36db774/tan2h-casio-tokyo-2026-00086-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "",
+          "caption": "A Mudmaster at work."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/1d54fe5b-0334-462b-a45d-f6b6a82b89d4/tan2h-casio-tokyo-2026-00944-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "",
+          "caption": "The museum is free to visit, but an appointment is necessary."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/21e55fdd-0c31-4229-a4ef-1c8e66271d85/tan2h-casio-tokyo-2026-01064-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/dcf3b369-a307-48d1-b939-d61fe19aa0f1/tan2h-casio-tokyo-2026-00782-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/e5f7881b-d77d-4413-9f3f-212f32beef65/tan2h-casio-tokyo-2026-00977-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "",
+          "caption": "The keypad of the Casio 14-A, the world's first compact electronic calculator."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/2163dc22-347c-49d4-870c-38394f975913/tan2h-casio-tokyo-2026-01008-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/85e5eb3f-8c35-4981-ac8a-4f029ba151a1/tan2h-casio-tokyo-2026-00984-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/b22b53d6-2401-4ce4-a042-27042137cfcb/tan2h-casio-tokyo-2026-00792-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/74ee76af-85cc-476f-9803-ed7781d7ca29/tan2h-casio-tokyo-2026-01000-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "",
+          "caption": "Some Casiotron models on display."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/f8808dd7-ef35-4057-96b2-5cf63262003b/tan2h-casio-tokyo-2026-01004-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/884f6195-f66c-4bb8-9620-3ccad2503cdd/tan2h-casio-tokyo-2026-01005-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/29d4f5d9-1f84-4f8b-9c8e-ec6ae161d2b5/tan2h-casio-tokyo-2026-00910-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/e8059768-c46f-42da-8b1a-ccddaac5b964/tan2h-g-shock-blueroseproject-02079-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "",
+          "caption": "This year's Blue Rose Project (partially) realized Kikuo Ibe's dream sapphire G-Shock idea, sans bracelet."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/54c87ad3-d62e-4766-8cee-b6378591937c/tan2h-casio-tokyo-2026-00862-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": ""
+        }
+      ],
+      "excerpt": "Most watch nerds probably know the origin story of Kikuo Ibe and his invention of the G-Shock, revealed to the world in 1983. But…",
+      "details": [],
+      "checkedAt": "2026-12-29T02:24:32.182Z"
+    }
+  },
+  {
     "id": "4d1bf4c4794b6b9fec",
     "title": "Year In Review: The #6 Story of '26: The Patek Philippe Split-Seconds Wristwatch",
     "source": "Hodinkee",
@@ -667,7 +885,7 @@
           "value": "15 mm · 35 mm · 93 mm"
         }
       ],
-      "checkedAt": "2026-12-28T19:00:22.345Z"
+      "checkedAt": "2026-12-29T02:24:32.452Z"
     }
   },
   {
@@ -769,7 +987,7 @@
           "value": "70 hours · 72 hours · 80 hours"
         }
       ],
-      "checkedAt": "2026-12-28T19:00:21.363Z"
+      "checkedAt": "2026-12-29T02:24:31.877Z"
     }
   },
   {
@@ -802,7 +1020,7 @@
       ],
       "excerpt": "29.12.26",
       "details": [],
-      "checkedAt": "2026-12-28T19:00:22.780Z"
+      "checkedAt": "2026-12-29T02:24:32.736Z"
     }
   },
   {
@@ -882,7 +1100,7 @@
       ],
       "excerpt": "In a Pusha T verse, every detail is chosen with purpose. Watches have long been a constant in his lyrics–they are part status symbol…",
       "details": [],
-      "checkedAt": "2026-12-28T19:00:22.192Z"
+      "checkedAt": "2026-12-29T02:24:34.104Z"
     }
   },
   {
@@ -892,7 +1110,7 @@
     "date": "2026-12-28T12:00:25.000Z",
     "url": "https://www.fratellowatches.com/omega-adds-two-bronze-gold-bracelets-to-the-seamaster-300-and-speedmaster-chronoscope-collections/",
     "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Omega-Bronze-Gold-Seamaster-300-Speedmaster-Chronoscope-Dec-2026-cover-.jpg",
-    "summary": "Omega continues to explore its Bronze Gold alloy with two new additions to its catalog. The brand has introduced a 41mm Seamaster 300 and…",
+    "summary": "Omega continues to explore Bronze Gold with two new additions to its catalog. The brand has introduced a 41mm Seamaster 300 and a 43mm…",
     "mosaicId": "fratello:https://www.fratellowatches.com/omega-adds-two-bronze-gold-bracelets-to-the-seamaster-300-and-speedmaster-chronoscope-collections/",
     "readable": true,
     "alternateImage": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Omega-Seamaster-300-Bronze-Gold-reference-234.90.41.21.10.001-4.jpg",
@@ -902,46 +1120,46 @@
       "images": [
         {
           "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Omega-Seamaster-300-Bronze-Gold-reference-234.90.41.21.10.001-4.jpg",
-          "alt": ""
+          "alt": "Omega Seamaster 300 Bronze Gold ref. 234.90.41.21.10.001 soldier image"
         },
         {
           "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Omega-Seamaster-300-Bronze-Gold-reference-234.90.41.21.10.001-1.jpg",
-          "alt": ""
+          "alt": "Omega Seamaster 300 Bronze Gold ref. 234.90.41.21.10.001 angled view"
         },
         {
           "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Omega-Seamaster-300-Bronze-Gold-reference-234.90.41.21.10.001-3.jpg",
-          "alt": ""
+          "alt": "Omega Seamaster 300 Bronze Gold ref. 234.90.41.21.10.001 rear view, head on"
         },
         {
           "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Speedmaster-Chronoscope-Bronze-Gold-reference-329.90.43.51.10.001-3.jpg",
-          "alt": ""
+          "alt": "Omega Speedmaster Chronoscope Bronze Gold ref. 329.90.43.51.10.001 upright, angled view"
         },
         {
           "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Speedmaster-Chronoscope-Bronze-Gold-reference-329.90.43.51.10.001-4.jpg",
-          "alt": ""
+          "alt": "Omega Speedmaster Chronoscope Bronze Gold ref. 329.90.43.51.10.001 dial up close"
         },
         {
           "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Speedmaster-Chronoscope-Bronze-Gold-reference-329.90.43.51.10.001-2.jpg",
-          "alt": ""
+          "alt": "Omega Speedmaster Chronoscope Bronze Gold ref. 329.90.43.51.10.001 dial detail"
         },
         {
           "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Speedmaster-Chronoscope-Bronze-Gold-reference-329.90.43.51.10.001-1.jpg",
-          "alt": ""
+          "alt": "Omega Speedmaster Chronoscope Bronze Gold ref. 329.90.43.51.10.001 case back and movement, head on"
         },
         {
           "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Omega-Seamaster-300-Bronze-Gold-reference-234.90.41.21.10.001-2.jpg",
-          "alt": ""
+          "alt": "Omega Seamaster 300 Bronze Gold ref. 234.90.41.21.10.001 clasp"
         },
         {
           "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Omega-Seamaster-300-Bronze-Gold-reference-234.90.41.21.10.001-5.jpg",
-          "alt": ""
+          "alt": "Omega Seamaster 300 Bronze Gold ref. 234.90.41.21.10.001 dial up close"
         },
         {
           "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Speedmaster-Chronoscope-Bronze-Gold-reference-329.90.43.51.10.001-7.jpg",
-          "alt": ""
+          "alt": "Omega Speedmaster Chronoscope Bronze Gold ref. 329.90.43.51.10.001 bracelet and clasp"
         }
       ],
-      "excerpt": "The new Seamaster 300 and Speedmaster Chronoscope references pair Omega’s proprietary 9K Bronze Gold alloy with brown ceramic, bronze-toned dials, and matching bracelets",
+      "excerpt": "Making the most of this proprietary alloy and doubling down on warmth with brown dials and bezels",
       "details": [
         {
           "label": "Case diameter",
@@ -949,14 +1167,18 @@
         },
         {
           "label": "Case thickness",
-          "value": "12.8 mm"
+          "value": "14.4 mm · 12.8 mm"
+        },
+        {
+          "label": "Water resistance",
+          "value": "300 m · 50 m"
         },
         {
           "label": "Power reserve",
           "value": "60 hours"
         }
       ],
-      "checkedAt": "2026-12-28T19:00:22.552Z"
+      "checkedAt": "2026-12-29T02:24:34.486Z"
     }
   },
   {
@@ -1030,7 +1252,7 @@
           "value": "90 hours"
         }
       ],
-      "checkedAt": "2026-12-28T19:00:23.414Z"
+      "checkedAt": "2026-12-29T02:24:34.585Z"
     }
   },
   {
@@ -1120,7 +1342,7 @@
           "value": "70 hours · 41 hours · 42 hours · 80 hours"
         }
       ],
-      "checkedAt": "2026-12-28T19:00:23.208Z"
+      "checkedAt": "2026-12-29T02:24:33.601Z"
     }
   },
   {
@@ -1202,7 +1424,7 @@
           "value": "68 hours"
         }
       ],
-      "checkedAt": "2026-12-28T19:00:24.705Z"
+      "checkedAt": "2026-12-29T02:24:35.257Z"
     }
   },
   {
@@ -1247,7 +1469,7 @@
       ],
       "excerpt": "28.12.26",
       "details": [],
-      "checkedAt": "2026-12-28T19:00:24.441Z"
+      "checkedAt": "2026-12-29T02:24:36.622Z"
     }
   },
   {
@@ -1333,7 +1555,7 @@
           "value": "12 mm"
         }
       ],
-      "checkedAt": "2026-12-28T19:00:24.118Z"
+      "checkedAt": "2026-12-29T02:24:36.566Z"
     }
   },
   {
@@ -1415,7 +1637,7 @@
           "value": "000 hours"
         }
       ],
-      "checkedAt": "2026-12-28T19:00:26.858Z"
+      "checkedAt": "2026-12-29T02:24:37.031Z"
     }
   },
   {
@@ -1556,7 +1778,7 @@
       ],
       "excerpt": "Earlier this year, Tudor invited a small group of watch media into its Swiss manufacturing network to see what \"Swiss Made\" actually means in…",
       "details": [],
-      "checkedAt": "2026-12-28T19:00:25.830Z"
+      "checkedAt": "2026-12-29T02:24:36.090Z"
     }
   },
   {
@@ -1597,7 +1819,7 @@
       ],
       "excerpt": "28.12.26",
       "details": [],
-      "checkedAt": "2026-12-28T19:00:25.103Z"
+      "checkedAt": "2026-12-29T02:24:37.513Z"
     }
   },
   {
@@ -1645,7 +1867,7 @@
       ],
       "excerpt": "27.12.26",
       "details": [],
-      "checkedAt": "2026-12-28T19:00:28.577Z"
+      "checkedAt": "2026-12-29T02:24:38.296Z"
     }
   },
   {
@@ -1739,7 +1961,7 @@
           "value": "72 hours · 70 hours · 100 hours"
         }
       ],
-      "checkedAt": "2026-12-28T19:00:27.109Z"
+      "checkedAt": "2026-12-29T02:24:37.497Z"
     }
   },
   {
@@ -1821,7 +2043,7 @@
           "value": "120 hours"
         }
       ],
-      "checkedAt": "2026-12-28T19:00:28.029Z"
+      "checkedAt": "2026-12-29T02:24:37.722Z"
     }
   },
   {
@@ -1862,7 +2084,7 @@
       ],
       "excerpt": "As in any year, 2026 brought a range of winners and losers in the global watch industry, with returning faces and surprising new power…",
       "details": [],
-      "checkedAt": "2026-12-28T19:00:39.453Z"
+      "checkedAt": "2026-12-29T02:24:39.417Z"
     }
   },
   {
@@ -1971,7 +2193,7 @@
       ],
       "excerpt": "Another busy year is almost over, and it is time to look back at some of our favorite Sunday Morning Showdowns of the past…",
       "details": [],
-      "checkedAt": "2026-12-28T19:00:27.396Z"
+      "checkedAt": "2026-12-29T02:24:39.049Z"
     }
   },
   {
@@ -2228,7 +2450,7 @@
       ],
       "excerpt": "It's been some time since we visited Philippe Dufour's workshop—at least officially. I'm not sure if my colleagues have stopped in before, which wouldn't…",
       "details": [],
-      "checkedAt": "2026-12-28T19:00:40.210Z"
+      "checkedAt": "2026-12-29T02:24:38.846Z"
     }
   },
   {
@@ -2265,7 +2487,7 @@
       ],
       "excerpt": "As 2026 rolls to an end, our eyes are firmly focused on 2027, and what it might hold, horologically speaking. Following up from Tracey…",
       "details": [],
-      "checkedAt": "2026-12-28T19:00:40.453Z"
+      "checkedAt": "2026-12-29T02:24:39.100Z"
     }
   },
   {
@@ -2290,7 +2512,7 @@
       ],
       "excerpt": "As 2026 rolls to an end, our eyes are firmly focused on 2027, and what it might hold, horologically speaking. So, with that in…",
       "details": [],
-      "checkedAt": "2026-12-28T19:00:41.283Z"
+      "checkedAt": "2026-12-29T02:24:39.573Z"
     }
   },
   {
@@ -2364,7 +2586,7 @@
           "value": "38 hours"
         }
       ],
-      "checkedAt": "2026-12-28T19:00:41.515Z"
+      "checkedAt": "2026-12-29T02:24:41.201Z"
     }
   },
   {
@@ -2401,7 +2623,7 @@
       ],
       "excerpt": "Stanley Kubrick’s influence on cinema is hard to overstate. The Shining and 2001: A Space Odyssey understandably get much of the attention (and, by…",
       "details": [],
-      "checkedAt": "2026-12-28T19:00:42.001Z"
+      "checkedAt": "2026-12-29T02:24:39.916Z"
     }
   },
   {
@@ -2434,7 +2656,7 @@
       ],
       "excerpt": "Besides our classic reviews, introducing or first-look articles, we have more than one special column on MONOCHROME. If you love cars as much as…",
       "details": [],
-      "checkedAt": "2026-12-28T19:00:41.647Z"
+      "checkedAt": "2026-12-29T02:24:39.595Z"
     }
   },
   {
@@ -2454,219 +2676,6 @@
       "excerpt": "",
       "details": [],
       "checkedAt": "2026-12-26T15:41:44.373Z"
-    }
-  },
-  {
-    "id": "3515da06847d95140a",
-    "title": "Year In Review: The #11 Story of '26: I Spent Last Week In Geneva, And The Andersen Geneve Rattrapante Mondial Was The Best Thing I Saw",
-    "source": "Hodinkee",
-    "date": "2026-12-26T14:00:00.000Z",
-    "url": "https://www.hodinkee.com/articles/the-11-story-of-26-i-spent-last-week-in-geneva-and-the-andersen-geneve-rattrapante-mondial-was-the-b",
-    "image": "https://hodinkee.imgix.net/uploads/articles/b93a79a8-6252-412a-bd12-59160fb81830/AG-HO.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=2000",
-    "summary": "While technically nothing new, it’s also a world first, and I liked it enough to actually write about it.",
-    "mosaicId": "hodinkee:https://www.hodinkee.com/articles/the-11-story-of-26-i-spent-last-week-in-geneva-and-the-andersen-geneve-rattrapante-mondial-was-the-b",
-    "readable": true,
-    "alternateImage": "https://hodinkee.imgix.net/uploads/images/d7bd8197-98c0-440c-b180-62aef012e515/AndersenGeneveRattrapante-15.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1200&h=630&fit=crop",
-    "reader": {
-      "byline": "Benjamin Clymer",
-      "lead": "https://hodinkee.imgix.net/uploads/images/d7bd8197-98c0-440c-b180-62aef012e515/AndersenGeneveRattrapante-15.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1200&h=630&fit=crop",
-      "images": [
-        {
-          "src": "https://hodinkee.imgix.net/uploads/images/125ba723-43e9-4b33-a5b1-6837a0970656/2026Geneva-24.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "",
-          "caption": "The 83-year-old Svend Andersen showed up at the atelier while I was visiting and gave some tips to the young watchmaker."
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/images/329641f9-adae-4a16-a4d2-79d672dd7a2c/AndersenGeneveRattrapante-16.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "",
-          "caption": "An original Andersen bottle clock, and some tools that he built to assemble the clock (within the bottle)."
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/images/a0223732-43e6-44fe-981d-b359cc99cea6/AndersenGeneveRattrapante-10.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "",
-          "caption": "Split seconds, world timer, platinum, sub 39mm. That could really be my whole story."
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/images/f3f75761-4702-4caf-a5d2-09c125997d38/AndersenGeneveRattrapante-09.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "",
-          "caption": "While this is indeed a 70 year old Venus caliber, the level of finishing here doesn't look familiar on it at all."
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/images/5f8bf2d0-c7dc-47cc-9555-282f1c420ccf/AndersenGeneveRattrapante-14.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "",
-          "caption": "What the Venus 179 looks *before* any hand assembly or finishing is done."
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/images/80dfc855-3e4d-4899-9617-a25377f8a814/AndersenGeneveRattrapante-13.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "",
-          "caption": "Photo by Tim Vaux."
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/images/fa17dd67-3af0-47b1-b586-8c95059cfdc0/AndersenGeneveRattrapante-08.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "",
-          "caption": "The 24-hour ring, crafted from silvered brass, is divided into day and night sections using subtle textures rather than color: the nighttime half is…"
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/images/46c13eb7-a6b8-4e56-a034-9bb1cc641c36/AndersenGeneveRattrapante-05.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "",
-          "caption": "The recessed crown at 3 o'clock rotates the world time mechanism."
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/images/5e038db1-71bd-46e3-938a-31226de93728/AndersenGeneveRattrapante-06.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
-          "alt": "",
-          "caption": "I mean, come on. How good is that??"
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/images/7b21d611-2db6-4a03-9524-d73a01dc6797/2026Geneva-15.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&ar=16%3A9&fit=crop",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/images/d833e2d5-ba06-444b-a6e1-c6f90a035473/2026Geneva-12.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&ar=16%3A9&fit=crop",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/images/3ad4ab8f-7141-4e0d-a6fc-64663365da54/2026Geneva-18.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&ar=16%3A9&fit=crop",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/images/8729dac6-e607-406f-8f45-d91c9f6c3048/2026Geneva-14.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&ar=16%3A9&fit=crop",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/images/3ed070c3-4502-48d6-acec-a41dcabe8e2f/2026Geneva-22.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&ar=16%3A9&fit=crop",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/images/87ed5fad-dfa8-4b77-84a5-895e429d582f/2026Geneva-17.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&ar=16%3A9&fit=crop",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/images/85ff2a95-8020-47ee-beff-2b325fa77b08/2026Geneva-20.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&ar=16%3A9&fit=crop",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/images/4433a0ac-c59b-45ed-9117-bdd0ca433f78/2026Geneva-25.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&ar=16%3A9&fit=crop",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/images/d05185c5-affa-42ed-b55b-aa104c940d47/2026Geneva-21.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&ar=16%3A9&fit=crop",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/images/d280be79-ef72-4616-ab6a-50722f2ebf94/2026Geneva-13.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&ar=16%3A9&fit=crop",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/images/0a17d038-7afd-4b76-805a-5d11c7e3b7d5/2026Geneva-23.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&ar=16%3A9&fit=crop",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/images/e1bfce6a-0bbf-4fd2-9a16-9f81813f3d0b/2026Geneva-19.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&ar=16%3A9&fit=crop",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/images/f86603ca-c035-4560-b062-38623be1d2f6/2026Geneva-16.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&ar=16%3A9&fit=crop",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/images/a1eab4cc-3892-47cf-b8c7-e101f4a9a17c/AndersenGeneveRattrapante-19.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&ar=16%3A9&fit=crop",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/images/e5f318ba-3d2f-4c04-8b39-d1549a1c83ad/AndersenGeneveRattrapante-24.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&ar=16%3A9&fit=crop",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/images/f01d9792-b2dd-4d89-84b7-b410a948cabb/AndersenGeneveRattrapante-23.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&ar=16%3A9&fit=crop",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/images/81e130a2-0167-48b8-b419-2d46d434eed5/AndersenGeneveRattrapante-17.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&ar=16%3A9&fit=crop",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/images/83533018-cf03-46ba-98ce-d4fb5318bc14/AndersenGeneveRattrapante-20.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&ar=16%3A9&fit=crop",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/images/a41c6560-2c85-41b4-ba56-1caefdd64e99/AndersenGeneveRattrapante-22.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&ar=16%3A9&fit=crop",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/images/62009bdc-2bf3-45bd-b8ce-62361d336244/AndersenGeneveRattrapante-16.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&ar=16%3A9&fit=crop",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/images/8eb02858-b41f-4045-95bd-fe226d99844e/AndersenGeneveRattrapante-21.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&ar=16%3A9&fit=crop",
-          "alt": ""
-        },
-        {
-          "src": "https://hodinkee.imgix.net/uploads/images/2c88ee01-6efd-49b4-8507-4cbff083f08a/AndersenGeneveRattrapante-18.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&ar=16%3A9&fit=crop",
-          "alt": ""
-        }
-      ],
-      "excerpt": "I was in Geneva, Switzerland, last week and visited basically every big brand you could imagine, plus a few small ones. I had coffees…",
-      "details": [
-        {
-          "label": "Case diameter",
-          "value": "39 mm"
-        },
-        {
-          "label": "Case thickness",
-          "value": "12 mm · 5 mm"
-        }
-      ],
-      "checkedAt": "2026-12-28T19:00:42.110Z"
-    }
-  },
-  {
-    "id": "c0e95852cf0ae15f7d",
-    "title": "Scratching The Design Itch — The New Paulin × OT: The Podcast Scratch Modul",
-    "source": "Fratello",
-    "date": "2026-12-26T10:00:54.000Z",
-    "url": "https://www.fratellowatches.com/scratching-the-design-itch-the-new-paulin-x-ot-the-podcast-scratch-modul/",
-    "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Paulin_OT_Scratch_Modul_Pair_Card_03.jpg",
-    "summary": "If you remember the anOrdain Model 2 OT: Edition, you’ll recognize the Glasgow-meets-Melbourne origins of this new collaboration. That earlier limited edition paired a…",
-    "mosaicId": "fratello:https://www.fratellowatches.com/scratching-the-design-itch-the-new-paulin-x-ot-the-podcast-scratch-modul/",
-    "readable": true,
-    "alternateImage": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Paulin_OT_Aus_Launch_Collection_03.jpg",
-    "reader": {
-      "byline": "Nina Scally",
-      "lead": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Paulin_OT_Scratch_Modul_Pair_Card_03.jpg",
-      "images": [
-        {
-          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Paulin_OT_Aus_Launch_Collection_03.jpg",
-          "alt": "Paulin × OT: The Podcast Scratch Modul Green on pink strap in hand"
-        },
-        {
-          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Paulin_OT_Scratch_Modul_Green_Metalwork.jpg",
-          "alt": "Paulin × OT: The Podcast Scratch Modul Green flat-lay on green surface"
-        },
-        {
-          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Paulin_OT_Scratch_Modul_Blue_Wrist.jpg",
-          "alt": "Paulin × OT: The Podcast Scratch Modul Blue wrist shot"
-        },
-        {
-          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Paulin_OT_Scratch_Modul_Pair_Card_02.jpg",
-          "alt": "Paulin × OT: The Podcast Scratch Modul Green and Blue models, flat-lay on blue surface"
-        },
-        {
-          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Paulin_OT_Scratch_Modul_Blue_Caseback.jpg",
-          "alt": "Paulin × OT: The Podcast Scratch Modul Blue face down, showing case back and movement"
-        },
-        {
-          "src": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Paulin_OT_Aus_Launch_Collection_04.jpg",
-          "alt": "Paulin × OT: The Podcast Scratch Modul Blue on mesh bracelet in hand"
-        }
-      ],
-      "excerpt": "A fresh Australian chapter for Glasgow’s quirkiest watchmaker",
-      "details": [
-        {
-          "label": "Case thickness",
-          "value": "8.2 mm"
-        }
-      ],
-      "checkedAt": "2026-12-28T19:00:42.548Z"
     }
   }
 ]
