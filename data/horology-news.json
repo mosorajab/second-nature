@@ -1,5 +1,149 @@
 [
   {
+    "id": "111c880daab25aacc6",
+    "title": "Essays: The Brand Everyone Was Talking About This Year",
+    "source": "Hodinkee",
+    "date": "2026-12-30T20:00:00.000Z",
+    "url": "https://www.hodinkee.com/articles/the-brand-everyone-was-talking-about-this-year",
+    "image": "https://hodinkee.imgix.net/uploads/articles/ce4c4920-4d40-48f4-b37b-d926de7a480a/L1030856-1.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=2000",
+    "summary": "From A-listers to collectors and everyone in between, 2026 kept coming back to Vacheron Constantin.",
+    "mosaicId": "hodinkee:https://www.hodinkee.com/articles/the-brand-everyone-was-talking-about-this-year",
+    "readable": true,
+    "alternateImage": "https://hodinkee.imgix.net/uploads/articles/ce4c4920-4d40-48f4-b37b-d926de7a480a/L1030856-1.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1200&h=630&fit=crop",
+    "reader": {
+      "byline": "Tim Jeffreys",
+      "lead": "https://hodinkee.imgix.net/uploads/articles/ce4c4920-4d40-48f4-b37b-d926de7a480a/L1030856-1.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1200&h=630&fit=crop",
+      "images": [
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/6c4c9708-e932-432f-8c32-1e6562d70dc5/Rolex-Oyster-41-100-rolesor-2026-26.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "rolex op",
+          "caption": "Oyster Perpetual 41 in Yellow Rolesor, photo by James Stacey."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/e84d90d9-7ee7-484d-bd93-2f38da9fabff/20250331_VacheronConstantin_002.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "solaria",
+          "caption": "The Solaria, the most complicated wrist watch in the world. Photo by Mark Kauzlarich."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/cd767930-f050-494b-bc06-7405adc3a7d9/Tudor-Monarch-2026-15.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "tudor monarch",
+          "caption": "The Tudor Monarch, photo by James Stacey."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/9be33474-1f0a-4f58-88b1-77dbcaa974e5/tan2h-vacheron-overseas-ultrathin-2500v-06336-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "2500V",
+          "caption": "The Vacheron Constantin Overseas Ultra-Thin 2500V. Photo by TanTan Wang."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/77ddec02-0cb2-4f4f-8bd2-955decad8695/EY6A2257-Edit.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "kevin love",
+          "caption": "Kevin Love on the set of Talking Watches. Photo by Shota Akiyoshi."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/04745301-39f2-4814-8fa4-60287c20851c/EY6A2272-Cropped--2.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "222.",
+          "caption": "Kevin Love's 222."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/8d6aaeb2-5e10-4388-b607-e6984059fe18/EY6A6870-Edit.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "talking watches",
+          "caption": "On the set of Talking Watches. Photo by Shota Akiyoshi."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/7a0a3a0a-5bed-4a4d-8ca9-c40964c002b4/GettyImages-2280178072.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "brad pitt",
+          "caption": "Brad Pitt at the 2026 French Open. Photo courtesy of Getty Images."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/1cdc2571-6107-41c3-a9f4-ca6a9bcf8795/L1050008.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "vc cardinal points",
+          "caption": "The 2026 Overseas Dual Time Cardinal Points \"East\" (blue) colorway. Photo by James Stacey."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/7ce659ce-947a-4c15-90aa-8137fac95d1d/Untitled-1-VC-_0009_Vacheron-Constantin-Concours-2026-by-Tim-Vaux-Hodinkee---2.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Pocket Chronograph from 1929",
+          "caption": "Pocket Chronograph from 1929, winner of the Chronograph category. Photo by Tim Vaux"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/710a4daa-713d-4dce-8a28-302cea61c843/L1050021.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "original everest",
+          "caption": "The 2021 Overseas Dual Time Everest LE. Photo by James Stacey."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/9c9b109f-2f4f-4cea-a33f-c697275bfbd8/FiftySix_4600E-000A-H117_StillLife_Crop_4x5.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&ar=16%3A9&fit=crop",
+          "alt": "fiftysix",
+          "caption": "Vacheron Fiftysix, released in November."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/e089b792-e2d8-413e-a0d5-b2f634258194/Overseas_4300V-220G-H119_StillLife_16x9.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Vacheron Constantin's 30th Anniversary Overseas Perpetual Calendar Ultra-Thin Limited Edition",
+          "caption": "Vacheron Constantin's 30th Anniversary Overseas Perpetual Calendar Ultra-Thin Limited Edition, also released in 2026. Photo courtesy of Vacheron Constantin."
+        }
+      ],
+      "excerpt": "What does it take for a watch brand to have a successful year? Is it sales? Is it strength of releases? Is it purely…",
+      "details": [
+        {
+          "label": "Case thickness",
+          "value": "35 mm"
+        }
+      ],
+      "checkedAt": "2026-12-31T00:05:22.565Z"
+    }
+  },
+  {
+    "id": "621ea7a8fcf169e628",
+    "title": "My Year in Watches: The View from the Other Side",
+    "source": "Worn & Wound",
+    "date": "2026-12-30T19:00:18.000Z",
+    "url": "https://wornandwound.com/my-year-in-watches-the-view-from-the-other-side/",
+    "image": "https://wornandwound.com/library/uploads/2026/12/ORAOREA_WINDUP_NYC_1.jpg",
+    "summary": "2026 will be, without a doubt, one of the most important years of my life. For one thing, I got married. Yeah, you know…",
+    "mosaicId": "wornandwound:https://wornandwound.com/my-year-in-watches-the-view-from-the-other-side/",
+    "readable": true,
+    "alternateImage": "https://wornandwound.com/library/uploads/2026/12/ZSW_WEDDING_1-1024x768.jpg",
+    "reader": {
+      "byline": "Zach Weiss",
+      "lead": "https://wornandwound.com/library/uploads/2026/12/ORAOREA_WINDUP_NYC_1.jpg",
+      "images": [
+        {
+          "src": "https://wornandwound.com/library/uploads/2026/12/ZSW_WEDDING_1-1024x768.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://wornandwound.com/library/uploads/2026/08/ORAOREA_CORIOLIS_TRIO_32126_1_WEB-1024x683.jpg",
+          "alt": "",
+          "caption": "the OraOrea Coriolis Pointer Date collection"
+        },
+        {
+          "src": "https://wornandwound.com/library/uploads/2026/12/ORAOREA_QC-1024x768.jpg",
+          "alt": "",
+          "caption": "Spent a weekend QCing"
+        },
+        {
+          "src": "https://wornandwound.com/library/uploads/2026/12/DENNISON_X_WW__TRIO_1-1-1024x682.jpg",
+          "alt": "",
+          "caption": "The last collab from 2026: the Dennison X Worn & Wound Experimental Series"
+        },
+        {
+          "src": "https://wornandwound.com/library/uploads/2026/12/PD_COR_C1_8826_3-1024x683.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://wornandwound.com/library/uploads/2026/12/ZSW_STATE-OF-THE-COLLECTION-1024x682.jpg",
+          "alt": "",
+          "caption": "A few oddballs from my collection"
+        },
+        {
+          "src": "https://wornandwound.com/library/uploads/2026/12/CORIOLIS_PD_C3_8926_3-1024x683.jpg",
+          "alt": ""
+        }
+      ],
+      "excerpt": "2026 will be, without a doubt, one of the most important years of my life. For one thing, I got married. Yeah, you know…",
+      "details": [],
+      "checkedAt": "2026-12-31T00:05:21.975Z"
+    }
+  },
+  {
     "id": "0ac8b6077d8004cdc3",
     "title": "Year In Review: The #2 Story of '26: The Rolex Perpetual Padellone [Hands-On, Live Pics, Video, Technical Brief, Competition, & Personal Thoughts]",
     "source": "Hodinkee",
@@ -3300,108 +3444,6 @@
     }
   },
   {
-    "id": "f43046fa347d98c419",
-    "title": "Recap – The Best Integrated-Bracelet Sports Watches of 2026",
-    "source": "Monochrome Watches",
-    "date": "2026-12-28T16:00:32.000Z",
-    "url": "https://monochrome-watches.com/the-best-integrated-bracelet-sports-watches-of-2026/",
-    "image": "https://monochrome-watches.com/app/uploads/2026/12/patek-philippe-nautilus-38mm-platinum-5610P-50th-anniversary-600x237.jpg",
-    "summary": "As we’ve seen in this article earlier this year, luxury sports watches and integrated bracelets remain one of the most competitive segments in contemporary…",
-    "mosaicId": "monochrome:https://monochrome-watches.com/the-best-integrated-bracelet-sports-watches-of-2026/",
-    "readable": true,
-    "alternateImage": "https://monochrome-watches.com/app/uploads/2026/12/patek-philippe-nautilus-38mm-platinum-5610P-50th-anniversary.jpg",
-    "reader": {
-      "byline": "Denis Peshkov",
-      "lead": "https://monochrome-watches.com/app/uploads/2026/12/patek-philippe-nautilus-38mm-platinum-5610P-50th-anniversary.jpg",
-      "images": [
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/11/Jaeger-LeCoultre-Master-Control-Chronometre-Date-Integrated-Bracelet-Luxury-Watch-Review-18.jpg",
-          "alt": "The Jaeger-LeCoultre Master Control Chronometre Date in steel with a gradient blue dial"
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/11/Jaeger-LeCoultre-Master-Control-Chronometre-Date-Integrated-Bracelet-Luxury-Watch-Review-11.jpg",
-          "alt": "The in-house automatic calibre 899 of the Jaeger-LeCoultre Master Control Chronometre Date, with HPG seal"
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/11/Jaeger-LeCoultre-Master-Control-Chronometre-Date-Integrated-Bracelet-Luxury-Watch-Review-4.jpg",
-          "alt": "The 38mm case of the Jaeger-LeCoultre Master Control Chronometre Date in steel sits perfectly on a 16.5cm wrist"
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/03/2026-Bulgari-Octo-Finissimo-Automatic-37mm-video-review-4.jpg",
-          "alt": "The Bulgari Octo Finissimo Automatic 37"
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/03/2026-Bulgari-Octo-Finissimo-Automatic-37mm-video-review-7.jpg",
-          "alt": "2026 Bulgari Octo Finissimo Automatic 37mm - video review - 7"
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/03/2026-Bulgari-Octo-Finissimo-Automatic-37mm-video-review-5.jpg",
-          "alt": "2026 Bulgari Octo Finissimo Automatic 37mm - video review - 5"
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/09/IWC-Schaffhausen-Ingenieur-Automatic-40-IW328910-4.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/09/IWC-Schaffhausen-Ingenieur-Automatic-40-IW328910-2.jpg",
-          "alt": "IWC Schaffhausen Ingenieur Automatic 40 IW328910 - 2"
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/09/IWC-Schaffhausen-Ingenieur-Automatic-40-IW328910-3.jpg",
-          "alt": "IWC Schaffhausen Ingenieur Automatic 40 IW328910 - 3"
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/04/Patek-Philippe-Nautilus-38mm-Platinum-50th-Anniversary-5610P-review-3.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/04/Patek-Philippe-Nautilus-50th-Anniversary-38mm-5610P-3.jpg",
-          "alt": "Patek Philippe Nautilus 50th Anniversary 38mm 5610P - 3"
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/04/Patek-Philippe-Nautilus-38mm-Platinum-50th-Anniversary-5610P-review-2.jpg",
-          "alt": "Patek Philippe Nautilus 38mm Platinum 50th Anniversary 5610P - review - 2"
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/04/Vacheron-Constantin-Overseas-Self-Winding-Ultra-Thin-2500V-New-in-house-micro-rotor-calibre-2550-video-review-10.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/04/Vacheron-Constantin-Overseas-Self-Winding-Ultra-Thin-2500V-New-in-house-micro-rotor-calibre-2550-video-review-6.jpg",
-          "alt": "Vacheron Constantin Overseas Self-Winding Ultra-Thin 2500V - New in-house micro-rotor calibre 2550 - video review - 6"
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/04/Vacheron-Constantin-Overseas-Self-Winding-Ultra-Thin-2500V-New-in-house-micro-rotor-calibre-2550-video-review-1.jpg",
-          "alt": "Vacheron Constantin Overseas Self-Winding Ultra-Thin 2500V - New in-house micro-rotor calibre 2550 - video review - 1"
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/12/Tissot-PRX-Powermatic-80-Gradient-Blue-Dial-US-Only-6.jpg",
-          "alt": "Available in the United States only, the Tissot PRX Powermatic 80 T.137.407.11.041.03 gets a light-to-dark blue gradient dial."
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/12/Tissot-PRX-Powermatic-80-Gradient-Blue-Dial-US-Only-5.jpg",
-          "alt": "On the wrist, the Tissot PRX Powermatic 80 US Only editions wears just as well as its globally available siblings."
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/12/Tissot-PRX-Powermatic-80-Gradient-Blue-Dial-US-Only-4.jpg",
-          "alt": "The Tissot PRX Powermatic 80 US Only edition relies on the familiair ETA C07.6711 automatic, otherwise known as the Powermatic 80."
-        }
-      ],
-      "excerpt": "As we’ve seen in this article earlier this year, luxury sports watches and integrated bracelets remain one of the most competitive segments in contemporary…",
-      "details": [
-        {
-          "label": "Case thickness",
-          "value": "8.4 mm · 45 mm · 35 mm · 6.9 mm · 2.4 mm"
-        },
-        {
-          "label": "Power reserve",
-          "value": "70 hours · 72 hours · 80 hours"
-        }
-      ],
-      "checkedAt": "2026-12-30T18:43:26.164Z"
-    }
-  },
-  {
     "id": "f4d5e7b1f93c033f88",
     "title": "Hands-On: Jack Mason Pursuit Pro Is A Rugged Multi-Purpose Tool Watch",
     "source": "aBlogtoWatch",
@@ -3481,88 +3523,6 @@
         }
       ],
       "checkedAt": "2026-12-30T18:43:27.701Z"
-    }
-  },
-  {
-    "id": "1e8bad180f10b7afdf",
-    "title": "Year in Review: Our Best Stories of 2026",
-    "source": "SJX Watches",
-    "date": "2026-12-28T01:00:25.000Z",
-    "url": "https://watchesbysjx.com/2026/12/year-in-review-best-stories-2026.html",
-    "image": "https://watchesbysjx.com/wp-content/uploads/2026/12/Best-of-2026-header-v2-3-300x200.jpg",
-    "summary": "Our 2026 coverage included original research, technical analysis, manufacture visits, and interviews with the people shaping the watch industry. Some of our best stories…",
-    "mosaicId": "sjx:https://watchesbysjx.com/2026/12/year-in-review-best-stories-2026.html",
-    "readable": true,
-    "alternateImage": "https://watchesbysjx.com/wp-content/uploads/2026/12/Best-of-2026-header-v2-3.jpg",
-    "reader": {
-      "byline": "Brandon Moore",
-      "lead": "https://watchesbysjx.com/wp-content/uploads/2026/12/Best-of-2026-header-v2-3.jpg",
-      "images": [
-        {
-          "src": "https://watchesbysjx.com/wp-content/uploads/2026/12/FP-Journe-Tourbillon-Souverain-Souscription-036_99T-Phillips-New-York-2026.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://watchesbysjx.com/wp-content/uploads/2026/09/Rolex-Daytona-Four-Seasons-spring-126599-SAVL.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://watchesbysjx.com/wp-content/uploads/2026/04/rexhep-rexhepi-rrchf-chronograph-rose-gold-profile-angle.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://watchesbysjx.com/wp-content/uploads/2026/09/Lange-1815-Tourbillon-Handwerkskunst-dial-detail-8.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://watchesbysjx.com/wp-content/uploads/2026/09/La-Joux-Perret-2026.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://watchesbysjx.com/wp-content/uploads/2026/04/Patek-Philippe-Nautilus-5610P.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://watchesbysjx.com/wp-content/uploads/2026/07/Rolex-Inclined-Plane-Clock-Haplos-gold-tone.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://watchesbysjx.com/wp-content/uploads/2026/05/victor-kullberg-tourbillon-pocket-chronometer-6583-phillips.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://watchesbysjx.com/wp-content/uploads/2026/04/patek-philippe-6105G-Celestial-Sunrise-Sunset-dial.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://watchesbysjx.com/wp-content/uploads/2026/04/Mathieu-Cleguer-Inspiration-One-closeup-3.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://watchesbysjx.com/wp-content/uploads/2026/03/4-The-Breguet-No.-160-Montre-dOr-showing-the-transparent-dial-revealing-the-complex-movement-underneath.-Image-SJX-composite-L.A.Mayer-Museum-for-Islamic-Art-photo-by-Avshalom-Avital.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://watchesbysjx.com/wp-content/uploads/2026/02/11-Francois-Paul-Journe%C2%B4s-586-pocketwatch-Dr-Gschwind-second-commission.-Image-SJX-composite-F.P.-Journe.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://watchesbysjx.com/wp-content/uploads/2026/11/Edmond-Capt-Valjoux-7750-History-1.jpg",
-          "alt": ""
-        }
-      ],
-      "excerpt": "Our 2026 coverage included original research, technical analysis, manufacture visits, and interviews with the people shaping the watch industry. Some of our best stories…",
-      "details": [
-        {
-          "label": "Case diameter",
-          "value": "42.5 mm"
-        },
-        {
-          "label": "Power reserve",
-          "value": "000 hours"
-        }
-      ],
-      "checkedAt": "2026-12-30T18:43:27.091Z"
     }
   }
 ]
