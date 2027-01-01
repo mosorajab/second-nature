@@ -463,6 +463,8 @@ header .header-actions svg { width: 20px; height: 20px; }
   --wash: #771427;
   --highlight: #cd3447;
   --engraving: #ffaaa6;
+  --halo: #ed6c555e;
+  --shadow: #0b0004b3;
   --centre: calc(50% + min(22%, 330px));
   position: relative;
   isolation: isolate;
@@ -473,6 +475,8 @@ header .header-actions svg { width: 20px; height: 20px; }
   --wash: #b6a1c0;
   --highlight: #fdf3fe;
   --engraving: #55375e;
+  --halo: #fffbef9e;
+  --shadow: #28142b55;
 }
 .hero::before, .hero::after {
   content: "";
@@ -487,18 +491,19 @@ header .header-actions svg { width: 20px; height: 20px; }
 }
 .hero::before {
   background:
-    radial-gradient(ellipse 32% 60% at 52% 102%, var(--page), transparent),
-    linear-gradient(122deg, transparent 28%, var(--highlight) 45%, transparent 52% 67%, var(--highlight) 78%, transparent 86%),
+    radial-gradient(ellipse 34% 52% at 50% 98%, var(--page) 8%, transparent),
+    radial-gradient(ellipse 20% 56% at 50% 41%, var(--halo) 12%, transparent),
+    linear-gradient(127deg, transparent 29%, var(--highlight) 43%, transparent 51% 63%, var(--highlight) 76%, transparent 84%),
     var(--wash);
   mask-image: radial-gradient(ellipse 48% 100% at 52% 40%, #000 12%, transparent 94%);
-  opacity: .71;
+  opacity: .8;
 }
 .hero::after {
   background:
     radial-gradient(ellipse 21% 25% at 50% 90%, var(--page) 20%, transparent),
     linear-gradient(122deg, transparent 25%, var(--engraving) 40%, transparent 49% 57%, var(--engraving) 72%, transparent 88%);
   mask: url('./assets/growth-rings.svg') center / 100% 100% no-repeat;
-  opacity: .41;
+  opacity: .34;
 }
 @media (min-width: 1800px) {
   /* Feather the engraving where the artwork ends inside a wide screen. */
@@ -567,10 +572,18 @@ header .header-actions svg { width: 20px; height: 20px; }
   align-self: stretch;
   min-width: 0;
   touch-action: pan-y pinch-zoom;
-  --caption: clamp(20px, 2.5vw, 38px);
-  --controls: min(264px, 100%);
-  --photo-top: 8%;
-  --photo-bottom: calc(var(--caption) + 48px);
+  --caption: clamp(18px, 2.1vw, 32px);
+  --controls: min(282px, 100%);
+  --photo-top: 7%;
+  --photo-bottom: calc(var(--caption) + 54px);
+}
+.showcase::before {
+  content: "";
+  position: absolute;
+  inset: auto 0 var(--photo-bottom);
+  height: 5%;
+  background: radial-gradient(ellipse 19% 49%, var(--shadow), transparent);
+  pointer-events: none;
 }
 .hero-watch, .showcase-slides { position: absolute; inset: 0; }
 .hero-watch:focus-visible { outline-offset: -6px; }
@@ -588,25 +601,37 @@ header .header-actions svg { width: 20px; height: 20px; }
 }
 .hero-watch-label {
   display: flex;
+  flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 8px;
+  gap: 3px;
   position: absolute;
   bottom: var(--caption);
   left: 0;
   right: 0;
   height: 44px;
-  font-size: 13px;
-  font-weight: 450;
-  letter-spacing: -.01em;
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: -.02em;
+  line-height: 1.2;
   color: var(--ink);
   text-align: center;
   text-wrap: balance;
   margin-inline: auto;
   max-width: calc(var(--controls) - 88px);
 }
+.hero-watch-price {
+  color: var(--secondary-ink);
+  font-size: 12px;
+  font-weight: 400;
+  letter-spacing: .02em;
+  font-variant-numeric: tabular-nums;
+}
 @media (hover: hover) and (pointer: fine) {
-  .hero-watch:hover .hero-watch-label { text-decoration: underline; text-underline-offset: 4px; }
+  @media (prefers-reduced-motion: no-preference) {
+    .hero-watch:hover .watch-photo-image { scale: 1.035; }
+  }
+  .hero-watch:hover .hero-watch-name { text-decoration: underline; text-underline-offset: 2px; }
 }
 .showcase-playback:not([hidden]) {
   position: absolute;
@@ -668,6 +693,8 @@ header .header-actions svg { width: 20px; height: 20px; }
 @media (prefers-reduced-motion: no-preference) {
   .hero-copy { animation: appear .66s var(--ease) both; }
   .hero-watch:not([hidden]) { animation: watch-in .48s ease-out both; }
+  .hero-watch:not([hidden]) .watch-photo { animation: settle .82s var(--ease) both; }
+  .hero-watch[hidden] .hero-watch-label { visibility: hidden; }
   .showcase[data-auto] .hero-watch[hidden] {
     opacity: 0;
     pointer-events: none;
@@ -676,6 +703,7 @@ header .header-actions svg { width: 20px; height: 20px; }
 }
 @keyframes appear { from { opacity: 0; transform: translateY(8px); } }
 @keyframes watch-in { from { opacity: 0; } }
+@keyframes settle { from { transform: translateY(-2%) scale(.975); } }
 .brand-strip {
   background: color-mix(in srgb, var(--page) 83%, transparent);
   border-color: var(--line);
@@ -711,15 +739,49 @@ header .header-actions svg { width: 20px; height: 20px; }
 .home-inventory sup { font-size: .7em; color: var(--muted); }
 .home-page .wrap.home-story {
   display: grid;
-  grid-template-columns: 1fr 2fr;
-  gap: var(--gap);
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: clamp(32px, 5.5vw, 84px);
   padding-block: calc(1.25 * var(--space));
 }
-.home-story p {
-  max-width: 46ch;
-  font-size: clamp(20px, 2vw, 30px);
-  letter-spacing: -.035em;
-  line-height: 1.35;
+.story-portrait {
+  aspect-ratio: 1.7;
+  position: relative;
+  overflow: hidden;
+  background: var(--surface);
+}
+.story-portrait img {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  object-fit: cover;
+  object-position: 50% 40%;
+  filter: saturate(.42) contrast(1.15);
+}
+.story-portrait::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(122deg, #14101470, transparent 42%, #1410141a 53%, #100d12cc);
+}
+.story-note h2 {
+  font-size: 15px;
+  font-weight: 520;
+  letter-spacing: -.015em;
+}
+.story-lead {
+  margin: .65em 0;
+  font-size: clamp(25px, 2.65vw, 40px);
+  line-height: 1.12;
+  font-weight: 410;
+  letter-spacing: -.045em;
+  text-wrap: balance;
+}
+.story-lead + p {
+  max-width: 50ch;
+  font-size: clamp(15px, 1.24vw, 18px);
+  line-height: 1.5;
+  letter-spacing: -.02em;
   text-wrap: pretty;
   color: var(--secondary-ink);
 }
@@ -728,7 +790,10 @@ header .header-actions svg { width: 20px; height: 20px; }
   .edition .section-link { grid-column: 2; }
   .home-inventory { grid-column: 1 / -1; max-width: none; font-size: 13px; gap: 0 clamp(12px, 4.6vw, 24px); }
   .home-inventory .kicker { font-size: 10px; letter-spacing: .08em; }
-  .home-page .wrap.home-story { grid-template-columns: 1fr; }
+  .home-page .wrap.home-story { grid-template-columns: 1fr; gap: 24px; }
+  .story-portrait { aspect-ratio: 2.15; }
+  .story-lead { max-width: 29ch; font-size: clamp(24px, 5.8vw, 32px); }
+  .story-lead + p { max-width: 62ch; }
 }
 @media (max-width: 760px) {
   .hero-content { min-height: clamp(238px, 68vw, 328px); }
@@ -736,8 +801,9 @@ header .header-actions svg { width: 20px; height: 20px; }
   .hero h1 { font-size: 7.6vw; }
   .hero-copy .kicker { font-size: 10px; letter-spacing: .1em; }
   .showcase-count { display: none; }
-  .showcase { --caption: 8px; }
-  .hero-watch-label { font-size: 12px; }
+  .showcase { --caption: 13px; }
+  .hero-watch-label { font-size: 12px; gap: 2px; }
+  .hero-watch-price { font-size: 11px; }
   .brand-strip { padding-block: 3px; }
   .brand-row { --brand-gap: 34px; }
   .brand-logo { transform: scale(.86); }
@@ -755,9 +821,9 @@ header .header-actions svg { width: 20px; height: 20px; }
   }
   .hero h1 { font-size: 8.6vw; line-height: 1.02; margin-block: .43em .53em; }
   .showcase {
-    --caption: clamp(7px, 2vw, 14px);
-    --photo-top: 9%;
-    --photo-bottom: calc(var(--caption) + 42px);
+    --caption: clamp(10px, 2.7vw, 14px);
+    --photo-top: 7%;
+    --photo-bottom: calc(var(--caption) + 48px);
     --controls: min(222px, calc(100% + 30px));
   }
   .showcase-controls button { color: var(--secondary-ink); }
@@ -771,7 +837,7 @@ header .header-actions svg { width: 20px; height: 20px; }
   }
   .showcase-controls button:first-child::before { transform: rotate(-135deg); }
   .showcase-controls .arrow { display: none; }
-  .hero-watch-label { font-size: clamp(10.5px, 2.8vw, 12px); line-height: 1.22; }
+  .hero-watch-label { font-size: clamp(10.5px, 3vw, 12px); line-height: 1.16; }
   .showcase-playback svg { width: 19px; height: 19px; }
 }
 

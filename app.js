@@ -766,7 +766,10 @@ function featuredWatches(catalogue = watches) {
     <div class="showcase-slides" aria-live="polite" aria-atomic="true">
       ${selection.map((watch, i) => `<a class="hero-watch" href="/watch/${watch.id}/" ${i ? 'hidden' : ''}>
         ${watchDisplay(watch, 'card-image', {priority: i === 0 ? 'high' : undefined})}
-        <span class="hero-watch-label">${cartEscape(watch.name)}</span>
+        <span class="hero-watch-label">
+          <span class="hero-watch-name">${cartEscape(watch.name)}</span>
+          <span class="hero-watch-price">${watchPrice(watch)}</span>
+        </span>
       </a>`).join('')}
     </div>
     ${selection.length > 1 ? `<div class="showcase-controls" hidden>
@@ -805,8 +808,14 @@ function home() {
     ${watchNews(true)}
     ${homeFavourites()}
     <section class="wrap home-story" aria-labelledby="our-story-title" data-reveal>
-      <h2 id="our-story-title">Our story</h2>
-      <p>Second Nature is an independent South African watch shop. From a hand-wound Seiko to a colourful Swatch, we choose watches we’d wear ourselves.</p>
+      <div class="story-portrait">
+        <img src="/assets/seiko-lord-marvel-5740-8000-dial.jpg" width="1412" height="1410" loading="lazy" decoding="async" alt="Raised silver numerals on the dial of a 1966 Seiko Lord Marvel">
+      </div>
+      <div class="story-note">
+        <h2 id="our-story-title">Our story</h2>
+        <p class="story-lead">You can own a dozen watches and still reach for the same one every morning.</p>
+        <p>That’s the idea behind Second Nature, our independent watch shop in South Africa. We choose watches we’d wear ourselves. Some are harder to part with than others.</p>
+      </div>
     </section>`;
 }
 

@@ -10,9 +10,9 @@
   <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg?v=1">
   <script src="/theme.js?v=3"></script>
   <link rel="preload" as="font" href="/assets/inter.woff2" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/style.css?v=studio-edition-15">
+  <link rel="stylesheet" href="/style.css?v=studio-edition-16">
   <!-- home motion -->
-  <script defer src="/app.js?v=studio-edition-15"></script>
+  <script defer src="/app.js?v=studio-edition-16"></script>
   <script defer src="/analytics.js?v=1"></script>
 </head>
 <body id="top">
