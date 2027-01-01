@@ -601,10 +601,8 @@ header .header-actions svg { width: 20px; height: 20px; }
 }
 .hero-watch-label {
   display: flex;
-  flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 3px;
   position: absolute;
   bottom: var(--caption);
   left: 0;
@@ -620,18 +618,11 @@ header .header-actions svg { width: 20px; height: 20px; }
   margin-inline: auto;
   max-width: calc(var(--controls) - 88px);
 }
-.hero-watch-price {
-  color: var(--secondary-ink);
-  font-size: 12px;
-  font-weight: 400;
-  letter-spacing: .02em;
-  font-variant-numeric: tabular-nums;
-}
 @media (hover: hover) and (pointer: fine) {
   @media (prefers-reduced-motion: no-preference) {
     .hero-watch:hover .watch-photo-image { scale: 1.035; }
   }
-  .hero-watch:hover .hero-watch-name { text-decoration: underline; text-underline-offset: 2px; }
+  .hero-watch:hover .hero-watch-label { text-decoration: underline; text-underline-offset: 2px; }
 }
 .showcase-playback:not([hidden]) {
   position: absolute;
@@ -739,49 +730,15 @@ header .header-actions svg { width: 20px; height: 20px; }
 .home-inventory sup { font-size: .7em; color: var(--muted); }
 .home-page .wrap.home-story {
   display: grid;
-  grid-template-columns: 1fr 1fr;
-  align-items: center;
-  gap: clamp(32px, 5.5vw, 84px);
-  padding-block: calc(1.25 * var(--space));
+  grid-template-columns: 1fr 2fr;
+  gap: var(--gap);
+  padding-block: var(--space);
 }
-.story-portrait {
-  aspect-ratio: 1.7;
-  position: relative;
-  overflow: hidden;
-  background: var(--surface);
-}
-.story-portrait img {
-  width: 100%;
-  height: 100%;
-  position: absolute;
-  object-fit: cover;
-  object-position: 50% 40%;
-  filter: saturate(.42) contrast(1.15);
-}
-.story-portrait::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(122deg, #14101470, transparent 42%, #1410141a 53%, #100d12cc);
-}
-.story-note h2 {
-  font-size: 15px;
-  font-weight: 520;
-  letter-spacing: -.015em;
-}
-.story-lead {
-  margin: .65em 0;
-  font-size: clamp(25px, 2.65vw, 40px);
-  line-height: 1.12;
-  font-weight: 410;
-  letter-spacing: -.045em;
-  text-wrap: balance;
-}
-.story-lead + p {
-  max-width: 50ch;
-  font-size: clamp(15px, 1.24vw, 18px);
-  line-height: 1.5;
-  letter-spacing: -.02em;
+.home-story p {
+  max-width: 53ch;
+  font-size: clamp(17px, 1.6vw, 24px);
+  letter-spacing: -.025em;
+  line-height: 1.45;
   text-wrap: pretty;
   color: var(--secondary-ink);
 }
@@ -790,10 +747,7 @@ header .header-actions svg { width: 20px; height: 20px; }
   .edition .section-link { grid-column: 2; }
   .home-inventory { grid-column: 1 / -1; max-width: none; font-size: 13px; gap: 0 clamp(12px, 4.6vw, 24px); }
   .home-inventory .kicker { font-size: 10px; letter-spacing: .08em; }
-  .home-page .wrap.home-story { grid-template-columns: 1fr; gap: 24px; }
-  .story-portrait { aspect-ratio: 2.15; }
-  .story-lead { max-width: 29ch; font-size: clamp(24px, 5.8vw, 32px); }
-  .story-lead + p { max-width: 62ch; }
+  .home-page .wrap.home-story { grid-template-columns: 1fr; gap: 12px; }
 }
 @media (max-width: 760px) {
   .hero-content { min-height: clamp(238px, 68vw, 328px); }
@@ -802,8 +756,7 @@ header .header-actions svg { width: 20px; height: 20px; }
   .hero-copy .kicker { font-size: 10px; letter-spacing: .1em; }
   .showcase-count { display: none; }
   .showcase { --caption: 13px; }
-  .hero-watch-label { font-size: 12px; gap: 2px; }
-  .hero-watch-price { font-size: 11px; }
+  .hero-watch-label { font-size: 12px; }
   .brand-strip { padding-block: 3px; }
   .brand-row { --brand-gap: 34px; }
   .brand-logo { transform: scale(.86); }
