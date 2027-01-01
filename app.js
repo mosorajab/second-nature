@@ -806,7 +806,7 @@ function home() {
     ${homeFavourites()}
     <section class="wrap home-story" aria-labelledby="our-story-title" data-reveal>
       <h2 id="our-story-title">Our story</h2>
-      <p>Second Nature is an independent watch retailer based in KwaZulu-Natal, South Africa. From a hand-wound Seiko to a colourful Swatch, we choose vintage and modern watches we’d wear ourselves.</p>
+      <p>Second Nature is an independent watch retailer based in KwaZulu-Natal, South Africa. We specialise in carefully selected vintage and modern watches from around the world.</p>
     </section>`;
 }
 
