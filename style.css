@@ -730,24 +730,33 @@ header .header-actions svg { width: 20px; height: 20px; }
 .home-inventory sup { font-size: .7em; color: var(--muted); }
 .home-page .wrap.home-story {
   display: grid;
-  grid-template-columns: 1fr 2fr;
+  grid-template-columns: 1fr 3fr;
+  align-items: baseline;
   gap: var(--gap);
-  padding-block: var(--space);
+  padding-block: clamp(48px, 6.5vw, 96px);
 }
+.home-story h2 {
+  font-size: clamp(21px, 2vw, 30px);
+  font-weight: 480;
+  letter-spacing: -.045em;
+}
+.home-story p span { white-space: nowrap; }
 .home-story p {
-  max-width: 53ch;
-  font-size: clamp(17px, 1.6vw, 24px);
-  letter-spacing: -.025em;
-  line-height: 1.45;
-  text-wrap: pretty;
-  color: var(--secondary-ink);
+  max-width: 54ch;
+  font-size: clamp(17px, 1.55vw, 23px);
+  font-weight: 380;
+  letter-spacing: -.018em;
+  line-height: 1.55;
+  text-wrap: balance;
+  color: color-mix(in srgb, var(--ink) 38%, var(--secondary-ink));
 }
 @media (max-width: 860px) {
   .edition .section-heading { grid-template-columns: 1fr auto; margin-bottom: 10px; }
   .edition .section-link { grid-column: 2; }
   .home-inventory { grid-column: 1 / -1; max-width: none; font-size: 13px; gap: 0 clamp(12px, 4.6vw, 24px); }
   .home-inventory .kicker { font-size: 10px; letter-spacing: .08em; }
-  .home-page .wrap.home-story { grid-template-columns: 1fr; gap: 12px; }
+  .home-page .wrap.home-story { grid-template-columns: 1fr; gap: 16px; }
+  .home-story p { font-size: clamp(16px, 2.4vw, 18px); }
 }
 @media (max-width: 760px) {
   .hero-content { min-height: clamp(238px, 68vw, 328px); }
