@@ -1,5 +1,114 @@
 [
   {
+    "id": "7888298910f714a255",
+    "title": "The Escapement: A New Blueprint for Watch Shows?",
+    "source": "Revolution",
+    "date": "2027-01-02T02:00:00.000Z",
+    "url": "https://revolutionwatch.com/the-escapement-a-new-blueprint-for-watch-shows/",
+    "image": "https://revolutionwatch.com/wp-content/uploads/2026/12/03-LV-Escapement.jpg",
+    "summary": "",
+    "mosaicId": "revolution:https://revolutionwatch.com/the-escapement-a-new-blueprint-for-watch-shows/",
+    "readable": true,
+    "alternateImage": "https://revolutionwatch.com/wp-content/uploads/2026/12/06-LV-Escapement.jpg",
+    "reader": {
+      "byline": "Tracey Llewellyn",
+      "lead": "https://revolutionwatch.com/wp-content/uploads/2026/12/03-LV-Escapement.jpg",
+      "images": [
+        {
+          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/06-LV-Escapement.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/08-LV-Escapement.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/Andrew-Morgan-Host-Post-4x5-1.png",
+          "alt": "Andrew Morgan"
+        },
+        {
+          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/Anish-Bhatt-Host-Post-4x5-1.png",
+          "alt": "Anish Bhatt"
+        },
+        {
+          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/Chris-Hall-Host-Post-4x5-1.png",
+          "alt": "Chris Hall"
+        },
+        {
+          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/Erika-Ratini-Host-Post-4x5-1.png",
+          "alt": "Erika Ratini"
+        },
+        {
+          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/Justin-Hast-Host-Post-4x5-1.png",
+          "alt": "Justin Hast"
+        },
+        {
+          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/Vasu-Kulkarni-Host-Post-4x5-1-1600x2000.png",
+          "alt": "Vasu Kulkarni"
+        },
+        {
+          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/Yoni-Ben-Yehuda-Host-Post-4x5-1.png",
+          "alt": "Yoni Ben Yehuda"
+        },
+        {
+          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/Alexander-Schmiedt-Vacheron-Constantin-Speaker-Post-4x5-1-1600x2000.png",
+          "alt": "Alexander Schmiedt (Vacheron Constantin)"
+        },
+        {
+          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/Alexia-Genta-Speaker-Post-4x5-1.png",
+          "alt": "Alexia Genta"
+        },
+        {
+          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/Ben-McKee-Speaker-Post-4x5-1-1600x2000.png",
+          "alt": "Ben McKee"
+        },
+        {
+          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/Eric-Ku-Speaker-Post-4x5-1.png",
+          "alt": "Eric Ku"
+        },
+        {
+          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/Max-Busser-MBF-Speaker-Post-4x5-1-1600x2000.png",
+          "alt": "Max Busser (MB&F)"
+        },
+        {
+          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/Michael-Friedman-Pattern-Recognition-Speaker-Post-4x5-1.png",
+          "alt": "Michael Friedman (Pattern Recognition)"
+        },
+        {
+          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/Michel-Nydegger-Greubel-Forsey-Speaker-Post-4x5-1-1600x2000.png",
+          "alt": "Michel Nydegger (Greubel Forsey)"
+        },
+        {
+          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/Mike-Capps-Speaker-Post-4x5-1.png",
+          "alt": "Mike Capps"
+        },
+        {
+          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/Paul-Boutros-Phillips-Speaker-Post-4x5-1.png",
+          "alt": "Paul Boutros (Phillips)"
+        },
+        {
+          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/Pierre-Biver-Biver-Speaker-Post-4x5-1.png",
+          "alt": "Pierre Biver (Biver)"
+        },
+        {
+          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/Rexhep-Rexhepi-Speaker-Post-4x5-1.png",
+          "alt": "Rexhep Rexhepi"
+        },
+        {
+          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/Romain-Gauthier-Speaker-Post-4x5-1-1600x2000.png",
+          "alt": "Romain Gauthier"
+        },
+        {
+          "src": "https://revolutionwatch.com/wp-content/uploads/2026/12/Zoe-Abelson-Speaker-Post-4x5-1-1600x2000.png",
+          "alt": "Zoe Abelson"
+        }
+      ],
+      "excerpt": "Originally scheduled to take place in Abu Dhabi, due to the ongoing regional unrest and uncertainty caused by corporate travel policies, The Escapement, established…",
+      "details": [],
+      "checkedAt": "2027-01-02T03:29:48.478Z"
+    }
+  },
+  {
     "id": "de2f041449163de3ed",
     "title": "eBay Finds: Vintage Watches from Seiko, Benrus, Omega, and More!",
     "source": "Worn & Wound",
@@ -136,7 +245,7 @@
           "value": "60 hours"
         }
       ],
-      "checkedAt": "2027-01-01T17:46:11.540Z"
+      "checkedAt": "2027-01-02T03:29:49.458Z"
     }
   },
   {
@@ -177,11 +286,23 @@
         {
           "src": "https://watchesbysjx.com/wp-content/uploads/2027/01/Seiko-Crystal-Chronometer-QC-951-components.jpg",
           "alt": ""
+        },
+        {
+          "src": "https://watchesbysjx.com/wp-content/uploads/2027/01/Seiko-Crystal-Chronometer-QC-951-Map.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://watchesbysjx.com/wp-content/uploads/2027/01/Seiko-Crystal-Chronometer-QC-951-movement.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://watchesbysjx.com/wp-content/uploads/2027/01/Seiko-Crystal-Chronometer-QC-951-neuchatel-observatory-results.jpg",
+          "alt": ""
         }
       ],
       "excerpt": "On Christmas day in 1969, Seiko launched the Quartz Astron — the first quartz wristwatch to reach the market — which would establish the…",
       "details": [],
-      "checkedAt": "2027-01-01T17:46:11.705Z"
+      "checkedAt": "2027-01-02T03:29:49.796Z"
     }
   },
   {
@@ -319,7 +440,7 @@
           "value": "57 hours · 72 hours"
         }
       ],
-      "checkedAt": "2027-01-01T17:46:10.222Z"
+      "checkedAt": "2027-01-02T03:29:48.014Z"
     }
   },
   {
@@ -365,7 +486,7 @@
           "value": "40 mm"
         }
       ],
-      "checkedAt": "2027-01-01T17:46:11.646Z"
+      "checkedAt": "2027-01-02T03:29:51.011Z"
     }
   },
   {
@@ -443,7 +564,7 @@
           "value": "42 hours"
         }
       ],
-      "checkedAt": "2027-01-01T17:46:10.801Z"
+      "checkedAt": "2027-01-02T03:29:51.102Z"
     }
   },
   {
@@ -532,7 +653,7 @@
       ],
       "excerpt": "Another Friday, another list! Today is the first day of 2027, so Happy New Year to all of you! I hope it brings you…",
       "details": [],
-      "checkedAt": "2027-01-01T17:46:13.096Z"
+      "checkedAt": "2027-01-02T03:29:51.132Z"
     }
   },
   {
@@ -626,7 +747,7 @@
           "value": "100 hours · 50 hours"
         }
       ],
-      "checkedAt": "2027-01-01T17:46:12.093Z"
+      "checkedAt": "2027-01-02T03:29:50.024Z"
     }
   },
   {
@@ -656,7 +777,7 @@
           "value": "11.6 mm"
         }
       ],
-      "checkedAt": "2027-01-01T17:46:13.357Z"
+      "checkedAt": "2027-01-02T03:29:51.431Z"
     }
   },
   {
@@ -701,7 +822,7 @@
       ],
       "excerpt": "01.01.27",
       "details": [],
-      "checkedAt": "2027-01-01T17:46:12.979Z"
+      "checkedAt": "2027-01-02T03:29:53.342Z"
     }
   },
   {
@@ -790,7 +911,7 @@
       ],
       "excerpt": "Rolex has always told its stories through explorers, usually the versions the brand wants us to hear. This one comes from the other side…",
       "details": [],
-      "checkedAt": "2027-01-01T17:46:13.210Z"
+      "checkedAt": "2027-01-02T03:29:52.696Z"
     }
   },
   {
@@ -864,7 +985,7 @@
           "value": "38 hours · 62 hours"
         }
       ],
-      "checkedAt": "2027-01-01T17:46:13.917Z"
+      "checkedAt": "2027-01-02T03:29:51.912Z"
     }
   },
   {
@@ -877,13 +998,19 @@
     "summary": "Our annual tradition is back and features a record number of watches!",
     "mosaicId": "hodinkee:https://www.hodinkee.com/articles/the-watch-i-wore-most-in-2026-by-members-of-the-hodinkee-family",
     "readable": true,
+    "alternateImage": "https://hodinkee.imgix.net/uploads/articles/fb3e65ef-92f1-49e5-87b9-91449c6dc33d/Watch-I-Wore-Most-2026-Thumbnail_16x9-1.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1200&h=630&fit=crop",
     "reader": {
       "byline": "David Aujero",
-      "lead": "",
-      "images": [],
-      "excerpt": "",
+      "lead": "https://hodinkee.imgix.net/uploads/articles/fb3e65ef-92f1-49e5-87b9-91449c6dc33d/Watch-I-Wore-Most-2026-Thumbnail_16x9-1.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1200&h=630&fit=crop",
+      "images": [
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/1536809959315-4510foxwka7-d41e5ef19d85407b0c4e990b02ee6984/28-hires-cropped.png?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&h=36&w=36&dpr=2",
+          "alt": ""
+        }
+      ],
+      "excerpt": "IIt's a favorite annual ritual around here: gather a few familiar faces, ask which watch they wore most, and give everyone a little space…",
       "details": [],
-      "checkedAt": "2027-01-01T17:46:14.053Z"
+      "checkedAt": "2027-01-02T03:29:51.969Z"
     }
   },
   {
@@ -961,7 +1088,7 @@
           "value": "72 hours · 80 hours · 60 hours · 84 hours"
         }
       ],
-      "checkedAt": "2027-01-01T17:46:14.851Z"
+      "checkedAt": "2027-01-02T03:29:52.182Z"
     }
   },
   {
@@ -974,13 +1101,131 @@
     "summary": "A behind-the-scenes look at the watches of 'The Further Mis-Adventures of Cliff Booth.\"",
     "mosaicId": "hodinkee:https://www.hodinkee.com/articles/the-1-story-of-26-talking-watches-with-brad-pitt-and-david-fincher",
     "readable": true,
+    "alternateImage": "https://hodinkee.imgix.net/uploads/articles/ae830f39-4b1f-4f90-8861-db223b8b8d0c/L1005518.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1200&h=630&fit=crop",
     "reader": {
       "byline": "Benjamin Clymer",
-      "lead": "",
-      "images": [],
-      "excerpt": "",
+      "lead": "https://hodinkee.imgix.net/uploads/articles/ae830f39-4b1f-4f90-8861-db223b8b8d0c/L1005518.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1200&h=630&fit=crop",
+      "images": [
+        {
+          "src": "https://hodinkee.imgix.net/uploads/articles/ae830f39-4b1f-4f90-8861-db223b8b8d0c/L1005518.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&fit=crop&ch=Width%2CDPR%2CSave-Data&alt=",
+          "alt": "\""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/1536000299517-eul3hcs196b-86adb609544dd150a8ab01befb2fc5a2/hires-ben_clymer.png?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&h=36&w=36&dpr=2",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/e1236c6e-b036-43e0-9ad5-5b6862d28b8e/L1005479-3.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/b5689d99-b6ca-49b0-a617-dcfdefc300b8/EY6A6870-Edit.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/31cc77fc-5c29-4fed-abab-dc4940a38d4b/_43A9487-Edit.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/cf926aed-32ed-45ee-bea3-3da44a49906b/_43A9593-Edit-2.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/bc7d381c-2805-4ce7-bd8f-3a3130329877/EY6A7172.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/832ed7b9-8bb9-4215-a4a3-310362a7916f/_43A9722-Edit.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/e3ec9034-b801-47ae-bfa0-05c01dfdf77c/_43A9638-Edit.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/b018075d-cd14-4dc6-b1f1-ab1c0327829a/_43A9648-Edit.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/086e8a64-47d9-4766-9587-95bd48377aa3/_43A9630-Edit.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/e40a385d-74d4-4f8c-8d8f-ba1b5175b222/_43A9595-Edit-2.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/9cfe3784-d5f0-454a-ac46-2288bb16d58b/_43A9514-Edit-2.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/04e08ee1-7c76-4d03-9cf5-9cac4ca639b1/_43A9761-copy.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/a82dc133-8b5a-4232-a68e-2751852109ae/_43A9669-Edit-2.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/89dc115c-4bd7-4702-bebe-daaa1d2cd8ee/_43A9650-copy.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/f1d3e844-9a04-4c27-be1c-1f67967016e5/_43A9678-copy.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/27220329-f54f-4c56-81ea-0564b84f411a/_43A7104.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&ar=16%3A9&fit=crop",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/6f04a87c-ed39-4a0e-8014-21e8bc1ae08d/EY6A6880.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&ar=16%3A9&fit=crop",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/e94bd658-48c2-49a8-bb8b-9077e1d2bda1/EY6A6761-Edit.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&ar=16%3A9&fit=crop",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/596d2c72-62db-4128-8fab-4adefe30451c/_43A8419.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&ar=16%3A9&fit=crop",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/3dde9129-1701-4070-baf4-c616a5e94821/EY6A6630-Edit.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&ar=16%3A9&fit=crop",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/9ed21663-33c9-40cc-bf7b-db87ce526814/EY6A6650-Edit.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&ar=16%3A9&fit=crop",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/4ebce3be-6e11-4e32-a648-c92a5beff838/_43A7350-Edit.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&ar=16%3A9&fit=crop",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/3fd22406-c87f-4d05-b98a-bbd703319fcf/_43A8370-Edit.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&ar=16%3A9&fit=crop",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/e9f1f78a-f8dd-453f-941f-0b1a3783cdaf/_43A6419.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&ar=16%3A9&fit=crop",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/146dc39b-5b86-4298-82ae-81078ca4f1c1/_43A9297-Edit.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&ar=16%3A9&fit=crop",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/c777bba3-0420-4d95-ae65-6e65dd081830/_43A7707-Edit.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&ar=16%3A9&fit=crop",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/3a0890cf-0b02-4d10-90c5-ad648d415b33/_43A9430-Edit.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&ar=16%3A9&fit=crop",
+          "alt": ""
+        }
+      ],
+      "excerpt": "Here is a sentence I never thought I’d write: Today’s Talking Watches features Brad Pitt and David Fincher. Representing an actor and director pairing…",
       "details": [],
-      "checkedAt": "2027-01-01T17:46:14.022Z"
+      "checkedAt": "2027-01-02T03:29:54.027Z"
     }
   },
   {
@@ -1009,7 +1254,7 @@
       ],
       "excerpt": "31.12.26",
       "details": [],
-      "checkedAt": "2027-01-01T17:46:13.645Z"
+      "checkedAt": "2027-01-02T03:29:56.258Z"
     }
   },
   {
@@ -1107,7 +1352,7 @@
           "value": "37 mm · 42 mm"
         }
       ],
-      "checkedAt": "2027-01-01T17:46:15.016Z"
+      "checkedAt": "2027-01-02T03:29:53.567Z"
     }
   },
   {
@@ -1165,7 +1410,7 @@
           "value": "36 mm"
         }
       ],
-      "checkedAt": "2027-01-01T17:46:15.428Z"
+      "checkedAt": "2027-01-02T03:29:53.857Z"
     }
   },
   {
@@ -1231,7 +1476,7 @@
           "value": "46 mm"
         }
       ],
-      "checkedAt": "2027-01-01T17:46:16.820Z"
+      "checkedAt": "2027-01-02T03:29:54.981Z"
     }
   },
   {
@@ -1292,7 +1537,7 @@
       ],
       "excerpt": "Based on Chrono24's latest watchmarket report",
       "details": [],
-      "checkedAt": "2027-01-01T17:46:15.416Z"
+      "checkedAt": "2027-01-02T03:29:56.837Z"
     }
   },
   {
@@ -1334,7 +1579,7 @@
           "value": "33 mm"
         }
       ],
-      "checkedAt": "2027-01-01T17:46:15.429Z"
+      "checkedAt": "2027-01-02T03:29:57.364Z"
     }
   },
   {
@@ -1366,13 +1611,85 @@
     "summary": "From A-listers to collectors and everyone in between, 2026 kept coming back to Vacheron Constantin.",
     "mosaicId": "hodinkee:https://www.hodinkee.com/articles/the-brand-everyone-was-talking-about-this-year",
     "readable": true,
+    "alternateImage": "https://hodinkee.imgix.net/uploads/articles/ce4c4920-4d40-48f4-b37b-d926de7a480a/L1030856-1.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1200&h=630&fit=crop",
     "reader": {
       "byline": "Tim Jeffreys",
-      "lead": "",
-      "images": [],
-      "excerpt": "",
-      "details": [],
-      "checkedAt": "2027-01-01T17:46:17.237Z"
+      "lead": "https://hodinkee.imgix.net/uploads/articles/ce4c4920-4d40-48f4-b37b-d926de7a480a/L1030856-1.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1200&h=630&fit=crop",
+      "images": [
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/6c4c9708-e932-432f-8c32-1e6562d70dc5/Rolex-Oyster-41-100-rolesor-2026-26.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "rolex op",
+          "caption": "Oyster Perpetual 41 in Yellow Rolesor, photo by James Stacey."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/e84d90d9-7ee7-484d-bd93-2f38da9fabff/20250331_VacheronConstantin_002.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "solaria",
+          "caption": "The Solaria, the most complicated wrist watch in the world. Photo by Mark Kauzlarich."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/cd767930-f050-494b-bc06-7405adc3a7d9/Tudor-Monarch-2026-15.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "tudor monarch",
+          "caption": "The Tudor Monarch, photo by James Stacey."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/9be33474-1f0a-4f58-88b1-77dbcaa974e5/tan2h-vacheron-overseas-ultrathin-2500v-06336-compressed.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "2500V",
+          "caption": "The Vacheron Constantin Overseas Ultra-Thin 2500V. Photo by TanTan Wang."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/77ddec02-0cb2-4f4f-8bd2-955decad8695/EY6A2257-Edit.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "kevin love",
+          "caption": "Kevin Love on the set of Talking Watches. Photo by David Aujero."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/04745301-39f2-4814-8fa4-60287c20851c/EY6A2272-Cropped--2.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "222.",
+          "caption": "Kevin Love's 222."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/8d6aaeb2-5e10-4388-b607-e6984059fe18/EY6A6870-Edit.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "talking watches",
+          "caption": "On the set of Talking Watches. Photo by Shota Akiyoshi."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/7a0a3a0a-5bed-4a4d-8ca9-c40964c002b4/GettyImages-2280178072.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "brad pitt",
+          "caption": "Brad Pitt at the 2026 French Open. Photo courtesy of Getty Images."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/1cdc2571-6107-41c3-a9f4-ca6a9bcf8795/L1050008.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "vc cardinal points",
+          "caption": "The 2026 Overseas Dual Time Cardinal Points \"East\" (blue) colorway. Photo by James Stacey."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/7ce659ce-947a-4c15-90aa-8137fac95d1d/Untitled-1-VC-_0009_Vacheron-Constantin-Concours-2026-by-Tim-Vaux-Hodinkee---2.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Pocket Chronograph from 1929",
+          "caption": "Pocket Chronograph from 1929, winner of the Chronograph category. Photo by Tim Vaux"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/710a4daa-713d-4dce-8a28-302cea61c843/L1050021.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "original everest",
+          "caption": "The 2021 Overseas Dual Time Everest LE. Photo by James Stacey."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/9c9b109f-2f4f-4cea-a33f-c697275bfbd8/FiftySix_4600E-000A-H117_StillLife_Crop_4x5.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&ar=16%3A9&fit=crop",
+          "alt": "fiftysix",
+          "caption": "Vacheron Fiftysix, released in November."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/media_library/e089b792-e2d8-413e-a0d5-b2f634258194/Overseas_4300V-220G-H119_StillLife_16x9.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Vacheron Constantin's 30th Anniversary Overseas Perpetual Calendar Ultra-Thin Limited Edition",
+          "caption": "Vacheron Constantin's 30th Anniversary Overseas Perpetual Calendar Ultra-Thin Limited Edition, also released in 2026. Photo courtesy of Vacheron Constantin."
+        }
+      ],
+      "excerpt": "What does it take for a watch brand to have a successful year? Is it sales? Is it strength of releases? Is it purely…",
+      "details": [
+        {
+          "label": "Case thickness",
+          "value": "35 mm"
+        }
+      ],
+      "checkedAt": "2027-01-02T03:29:56.634Z"
     }
   },
   {
@@ -1425,7 +1742,7 @@
       ],
       "excerpt": "2026 will be, without a doubt, one of the most important years of my life. For one thing, I got married. Yeah, you know…",
       "details": [],
-      "checkedAt": "2027-01-01T17:46:17.244Z"
+      "checkedAt": "2027-01-02T03:29:56.670Z"
     }
   },
   {
@@ -1438,13 +1755,236 @@
     "summary": "Inspired by a vintage reference with a special nickname, this brand-new annual calendar is offered in Everose and platinum, and is based on the…",
     "mosaicId": "hodinkee:https://www.hodinkee.com/articles/the-2-story-of-26-the-rolex-perpetual-padellone-hands-on-live-pics-video-technical-brief-competition",
     "readable": true,
+    "alternateImage": "https://hodinkee.imgix.net/uploads/images/2480c45f-6114-4c76-ab81-106e31ebbecd/Rolex-Perpetual-Padellone-2026-1-2.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1200&h=630&fit=crop",
     "reader": {
       "byline": "Mark Kauzlarich",
-      "lead": "",
-      "images": [],
-      "excerpt": "",
-      "details": [],
-      "checkedAt": "2027-01-01T17:46:17.419Z"
+      "lead": "https://hodinkee.imgix.net/uploads/images/2480c45f-6114-4c76-ab81-106e31ebbecd/Rolex-Perpetual-Padellone-2026-1-2.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1200&h=630&fit=crop",
+      "images": [
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/d97d56d4-f889-4f69-8e08-06de72038802/Rolex-padellone-group.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Rolex Perpetual Padellone",
+          "caption": "The new 2026 Rolex Perpetual Padellone."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/b425ba2e-7d07-4fa1-828c-0aaa472c419e/Rolex_Press-Release_EN-8.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Rolex Padellone",
+          "caption": "A vintage Rolex ref. 8171 \"Padellone.\""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/9cfefa5d-242d-436a-b865-6b8e83482793/Rolex-Perpetual-Padellone-2026-6.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Rolex Perpetual Padellone"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/0f614528-363f-4f1c-a746-49d3995aa33e/Rolex-Perpetual-Padellone-2026-18.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Rolex Padellone"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/ad757c7b-899a-4dae-a3ad-0d230fdc4ae5/Rolex-Perpetual-Padellone-2026-29.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Rolex Padellone"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/3b1fa6f7-60fe-4af5-9d12-687aa68528d7/Rolex-Perpetual-Padellone-2026-17.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Rolex Padellone"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/5f45938e-1dcc-4b53-97a8-6917c5417946/Rolex-Perpetual-Padellone-2026-11.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Rolex Perpetual Padellone"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/5c570961-b67c-4e90-95f1-536f5c87b2c0/Rolex-Perpetual-Padellone-2026-22.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Rolex Padellone"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/7094783b-66f0-463c-83e5-28a168a78976/Rolex-Perpetual-Padellone-2026-15.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Rolex Padellone"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/1e6cb716-71a1-4aa6-9855-f51c526fb0c2/Rolex-Perpetual-Padellone-2026-26.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Rolex Perpetual Padellone"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/d5e33b03-f211-4a72-ae8d-cf4864dfef7b/Rolex-Perpetual-Padellone-2026-19.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Rolex Perpetual Padellone"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/1a491445-9531-498c-a1d4-f85ec898a038/Rolex-Perpetual-Padellone-2026-10.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Rolex Padellone"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/f4dd6a84-2e51-499d-b68b-26a73a8f2ad8/Rolex-Perpetual-Padellone-2026-25.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Rolex Padellone"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/a626dbb3-c6a9-4a6d-a537-f954dea4046a/L1070716.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Rolex Perpetual Padellone"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/e9183af0-99df-4acf-af00-c14a1075ee65/Rolex-Perpetual-Padellone-2026-9.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Rolex Perpetual Padellone"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/a6a62e21-1d74-4b79-a27d-9c5a88b44d79/Rolex-Perpetual-Padellone-2026-30.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Rolex Perpetual Padellone"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/d2ceeba6-865c-45b1-9f75-74587b26afea/8171nexttonewPadellone2.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "https://www.sothebys.com/en/buy/auction/2023/important-watches-2/reference-4767-dato-compax-jean-claude-killy-a",
+          "caption": "A vintage 8171 next to the modern Perpetual Padellone ref. 53505."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/4fc2119f-8955-4a6a-82ac-fb49548db13b/BenClymersWatches-14.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "",
+          "caption": "A vintage Rolex 8171."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/1490258028792-ar7lr3ddayp4acug-4212abfae1f0788ddbf130393813536c/cellini_05.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "The Rolex Cellini Moonphase"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/1492718047914-7sgikm79fqy-baf56c180e85517e54b860c543fc0d19/Rolex6062Steel-2.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Rolex 6062",
+          "caption": "A Rolex ref. 6062 in steel. Photo by Ben Clymer."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/91eb26dc-77ab-407a-a7c2-4a5a394345e3/20251016_MonacoLegendFall2025_076.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Rolex 6062",
+          "caption": "The Rolex 6062 that sold for $6.2 million at Monaco Legend Auctions in 2025. Photo by Mark Kauzlarich."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/08873ed0-68e2-47ed-80d9-7f45fb2680f6/MOVT7190_2608uf_0002.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Rolex Movement",
+          "caption": "We haven't seen a Rolex movement that looks like this in a long time."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/b0f6850b-b608-4040-9c2f-14a4c678ea19/download4.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Chronergy",
+          "caption": "The Rolex Chronergy, which is very similar to a Swiss lever escapement in a lot of ways, but looks to have just modified geometry…"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/1d412c50-c59f-48ef-a15e-217346e7b1cb/download3.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Dynapulse",
+          "caption": "The Rolex Dynapulse escapement, with parts in silicon (including the intermediary wheel)."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/c3c59d9e-d7f7-4aa9-aed6-976a5b8152d6/download2.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Rolex patent",
+          "caption": "Diagram from EP4632499A1."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/d6f042c4-0f58-4624-a3e7-7248f9c93695/download3_2.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Diagram from EP4632499A1.",
+          "caption": "Diagram from EP4632499A1."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/4107ba77-26fe-461c-8ec3-87374f7abe65/download6.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Diagram from EP4632499A1.",
+          "caption": "Diagram from EP4632499A1."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/2586685f-409d-4203-905e-7d3350ad1186/download4.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Rolex patent",
+          "caption": "Diagram from EP4632499A1."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/2ffe191f-39e2-4545-9791-d6e71890fb1c/MOVT7190_2608uf_0003.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Diagram from EP4632499A1.",
+          "caption": "Courtesy Rolex."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/8859403f-3db8-48a7-a38a-06db99ab30d0/Rolex-Perpetual-Padellone-2026-38.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "perpetual padellone",
+          "caption": "Al three versions of the new Rolex Perpetual Padellone."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/7627a9df-12e1-4bbe-8871-c3b2e7140c50/Rolex-Perpetual-Padellone-2026-17.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "perpetual padellone"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/d544d5db-cfba-4c0a-add0-57b7e04b2f80/Rolex-Perpetual-Padellone-2026-31.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "perpetual padellone"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/33fda1ad-04eb-42ef-8dd7-553ac008e908/L1070580.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "perpetual padellone"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/b1f65060-a119-4994-a5dd-e77f66043fa6/Rolex-Perpetual-Padellone-2026-37.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "perpetual padellone"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/bdc08ce5-34c6-46a9-ba9b-f97e2829abd5/Rolex-Perpetual-Padellone-2026-33.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "perpetual padellone"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/2b7bb8a3-d767-44d5-bfe4-1d526807e1d6/Rolex-Perpetual-Padellone-2026-34.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "perpetual padellone"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/17b67bbf-3f5a-4cf4-b0ec-e3b6e61cd225/Rolex-Perpetual-Padellone-2026-35.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "perpetual padellone"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/42412601-8d20-45f4-80e0-655b2773f4de/Rolex-Perpetual-Padellone-2026-13.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "perpetual padellone"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/47374c31-606e-44c9-9dd9-0e148a7cb03c/Rolex-Perpetual-Padellone-2026-44.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "perpetual padellone"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/1950f833-97a4-4522-b6fc-2aef8083c84e/Rolex-Perpetual-Padellone-2026-41.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "perpetual padellone"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/4261be3f-1459-437b-b946-ade1aded1ab9/RolexPadellonecorrectordiagram.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "perpetual padellone"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/50d8be8a-a7d3-4f4e-9abc-39990b0432a3/Rolex-Perpetual-Padellone-2026-40.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "perpetual padellone"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/a64c8888-1ef1-46d4-ba67-78b9a4391a5a/Rolex-Perpetual-Padellone-2026-46.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "perpetual padellone"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/d9e61ab2-94b2-473e-ad67-9e4844c6c344/PP_5396R-016_PRESS_1.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "",
+          "caption": "The Patek Philippe 5396R Annual Calendar."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/9fecc7ef-d6c5-4cfc-a1a4-77ca8eb01561/ALS_331_033_B01_SAXONIA_ANNUAL_CALENDAR.jpeg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/c67e919a-96f7-4528-aa52-a91e9ee812b7/blancpaincomp.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "blancpain annual cal"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/3f53f18a-f525-4c66-8dff-81cb4b97d637/parmigianicomp.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "tonda"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/438d89a7-497c-42eb-879b-226bc4ce87c3/20240411_LFClassicMoon_010A.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "LF classic moon"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/cb5fe018-3243-445a-8276-b4794f06bbee/Rolex-Perpetual-Padellone-2026-42.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "Rolex Padellone"
+        }
+      ],
+      "excerpt": "It's a watch that has been long-awaited: Rolex has just announced the new Perpetual Padellone—a very classic and technically impressive instantaneous annual calendar with…",
+      "details": [
+        {
+          "label": "Case diameter",
+          "value": "45.1 mm · 42 mm"
+        },
+        {
+          "label": "Water resistance",
+          "value": "50 m"
+        }
+      ],
+      "checkedAt": "2027-01-02T03:29:58.778Z"
     }
   },
   {
@@ -1546,7 +2086,7 @@
           "value": "60 hours"
         }
       ],
-      "checkedAt": "2027-01-01T17:46:17.163Z"
+      "checkedAt": "2027-01-02T03:29:58.484Z"
     }
   },
   {
@@ -1648,7 +2188,7 @@
           "value": "9.4 mm · 6.9 mm · 9.6 mm · 10.9 mm"
         }
       ],
-      "checkedAt": "2027-01-01T17:46:19.883Z"
+      "checkedAt": "2027-01-02T03:29:59.864Z"
     }
   },
   {
@@ -1661,13 +2201,173 @@
     "summary": "In-house, integrated, beautifully proportioned, and priced right, the industry's wunderkind is here to make (another) statement.",
     "mosaicId": "hodinkee:https://www.hodinkee.com/articles/the-3-story-of-26-the-rexhep-rexhepi-chronograph-flyback-rrchf",
     "readable": true,
+    "alternateImage": "https://hodinkee.imgix.net/uploads/images/606e2a21-a058-4d57-9e6f-abc6398924dc/Rexhep-rexhepi-rrchf-hero.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1200&h=630&fit=crop",
     "reader": {
       "byline": "Benjamin Clymer",
-      "lead": "",
-      "images": [],
-      "excerpt": "",
-      "details": [],
-      "checkedAt": "2027-01-01T17:46:19.314Z"
+      "lead": "https://hodinkee.imgix.net/uploads/images/606e2a21-a058-4d57-9e6f-abc6398924dc/Rexhep-rexhepi-rrchf-hero.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1200&h=630&fit=crop",
+      "images": [
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/45204f57-38c1-476b-a123-0daa3816874c/IMG_3106.jpeg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "",
+          "caption": "There are seven different ateliers within four blocks in Old Town Geneva. The vast majority of the R&D, creation, and assembly for Akrivia is…"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/a66fc2df-55cf-4a12-bbda-b6b1726f73f3/GenevaFeb2025-126.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "",
+          "caption": "Walk by any one of the seven Akrivia ateliers in downtown Geneva, and you're sure to find passers-by looking in the windows, hoping for…"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/c7a6411b-c6c1-4e71-9753-b44999a605b1/Screenshot2026-04-01at3.48.08PM.png?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "The entire Akrivia family",
+          "caption": "Starting from the top, you have the six watches that encompass the entire Akriva collection. 2017's AK-06 is the only one without a Tourbillon…"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/b28ce691-3247-4e44-8ee0-982a06d96164/Screenshot2026-04-01at3.59.54PM.png?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=768&fit=max",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/4f16f9bd-90a7-4ead-9ccb-dcaaf8ae2ab5/L1010216.jpg.avif?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/b551b8d8-affd-4f24-8841-68382cd39a5e/L1010208.jpg.avif?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/bb838574-4c32-4554-9e49-7255ee27ac60/IMG_0982.jpeg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "",
+          "caption": "The very first Hagmann case for Rexhep Rexhepi was this unique piece for Only Watch 2019, in the author's hand here."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/d5363dcb-49f8-4cbb-b56f-ad2d157f55d4/20240407_RexhepRexhepiCC2Ruby_074A.JPG?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "",
+          "caption": "Rexhep Rexhepi Chronomètre Contemporain II with both a traditional dial, and one of the 12 ruby-set dials."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/f06b7090-7d77-40cc-b898-27123a01db2a/Geneva2023-79.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/53c87d6e-6386-4581-82cf-2b1ed018abf3/Geneva2023-58.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/ef2230a8-6358-4913-957a-87f5aea0c8c4/theLVRR-01ChronographeaSonnerie-1.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "",
+          "caption": "Smoked sapphire! Little did we know we'd be seeing this again on a new chronograph to launch on Easter Day 2026."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/9de1ee9b-700c-4edf-b08d-ac221d563725/GenevaFeb2025-143.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/d3f3e363-08f5-4bc9-b307-13ff534c2d6c/GenevaFeb2025-137.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/51bb83c9-68b9-438b-9b1d-d5ac561388ae/Screenshot2026-04-03at2.04.11PM.png?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "",
+          "caption": "The Second Hand Watch Club sent an email blast in January of 2026 offering a RRCCII for sale at $1.7m"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/f88fae49-afc4-4995-bbe1-938e780ba488/RexhepRexhepiChronograph-20.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "",
+          "caption": "Slim, in-house, hand-made, and absolutely beautiful – the RRCHF."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/de036968-c55d-43e7-bec5-3a3fd80f89c4/rrchf-body-2.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "rrchf",
+          "caption": "And here it is in platinum, with a storm blue enamel dial."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/70cdad2a-c02c-4834-9675-da0ff306d4da/lm_chrono_face.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "",
+          "caption": "This is the first chronograph ever made, and it's a clear inspiration for the RRCHF."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/4ecd8969-ea76-4883-af03-9dc5c14eaea9/rrchf-body-3.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "rrchf",
+          "caption": "Just look at it. H ave you ever seen another *symmetrical* chronograph caliber?"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/85858cb9-5a1e-41d0-af22-4f662b589dc7/RexhepRexhepiChronograph-27.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "",
+          "caption": "While the 320 component caliber is thicker than, say, those from PP or ALS, the watch is in fact thinner."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/2d35e7e6-af39-4073-a3a1-fef4ca9502f3/RexhepRexhepiChronograph-23.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/44dca837-ca70-4ac4-bdce-2d01f8577811/RexhepRexhepiChronograph-24.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/cb30c648-a16c-4587-9e08-49c29e4a8f0e/Screenshot2026-04-03at3.19.11PM.png?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "",
+          "caption": "The large central seconds hand – which is very Louis Moinet, and the minute hand, feature recessed tips to allow thinner dimensions."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/c05a465d-c3be-44e9-8823-2309a83c1c48/rrchf-body-4.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/9900a9ee-c88f-4cba-b5ee-61a5f3f7d544/_img.jpg-3.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": ""
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/4d9aad6c-b685-4ed2-aa31-41f927d2f3c8/rrchf-body-5.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "rrchf",
+          "caption": "Looks proper on the wrist, don't it?"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/54ff2429-e7fa-43e8-ad3d-94fe0430c7b6/Jean-Pierre-Hagmann_7408ed08-5e0d-4035-bac5-e4aabb77d948.jpg.webp?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "",
+          "caption": "The Hagmann stamp will not exist on the RRCHF."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/5cb22c30-85d5-477e-8bb4-ae3cc4410299/rrchf-body-6.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "rrchf"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/d5a47cb5-1faf-4485-90a4-37484526845e/Screenshot2026-04-04at2.30.31PM.png?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "",
+          "caption": "The Patek and Lange are gold, the RR is platinum (also available in rose gold)."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/31e64ec0-30a4-4b79-ac7e-0edbbf0cb235/chart3.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "chart"
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/c15786a6-0324-43a0-9c4a-0f43673e959d/Screenshot2026-04-04at2.35.50PM.png?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "",
+          "caption": "There are no losers in this fight – but one can play favorites."
+        },
+        {
+          "src": "https://hodinkee.imgix.net/uploads/images/a7b96877-ccdf-4afb-a100-fd81c0d13cd4/rrchf-body-1.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1400&fit=max",
+          "alt": "rrchf"
+        }
+      ],
+      "excerpt": "It would be hard for me to overstate the demand for a watch from Rexhep Rexhepi at this moment. Mind you, the 54 person…",
+      "details": [
+        {
+          "label": "Case diameter",
+          "value": "38.8 mm · 39 mm"
+        },
+        {
+          "label": "Case thickness",
+          "value": "9.7 mm · 6.3 mm · 10 mm"
+        },
+        {
+          "label": "Water resistance",
+          "value": "30 m"
+        },
+        {
+          "label": "Power reserve",
+          "value": "72 hours"
+        }
+      ],
+      "checkedAt": "2027-01-02T03:29:59.471Z"
     }
   },
   {
@@ -1737,100 +2437,7 @@
           "value": "60 hours"
         }
       ],
-      "checkedAt": "2027-01-01T17:46:19.068Z"
-    }
-  },
-  {
-    "id": "0ffaea80ba9f795284",
-    "title": "Recap – The Best Accessible Watches of 2026",
-    "source": "Monochrome Watches",
-    "date": "2026-12-30T09:00:36.000Z",
-    "url": "https://monochrome-watches.com/best-accessible-watches-2026-citizen-seconde-seconde-tissot-maen-swatch-audemars-piguet-earthen-studio-underdog-recap-monochrome-watches/",
-    "image": "https://monochrome-watches.com/app/uploads/2026/05/Swatch-x-Audemars-Piguet-Swatch-Pop-Pocket-Watch-Royal-Oak-Bioceramic-Full-Review-Video-1-600x237.jpg",
-    "summary": "For those shopping on a relative budget, 2026 has once again proven to be a solid year. For less than EUR 1,000, there are…",
-    "mosaicId": "monochrome:https://monochrome-watches.com/best-accessible-watches-2026-citizen-seconde-seconde-tissot-maen-swatch-audemars-piguet-earthen-studio-underdog-recap-monochrome-watches/",
-    "readable": true,
-    "alternateImage": "https://monochrome-watches.com/app/uploads/2026/05/Swatch-x-Audemars-Piguet-Swatch-Pop-Pocket-Watch-Royal-Oak-Bioceramic-Full-Review-Video-1.jpg",
-    "reader": {
-      "byline": "Robin Nooy",
-      "lead": "https://monochrome-watches.com/app/uploads/2026/05/Swatch-x-Audemars-Piguet-Swatch-Pop-Pocket-Watch-Royal-Oak-Bioceramic-Full-Review-Video-1.jpg",
-      "images": [
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/02/Citizen-Tsuyosa-x-secondeseconde-sword-hand-NJ0157-81L-review-7.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/02/Citizen-Tsuyosa-x-secondeseconde-sword-hand-NJ0157-81L-review-5.jpg",
-          "alt": "Citizen Tsuyosa x seconde:seconde: sword hand NJ0157-81L - review - 5"
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/02/Citizen-Tsuyosa-x-secondeseconde-sword-hand-NJ0157-81L-review-6.jpg",
-          "alt": "Citizen Tsuyosa x seconde:seconde: sword hand NJ0157-81L - review - 6"
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/03/2026-Tissot-Visodate-Collection-Redesigned-Powermatic-80-review-2.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/03/2026-Tissot-Visodate-Collection-Redesigned-Powermatic-80-review-1.jpg",
-          "alt": "2026 Tissot Visodate Collection Redesigned Powermatic 80 - review - 1"
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/03/2026-Tissot-Visodate-Collection-Redesigned-Powermatic-80-review-4.jpg",
-          "alt": "2026 Tissot Visodate Collection Redesigned Powermatic 80 - review - 4"
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/11/Maen-Grand-Tonneau-Jump-Hour-Permanent-Collection-review-1.jpg",
-          "alt": "Wristshot of the Maen Grand Tonneau Jump Hour in black, now part of the permanent collection"
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/11/Maen-Grand-Tonneau-Jump-Hour-Permanent-Collection-review-7.jpg",
-          "alt": "Details on the jumping hour and dragging minute disc of the Maen Grand Tonneau Jump Hour"
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/11/Maen-Grand-Tonneau-Jump-Hour-Permanent-Collection-review-3.jpg",
-          "alt": "The permanent collection for the Maen Grand Tonneau Jump Hour now has a see-through caseback revealing the movement"
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/05/Swatch-x-Audemars-Piguet-Swatch-Pop-Pocket-Watch-Royal-Oak-Bioceramic-Full-Review-Video-11.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/05/Swatch-x-Audemars-Piguet-Swatch-Pop-Pocket-Watch-Royal-Oak-Bioceramic-Full-Review-Video-13.jpg",
-          "alt": "Swatch x Audemars Piguet Swatch Pop Pocket Watch Royal Oak Bioceramic - Full Review Video - 13"
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/05/Swatch-x-Audemars-Piguet-Swatch-Pop-Pocket-Watch-Royal-Oak-Bioceramic-Full-Review-Video-16.jpg",
-          "alt": "Swatch x Audemars Piguet Swatch Pop Pocket Watch Royal Oak Bioceramic - Full Review Video - 16"
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/09/Earthen-Summit-MKII-Apres-Bleu-1.jpg",
-          "alt": ""
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/09/Earthen-Summit-MKII-Apres-Bleu-2.jpg",
-          "alt": "Earthen Summit MKII - Aprés-Bleu - 2"
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/09/Earthen-Summit-MKII-Apres-Bleu-4.jpg",
-          "alt": "Earthen Summit MKII - Aprés-Bleu - 4"
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/12/Studio-Underd0g-04Series-jumping-calendar-19.jpg",
-          "alt": "The Studio Underd0g 04series shows the date as well as weekdays and weekends."
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/12/Studio-Underd0g-04Series-jumping-calendar-7.jpg",
-          "alt": "Studio Underd0g 04Series - jumping calendar - 7"
-        },
-        {
-          "src": "https://monochrome-watches.com/app/uploads/2026/12/Studio-Underd0g-04Series-jumping-calendar-4.jpg",
-          "alt": "The Seagull ST-2115B for Studio Underd0g is the brand's first automatic movement."
-        }
-      ],
-      "excerpt": "For those shopping on a relative budget, 2026 has once again proven to be a solid year. For less than EUR 1,000, there are…",
-      "details": [],
-      "checkedAt": "2027-01-01T17:46:18.795Z"
+      "checkedAt": "2027-01-02T03:29:59.283Z"
     }
   }
 ]
